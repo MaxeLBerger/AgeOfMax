@@ -1,0 +1,23 @@
+{
+  "ballista": {
+    "nominalSpeedPxPerSecond": 27,
+    "referenceDisplayScale": 0.51,
+    "cycleDistancePixels": 3.5511541572134764,
+    "nominalCycleDurationMs": 131.52422804494358,
+    "motionKind": "wheel-or-track",
+    "stanceFraction": 0,
+    "doubleSupportFrames": []
+  },
+  "mech": {
+    "nominalSpeedPxPerSecond": 34,
+    "referenceDisplayScale": 0.57,
+    "cycleDistancePixels": 17.68,
+    "nominalCycleDurationMs": 520,
+    "motionKind": "mechanical-biped",
+    "stanceFraction": 0.6,
+    "doubleSupportFrames": [
+      0,
+      4
+    ]
+  }
+}

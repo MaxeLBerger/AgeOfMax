@@ -1,0 +1,19 @@
+from pathlib import Path
+from PIL import Image,ImageDraw,ImageFont
+import json, hashlib
+root=Path('G:/Repositories/AgeOfMax');out=root/'art/qa/melee-body-fix-20260912';report=json.loads((out/'body-projection.json').read_text());rows={k:v for k,v in report['rows'].items() if not k.endswith('-enemy')}
+font=ImageFont.truetype('C:/Windows/Fonts/arial.ttf',15);small=ImageFont.truetype('C:/Windows/Fonts/arial.ttf',12)
+canvas=Image.new('RGB',(1200,1200),'#202938');draw=ImageDraw.Draw(canvas)
+lines=['# Measured body hulls, 2026-09-12','','Measured exact evaluated vertices from 40 current canonical Blender sources in all 640 exported poses. No source edits or rendering. Frames 0–7 walk, 8–15 attack. All faction envelope differences are zero.','', 'Runtime anchor is source pixel x=128. Values are positive distances behind/in front of this anchor in world pixels. Both source factions face right; runtime enemy flip swaps screen left/right. These are fixed conservative body envelopes; weapon/arm/soft cloak silhouettes may cross them intentionally.','', '| Unit | Raw rear | Raw front | Suggested rear | Suggested front | Rear extreme | Front extreme |','|---|---:|---:|---:|---:|---|---|']
+for i,(key,row) in enumerate(rows.items()):
+ col=i%5;r=i//5;left=col*240;top=r*300
+ sheet=Image.open(row['sheet']).convert('RGBA');frame=sheet.crop((12*256,0,13*256,256));frame.thumbnail((230,230));canvas.paste(frame,(left+5,top+30),frame)
+ rear=row['recommended']['rear'];front=row['recommended']['front'];sc=row['scale'];factor=230/256
+ x0=left+5+(128-rear/sc)*factor;x1=left+5+(128+front/sc)*factor;xa=left+5+128*factor
+ draw.line((x0,top+27,x0,top+263),fill='#60dcff',width=2);draw.line((x1,top+27,x1,top+263),fill='#ffa64c',width=2);draw.line((xa,top+238,xa,top+265),fill='white',width=1)
+ draw.text((left+8,top+5),key,font=font,fill='white');draw.text((left+8,top+270),f'rear {rear}px  |  front {front}px',font=font,fill='white');draw.text((left+8,top+287),'Contact frame 12; envelope = all frames',font=small,fill='#b8c5d5')
+ rearframe=max(row['frames'],key=lambda f:f['rearPx']);frontframe=max(row['frames'],key=lambda f:f['frontPx'])
+ lines.append(f"| {key} | {row['envelope']['rear']:.2f} | {row['envelope']['front']:.2f} | {rear} | {front} | frame {rearframe['index']} {rearframe['rearMesh']} | frame {frontframe['index']} {frontframe['frontMesh']} |")
+lines += ['', 'Suggested envelope is ceil(measured extreme + 1 world pixel) on each side. The one-pixel allowance covers edge antialiasing and conservative fixed-envelope use; it is an explicit design margin, not a measurement. The opposing front/front minimum sums front extents. Friendly leader/trailer spacing sums trailing front and leading rear. Do not sum rear/front for opposing units.', '', 'Geometry selection is explicit and reproducible in measure-body.py and selectedMeshes/excludedMeshes in body-projection.json. No global alpha bounding box was used. Mount tails count as anatomy; dinosaur front forelimbs do not. Mechanical arms and barrels excluded, tank chassis/turret/tracks included; cannon carriage/tail/wheels and ballista bed/support/wheels included. Static hull does not include projectile reception or effective weapon range.', '', 'All source and sheet SHA-256 values and each frame extrema/object names are in body-projection.json. Source meshes are evaluated with their saved rig and object animation using the exact regular exporter sampling function. Source files were only opened and read, never saved.']
+(out/'body-profiles.md').write_text('\n'.join(lines),encoding='utf-8');canvas.save(out/'body-envelope-contact-review.jpg',quality=88)
+print('\n'.join(lines[6:28]));print('faction_max_delta',max(row['enemyEnvelopeMaxDifference'] for row in rows.values()));print('source_unchanged',all(hashlib.sha256(Path(row['source']).read_bytes()).hexdigest()==row['sourceSha256'] for row in report['rows'].values()))

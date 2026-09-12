@@ -1,6 +1,25 @@
 import { readFileSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { parseGaitMetadata } from '../src/game/unitAnimation';
+import { createRequire } from 'node:module';
+
+/** Execute the game's actual validator through CommonJS so Node QA needs no JSON import attributes. */
+function loadRuntimeGaitValidator(): (input: unknown) => unknown {
+  const helper = resolve('src/game/unitAnimation.ts');
+  const helperRequire = createRequire(helper);
+  const ts = helperRequire('typescript') as typeof import('typescript');
+  const compiled = ts.transpileModule(readFileSync(helper, 'utf8'), {
+    fileName: helper, reportDiagnostics: true,
+    compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS, esModuleInterop: true },
+  });
+  if (compiled.diagnostics?.some(item => item.category === ts.DiagnosticCategory.Error)) {
+    throw new Error('The runtime gait validator cannot transpile for browser QA.');
+  }
+  const loaded = { exports: {} as { parseGaitMetadata?: (input: unknown) => unknown } };
+  new Function('require', 'module', 'exports', compiled.outputText)(helperRequire, loaded, loaded.exports);
+  const parseGaitMetadata = loaded.exports.parseGaitMetadata;
+  if (typeof parseGaitMetadata !== 'function') throw new Error('The runtime gait validator export is missing.');
+  return parseGaitMetadata;
+}
 
 /** Do not launch an incomplete art build into a misleading wall of browser failures. */
 export default function checkAssets(): void {
@@ -28,7 +47,7 @@ export default function checkAssets(): void {
       throw new Error(file + ' must be a complete ' + expected.join('×') + ' PNG.');
     }
   }
-  parseGaitMetadata(JSON.parse(readFileSync(resolve('public/assets/reborn/gait-metadata.json'), 'utf8')));
+  loadRuntimeGaitValidator()(JSON.parse(readFileSync(resolve('public/assets/reborn/gait-metadata.json'), 'utf8')));
   const sockets = JSON.parse(readFileSync(resolve('public/assets/reborn/weapon-sockets.json'), 'utf8')) as Record<string, number[][]>;
   for (const { id } of units) {
     if (!Array.isArray(sockets[id]) || sockets[id].length !== 16

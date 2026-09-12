@@ -1,0 +1,131 @@
+vite v5.4.21 building for production...
+
+(!) outDir G:\Repositories\AgeOfMax\.cache\pr-review-20260912\package-corrected is not inside project root and will not be emptied.
+Use --emptyOutDir to override.
+
+transforming...
+✓ 42 modules transformed.
+rendering chunks...
+computing gzip size...
+../package-corrected/assets/reborn/gait-metadata.json                       6.44 kB │ gzip:   0.75 kB
+../package-corrected/index.html                                            10.74 kB │ gzip:   3.11 kB
+../package-corrected/assets/reborn/reaction-metadata.json                  10.95 kB │ gzip:   3.55 kB
+../package-corrected/assets/reborn/weapon-sockets.json                     15.04 kB │ gzip:   2.40 kB
+../package-corrected/assets/reborn/towers/renaissance-1.webp               19.39 kB
+../package-corrected/assets/reborn/towers/castle-2.webp                    19.72 kB
+../package-corrected/assets/reborn/towers/future-1.webp                    20.16 kB
+../package-corrected/assets/reborn/towers/future-2.webp                    20.68 kB
+../package-corrected/assets/reborn/towers/modern-1.webp                    20.95 kB
+../package-corrected/assets/reborn/towers/modern-2.webp                    21.05 kB
+../package-corrected/assets/reborn/towers/stone-1.webp                     22.71 kB
+../package-corrected/assets/reborn/towers/modern-3.webp                    22.81 kB
+../package-corrected/assets/reborn/towers/future-3.webp                    23.25 kB
+../package-corrected/assets/reborn/towers/stone-2.webp                     24.27 kB
+../package-corrected/assets/reborn/towers/castle-3.webp                    27.82 kB
+../package-corrected/assets/reborn/towers/renaissance-3.webp               32.43 kB
+../package-corrected/assets/reborn/towers/stone-3.webp                     33.59 kB
+../package-corrected/assets/reborn/towers/castle-1.webp                    34.37 kB
+../package-corrected/assets/reborn/towers/renaissance-2.webp               37.32 kB
+../package-corrected/assets/reborn/bases/future.webp                      122.77 kB
+../package-corrected/assets/reborn/bases-enemy/future.webp                126.04 kB
+../package-corrected/assets/reborn/reactions-enemy/cannon.webp            134.77 kB
+../package-corrected/assets/reborn/reactions/cannon.webp                  134.91 kB
+../package-corrected/assets/reborn/bases/modern.webp                      135.56 kB
+../package-corrected/assets/reborn/bases-enemy/stone.webp                 136.68 kB
+../package-corrected/assets/reborn/bases-enemy/modern.webp                137.01 kB
+../package-corrected/assets/reborn/bases/stone.webp                       137.51 kB
+../package-corrected/assets/reborn/units-enemy/cannon.webp                138.84 kB
+../package-corrected/assets/reborn/units/cannon.webp                      140.15 kB
+../package-corrected/assets/reborn/reactions/slinger.webp                 143.59 kB
+../package-corrected/assets/reborn/reactions-enemy/slinger.webp           143.73 kB
+../package-corrected/assets/reborn/reactions-enemy/grenadier.webp         145.57 kB
+../package-corrected/assets/reborn/reactions/grenadier.webp               145.63 kB
+../package-corrected/assets/reborn/reactions/clubman.webp                 147.15 kB
+../package-corrected/assets/reborn/reactions-enemy/clubman.webp           147.52 kB
+../package-corrected/assets/reborn/bases/renaissance.webp                 148.80 kB
+../package-corrected/assets/reborn/bases-enemy/renaissance.webp           150.67 kB
+../package-corrected/assets/reborn/bases/castle.webp                      152.49 kB
+../package-corrected/assets/reborn/reactions/rifleman.webp                154.55 kB
+../package-corrected/assets/reborn/bases-enemy/castle.webp                154.56 kB
+../package-corrected/assets/reborn/reactions-enemy/rifleman.webp          154.57 kB
+../package-corrected/assets/reborn/reactions/laser-soldier.webp           160.59 kB
+../package-corrected/assets/reborn/reactions-enemy/laser-soldier.webp     162.31 kB
+../package-corrected/assets/reborn/reactions-enemy/archer.webp            165.79 kB
+../package-corrected/assets/reborn/reactions/archer.webp                  166.17 kB
+../package-corrected/assets/reborn/reactions/duelist.webp                 169.44 kB
+../package-corrected/assets/reborn/reactions-enemy/duelist.webp           169.52 kB
+../package-corrected/assets/reborn/reactions-enemy/spearman.webp          171.25 kB
+../package-corrected/assets/reborn/reactions/spearman.webp                171.49 kB
+../package-corrected/assets/reborn/reactions/sniper.webp                  172.38 kB
+../package-corrected/assets/reborn/reactions-enemy/sniper.webp            173.03 kB
+../package-corrected/assets/reborn/reactions-enemy/musketeer.webp         173.28 kB
+../package-corrected/assets/reborn/reactions/plasma-trooper.webp          173.95 kB
+../package-corrected/assets/reborn/reactions/musketeer.webp               173.95 kB
+../package-corrected/assets/reborn/reactions-enemy/plasma-trooper.webp    176.41 kB
+../package-corrected/assets/reborn/units/slinger.webp                     180.10 kB
+../package-corrected/assets/reborn/units-enemy/slinger.webp               181.71 kB
+../package-corrected/assets/reborn/units-enemy/grenadier.webp             187.56 kB
+../package-corrected/assets/reborn/reactions/swordsman.webp               187.64 kB
+../package-corrected/assets/reborn/reactions-enemy/swordsman.webp         189.57 kB
+../package-corrected/assets/reborn/units/grenadier.webp                   189.63 kB
+../package-corrected/assets/reborn/reactions/mech.webp                    190.25 kB
+../package-corrected/assets/reborn/reactions-enemy/mech.webp              193.42 kB
+../package-corrected/assets/reborn/units/clubman.webp                     195.58 kB
+../package-corrected/assets/reborn/units-enemy/clubman.webp               196.92 kB
+../package-corrected/assets/reborn/reactions-enemy/ballista.webp          200.62 kB
+../package-corrected/assets/reborn/reactions/ballista.webp                200.75 kB
+../package-corrected/assets/reborn/units/ballista.webp                    203.74 kB
+../package-corrected/assets/reborn/units-enemy/ballista.webp              204.62 kB
+../package-corrected/assets/reborn/units-enemy/archer.webp                206.69 kB
+../package-corrected/assets/reborn/units/archer.webp                      207.81 kB
+../package-corrected/assets/reborn/units-enemy/rifleman.webp              214.04 kB
+../package-corrected/assets/reborn/units/rifleman.webp                    215.51 kB
+../package-corrected/assets/reborn/units/mech.webp                        216.20 kB
+../package-corrected/assets/reborn/reactions/knight.webp                  218.04 kB
+../package-corrected/assets/reborn/units/laser-soldier.webp               218.31 kB
+../package-corrected/assets/reborn/reactions-enemy/knight.webp            218.53 kB
+../package-corrected/assets/reborn/units-enemy/mech.webp                  218.80 kB
+../package-corrected/assets/reborn/units-enemy/laser-soldier.webp         220.58 kB
+../package-corrected/assets/reborn/units/tank.webp                        220.96 kB
+../package-corrected/assets/reborn/units/duelist.webp                     221.29 kB
+../package-corrected/assets/reborn/units-enemy/duelist.webp               221.35 kB
+../package-corrected/assets/reborn/units-enemy/spearman.webp              222.55 kB
+../package-corrected/assets/reborn/units-enemy/tank.webp                  222.71 kB
+../package-corrected/assets/reborn/units/spearman.webp                    223.76 kB
+../package-corrected/assets/reborn/reactions/super-heavy.webp             224.80 kB
+../package-corrected/assets/reborn/reactions-enemy/super-heavy.webp       226.95 kB
+../package-corrected/assets/reborn/reactions/tank.webp                    228.60 kB
+../package-corrected/assets/reborn/reactions-enemy/tank.webp              232.94 kB
+../package-corrected/assets/reborn/units-enemy/musketeer.webp             233.25 kB
+../package-corrected/assets/reborn/units/musketeer.webp                   233.56 kB
+../package-corrected/assets/reborn/reactions/cavalry.webp                 236.00 kB
+../package-corrected/assets/reborn/reactions-enemy/cavalry.webp           236.69 kB
+../package-corrected/assets/reborn/units/plasma-trooper.webp              240.24 kB
+../package-corrected/assets/reborn/reactions/dino-rider.webp              240.91 kB
+../package-corrected/assets/reborn/reactions-enemy/dino-rider.webp        241.75 kB
+../package-corrected/assets/reborn/units-enemy/plasma-trooper.webp        242.27 kB
+../package-corrected/assets/reborn/units-enemy/sniper.webp                246.78 kB
+../package-corrected/assets/reborn/units/sniper.webp                      247.17 kB
+../package-corrected/assets/reborn/units/swordsman.webp                   247.21 kB
+../package-corrected/assets/reborn/units-enemy/swordsman.webp             249.08 kB
+../package-corrected/assets/reborn/units/knight.webp                      263.63 kB
+../package-corrected/assets/reborn/units-enemy/knight.webp                263.95 kB
+../package-corrected/assets/reborn/units/cavalry.webp                     281.53 kB
+../package-corrected/assets/reborn/units-enemy/cavalry.webp               285.39 kB
+../package-corrected/assets/reborn/units/dino-rider.webp                  287.29 kB
+../package-corrected/assets/reborn/units-enemy/dino-rider.webp            288.58 kB
+../package-corrected/assets/reborn/units/super-heavy.webp                 304.08 kB
+../package-corrected/assets/reborn/units-enemy/super-heavy.webp           305.99 kB
+../package-corrected/assets/reborn/backgrounds/stone.webp                 948.50 kB
+../package-corrected/assets/reborn/backgrounds/castle.webp                954.02 kB
+../package-corrected/assets/reborn/backgrounds/future.webp                970.29 kB
+../package-corrected/assets/reborn/backgrounds/modern.webp                971.82 kB
+../package-corrected/assets/reborn/backgrounds/renaissance.webp           976.33 kB
+../package-corrected/assets/index-CUzbdKdq.js                             173.22 kB │ gzip:  55.01 kB
+../package-corrected/assets/phaser-0RJB29YE.js                          1,478.57 kB │ gzip: 339.68 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 5.54s

@@ -14,6 +14,67 @@
     body { display: grid; place-items: center; background: radial-gradient(ellipse at center, #17242b 0%, #080e13 75%); font-family: "Segoe UI", Arial, sans-serif; }
     #game-canvas { width: 100%; height: 100%; overflow: hidden; }
     #game-canvas canvas { display: block; touch-action: none; outline: none; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+    .menu-access { position: fixed; inset: 0; z-index: 15; pointer-events: none; }
+    .menu-access[hidden] { display: none !important; }
+    .menu-access button, .menu-access input { position: absolute; border: 0; margin: 0; padding: 0; background: transparent; color: transparent; font-size: 1px; cursor: pointer; touch-action: manipulation; }
+    .menu-access button { pointer-events: auto; }
+    .menu-access button:focus-visible { outline: 2px solid #f0d8a9; outline-offset: 3px; }
+    .menu-access-range { opacity: 0; pointer-events: none; }
+    .menu-access-range:focus-visible { opacity: 1; pointer-events: auto; accent-color: #d8b574; outline: 2px solid #f0d8a9; outline-offset: 3px; }
+    .menu-touch-toggle, .menu-touch-title, .menu-range-caption { display: none; }
+    .menu-access.compact-open .menu-range-caption { display: block; color: #eee7d6; margin: 12px 0 4px; font-size: 14px; }
+    .menu-access.compact-open[aria-modal="true"] > p { position: static; width: auto; height: auto; padding: 0; margin: 0 0 12px; clip-path: none; white-space: normal; overflow: visible; color: #b4c2c2; font-size: 14px; line-height: 1.4; }
+    .menu-access.compact .menu-touch-toggle { display: block; position: fixed; top: 8px; right: 8px; width: auto; min-height: 44px; padding: 8px 12px; border: 1px solid #d8b574; background: #101f2af5; color: #eee7d6; font: inherit; font-size: 14px; }
+    .menu-access.compact-open { pointer-events: auto; overflow-y: auto; padding: 12px; background: #09141df8; }
+    .menu-access.compact-open .menu-touch-toggle { position: sticky; top: 0; margin: 0 0 8px auto; z-index: 1; }
+    .menu-access.compact-open .menu-touch-title { display: block; margin: 0 0 12px; color: #d8b574; font-size: 18px; }
+    .menu-access.compact-open button:not(.menu-touch-toggle), .menu-access.compact-open input { display: block; position: static !important; width: 100% !important; height: auto !important; min-height: 44px; margin: 0 0 8px; padding: 8px 12px; color: #eee7d6; border: 1px solid #53656a; background: #172b36; font: inherit; font-size: 14px; }
+    .menu-access.compact-open button[aria-pressed="true"] { border: 2px solid #d8b574; background: #34453e; }
+    .menu-access.compact-open input { opacity: 1; pointer-events: auto; accent-color: #d8b574; }
+    #battle-access { position: fixed; inset: 0; z-index: 20; pointer-events: none; color: #eee7d6; }
+    #battle-access [hidden], #battle-access[hidden] { display: none !important; }
+    #battle-access button { min-height: 44px; border: 1px solid #53656a; border-radius: 4px; background: #172b36; color: #eee7d6; font: inherit; font-size: 14px; line-height: 1.25; padding: 7px 10px; cursor: pointer; touch-action: manipulation; }
+    #battle-access button:hover { background: #25414b; }
+    #battle-access button:focus-visible { outline: 3px solid #f0d8a9; outline-offset: 2px; }
+    #battle-access button:disabled { color: #99abae; cursor: default; }
+    #battle-access button[aria-selected="true"], #battle-access button[aria-pressed="true"] { border: 2px solid #d8b574; background: #34453e; }
+    #battle-access-toggle { position: absolute; right: 12px; bottom: 12px; pointer-events: auto; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+    #battle-access-toggle:focus-visible, #battle-access-toggle[aria-expanded="true"] { width: auto; height: auto; clip-path: none; }
+    #battle-access-toggle[aria-expanded="true"] { bottom: auto; top: 10px; }
+    #battle-access-panel { position: absolute; right: 12px; bottom: 12px; width: min(520px, calc(100vw - 24px)); max-height: calc(100dvh - 80px); overflow-y: auto; padding: 12px; background: #09141df5; border: 1px solid #d8b574; border-radius: 6px; pointer-events: auto; box-shadow: 0 8px 36px #0009; }
+    .battle-access-status { font-size: 13px; margin: 0 0 8px; color: #e6c58b; }
+    .battle-access-tabs { display: flex; gap: 4px; }
+    .battle-access-tabs button { flex: 1; min-width: 0; }
+    .battle-access-content { margin-top: 8px; }
+    .battle-access-actions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+    #battle-group-units .battle-access-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .battle-access-content p { margin: 8px 0 0; font-size: 13px; line-height: 1.4; }
+    .battle-access-modal { position: absolute; inset: 0; display: grid; place-items: center; padding: 12px; background: #03090fd1; pointer-events: auto; }
+    .battle-access-dialog { position: relative; width: min(572px, calc(100vw - 24px)); height: 394px; max-height: calc(100dvh - 24px); margin-top: 20px; background: #101f2a; border: 1px solid #d8b574; border-radius: 5px; text-align: center; overflow-y: auto; }
+    .battle-access-dialog h2 { position: absolute; top: 64px; left: 20px; right: 20px; margin: 0; color: #e6c58b; font-size: 24px; line-height: 1.25; }
+    .battle-access-dialog > p { position: absolute; top: 140px; left: 20px; right: 20px; margin: 0; color: #b4c2c2; font-size: 14px; line-height: 1.4; }
+    .battle-access-dialog-buttons { position: absolute; top: 218px; left: 50%; transform: translateX(-50%); width: min(310px, calc(100% - 32px)); display: grid; gap: 12px; }
+    #battle-access .battle-access-modal.canvas-dialog { padding: 0; background: transparent; pointer-events: none; }
+    #battle-access .canvas-dialog .battle-access-dialog { position: absolute; margin: 0; border: 0; background: transparent; overflow: visible; max-height: none; pointer-events: none; }
+    #battle-access .canvas-dialog h2, #battle-access .canvas-dialog .battle-access-dialog > p { width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    #battle-access .canvas-dialog .battle-access-dialog-buttons { position: absolute; inset: 0; transform: none; width: 100%; display: block; }
+    #battle-access .canvas-dialog .battle-access-dialog-buttons button { position: absolute; min-height: 0; padding: 0; border: 0; background: transparent; color: transparent; font-size: 1px; pointer-events: auto; }
+    #battle-access.compact #battle-access-toggle { display: none; }
+    #battle-access.compact #battle-access-panel { bottom: 0; left: 0; right: 0; width: 100%; max-height: 52dvh; padding: 6px 8px; border-radius: 0; border-width: 1px 0 0; box-shadow: none; }
+    #battle-access.compact .battle-access-status { font-size: 12px; margin: 0 0 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    body.battle-compact-controls #game-canvas { position: absolute; left: 0; top: 0; height: var(--battle-canvas-height); transform: translateY(var(--battle-canvas-offset)); transform-origin: top left; }
+    #battle-access.compact .battle-access-content { margin-top: 4px; }
+    #battle-access.compact #battle-group-units .battle-access-actions { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    #battle-access.compact button { font-size: 12px; padding: 5px 7px; }
+    #battle-access.compact .battle-access-content p { margin-top: 4px; font-size: 12px; }
+    @media (max-height: 540px) {
+      .battle-access-dialog { height: auto; min-height: 210px; margin: 0; padding: 14px 18px; }
+      .battle-access-dialog h2, .battle-access-dialog > p, .battle-access-dialog-buttons { position: static; transform: none; width: auto; }
+      .battle-access-dialog h2 { font-size: 20px; margin-bottom: 8px; }
+      .battle-access-dialog > p { font-size: 13px; margin-bottom: 12px; }
+      .battle-access-dialog-buttons { gap: 8px; }
+    }
     noscript { color: #f1ebde; padding: 2rem; position: fixed; inset: 30% 15%; }
     /* Upright phones scale the 16:9 battlefield down to an unreadable strip. */
     #rotate-hint { display: none; }
@@ -29,14 +90,14 @@
   </style>
 </head>
 <body>
-  <div id="game-canvas" role="application" aria-label="Age of Max Strategiespiel. Menüs: Tab und Enter. Spielhilfe im Hauptmenü."></div>
+  <div id="game-canvas" role="application" aria-label="Age of Max Strategiespiel. Menüs: Tab und Enter. In der Schlacht: B öffnet das native Bedienfeld; Bauplätze 4 bis 6, Pfeiltasten inspizieren Einheiten."></div>
   <div id="rotate-hint" role="status">
     <svg viewBox="0 0 48 48" fill="none" stroke="#c9a66a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <rect x="17" y="6" width="14" height="26" rx="2.6"/>
       <path d="M10 36a14 14 0 0 0 28 0"/>
       <path d="M6 32l4 4 4-4"/>
     </svg>
-    <p><strong>Drehe dein Gerät quer.</strong><span>Age of Max braucht die Breitseite: fünf Zeitalter, ein Schlachtfeld.</span></p>
+    <p><strong>Drehe dein Gerät quer.</strong><span>Eine laufende Schlacht pausiert. Im Querformat kannst du sie bewusst fortsetzen.</span></p>
   </div>
   <noscript>Age of Max benötigt JavaScript. Aktiviere JavaScript in deinem Browser, um zu spielen.</noscript>
   <script type="module" src="/src/main.ts"></script>

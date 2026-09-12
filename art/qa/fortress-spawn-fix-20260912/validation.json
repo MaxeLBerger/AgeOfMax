@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "completedAt": "2026-09-12T16:06:49.126829+00:00",
+  "passed": true,
+  "scope": "Bounded fortress reserve spawn correction; no full match or new bot run performed after this change.",
+  "productChange": "Only BattleScene.findFormationSpawn: use closest free inward coordinate, front/front body clearance, measured rear boundary within screen and one reserved exit corridor per formation row.",
+  "retainedContracts": [
+    "Normal three exit rows and immediate fourth-order rejection",
+    "Failed orders cost no gold; successful player orders pay normal price",
+    "Army limit and normal HP/damage",
+    "Fixed announced wave attempt cadence; no retry queue",
+    "Existing units are never repositioned by spawning",
+    "Root reaction hooks retained"
+  ],
+  "unitTests": {
+    "passed": 61,
+    "suites": 3,
+    "coverage": "All20 defenders versus all8 melee attacker types on both sides (320 geometry cases); mirrored reserve, every row, paid three-order cap, deep invader rejection, occupied normal corridors; existing melee/contact/formation/spawn tests."
+  },
+  "browserTests": {
+    "passed": 2,
+    "cases": 4,
+    "url": "http://127.0.0.1:5194/",
+    "speed": [
+      1,
+      4
+    ],
+    "realPhysics": true,
+    "runtimeErrorAssertionsPassed": true,
+    "records": [
+      {
+        "speed": 1,
+        "side": "player",
+        "buys": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "goldBefore": 1000,
+        "goldAfter": 655,
+        "normalUnitPrice": 115,
+        "defenderCount": 3,
+        "rows": [
+          0,
+          1,
+          2
+        ],
+        "startPositions": [
+          105,
+          105,
+          105
+        ],
+        "attackerStartX": 193,
+        "attackerAfterRecruitX": 193,
+        "queuedOrders": 0,
+        "minColliderGap": 0,
+        "minBodyLeft": 49,
+        "maxBodyRight": 149,
+        "samples": 275,
+        "attackerDamage": 60,
+        "defenderDamage": [
+          0,
+          22,
+          0
+        ],
+        "finalPositions": [
+          105,
+          105,
+          105
+        ],
+        "simulationMs": 802.7699999999974,
+        "recordPath": "art/qa/fortress-spawn-fix-20260912/visible/browser-1x.json",
+        "recordSha256": "79d47e3d91069a721e9f034fed6bf3da6bcf6832b24983d049546d3bcd67be1a",
+        "screenshot": "art/qa/fortress-spawn-fix-20260912/visible/player-1x.png",
+        "screenshotSha256": "2104f58dc18a36b299bb4049ae9d4642eee845a9fc0cc5b0c8c099f6517b1df4"
+      },
+      {
+        "speed": 1,
+        "side": "enemy",
+        "buys": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "goldBefore": 885,
+        "goldAfter": 885,
+        "normalUnitPrice": 115,
+        "defenderCount": 3,
+        "rows": [
+          0,
+          1,
+          2
+        ],
+        "startPositions": [
+          1175,
+          1175,
+          1175
+        ],
+        "attackerStartX": 1087,
+        "attackerAfterRecruitX": 1087,
+        "queuedOrders": 0,
+        "minColliderGap": 0,
+        "minBodyLeft": 1131,
+        "maxBodyRight": 1231,
+        "samples": 281,
+        "attackerDamage": 86,
+        "defenderDamage": [
+          0,
+          20,
+          0
+        ],
+        "finalPositions": [
+          1175,
+          1175,
+          1175
+        ],
+        "simulationMs": 800.0099999999925,
+        "recordPath": "art/qa/fortress-spawn-fix-20260912/visible/browser-1x.json",
+        "recordSha256": "79d47e3d91069a721e9f034fed6bf3da6bcf6832b24983d049546d3bcd67be1a",
+        "screenshot": "art/qa/fortress-spawn-fix-20260912/visible/enemy-1x.png",
+        "screenshotSha256": "34c04fdb979b07c59e693a28cd89f1952ce6c7e47c60b00b346f0af8256b2e93"
+      },
+      {
+        "speed": 4,
+        "side": "player",
+        "buys": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "goldBefore": 1000,
+        "goldAfter": 655,
+        "normalUnitPrice": 115,
+        "defenderCount": 3,
+        "rows": [
+          0,
+          1,
+          2
+        ],
+        "startPositions": [
+          105,
+          105,
+          105
+        ],
+        "attackerStartX": 193,
+        "attackerAfterRecruitX": 193,
+        "queuedOrders": 0,
+        "minColliderGap": 0,
+        "minBodyLeft": 49.483333333333334,
+        "maxBodyRight": 149.84583333333336,
+        "samples": 60,
+        "attackerDamage": 60,
+        "defenderDamage": [
+          22,
+          0,
+          0
+        ],
+        "finalPositions": [
+          105.48333333333333,
+          105.72500000000001,
+          105.84583333333335
+        ],
+        "simulationMs": 804.6000000000012,
+        "recordPath": "art/qa/fortress-spawn-fix-20260912/visible/browser-4x.json",
+        "recordSha256": "a8411a385e2363f91300102fd32d32e28f56fd5c6ed4ef15b56a54551b1cdcb9",
+        "screenshot": "art/qa/fortress-spawn-fix-20260912/visible/player-4x.png",
+        "screenshotSha256": "a21d5094885dc30090f4ad5e19ebc154477e610711c6a0c6b8f231cd0759b5b4"
+      },
+      {
+        "speed": 4,
+        "side": "enemy",
+        "buys": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "goldBefore": 885,
+        "goldAfter": 885,
+        "normalUnitPrice": 115,
+        "defenderCount": 3,
+        "rows": [
+          0,
+          1,
+          2
+        ],
+        "startPositions": [
+          1175,
+          1175,
+          1175
+        ],
+        "attackerStartX": 1087,
+        "attackerAfterRecruitX": 1087,
+        "queuedOrders": 0,
+        "minColliderGap": 0,
+        "minBodyLeft": 1130.1541666666667,
+        "maxBodyRight": 1230.5166666666667,
+        "samples": 72,
+        "attackerDamage": 86,
+        "defenderDamage": [
+          20,
+          0,
+          0
+        ],
+        "finalPositions": [
+          1174.5166666666667,
+          1174.275,
+          1174.1541666666667
+        ],
+        "simulationMs": 810.8799999999949,
+        "recordPath": "art/qa/fortress-spawn-fix-20260912/visible/browser-4x.json",
+        "recordSha256": "a8411a385e2363f91300102fd32d32e28f56fd5c6ed4ef15b56a54551b1cdcb9",
+        "screenshot": "art/qa/fortress-spawn-fix-20260912/visible/enemy-4x.png",
+        "screenshotSha256": "41c6154207102db3c15f983575b5bb605eaaaec1e8e8255fa9fca50fd76afc88"
+      }
+    ]
+  },
+  "visualReview": {
+    "reviewer": "audit_gameplay",
+    "personallyViewed": [
+      "visible/player-4x.png",
+      "visible/enemy-4x.png"
+    ],
+    "finding": "Both factions visibly emerge within their fortress and fight across the separated opposing body boundary. Three original close ground rows remain intentionally crowded; this targeted fix does not redesign the formation artwork.",
+    "firstCaptureLimitation": "First screenshots under the top-level directory had the pause shade. They remain preserved; accepted visible screenshots are under visible/."
+  },
+  "checks": [
+    {
+      "name": "jest",
+      "command": "C:/Program Files/nodejs/node.exe node_modules/jest/bin/jest.js --runInBand src/__tests__/battleGameplay.test.ts src/__tests__/combatRules.test.ts src/__tests__/unitBody.test.ts --silent",
+      "exitCode": 0,
+      "logs": [
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/jest.stdout.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/jest.stderr.log",
+          "sha256": "3561e18e9d90237dc4682d634ef30d28963e0564694c0015d6c91140297f0fb8",
+          "bytes": 247
+        },
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/jest.exit-code.txt",
+          "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+          "bytes": 3
+        }
+      ]
+    },
+    {
+      "name": "typescript",
+      "command": "C:/Program Files/nodejs/node.exe node_modules/typescript/bin/tsc --noEmit --project tsconfig.json",
+      "exitCode": 0,
+      "logs": [
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/typescript.stdout.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/typescript.stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/typescript.exit-code.txt",
+          "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+          "bytes": 3
+        }
+      ]
+    },
+    {
+      "name": "qa-typescript",
+      "command": "C:/Program Files/nodejs/node.exe node_modules/typescript/bin/tsc --noEmit --project art/qa/melee-body-fix-20260912/tsconfig.qa.json",
+      "exitCode": 0,
+      "logs": [
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/qa-typescript.stdout.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/qa-typescript.stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/qa-typescript.exit-code.txt",
+          "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+          "bytes": 3
+        }
+      ]
+    },
+    {
+      "name": "eslint-final",
+      "command": "C:/Program Files/nodejs/node.exe node_modules/eslint/bin/eslint.js src/scenes/BattleScene.ts src/__tests__/battleGameplay.test.ts e2e/fortress-spawn.spec.ts",
+      "exitCode": 0,
+      "logs": [
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/eslint-final.stdout.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/eslint-final.stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/eslint-final.exit-code.txt",
+          "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+          "bytes": 3
+        }
+      ]
+    },
+    {
+      "name": "visible/browser",
+      "command": "QA_CAPTURE_EVIDENCE=1 C:/Program Files/nodejs/node.exe node_modules/@playwright/test/cli.js test --config art/qa/fortress-spawn-fix-20260912/playwright.config.ts",
+      "exitCode": 0,
+      "logs": [
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/visible/browser.stdout.log",
+          "sha256": "15d12ed69f78f317e5f72c2513885badc18eb35bbb1077835619f66d99e619f2",
+          "bytes": 319
+        },
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/visible/browser.stderr.log",
+          "sha256": "08206de7f56fe1f5e783997043e35e7186932e6813e633f55b749b3a6482d0e2",
+          "bytes": 332
+        },
+        {
+          "path": "art/qa/fortress-spawn-fix-20260912/visible/browser.exit-code.txt",
+          "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+          "bytes": 3
+        }
+      ]
+    }
+  ],
+  "sourceHashes": {
+    "src/scenes/BattleScene.ts": "ab94da3a88cc84dbdc252771d7c17a1ad2b47c5dbf455a9fe354c5ca45fa7487",
+    "src/__tests__/battleGameplay.test.ts": "fb68a1f9e894d697498396eab7ef9b2b95d6b03f63f89d7f7d06e98464f1f7e9",
+    "e2e/fortress-spawn.spec.ts": "08de1b88738f9b4b24fadb71b53aeff10fe7cfc1239a78dfc0da87f157d0f1d3",
+    "src/game/unitBody.ts": "34751195a1b9d6cd1819961c6248851eaed26d58015ec15158cf546ed683d39e"
+  },
+  "limitations": [
+    "Technical siege fixture sets initial gold and attacker position; subsequent HP, damage, prices, physics and contact clocks are real. This is not earned self-play.",
+    "The previous six bot outputs remain unchanged as evidence of the now-corrected exit denial. Balance outcomes require the next shared freeze and newly authorized six runs.",
+    "Global integration checks and the final genuine playthrough are owned by Root. No AAA-wide acceptance is asserted."
+  ]
+}

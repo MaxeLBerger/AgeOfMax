@@ -1,0 +1,49 @@
+{
+  "unit": "grenadier",
+  "team": "player",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-grenadier.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-grenadier.blend",
+  "sourceSha256": "bcd8352069b2b209dd7c7dde7ab7f8697f78bb66f81fe6cce09bd410fa214365",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-grenadier.blend",
+  "sha256": "12edce3a10c14fb61a6b3005cd13ced630d7524b6f7bc9c2cc28d26a0cd79c40",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "grenadier animation rig": "Study grenadier / walk / grenadier animation rig",
+      "Weapon muzzle / runtime socket": "Study grenadier / walk / Weapon muzzle / runtime socket",
+      "Segmented grenade": "Study grenadier / walk / Segmented grenade",
+      "Grenade lever": "Study grenadier / walk / Grenade lever"
+    },
+    "attack": {
+      "grenadier animation rig": "Study grenadier / attack / grenadier animation rig",
+      "Weapon muzzle / runtime socket": "Study grenadier / attack / Weapon muzzle / runtime socket",
+      "Segmented grenade": "Study grenadier / attack / Segmented grenade",
+      "Grenade lever": "Study grenadier / attack / Grenade lever"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "grenadier animation rig": "Reaction grenadier / hit / grenadier animation rig",
+      "Segmented grenade": "Reaction grenadier / hit / Segmented grenade",
+      "Grenade lever": "Reaction grenadier / hit / Grenade lever"
+    },
+    "death": {
+      "grenadier animation rig": "Reaction grenadier / death / grenadier animation rig",
+      "Segmented grenade": "Reaction grenadier / death / Segmented grenade",
+      "Grenade lever": "Reaction grenadier / death / Grenade lever"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

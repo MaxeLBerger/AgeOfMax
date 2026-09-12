@@ -1,0 +1,618 @@
+{
+  "version": 1,
+  "passed": true,
+  "portraitCount": 40,
+  "createdAt": "2026-09-12T13:21:57.141746+00:00",
+  "scope": "Read-only pixel equality of forty real reexport portraits and their corresponding verified sheet frame zero.",
+  "pixelValidationReport": {
+    "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\pixel-validation.json",
+    "sha256": "1a4bbb2e170a609075e689d81dcc03c8d00aefadd5967c2d48ebdc431f2c4c19"
+  },
+  "renderReport": {
+    "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\render-validation.json",
+    "sha256": "157758d363103fb1328c6d04cb69786c0fe15858c5dc0cffe48e2b99707a3fca"
+  },
+  "portraits": {
+    "clubman": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\clubman.png",
+      "sheetSha256": "476ab667ae297a7c2331aca425f597003553c43bf896d0a3a98063923b8ec273",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\clubman.png",
+      "portraitSha256": "6a1f89e987b2042c1b6bc0476b41a284f4bddd303b02637f8b1002c1a9fe65ad",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "clubman-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\clubman.png",
+      "sheetSha256": "eef80f4f779f70a75acf649d62cdd86b27f1e074102c023845e44aaa90441bf9",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\clubman.png",
+      "portraitSha256": "4bc9d39531e4ec74a86d531c834242aa8a29dbf8d7968686e7de104859cce05b",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "spearman": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\spearman.png",
+      "sheetSha256": "2428c3d0be10fa65b675c5baf122593550cb1809d62fc7e3e441eff927f5c662",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\spearman.png",
+      "portraitSha256": "bca7bf0b6c750138fa193cfd14efeca9382c1da89e6c3054c8606701bb47b888",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "spearman-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\spearman.png",
+      "sheetSha256": "14eb0e2cba2bcb2239d0e9b566f748557754d5945f9e407bdb2a67783a570bc9",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\spearman.png",
+      "portraitSha256": "da1e47a9e627a879bfb97fe376b726dcc2793ed374e1edacdc684897cb2b43cc",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "slinger": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\slinger.png",
+      "sheetSha256": "3f8dc1b3bd55fcaf3cf8825baca3519555b0912d361dc2e655139b9335dba16e",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\slinger.png",
+      "portraitSha256": "fe6af4f8bcad66903b20401372785252e2a3ea253d340c145333a391e880063b",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "slinger-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\slinger.png",
+      "sheetSha256": "ffb19f4f9ed8b51a01e126b2ea7acffce4346a51cf223dd86b8c1b07eef26a67",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\slinger.png",
+      "portraitSha256": "be6b5e57821685b06bab39b61de1f2c9801216bf20c861018f0738684bd37270",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "dino-rider": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\dino-rider.png",
+      "sheetSha256": "c005208aab8594de0f471c1e9dab2696954b88abb4f8babb8e29315db1f11d6d",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\dino-rider.png",
+      "portraitSha256": "43d38a2fd98da805352f091ec20651919581540b58cb72466414ea11d3072aed",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "dino-rider-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\dino-rider.png",
+      "sheetSha256": "e07afefe6a07219d6def6d7f9afe197226af10292f5d2a01efda1fb17998c44b",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\dino-rider.png",
+      "portraitSha256": "507620a78d0cc4872fdf8a1a93b56f331f271d8a26bbf47ad581098b70df0847",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "swordsman": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\swordsman.png",
+      "sheetSha256": "900492e70995eb94a3f4549fd33ac67760d034f3c8a9a14ebaf67fd2d7206aec",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\swordsman.png",
+      "portraitSha256": "56cb608e5728cf7e3c9542701f8a36ac59758322ea83b9643b073bafb2a0751c",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "swordsman-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\swordsman.png",
+      "sheetSha256": "fe3889becaa2a5e02db6074ef5f1964d6e7d504d280387cfcaed9d3900beef27",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\swordsman.png",
+      "portraitSha256": "d07e6156bfc29ba9d1d97e3c3910438c69d9dca01c1cb503de0f7e0ede78de4a",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "archer": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\archer.png",
+      "sheetSha256": "15ea6cd515233c00c238f3b59638670f0fbecc1a3edf570cc09937ede85ddc95",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\archer.png",
+      "portraitSha256": "fa789602ead756f86d6edec47dc78c6c0afe49b14e129642a966e8620c666427",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "archer-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\archer.png",
+      "sheetSha256": "5e0e1f72e4a07926e01f0e813962cc578e4e13a2a5e0c5b3244da1417538fb37",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\archer.png",
+      "portraitSha256": "0ca6a2e65b8d32d1381200b6d57157e4fb6f7cd980c153987f2054b301e6ae6d",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "knight": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\knight.png",
+      "sheetSha256": "cf8623622707f75cf8d6889c1fe89c1272a4905850134dc00edf26a0bef110be",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\knight.png",
+      "portraitSha256": "441a08b20772416c1b4c86e09a29cc79960b006551bdac3429c9adc36d529074",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "knight-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\knight.png",
+      "sheetSha256": "4e4cc2617d878a5c275b48a9f3f152690984bc876736aab9052b6ee9b6352548",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\knight.png",
+      "portraitSha256": "21ce6d0e19cca8b3b2b14df0d7b35c2d2e9b64ab483dc08a81820bb413334f57",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "ballista": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\ballista.png",
+      "sheetSha256": "386c8cc57fab121f8d6740079cc9465fd75bbc12fc9ae45f78141cd8369da2d6",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\ballista.png",
+      "portraitSha256": "41092708cff97b8c53c49331b18b20e252ffa49bc3644bbf8162660af7e3729c",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "ballista-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\ballista.png",
+      "sheetSha256": "51be96d76b8cf26c9498587215dcd03e546e6d8e3a41adf369c8e5bd96f7b852",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\ballista.png",
+      "portraitSha256": "8eb553bd15f86885c2f49c69d5eca70b25014b3faa3f8c6c7e33b227939f2451",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "musketeer": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\musketeer.png",
+      "sheetSha256": "ea1aa708b7f86f84a9b2b34f7a11b1614ef2ca910462deefe81604c443894f84",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\musketeer.png",
+      "portraitSha256": "2a52ca678b581d3916f066e8abaa6e72c58b8fa0006079e972f7795596b2698c",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "musketeer-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\musketeer.png",
+      "sheetSha256": "a1ec2d7103e7688a8fec66ad0a3e0d508f8d2fd29d9c73a187c0c51325b33ccb",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\musketeer.png",
+      "portraitSha256": "e4261c5a81c15c5947e082aa14796169e2a30e3c5010e12e0356b3fa32c4a9fd",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "cavalry": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\cavalry.png",
+      "sheetSha256": "3f104c35591951181f5f6e368b723e1e6f585b9df160ba36f85fdf9b38252664",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\cavalry.png",
+      "portraitSha256": "f9f3b784e00a8b2e70d0c6f5d55e2325f91e52c66e82ee38741532c3bfa79114",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "cavalry-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\cavalry.png",
+      "sheetSha256": "fbb58a230cff20edff72e0da77775689bce14a988279e79dea110f868d910439",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\cavalry.png",
+      "portraitSha256": "13a2fdd95878feabc1f8664f905700f3473215c01532ae63ede7be6c16774ec2",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "cannon": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\cannon.png",
+      "sheetSha256": "524692431535b84f6abe58b8400e49e2a049bed773b987cb15008e636df56d3f",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\cannon.png",
+      "portraitSha256": "b2bcb65fad105dee4090824b251c49f9ac0c3a26fb15d2a5abc98da3610c00b7",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "cannon-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\cannon.png",
+      "sheetSha256": "9b81a0895551a7acd716d470dadbd38750792a762713989ab6b8f78ab8a70af6",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\cannon.png",
+      "portraitSha256": "af3f25ab3ecb0b951653f4769ee69678ab7132080d847bc486a2cac988c170ea",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "duelist": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\duelist.png",
+      "sheetSha256": "28e5eb0442ed34bd6d7740c665c9cf2fffef448193d13cbca7a66e0c9a9dfb36",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\duelist.png",
+      "portraitSha256": "907dd18b90cc86a9cca150c9ebd5c38d6df705a04049b3fdf75fdc765542fe67",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "duelist-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\duelist.png",
+      "sheetSha256": "77ee46a41713627c4465480f923cd1f72be4cede7cee38698f7c637f63690f8e",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\duelist.png",
+      "portraitSha256": "76a6ad31d86a7c585c0dffeeb577638f6b9ce5138e17cd42ac437526d1b50d6a",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "rifleman": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\rifleman.png",
+      "sheetSha256": "a6b3064555facc2c21c22fa93fd22e6882f021b06957a56b676f56e84006e4da",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\rifleman.png",
+      "portraitSha256": "ddeddf5f3d0046eabb7f19884aaa20e445c344753cf42fe34f1b55f3e15a0427",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "rifleman-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\rifleman.png",
+      "sheetSha256": "25f0a781de01b5e2cb4e495f8e128823153311e795d588e4132f06ee8993ddc6",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\rifleman.png",
+      "portraitSha256": "aec5be2be34ef37c046e99a52ff0e2c9aa353df9cf19171b4ce6e3df408e8cca",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "grenadier": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\grenadier.png",
+      "sheetSha256": "73649e8b6b5999f857df63ccf3ed6b5cd41c3acd084f6ea77e875bf650889745",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\grenadier.png",
+      "portraitSha256": "e314c611883203a6272eccbcf30799963064c103609cf3e6c39cca3efdc18ce3",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "grenadier-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\grenadier.png",
+      "sheetSha256": "77b69fbd9db8fac41dec40c5b2516dc26b06b551470293539f0cc84579d4481e",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\grenadier.png",
+      "portraitSha256": "9dab13fb6220d1b47653540cbd519c47c18a48880dc93e323e5b76e504a440b8",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "tank": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\tank.png",
+      "sheetSha256": "6f97a7626efa38274056f4729e025a432e71e421754f666120ae38669024e8cc",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\tank.png",
+      "portraitSha256": "7c5bfc4f8e2479e73f5f97a3f6c2b77fb65c24fe55d382dfdb3967999dfb4e8c",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "tank-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\tank.png",
+      "sheetSha256": "290f4a37cb446743f596dd24d38319b15f0a4aeedddc5706ad4eb85be05c3437",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\tank.png",
+      "portraitSha256": "d4276e0818fc67f507bf1d0afcddd24e02f61150562740e4a8d7331b041a9185",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "sniper": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\sniper.png",
+      "sheetSha256": "eebb5060fa0c3a3ddc428eadc86392a3b5bff1a9920988e6fc14fc5ed31a5a88",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\sniper.png",
+      "portraitSha256": "9fe7813c9e1f370d47ef30aed6a30099066d7dd03158395a4407fea2270ee6f8",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "sniper-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\sniper.png",
+      "sheetSha256": "989c2d21c0aceddd91b815698b1855ee2725e880ceb0925bfcf697e3fc67b08a",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\sniper.png",
+      "portraitSha256": "52a31b3b67823e302580d98a1fe3f36a6f3f70289eb4ac6e7792b8672904ed3d",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "laser-soldier": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\laser-soldier.png",
+      "sheetSha256": "83052af3e033c739ee03beebf91d15d95099b23b8145be5b7455ee8c53a242cf",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\laser-soldier.png",
+      "portraitSha256": "6611af5640aa405de4b72d5440933b94cd8b0a7b9b62c0f9f33ef42af8cd53d2",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "laser-soldier-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\laser-soldier.png",
+      "sheetSha256": "220bdc26b7d03b7c4ff35c964a6a83115a5821c907559acfaa976c6ea5bef320",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\laser-soldier.png",
+      "portraitSha256": "690e42c0693a379886b75ae37d99a2228c076a93ab1ffe144d6f8f072486220e",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "mech": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\mech.png",
+      "sheetSha256": "120896279ad0e3efca69eac48a9dee5402879cb933d23309bf36819827cc8789",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\mech.png",
+      "portraitSha256": "69860f2a8a855a448e2606a3b7e03a3dabf52547fcfa896049cff9a19a5e8a96",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "mech-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\mech.png",
+      "sheetSha256": "fe9a3a083475d62463a9162277a554e07b8d9943c90dc4d212566ead06617254",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\mech.png",
+      "portraitSha256": "b053fbb3188f9b8dd7a3b21b27560a4417ba611fcfb31b0087f081d39de24328",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "plasma-trooper": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\plasma-trooper.png",
+      "sheetSha256": "efeec6bd7f9c73042923a7aa02cf02a38eeb9076c8894a2ffc32d74bd88a00fb",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\plasma-trooper.png",
+      "portraitSha256": "9b03c0558d5f277706ca8d3e67abb482f54d36d84b6e01a2d1ed5500aa9ceb2d",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "plasma-trooper-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\plasma-trooper.png",
+      "sheetSha256": "4bd8f6fc18b8dbf92666a0e8c302437f08471eea2c515fe59119001574198bb1",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\plasma-trooper.png",
+      "portraitSha256": "3c238c24a6a45b9d08cf1c265aee5313bc4067a4b013dd06850e72595608991f",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "super-heavy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\super-heavy.png",
+      "sheetSha256": "9b054815a5c9408cd5e4c52aff1b568171c1e532c7a789cb659c985be57b6d9f",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits\\super-heavy.png",
+      "portraitSha256": "db5d02747351b0f313e367e83d32fe59c707021d17dcd70e16f60533d61005cc",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    },
+    "super-heavy-enemy": {
+      "passed": true,
+      "sheetFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\super-heavy.png",
+      "sheetSha256": "df7a8dc0ffb112f7aebdcb4ed67480027262a1e58c4e250ecfcd4cf86baad982",
+      "portraitFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\portraits-enemy\\super-heavy.png",
+      "portraitSha256": "015d41580afc1dab7385c23fbede71500d1466b09eaa638090abcf820efd5e75",
+      "frame": 0,
+      "dimensions": [
+        256,
+        256
+      ],
+      "alphaIdentical": true,
+      "rgbaIdentical": true,
+      "errors": []
+    }
+  },
+  "errors": []
+}

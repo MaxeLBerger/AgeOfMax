@@ -1,0 +1,781 @@
+{
+  "status": "rendered_not_visually_accepted",
+  "elapsedSeconds": 31.64342737197876,
+  "renderedFrames": 72,
+  "sources": {
+    "sniper": {
+      "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-sniper.blend",
+      "sourceSha256": "fb3ffebf8e83067a7b0da97b14cab5b600406d340e7fb31fbabdad589d9b1504",
+      "samples": 48,
+      "renderDimensions": [
+        256,
+        256
+      ],
+      "engine": "CYCLES",
+      "cyclesSamples": 48,
+      "device": "GPU",
+      "computeDeviceType": "OPTIX",
+      "camera": {
+        "name": "Sprite camera / ground anchor 0.5 0.92",
+        "matrix": [
+          [
+            0.9363291263580322,
+            -0.1022210344672203,
+            0.33591458201408386,
+            5.843295097351074
+          ],
+          [
+            0.35112354159355164,
+            0.27258938550949097,
+            -0.895771861076355,
+            -15.582120895385742
+          ],
+          [
+            -2.7939030644574814e-08,
+            0.9566848278045654,
+            0.2911255955696106,
+            6.666597366333008
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orthoScale": 3.6500000953674316
+      },
+      "frames": {
+        "0": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper\\00.png",
+          "sha256": "700cd83a06cadb35a1f048828c63b57450c0d399d7a0cb846cd0e445f7a4aa23",
+          "clip": "hit",
+          "sourceFrame": 0,
+          "renderSeconds": 0.609978437423706
+        },
+        "1": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper\\01.png",
+          "sha256": "ce3609f03f26b66bbd8ad046960255355c5180d3df0025ea3f7ebc12631e94df",
+          "clip": "hit",
+          "sourceFrame": 1,
+          "renderSeconds": 0.43645715713500977
+        },
+        "2": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper\\02.png",
+          "sha256": "9f75eba0fefb0844f769bc6bb00b3b0bb54b9cde612a6f9f923df5273321989d",
+          "clip": "hit",
+          "sourceFrame": 2,
+          "renderSeconds": 0.4476923942565918
+        },
+        "3": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper\\03.png",
+          "sha256": "05156b13a31b4e5fdb717c7487f955ce52a3bc541e3618f2240a9eb5abbecb7c",
+          "clip": "hit",
+          "sourceFrame": 3,
+          "renderSeconds": 0.4376063346862793
+        },
+        "4": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper\\04.png",
+          "sha256": "afc60c619250800d0feb1d59854cfb5cd0bb9be2e3aa3075bc04c9539f9bd028",
+          "clip": "death",
+          "sourceFrame": 0,
+          "renderSeconds": 0.44075465202331543
+        },
+        "5": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper\\05.png",
+          "sha256": "fdf06c5a11953d3c64a99a7c6122cf2ed3e79b48d2adf6a022a4a362f60ec1a4",
+          "clip": "death",
+          "sourceFrame": 1,
+          "renderSeconds": 0.43537211418151855
+        },
+        "6": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper\\06.png",
+          "sha256": "419b8a899351f5eadfc76efda2e82d095df726a7e82e9d8939f63a6ec87d254e",
+          "clip": "death",
+          "sourceFrame": 2,
+          "renderSeconds": 0.45833849906921387
+        },
+        "7": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper\\07.png",
+          "sha256": "2b657e9496991eab29e7fda3949675cad4120c3191ee5529421031abefc4ed66",
+          "clip": "death",
+          "sourceFrame": 3,
+          "renderSeconds": 0.4340214729309082
+        },
+        "8": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper\\08.png",
+          "sha256": "2699716df369a4fd777c733814bd3eff07f1c7c4581c897557f97fc45e3d04f2",
+          "clip": "death",
+          "sourceFrame": 4,
+          "renderSeconds": 0.4432399272918701
+        },
+        "9": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper\\09.png",
+          "sha256": "4512524ffa0c052d0390cac5767c105756f0e061fc05c920b00688f11ce784c2",
+          "clip": "death",
+          "sourceFrame": 5,
+          "renderSeconds": 0.44217443466186523
+        },
+        "10": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper\\10.png",
+          "sha256": "0b4c5ddad81725bb1faeb17c9f8a84c82e02b8afcdfe7527ecfd000974ab5791",
+          "clip": "death",
+          "sourceFrame": 6,
+          "renderSeconds": 0.444002628326416
+        },
+        "11": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper\\11.png",
+          "sha256": "1da7924dc8fb443f213a8b8a308613eeab28fa5fe06b3151a7709b6687b487ee",
+          "clip": "death",
+          "sourceFrame": 7,
+          "renderSeconds": 0.4345264434814453
+        }
+      }
+    },
+    "sniper-enemy": {
+      "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-sniper-enemy.blend",
+      "sourceSha256": "7c16e2d88a71b40fb01e9e4b55d8394ece4f3ce4b6a36fe06f9d73a1c30d1cb5",
+      "samples": 48,
+      "renderDimensions": [
+        256,
+        256
+      ],
+      "engine": "CYCLES",
+      "cyclesSamples": 48,
+      "device": "GPU",
+      "computeDeviceType": "OPTIX",
+      "camera": {
+        "name": "Sprite camera / ground anchor 0.5 0.92",
+        "matrix": [
+          [
+            0.9363291263580322,
+            -0.1022210344672203,
+            0.33591458201408386,
+            5.843295097351074
+          ],
+          [
+            0.35112354159355164,
+            0.27258938550949097,
+            -0.895771861076355,
+            -15.582120895385742
+          ],
+          [
+            -2.7939030644574814e-08,
+            0.9566848278045654,
+            0.2911255955696106,
+            6.666597366333008
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orthoScale": 3.6500000953674316
+      },
+      "frames": {
+        "0": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper-enemy\\00.png",
+          "sha256": "59c87e61074251d6b04f5647940d8482c040fd2ce0bff1996525e7f3bd900218",
+          "clip": "hit",
+          "sourceFrame": 0,
+          "renderSeconds": 0.456287145614624
+        },
+        "1": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper-enemy\\01.png",
+          "sha256": "629b27d9bb1f66c2f7212e2cfa19d52ae4f2eb8824a2419e7bbcc9888f149a3d",
+          "clip": "hit",
+          "sourceFrame": 1,
+          "renderSeconds": 0.4413113594055176
+        },
+        "2": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper-enemy\\02.png",
+          "sha256": "f54821654953d4a3d6ecefd726d3863dc2ef505addf4586dbca48d41c3da9afc",
+          "clip": "hit",
+          "sourceFrame": 2,
+          "renderSeconds": 0.4448540210723877
+        },
+        "3": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper-enemy\\03.png",
+          "sha256": "909e90658ed7b609d9145db7ca99ee4410e23ed3952fe2338d067f5bce6cd1c6",
+          "clip": "hit",
+          "sourceFrame": 3,
+          "renderSeconds": 0.4759244918823242
+        },
+        "4": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper-enemy\\04.png",
+          "sha256": "fb6996320b32876be283fcbc09014421c9a57fcaddbf0133224ab6bb9cac8f76",
+          "clip": "death",
+          "sourceFrame": 0,
+          "renderSeconds": 0.4194338321685791
+        },
+        "5": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper-enemy\\05.png",
+          "sha256": "5f6608509b1513a426f6b9bafa92f7a15f65870c2b6918e3ed9a0b849dcae25c",
+          "clip": "death",
+          "sourceFrame": 1,
+          "renderSeconds": 0.43520188331604004
+        },
+        "6": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper-enemy\\06.png",
+          "sha256": "a8f039c783859002b65d4882e0575febdae8f75314684d3ba2796d626a49c38b",
+          "clip": "death",
+          "sourceFrame": 2,
+          "renderSeconds": 0.42356395721435547
+        },
+        "7": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper-enemy\\07.png",
+          "sha256": "1d720a30f27656ce52ce97ae4ba351b8f2a9490ffa876ba659bd688166054199",
+          "clip": "death",
+          "sourceFrame": 3,
+          "renderSeconds": 0.4338493347167969
+        },
+        "8": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper-enemy\\08.png",
+          "sha256": "b161753a5bcfc9e35b8d5f8030c821ab1fab7b25fcd614cf9a3f43d41a4be13f",
+          "clip": "death",
+          "sourceFrame": 4,
+          "renderSeconds": 0.42539024353027344
+        },
+        "9": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper-enemy\\09.png",
+          "sha256": "434449ede1c442abccb64c327ce33e20edd38d657c2045a875a3869ae75f7942",
+          "clip": "death",
+          "sourceFrame": 5,
+          "renderSeconds": 0.4382138252258301
+        },
+        "10": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper-enemy\\10.png",
+          "sha256": "f91eea9f6115e6223465f3c3e531a0176d355772e23a2a624885a202e074d1a3",
+          "clip": "death",
+          "sourceFrame": 6,
+          "renderSeconds": 0.4321553707122803
+        },
+        "11": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\sniper-enemy\\11.png",
+          "sha256": "ce841477ec8111748ac88eacb8fea5fef84340a8f08aff2c148d23e1c19cda25",
+          "clip": "death",
+          "sourceFrame": 7,
+          "renderSeconds": 0.41921019554138184
+        }
+      }
+    },
+    "laser-soldier": {
+      "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-laser-soldier.blend",
+      "sourceSha256": "93394c5581874c702ce1385e9a5a21b61db024087e49da38cb25228350f68159",
+      "samples": 48,
+      "renderDimensions": [
+        256,
+        256
+      ],
+      "engine": "CYCLES",
+      "cyclesSamples": 48,
+      "device": "GPU",
+      "computeDeviceType": "OPTIX",
+      "camera": {
+        "name": "Sprite camera / ground anchor 0.5 0.92",
+        "matrix": [
+          [
+            0.9363291263580322,
+            -0.1022210344672203,
+            0.33591458201408386,
+            5.843295097351074
+          ],
+          [
+            0.35112354159355164,
+            0.27258938550949097,
+            -0.895771861076355,
+            -15.582120895385742
+          ],
+          [
+            -2.7939030644574814e-08,
+            0.9566848278045654,
+            0.2911255955696106,
+            6.666597366333008
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orthoScale": 3.6500000953674316
+      },
+      "frames": {
+        "0": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier\\00.png",
+          "sha256": "b81cb1dcd45c534813d468a19ab8ca062b61e349fa1756a457c4274b1407258a",
+          "clip": "hit",
+          "sourceFrame": 0,
+          "renderSeconds": 0.4417705535888672
+        },
+        "1": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier\\01.png",
+          "sha256": "3ae6435e56f9d4655df510e1fd177ca5c338f97cad7a0231d2f93bb803619a67",
+          "clip": "hit",
+          "sourceFrame": 1,
+          "renderSeconds": 0.4461042881011963
+        },
+        "2": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier\\02.png",
+          "sha256": "74ccee887cd16a11317d7550cf5f84d9b9f18c61d42aa731ae03cf3f0b2e4654",
+          "clip": "hit",
+          "sourceFrame": 2,
+          "renderSeconds": 0.4156463146209717
+        },
+        "3": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier\\03.png",
+          "sha256": "e1c15b55720f019e296dfcc9e0fd1a973e60b37073b32a4f91401d77f7201cb3",
+          "clip": "hit",
+          "sourceFrame": 3,
+          "renderSeconds": 0.4073653221130371
+        },
+        "4": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier\\04.png",
+          "sha256": "db73b392debf4ef61b1349a257714969f2c7a1f6f6e45171e603b9216df2810d",
+          "clip": "death",
+          "sourceFrame": 0,
+          "renderSeconds": 0.42359280586242676
+        },
+        "5": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier\\05.png",
+          "sha256": "dd50e13fc51af6b1111af32790555bb95b1379f24c8b145f0adfab7c7fafbd04",
+          "clip": "death",
+          "sourceFrame": 1,
+          "renderSeconds": 0.4082658290863037
+        },
+        "6": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier\\06.png",
+          "sha256": "19bc5db6bb04f3516f07edc955c753392bf0eca51a65341cc1ec78116019f00f",
+          "clip": "death",
+          "sourceFrame": 2,
+          "renderSeconds": 0.41118931770324707
+        },
+        "7": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier\\07.png",
+          "sha256": "6a85b1293b51e4b0b1fab58f0f7eae3457903bff1113038765c3cf3c31df3696",
+          "clip": "death",
+          "sourceFrame": 3,
+          "renderSeconds": 0.4340403079986572
+        },
+        "8": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier\\08.png",
+          "sha256": "d6eedd15050ca75d490c5df7216deb9312bda74dd95393dbd54ad0ca5cb87bdd",
+          "clip": "death",
+          "sourceFrame": 4,
+          "renderSeconds": 0.4221501350402832
+        },
+        "9": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier\\09.png",
+          "sha256": "7ba542148dd0f99740c54a9ab1a258ee92020c9fbf4388a6b3ca002f8a786d91",
+          "clip": "death",
+          "sourceFrame": 5,
+          "renderSeconds": 0.4106118679046631
+        },
+        "10": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier\\10.png",
+          "sha256": "7e8bf27e0a705956f409cf5c8342f463c2732362d72ee0b68e0395b2387ed16b",
+          "clip": "death",
+          "sourceFrame": 6,
+          "renderSeconds": 0.4207463264465332
+        },
+        "11": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier\\11.png",
+          "sha256": "353dd55f5dfcffa723602ff42b86b80779082682fc47a2dd6c8173a0d135de42",
+          "clip": "death",
+          "sourceFrame": 7,
+          "renderSeconds": 0.41710591316223145
+        }
+      }
+    },
+    "laser-soldier-enemy": {
+      "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-laser-soldier-enemy.blend",
+      "sourceSha256": "746fc59e49567cde5ec9de62ba7775ff2561f2ad6d1b246a5e1721ddfc644ef8",
+      "samples": 48,
+      "renderDimensions": [
+        256,
+        256
+      ],
+      "engine": "CYCLES",
+      "cyclesSamples": 48,
+      "device": "GPU",
+      "computeDeviceType": "OPTIX",
+      "camera": {
+        "name": "Sprite camera / ground anchor 0.5 0.92",
+        "matrix": [
+          [
+            0.9363291263580322,
+            -0.1022210344672203,
+            0.33591458201408386,
+            5.843295097351074
+          ],
+          [
+            0.35112354159355164,
+            0.27258938550949097,
+            -0.895771861076355,
+            -15.582120895385742
+          ],
+          [
+            -2.7939030644574814e-08,
+            0.9566848278045654,
+            0.2911255955696106,
+            6.666597366333008
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orthoScale": 3.6500000953674316
+      },
+      "frames": {
+        "0": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier-enemy\\00.png",
+          "sha256": "d9cba3d04f201e418b287890addcb3c82ff00b752cf965b4fb499063c371489b",
+          "clip": "hit",
+          "sourceFrame": 0,
+          "renderSeconds": 0.41326212882995605
+        },
+        "1": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier-enemy\\01.png",
+          "sha256": "8e59dd67f2c44aa8bb420650cb436c435d9c9782cdab913f6dfb49ab47a6790b",
+          "clip": "hit",
+          "sourceFrame": 1,
+          "renderSeconds": 0.42549705505371094
+        },
+        "2": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier-enemy\\02.png",
+          "sha256": "b0cec4c7b95d40a1b67b64668f2c4751f2b3f268d1824efbec06070a3f3fff35",
+          "clip": "hit",
+          "sourceFrame": 2,
+          "renderSeconds": 0.4225947856903076
+        },
+        "3": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier-enemy\\03.png",
+          "sha256": "4b7f8b69fbcc902ad2f7bc154a6bcfbad6b753df66884dbe2808ef41c6367090",
+          "clip": "hit",
+          "sourceFrame": 3,
+          "renderSeconds": 0.4168517589569092
+        },
+        "4": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier-enemy\\04.png",
+          "sha256": "6d85e1d30b41ecad212197ee83002cdc52c67b93fa157f10b981434d80352bfd",
+          "clip": "death",
+          "sourceFrame": 0,
+          "renderSeconds": 0.41991353034973145
+        },
+        "5": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier-enemy\\05.png",
+          "sha256": "cf11457288f13272923992ca845e93acae2c4807075ca2263d58186aeb8be2bf",
+          "clip": "death",
+          "sourceFrame": 1,
+          "renderSeconds": 0.4124755859375
+        },
+        "6": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier-enemy\\06.png",
+          "sha256": "8460fefbeddd51d80d47a2555c681ff81bd1131a02bbdb53321df3c322acd09a",
+          "clip": "death",
+          "sourceFrame": 2,
+          "renderSeconds": 0.42505621910095215
+        },
+        "7": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier-enemy\\07.png",
+          "sha256": "0f53957ca7deafba0ce6a37d503ab4d02c94947ddbfc16623f2e320f9e345fa9",
+          "clip": "death",
+          "sourceFrame": 3,
+          "renderSeconds": 0.42223072052001953
+        },
+        "8": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier-enemy\\08.png",
+          "sha256": "a0c553b3b39f2bf527093e2db53c2f4ce4975f3661aa8999f2e53db0ae0efeea",
+          "clip": "death",
+          "sourceFrame": 4,
+          "renderSeconds": 0.4166138172149658
+        },
+        "9": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier-enemy\\09.png",
+          "sha256": "3dffe05d5b2adf1c0b14334065dbfde2c654f8c52ced63fcd1ce32de50a8dba3",
+          "clip": "death",
+          "sourceFrame": 5,
+          "renderSeconds": 0.42127037048339844
+        },
+        "10": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier-enemy\\10.png",
+          "sha256": "d29bbc7973ac06b01501d1ef342b407eca2ffc504fa12b8485738f0cdf2829c6",
+          "clip": "death",
+          "sourceFrame": 6,
+          "renderSeconds": 0.4170095920562744
+        },
+        "11": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\laser-soldier-enemy\\11.png",
+          "sha256": "49e48a0b09af76eb592e4226efb15c405f4726e805912b8ccd6dcdb4d3442a48",
+          "clip": "death",
+          "sourceFrame": 7,
+          "renderSeconds": 0.44545698165893555
+        }
+      }
+    },
+    "plasma-trooper": {
+      "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-plasma-trooper.blend",
+      "sourceSha256": "5e937075b3f87b0d96c57bcae0471d9b603a93f4830c71ad6844b0272e9ba108",
+      "samples": 48,
+      "renderDimensions": [
+        256,
+        256
+      ],
+      "engine": "CYCLES",
+      "cyclesSamples": 48,
+      "device": "GPU",
+      "computeDeviceType": "OPTIX",
+      "camera": {
+        "name": "Sprite camera / ground anchor 0.5 0.92",
+        "matrix": [
+          [
+            0.9363291263580322,
+            -0.1022210344672203,
+            0.33591458201408386,
+            5.843295097351074
+          ],
+          [
+            0.35112354159355164,
+            0.27258938550949097,
+            -0.895771861076355,
+            -15.582120895385742
+          ],
+          [
+            -2.7939030644574814e-08,
+            0.9566848278045654,
+            0.2911255955696106,
+            6.666597366333008
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orthoScale": 3.6500000953674316
+      },
+      "frames": {
+        "0": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper\\00.png",
+          "sha256": "8b018ae118e182ae8e3a615c7982c4146643c6231f1005be3ced74581da10cb2",
+          "clip": "hit",
+          "sourceFrame": 0,
+          "renderSeconds": 0.4282512664794922
+        },
+        "1": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper\\01.png",
+          "sha256": "52809ea17290687ea7fbce30735766aef11ef6210864bbb1beb41b0a78d6ec67",
+          "clip": "hit",
+          "sourceFrame": 1,
+          "renderSeconds": 0.43911290168762207
+        },
+        "2": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper\\02.png",
+          "sha256": "c3553d2191a67d36538b822b0dff3cdb7b8bf0e68f8a4f491f3b13dbc74c1cb4",
+          "clip": "hit",
+          "sourceFrame": 2,
+          "renderSeconds": 0.4214487075805664
+        },
+        "3": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper\\03.png",
+          "sha256": "1b839430ad03b72c236308398d3d5cf2eec1de83fe2fa42b581dda1404a54d79",
+          "clip": "hit",
+          "sourceFrame": 3,
+          "renderSeconds": 0.4316837787628174
+        },
+        "4": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper\\04.png",
+          "sha256": "b1e801e93b43c27dd9209d2671df5601be6eca9236f87e199376a53de210689b",
+          "clip": "death",
+          "sourceFrame": 0,
+          "renderSeconds": 0.425001859664917
+        },
+        "5": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper\\05.png",
+          "sha256": "89b70d75d7bc29f09177cd98022cbc74a7d614e6112e95d35e9a75b94d3ca280",
+          "clip": "death",
+          "sourceFrame": 1,
+          "renderSeconds": 0.41036534309387207
+        },
+        "6": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper\\06.png",
+          "sha256": "5ae0682758140aa889186e97a022fe6dcd130c5d9e784d3892cc25e2351d05e2",
+          "clip": "death",
+          "sourceFrame": 2,
+          "renderSeconds": 0.42212414741516113
+        },
+        "7": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper\\07.png",
+          "sha256": "a5b92ce2b77c832f15235856f090ba9a8d7991b732a0d5e4c2291083d2b437f0",
+          "clip": "death",
+          "sourceFrame": 3,
+          "renderSeconds": 0.42576003074645996
+        },
+        "8": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper\\08.png",
+          "sha256": "0e7298c2930b681f03613bf7ad693a1813a7a54ffeb5454de518e3d849e046b1",
+          "clip": "death",
+          "sourceFrame": 4,
+          "renderSeconds": 0.42983031272888184
+        },
+        "9": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper\\09.png",
+          "sha256": "32d55016ccd16ebd1b89a9cb9ec2c058338170d2be373a101eb78f91e6764f8e",
+          "clip": "death",
+          "sourceFrame": 5,
+          "renderSeconds": 0.41521787643432617
+        },
+        "10": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper\\10.png",
+          "sha256": "f7d08d76e3c749bb189d0814e1a14abb05dbc7f4f0be7700658057c8dfaf0667",
+          "clip": "death",
+          "sourceFrame": 6,
+          "renderSeconds": 0.43464064598083496
+        },
+        "11": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper\\11.png",
+          "sha256": "24a461853e0c518284fa79635b732c4c6872e5509cc05de79586e4147a044d66",
+          "clip": "death",
+          "sourceFrame": 7,
+          "renderSeconds": 0.4345433712005615
+        }
+      }
+    },
+    "plasma-trooper-enemy": {
+      "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-plasma-trooper-enemy.blend",
+      "sourceSha256": "aea93a398d02ea639f74e634392535ffadd97aaeb01936f2d9f81a54e00b54af",
+      "samples": 48,
+      "renderDimensions": [
+        256,
+        256
+      ],
+      "engine": "CYCLES",
+      "cyclesSamples": 48,
+      "device": "GPU",
+      "computeDeviceType": "OPTIX",
+      "camera": {
+        "name": "Sprite camera / ground anchor 0.5 0.92",
+        "matrix": [
+          [
+            0.9363291263580322,
+            -0.1022210344672203,
+            0.33591458201408386,
+            5.843295097351074
+          ],
+          [
+            0.35112354159355164,
+            0.27258938550949097,
+            -0.895771861076355,
+            -15.582120895385742
+          ],
+          [
+            -2.7939030644574814e-08,
+            0.9566848278045654,
+            0.2911255955696106,
+            6.666597366333008
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orthoScale": 3.6500000953674316
+      },
+      "frames": {
+        "0": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper-enemy\\00.png",
+          "sha256": "d5536be43a515dfc1d65b5471ef927c8982575590ff59b2d0d269e96daacbdae",
+          "clip": "hit",
+          "sourceFrame": 0,
+          "renderSeconds": 0.4155149459838867
+        },
+        "1": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper-enemy\\01.png",
+          "sha256": "82a769c999bf984eef542a620245b9935748b0ff358e6337d4373b3c340bd57b",
+          "clip": "hit",
+          "sourceFrame": 1,
+          "renderSeconds": 0.4297664165496826
+        },
+        "2": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper-enemy\\02.png",
+          "sha256": "8635f9028cf6236ab90e0dfcfbd93a95ec715dc057efcabe123f80e01cdce6ba",
+          "clip": "hit",
+          "sourceFrame": 2,
+          "renderSeconds": 0.4171898365020752
+        },
+        "3": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper-enemy\\03.png",
+          "sha256": "89455a94104efe73cd1e947bb2dce9dcb2d773c64b2a095e45504e0aab8067a4",
+          "clip": "hit",
+          "sourceFrame": 3,
+          "renderSeconds": 0.42146992683410645
+        },
+        "4": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper-enemy\\04.png",
+          "sha256": "35f881a03572366ae5282bbf28b9dbee3a4b3358bde918685d1d39fda25e6880",
+          "clip": "death",
+          "sourceFrame": 0,
+          "renderSeconds": 0.407212495803833
+        },
+        "5": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper-enemy\\05.png",
+          "sha256": "4c0f201927d432471b3a1131aafa5eb7326ff65885ef26f8d1e5ac6fc4677aa6",
+          "clip": "death",
+          "sourceFrame": 1,
+          "renderSeconds": 0.4221208095550537
+        },
+        "6": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper-enemy\\06.png",
+          "sha256": "11e8bf3d8ddc8a501e24e82e51bb252a3ba851f25ceb26d6bed8c3640b8d5741",
+          "clip": "death",
+          "sourceFrame": 2,
+          "renderSeconds": 0.42004895210266113
+        },
+        "7": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper-enemy\\07.png",
+          "sha256": "f8715e6aa9419073eec4f930bbb6f7d341d9db6d122edc8c9f9fddd3a3d0713e",
+          "clip": "death",
+          "sourceFrame": 3,
+          "renderSeconds": 0.41925883293151855
+        },
+        "8": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper-enemy\\08.png",
+          "sha256": "edaa93f5ec880ac6b9ea5e7c46d33774cf9070ad6b0863380d0be6a083dae108",
+          "clip": "death",
+          "sourceFrame": 4,
+          "renderSeconds": 0.42083001136779785
+        },
+        "9": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper-enemy\\09.png",
+          "sha256": "90d917aca17f46018f948665027a267192bd9084c18ddd45cd2cbe1f1aae0c64",
+          "clip": "death",
+          "sourceFrame": 5,
+          "renderSeconds": 0.4060032367706299
+        },
+        "10": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper-enemy\\10.png",
+          "sha256": "07933266f66f15e61f061677964238d4e728e4c41920f68a239d13d1dc3ac2a7",
+          "clip": "death",
+          "sourceFrame": 6,
+          "renderSeconds": 0.42012858390808105
+        },
+        "11": {
+          "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\frames\\plasma-trooper-enemy\\11.png",
+          "sha256": "492cb723a21214953f7ea7328735803edfe086f710188b33d7c82ca5883a5b83",
+          "clip": "death",
+          "sourceFrame": 7,
+          "renderSeconds": 0.4108235836029053
+        }
+      }
+    }
+  }
+}

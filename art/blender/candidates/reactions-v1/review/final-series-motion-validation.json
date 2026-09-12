@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "passed": true,
+  "kind": "isolated genuine-sheet playback, not a game playthrough",
+  "sheets": [
+    {
+      "id": "archer",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\exports\\reactions\\archer.png",
+      "sha256": "0bb2ee9f2b1b4c0f6f8e5380ef258cbc73c95ba35e57195fcb3c127d65fae9a4",
+      "scale": 0.43
+    },
+    {
+      "id": "duelist",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\exports\\reactions\\duelist.png",
+      "sha256": "c0256731f9d98c7315c63f4edfa52e3f95f629406a2e50e681aebc5da1626c19",
+      "scale": 0.43
+    },
+    {
+      "id": "super-heavy",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\exports\\reactions\\super-heavy.png",
+      "sha256": "e7c3abab80230d3d5bb590a3bb7001bb9fc5961cc58671ffd6f89a8d03701a68",
+      "scale": 0.57
+    },
+    {
+      "id": "plasma-trooper",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\exports\\reactions\\plasma-trooper.png",
+      "sha256": "2cf98c14a9b442a323b660cfdefc140a847e569899f20b9b12e62770b02aebcd",
+      "scale": 0.43
+    }
+  ],
+  "observed": {
+    "seen": {
+      "archer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "duelist": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "super-heavy": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "plasma-trooper": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "phase": "hit / 40 ms",
+    "elapsed": 7078.1999999910595,
+    "cycles": 3
+  },
+  "errors": []
+}

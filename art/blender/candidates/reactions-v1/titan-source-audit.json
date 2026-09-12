@@ -1,0 +1,536 @@
+{
+  "version": 1,
+  "bodySelectionReport": {
+    "file": "G:\\Repositories\\AgeOfMax\\art\\qa\\melee-body-fix-20260912\\body-projection.json",
+    "sha256": "f302e7cbf09be73c0025217ac6896d9ed5b83faf16931d8a61380c6ad2467ad0"
+  },
+  "groundTolerance": 0.01,
+  "status": "source_audit_not_visual_acceptance",
+  "passed": false,
+  "sources": {
+    "super-heavy": {
+      "sourceSha256": "bda77d65c3964dbde7b2cbea5cd119a7996c3c023fdf7cc1c239b74f139dc02b",
+      "canonicalSha256": "68811d164121adf2a692371ea085f7d2430fce03a43d1a54fcbf33d3c4969625",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                86.43887678119737,
+                90.2858008843607,
+                230.04302129254643,
+                244.6836990148588
+              ],
+              "worldMinimumZ": 0.019999884068965912,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 92.76184199247245,
+                "maxX": 164.67641367269061,
+                "rear": 20.0857500642907,
+                "front": 20.90555579343365
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                83.13870123559482,
+                91.4840842233047,
+                226.9344898135398,
+                244.68370088001564
+              ],
+              "worldMinimumZ": 0.01999993622303009,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 89.75023594966024,
+                "maxX": 165.64839495482556,
+                "rear": 21.802365508693665,
+                "front": 21.45958512425057
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                85.41223941442641,
+                90.63180223445227,
+                229.13282112055344,
+                244.68369939751722
+              ],
+              "worldMinimumZ": 0.019999928772449493,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 92.17938605947074,
+                "maxX": 165.002036209351,
+                "rear": 20.417749946101676,
+                "front": 21.091160639330063
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                87.662188304946,
+                89.9127686027573,
+                231.0386063078538,
+                244.6836982736096
+              ],
+              "worldMinimumZ": 0.019999932497739792,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 93.44526821903492,
+                "maxX": 164.26692475446453,
+                "rear": 19.696197115150095,
+                "front": 20.67214711004478
+              }
+            }
+          ],
+          "changedTransformCount": 14,
+          "changedTransforms": [
+            "super-heavy animation rig/root",
+            "super-heavy animation rig/spine",
+            "super-heavy animation rig/head",
+            "super-heavy animation rig/arm.near",
+            "super-heavy animation rig/forearm.near",
+            "super-heavy animation rig/hand.near",
+            "super-heavy animation rig/arm.far",
+            "super-heavy animation rig/forearm.far",
+            "super-heavy animation rig/hand.far",
+            "super-heavy animation rig/weapon.wrist",
+            "super-heavy animation rig/thigh.near",
+            "super-heavy animation rig/shin.near",
+            "super-heavy animation rig/thigh.far",
+            "super-heavy animation rig/shin.far"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                88.31642316154048,
+                89.7286566556181,
+                231.53619773568312,
+                244.68369856183813
+              ],
+              "worldMinimumZ": 0.019999943673610687,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 93.8075382166412,
+                "maxX": 164.0363613814461,
+                "rear": 19.48970321651451,
+                "front": 20.54072598742428
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                83.02355315601145,
+                90.19880585883638,
+                229.0693969209135,
+                244.6964611915779
+              ],
+              "worldMinimumZ": 0.01999649405479431,
+              "lowestObject": "Titan broad planted outsole",
+              "body": {
+                "minX": 90.00309912037301,
+                "maxX": 164.54237125811142,
+                "rear": 21.658233501387382,
+                "front": 20.829151617123504
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                83.41654116549526,
+                92.49008579290535,
+                230.80877589699253,
+                244.72917931289294
+              ],
+              "worldMinimumZ": 0.011718064546585083,
+              "lowestObject": "Titan massive shin greave.001",
+              "body": {
+                "minX": 90.36780147831087,
+                "maxX": 165.3823709680114,
+                "rear": 21.450353157362805,
+                "front": 21.307951451766495
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                90.76246747277528,
+                97.69023005711836,
+                236.450206228272,
+                244.77341876459877
+              ],
+              "worldMinimumZ": -0.009474903345108032,
+              "lowestObject": "Titan massive shin greave.001",
+              "body": {
+                "minX": 93.74197737460781,
+                "maxX": 165.86935763616384,
+                "rear": 19.527072896473545,
+                "front": 21.585533852613388
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                100.53134801832994,
+                111.44878325222467,
+                234.38689362784885,
+                244.82135699485616
+              ],
+              "worldMinimumZ": -0.030088335275650024,
+              "lowestObject": "Titan massive shin greave.001",
+              "body": {
+                "minX": 100.53134801832994,
+                "maxX": 182.51371112840002,
+                "rear": 15.657131629551936,
+                "front": 31.072815343188008
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                99.37547592513238,
+                134.44696931429095,
+                220.59008441330502,
+                244.8652447150772
+              ],
+              "worldMinimumZ": -0.04568895697593689,
+              "lowestObject": "Titan massive shin greave.001",
+              "body": {
+                "minX": 99.37547592513238,
+                "maxX": 202.9596738031753,
+                "rear": 16.315978722674544,
+                "front": 42.72701406780991
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                98.52997230469964,
+                138.65589361277853,
+                204.81724216522275,
+                244.89735588508563
+              ],
+              "worldMinimumZ": -0.055496543645858765,
+              "lowestObject": "Titan massive shin greave.001",
+              "body": {
+                "minX": 98.52997230469964,
+                "maxX": 204.81724216522275,
+                "rear": 16.797915786321205,
+                "front": 43.785828034176966
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                98.20174829630287,
+                135.87158384944996,
+                204.11387199502792,
+                244.90984741772888
+              ],
+              "worldMinimumZ": -0.058981746435165405,
+              "lowestObject": "Titan massive shin greave.001",
+              "body": {
+                "minX": 98.20174829630287,
+                "maxX": 204.11387199502792,
+                "rear": 16.985003471107365,
+                "front": 43.38490703716591
+              }
+            }
+          ],
+          "changedTransformCount": 16,
+          "changedTransforms": [
+            "super-heavy animation rig/root",
+            "super-heavy animation rig/spine",
+            "super-heavy animation rig/head",
+            "super-heavy animation rig/arm.near",
+            "super-heavy animation rig/forearm.near",
+            "super-heavy animation rig/hand.near",
+            "super-heavy animation rig/arm.far",
+            "super-heavy animation rig/forearm.far",
+            "super-heavy animation rig/hand.far",
+            "super-heavy animation rig/weapon.wrist",
+            "super-heavy animation rig/thigh.near",
+            "super-heavy animation rig/shin.near",
+            "super-heavy animation rig/foot.near",
+            "super-heavy animation rig/thigh.far",
+            "super-heavy animation rig/shin.far",
+            "super-heavy animation rig/foot.far"
+          ]
+        }
+      }
+    },
+    "super-heavy-enemy": {
+      "sourceSha256": "0452fc51cafbf0f8a76d929d1455ec08c177a0bb4ab380b314998151962a7c78",
+      "canonicalSha256": "41110e4e0bd8c71686b7d276e843cc1ecbdbfc6b18ae728c210d49299768ce10",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                86.43887678119737,
+                90.2858008843607,
+                230.04302129254643,
+                244.6836990148588
+              ],
+              "worldMinimumZ": 0.019999884068965912,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 92.76184199247245,
+                "maxX": 164.67641367269061,
+                "rear": 20.0857500642907,
+                "front": 20.90555579343365
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                83.13870123559482,
+                91.4840842233047,
+                226.9344898135398,
+                244.68370088001564
+              ],
+              "worldMinimumZ": 0.01999993622303009,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 89.75023594966024,
+                "maxX": 165.64839495482556,
+                "rear": 21.802365508693665,
+                "front": 21.45958512425057
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                85.41223941442641,
+                90.63180223445227,
+                229.13282112055344,
+                244.68369939751722
+              ],
+              "worldMinimumZ": 0.019999928772449493,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 92.17938605947074,
+                "maxX": 165.002036209351,
+                "rear": 20.417749946101676,
+                "front": 21.091160639330063
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                87.662188304946,
+                89.9127686027573,
+                231.0386063078538,
+                244.6836982736096
+              ],
+              "worldMinimumZ": 0.019999932497739792,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 93.44526821903492,
+                "maxX": 164.26692475446453,
+                "rear": 19.696197115150095,
+                "front": 20.67214711004478
+              }
+            }
+          ],
+          "changedTransformCount": 14,
+          "changedTransforms": [
+            "super-heavy animation rig/root",
+            "super-heavy animation rig/spine",
+            "super-heavy animation rig/head",
+            "super-heavy animation rig/arm.near",
+            "super-heavy animation rig/forearm.near",
+            "super-heavy animation rig/hand.near",
+            "super-heavy animation rig/arm.far",
+            "super-heavy animation rig/forearm.far",
+            "super-heavy animation rig/hand.far",
+            "super-heavy animation rig/weapon.wrist",
+            "super-heavy animation rig/thigh.near",
+            "super-heavy animation rig/shin.near",
+            "super-heavy animation rig/thigh.far",
+            "super-heavy animation rig/shin.far"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                88.31642316154048,
+                89.7286566556181,
+                231.53619773568312,
+                244.68369856183813
+              ],
+              "worldMinimumZ": 0.019999943673610687,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 93.8075382166412,
+                "maxX": 164.0363613814461,
+                "rear": 19.48970321651451,
+                "front": 20.54072598742428
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                83.02355315601145,
+                90.19880585883638,
+                229.0693969209135,
+                244.6964611915779
+              ],
+              "worldMinimumZ": 0.01999649405479431,
+              "lowestObject": "Titan broad planted outsole",
+              "body": {
+                "minX": 90.00309912037301,
+                "maxX": 164.54237125811142,
+                "rear": 21.658233501387382,
+                "front": 20.829151617123504
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                83.41654116549526,
+                92.49008579290535,
+                230.80877589699253,
+                244.72917931289294
+              ],
+              "worldMinimumZ": 0.011718064546585083,
+              "lowestObject": "Titan massive shin greave.001",
+              "body": {
+                "minX": 90.36780147831087,
+                "maxX": 165.3823709680114,
+                "rear": 21.450353157362805,
+                "front": 21.307951451766495
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                90.76246747277528,
+                97.69023005711836,
+                236.450206228272,
+                244.77341876459877
+              ],
+              "worldMinimumZ": -0.009474903345108032,
+              "lowestObject": "Titan massive shin greave.001",
+              "body": {
+                "minX": 93.74197737460781,
+                "maxX": 165.86935763616384,
+                "rear": 19.527072896473545,
+                "front": 21.585533852613388
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                100.53134801832994,
+                111.44878325222467,
+                234.38689362784885,
+                244.82135699485616
+              ],
+              "worldMinimumZ": -0.030088335275650024,
+              "lowestObject": "Titan massive shin greave.001",
+              "body": {
+                "minX": 100.53134801832994,
+                "maxX": 182.51371112840002,
+                "rear": 15.657131629551936,
+                "front": 31.072815343188008
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                99.37547592513238,
+                134.44696931429095,
+                220.59008441330502,
+                244.8652447150772
+              ],
+              "worldMinimumZ": -0.04568895697593689,
+              "lowestObject": "Titan massive shin greave.001",
+              "body": {
+                "minX": 99.37547592513238,
+                "maxX": 202.9596738031753,
+                "rear": 16.315978722674544,
+                "front": 42.72701406780991
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                98.52997230469964,
+                138.65589361277853,
+                204.81724216522275,
+                244.89735588508563
+              ],
+              "worldMinimumZ": -0.055496543645858765,
+              "lowestObject": "Titan massive shin greave.001",
+              "body": {
+                "minX": 98.52997230469964,
+                "maxX": 204.81724216522275,
+                "rear": 16.797915786321205,
+                "front": 43.785828034176966
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                98.20174829630287,
+                135.87158384944996,
+                204.11387199502792,
+                244.90984741772888
+              ],
+              "worldMinimumZ": -0.058981746435165405,
+              "lowestObject": "Titan massive shin greave.001",
+              "body": {
+                "minX": 98.20174829630287,
+                "maxX": 204.11387199502792,
+                "rear": 16.985003471107365,
+                "front": 43.38490703716591
+              }
+            }
+          ],
+          "changedTransformCount": 16,
+          "changedTransforms": [
+            "super-heavy animation rig/root",
+            "super-heavy animation rig/spine",
+            "super-heavy animation rig/head",
+            "super-heavy animation rig/arm.near",
+            "super-heavy animation rig/forearm.near",
+            "super-heavy animation rig/hand.near",
+            "super-heavy animation rig/arm.far",
+            "super-heavy animation rig/forearm.far",
+            "super-heavy animation rig/hand.far",
+            "super-heavy animation rig/weapon.wrist",
+            "super-heavy animation rig/thigh.near",
+            "super-heavy animation rig/shin.near",
+            "super-heavy animation rig/foot.near",
+            "super-heavy animation rig/thigh.far",
+            "super-heavy animation rig/shin.far",
+            "super-heavy animation rig/foot.far"
+          ]
+        }
+      }
+    }
+  },
+  "errors": [
+    "super-heavy/death/4: below ground -0.030088335275650024 Titan massive shin greave.001",
+    "super-heavy/death/5: below ground -0.04568895697593689 Titan massive shin greave.001",
+    "super-heavy/death/6: below ground -0.055496543645858765 Titan massive shin greave.001",
+    "super-heavy/death/7: below ground -0.058981746435165405 Titan massive shin greave.001",
+    "super-heavy-enemy/death/4: below ground -0.030088335275650024 Titan massive shin greave.001",
+    "super-heavy-enemy/death/5: below ground -0.04568895697593689 Titan massive shin greave.001",
+    "super-heavy-enemy/death/6: below ground -0.055496543645858765 Titan massive shin greave.001",
+    "super-heavy-enemy/death/7: below ground -0.058981746435165405 Titan massive shin greave.001"
+  ]
+}

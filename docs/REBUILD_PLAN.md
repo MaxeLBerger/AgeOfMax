@@ -1,5 +1,7 @@
 # Age of Max: eigenständiger Neuaufbau
 
+> **Einordnung vom 12. September 2026:** Historischer Entwurf und Zwischenstand vor der vollständigen Animation-v3-Integration. Aussagen zu acht Frames, 120 Tests, früheren Siegen und noch offenen Figurenfamilien sind zeitgebunden. Für den geprüften Stand vom 12. September 2026 und verbleibende Aufgaben gilt [ANIMATION_INTEGRATION_2026-09-12.md](ANIMATION_INTEGRATION_2026-09-12.md).
+
 ## Auftrag und Qualitätsmaßstab
 
 Das Ziel ist ein visuell und spielerisch überzeugendes Strategiespiel über fünf Epochen. AAA-Qualität ist der Anspruch, keine automatisch durch einen Build erreichte Eigenschaft. Der Umbau wird eigens geplant; kein vorgefertigter Blender- oder Spiele-Skill wird verwendet. Bestehende Spielfunktionen werden geprüft und tatsächlich nutzbar gemacht. Finale Bewertung braucht echte Partien, visuelle Kontrolle und nachvollziehbare technische Ergebnisse.

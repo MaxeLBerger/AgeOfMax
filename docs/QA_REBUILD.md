@@ -1,5 +1,7 @@
 # Prüfprotokoll der Neufassung
 
+> **Einordnung vom 12. September 2026:** Historisches, fortgeschriebenes Prüfprotokoll: Die folgenden Zahlen und Partien gehören jeweils zu ihrem angegebenen Stand. Insbesondere die 8-Frame-Verträge und Ergebnisse vom 9. September sind keine Abnahme der neuen Animation. Den Stand der vollständigen 16-Frame-Integration vom 12. September 2026 dokumentiert [ANIMATION_INTEGRATION_2026-09-12.md](ANIMATION_INTEGRATION_2026-09-12.md).
+
 Stand: 9. September 2026. Dieses Protokoll trennt technische Integration, automatisierte Balance-Simulation und eine tatsächlich über die Oberfläche gespielte Partie. Planung: [REBUILD_PLAN.md](REBUILD_PLAN.md). Blender-Quellen und Exportvertrag: [BLENDER_ART.md](BLENDER_ART.md).
 
 **Abschließend geprüft am 9. September 2026 um 04:17 (Europe/Berlin): 19/19 Browserprüfungen, 74/74 Jest, TypeScript und Lint grün. Der freigegebene Produktionsbuild enthält 73 Dateien mit 20.892.182 Bytes.** Die nachfolgenden früheren Größen und Zwischenstände bleiben als historische Nachweise gekennzeichnet; der abschließende Auslieferungsnachweis steht am Ende.

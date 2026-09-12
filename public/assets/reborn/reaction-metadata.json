@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "frameCount": 12,
+  "anchor": [
+    0.5,
+    0.92
+  ],
+  "hit": {
+    "start": 0,
+    "count": 4,
+    "frameMs": 40
+  },
+  "death": {
+    "start": 4,
+    "count": 8,
+    "frameMs": 80
+  },
+  "units": {
+    "clubman": {
+      "player": {
+        "file": "reactions/clubman.png",
+        "sourceSha256": "ede7f9323ee6236de4e4f023c6a20577635ea064ce8dd24153ac3d555a16ac77",
+        "sha256": "24753e6241c21f63356ed993a649f4bea48ce9c97bea4c1e7b6bd3360da0113a"
+      },
+      "enemy": {
+        "file": "reactions-enemy/clubman.png",
+        "sourceSha256": "3eb67bf18dd6883f78fd85ea56257ca878ff9ed4f3546caac8539812311d2f26",
+        "sha256": "c52ef842c5ae9aa025bdfb7b0c1dad3bf8bad1a250a23286a7741f36f5d62b6d"
+      }
+    },
+    "spearman": {
+      "player": {
+        "file": "reactions/spearman.png",
+        "sourceSha256": "5af057e77dfb867b56cd2151e7c1d97f419f238e7c6849a01ee039facb7b8600",
+        "sha256": "ed6ce3be9bd7548594564ddf10f10d472b1cac91efd54695a8c36fa1195bef23"
+      },
+      "enemy": {
+        "file": "reactions-enemy/spearman.png",
+        "sourceSha256": "fc33398a0bd285fbedc51c8e64643af7607251ac91760783875e87db93b86e7a",
+        "sha256": "f1f42f7b5c17827d14693c8c7ada16d2904357a8a0d79479f04a8391c6b40116"
+      }
+    },
+    "slinger": {
+      "player": {
+        "file": "reactions/slinger.png",
+        "sourceSha256": "ab206c3ad35cf275b3c856d54bd68758f4fa13a8535338575fe539906343fd43",
+        "sha256": "87ce6dda055423c85ee559f5515d45ca8d4e2c4493ace3cbfa3f0d11dadc08f4"
+      },
+      "enemy": {
+        "file": "reactions-enemy/slinger.png",
+        "sourceSha256": "31e5d4bef83645c1ff3a8edb54a71149f534486be27cb25b2ad052894dcc84aa",
+        "sha256": "d2aee1b55a3255371dbf23a4232e4ebb6f4a601ee1ab9f64ac8a447df4fef2c8"
+      }
+    },
+    "dino-rider": {
+      "player": {
+        "file": "reactions/dino-rider.png",
+        "sourceSha256": "41aa3a15cfd0893f0fbfed7ca479b6d6cd7aaedc6063d26d6c9f8ae89f48ba28",
+        "sha256": "c0d66ba829b5e800ec4b3852156ab0d6453335cf8a60bf01ecf0f85d523597d9"
+      },
+      "enemy": {
+        "file": "reactions-enemy/dino-rider.png",
+        "sourceSha256": "1f0b4175fcc28fc7b9b2b709227f65b8584561526821d8f4b880e7eda2daf56e",
+        "sha256": "8c5d97374e434fd342676f702c6034e88fd5e86f3a113cb02c28b47b9ace9015"
+      }
+    },
+    "swordsman": {
+      "player": {
+        "file": "reactions/swordsman.png",
+        "sourceSha256": "17f70991daf8a553c3bb8339657a79428743b264268ac3ef5bce4696c3f644ec",
+        "sha256": "732b7f9851c47f32a675b126c1a55c18c006375c5a37503918559046c3a8ca01"
+      },
+      "enemy": {
+        "file": "reactions-enemy/swordsman.png",
+        "sourceSha256": "8a68f6217cd3f2c1584591cd8d9eb27129cf9a1e12338254d010378c76d69c8d",
+        "sha256": "68496cb3f57dfd5fecf8b2702f9e9288c054a7856426195e9420257bc177df49"
+      }
+    },
+    "archer": {
+      "player": {
+        "file": "reactions/archer.png",
+        "sourceSha256": "46edffbe1172dbc04fcc79f0b67e320d92f8567ec2ece98c1d74eb84a0661e4a",
+        "sha256": "0bb2ee9f2b1b4c0f6f8e5380ef258cbc73c95ba35e57195fcb3c127d65fae9a4"
+      },
+      "enemy": {
+        "file": "reactions-enemy/archer.png",
+        "sourceSha256": "ba7b6e572f6a04a8f0c5a18873d8df78af6d841f107291a6ba7ae708ed2f36c2",
+        "sha256": "ef1980f447a7864bb391fe08d0f9dcdf6d361da113732edb6dd55c1ab4633592"
+      }
+    },
+    "knight": {
+      "player": {
+        "file": "reactions/knight.png",
+        "sourceSha256": "0ec351f9cfde05916c3f7e60d2699ef34cf76d218d16d7d7920fc2998792b3f9",
+        "sha256": "95eb4bd9d7a230e0abd63a8e096ad886ccc1b5f669b09f4461bbca428f0c7df3"
+      },
+      "enemy": {
+        "file": "reactions-enemy/knight.png",
+        "sourceSha256": "91373da24e0184591beb0312f270a3d28ba880d0fad218c669b9e49aab7087e3",
+        "sha256": "ebb5544a9f597332f1518bba1641880afc6d22ef8e5041ab3caca3eaabbfa2ea"
+      }
+    },
+    "ballista": {
+      "player": {
+        "file": "reactions/ballista.png",
+        "sourceSha256": "13041f1c4a9c048afcc156de5a374ea381a97a751396b71c56bbf94822c81cdb",
+        "sha256": "e4c5a98e29b9ecfe15bd0a70b75db6bcd1192fb962d191e688ed7215c9fe6b9b"
+      },
+      "enemy": {
+        "file": "reactions-enemy/ballista.png",
+        "sourceSha256": "70123846688416d8d2ab90ee5c39d31cfe20b19afc3a9afe8869ce88d60fec10",
+        "sha256": "df524f349b7a6b39335cf14945a093ed3aa72be1b7ab12a868eac8d394f2d132"
+      }
+    },
+    "musketeer": {
+      "player": {
+        "file": "reactions/musketeer.png",
+        "sourceSha256": "1475d5d64da45c25f03847ed284d52451c8291851b82c18fbb7eedef472a6396",
+        "sha256": "ec80c902c1197d676ac42a5ae7875f90fa3e34567b67e02959cffbc2b780240c"
+      },
+      "enemy": {
+        "file": "reactions-enemy/musketeer.png",
+        "sourceSha256": "c41498c074cd6eb36557bb0ab914e7bb7477c89acc242d1cde0518260923ee6a",
+        "sha256": "6c1f46ae35d0e14d73fb23b13b3777e431e0bbff7193963c0b30923c9fe6af10"
+      }
+    },
+    "cavalry": {
+      "player": {
+        "file": "reactions/cavalry.png",
+        "sourceSha256": "701767a7fd9b130be74e6fb6d9812280a1a08c57ee9b6996b9a826b3c14f002e",
+        "sha256": "c69c0131c20e8872c03d69348f67b49d95995f04257ca6674cc93b4ac28315ac"
+      },
+      "enemy": {
+        "file": "reactions-enemy/cavalry.png",
+        "sourceSha256": "30ea7b0516c9d24dd4ad957c2fc26ca708f4eb61fb3dee116f5476763dd74c69",
+        "sha256": "9d9b0156729ab57352a026aedce9ffba76c52ee9b25b3af37b99a23319b2318d"
+      }
+    },
+    "cannon": {
+      "player": {
+        "file": "reactions/cannon.png",
+        "sourceSha256": "9da3a030e298066f9994586fd4a49446839d0880a17bd9be45ca57460e346826",
+        "sha256": "66832c7519a686bca15b5d7f63795dfbecf9db5e7d199baaa6892efad74086d2"
+      },
+      "enemy": {
+        "file": "reactions-enemy/cannon.png",
+        "sourceSha256": "cdc85d280222f8f43aeb39e68f4524dfd16546074ff9de73ec77878e2734c645",
+        "sha256": "5512c12032de7eebd7795b5609523664b1d9390f1d574c7ba0ee4ddbd7637226"
+      }
+    },
+    "duelist": {
+      "player": {
+        "file": "reactions/duelist.png",
+        "sourceSha256": "e191b50fee4eb32be8cc66e57f0e524811b8212bea1a0897293b10cd485f5b57",
+        "sha256": "c0256731f9d98c7315c63f4edfa52e3f95f629406a2e50e681aebc5da1626c19"
+      },
+      "enemy": {
+        "file": "reactions-enemy/duelist.png",
+        "sourceSha256": "407053a44a37d7a32b6315bdf60820bfce7a8ea7040566eaae0ba316d3a1feb7",
+        "sha256": "4e478576f6c1fa89e194fc8bebbcf5aee889c0e1d91e67cd91bf8e9d5fda3e91"
+      }
+    },
+    "rifleman": {
+      "player": {
+        "file": "reactions/rifleman.png",
+        "sourceSha256": "bf7b309290e5e1b16531abc61289e2d2750e286a975d971a3955b125ff837294",
+        "sha256": "9f6f0abbdfe789053e3044fe92d4a1a04c1ce17162a4e90045fd6ae45b693cca"
+      },
+      "enemy": {
+        "file": "reactions-enemy/rifleman.png",
+        "sourceSha256": "fab540340f93d6ce3d3e871644db9590023e13c08a5ab0a20a65358334785021",
+        "sha256": "d950f96b39160980ddab733c6e6bd9aedbbc7e925e346347655908d0b146a0f2"
+      }
+    },
+    "grenadier": {
+      "player": {
+        "file": "reactions/grenadier.png",
+        "sourceSha256": "12edce3a10c14fb61a6b3005cd13ced630d7524b6f7bc9c2cc28d26a0cd79c40",
+        "sha256": "317e50886f3e3322c4301ceaab20c931f70f2337b2339b859c2c07821fb4de37"
+      },
+      "enemy": {
+        "file": "reactions-enemy/grenadier.png",
+        "sourceSha256": "72e77f7ed261f92607fc49dc7f2b749561131a5f16f9694440a1eb58a2bb8e1f",
+        "sha256": "891c1c49a93522438f45e29fa354545995b210a292557eb02dce23b7d0f91ff2"
+      }
+    },
+    "tank": {
+      "player": {
+        "file": "reactions/tank.png",
+        "sourceSha256": "3e2ab149819970e0e5815478f729c4d135d359ed8bbf97e65dfc43fb79341611",
+        "sha256": "c92ebed6c73c5c49158e0e6bf71c2d3ff434f6c74c553c3cac67408b1f083a35"
+      },
+      "enemy": {
+        "file": "reactions-enemy/tank.png",
+        "sourceSha256": "01883f74669ba180dc668ef5c0245b47231cead1c3a4c38b325e4324cdd6b8d4",
+        "sha256": "6ea574eb1994af4087a6a2bd31b4b07350cf01bd57e8ca729460cf8f59f21bb4"
+      }
+    },
+    "sniper": {
+      "player": {
+        "file": "reactions/sniper.png",
+        "sourceSha256": "fb3ffebf8e83067a7b0da97b14cab5b600406d340e7fb31fbabdad589d9b1504",
+        "sha256": "4b43dfd584c0a8c3e05eebb668efeb8bfc5b93d5edeb3ff998d4a5233f55cdda"
+      },
+      "enemy": {
+        "file": "reactions-enemy/sniper.png",
+        "sourceSha256": "7c16e2d88a71b40fb01e9e4b55d8394ece4f3ce4b6a36fe06f9d73a1c30d1cb5",
+        "sha256": "8843260dec5ddb16c796877916de7b60912f65ca7e27e87797ec58d0a1a904c0"
+      }
+    },
+    "laser-soldier": {
+      "player": {
+        "file": "reactions/laser-soldier.png",
+        "sourceSha256": "93394c5581874c702ce1385e9a5a21b61db024087e49da38cb25228350f68159",
+        "sha256": "9d936ede44cd7a5a720d64a19d5a898a4b7e85ece3d605ff35c7baa59b50b56d"
+      },
+      "enemy": {
+        "file": "reactions-enemy/laser-soldier.png",
+        "sourceSha256": "746fc59e49567cde5ec9de62ba7775ff2561f2ad6d1b246a5e1721ddfc644ef8",
+        "sha256": "5941521b498d881a1cf724fd1e5b4f80a091459acdb43e88fb775f2f4264d766"
+      }
+    },
+    "mech": {
+      "player": {
+        "file": "reactions/mech.png",
+        "sourceSha256": "76672187250f9a67f4b3fd15f3fc13a5ea80f4c089e02c85f4876028d299b1c5",
+        "sha256": "aa882a299ba322fa5f670e7d3645df955a5f0a2949b1ee24fc3f191b2023128b"
+      },
+      "enemy": {
+        "file": "reactions-enemy/mech.png",
+        "sourceSha256": "9d106b0f8f692204972096aea775a2b34b422b2113cd6bf36317a39a6524163d",
+        "sha256": "26e803a25e65b38ca0d21466b407640ac2939a6768b85c0272dab818fcef5cb3"
+      }
+    },
+    "plasma-trooper": {
+      "player": {
+        "file": "reactions/plasma-trooper.png",
+        "sourceSha256": "5e937075b3f87b0d96c57bcae0471d9b603a93f4830c71ad6844b0272e9ba108",
+        "sha256": "2cf98c14a9b442a323b660cfdefc140a847e569899f20b9b12e62770b02aebcd"
+      },
+      "enemy": {
+        "file": "reactions-enemy/plasma-trooper.png",
+        "sourceSha256": "aea93a398d02ea639f74e634392535ffadd97aaeb01936f2d9f81a54e00b54af",
+        "sha256": "7c0edd5f3e1707cba872b70b81c24b9348a3f978e673cc6364b2bde84f27a4a3"
+      }
+    },
+    "super-heavy": {
+      "player": {
+        "file": "reactions/super-heavy.png",
+        "sourceSha256": "1d866f958f00312bdeeb354c0f2b7cc08ae1e4259e38d7ece92e1a518c42cdce",
+        "sha256": "e7c3abab80230d3d5bb590a3bb7001bb9fc5961cc58671ffd6f89a8d03701a68"
+      },
+      "enemy": {
+        "file": "reactions-enemy/super-heavy.png",
+        "sourceSha256": "626c65b91af9ef8a851791dd5275822b53712a9c445c3885d64e35f8c6454755",
+        "sha256": "638ef8fa797c3e96cc4e24474bd5741cf0ea2c673c8d1171d0763ff3e8bb21ae"
+      }
+    }
+  }
+}

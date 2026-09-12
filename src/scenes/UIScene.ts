@@ -7,6 +7,10 @@ import unitsData from '../../data/units.json';
 import turretsData from '../../data/turrets.json';
 import { epochNames, unitNames, unitRoles, turretNames, turretTexture } from '../ui/catalog';
 import { formatSeconds } from '../ui/theme';
+import { isPortraitBlocked } from '../ui/viewportGuard';
+import { BattleAccessView } from '../ui/BattleAccessView';
+import type { AccessDialog, CanvasDialogGeometry, TurretAccessState, UnitInspectionState } from '../ui/battleAccess';
+import { defeatTip, type DefeatContext } from '../ui/battleFeedback';
 
 const C = { ink: 0x09141d, panel: 0x101f2a, card: 0x172b36, hover: 0x25414b, border: 0x354a53,
   gold: 0xd8b574, teal: 0x78b9af, red: 0xdb8d80, text: '#eee7d6', muted: '#99abae' };
@@ -15,11 +19,11 @@ type Card = { bg: Phaser.GameObjects.Rectangle; image: Phaser.GameObjects.Image;
 type Wave = { number: number; phase: 'prepare' | 'assault' | 'respite'; remainingMs: number;
   enemyEpoch: string; incomePerSecond: number; elapsedMs: number; army: number; armyLimit: number;
   plan?: EnemyWavePlan; surge?: number; attempted?: number; arrived?: number };
-type Result = { winner: 'player' | 'enemy'; elapsedMs: number; kills: number; epoch: string; enemyFortress?: number;
+type Result = DefeatContext & { winner: 'player' | 'enemy'; elapsedMs: number; kills: number; epoch: string; enemyFortress?: number;
   goldEarned?: number; waves?: number; bestStreak?: number };
 
 /** The opening hint belongs to a session, not to every restart of a battle. */
-let openingHintShown = false;
+let openingHintCompleted = false;
 
 export class UIScene extends Phaser.Scene {
   private gold = 0;
@@ -64,10 +68,18 @@ export class UIScene extends Phaser.Scene {
   private tooltipRole!: Phaser.GameObjects.Text;
   private tooltipStats!: Phaser.GameObjects.Text;
   private overlay?: Phaser.GameObjects.Container;
-  private overlayButtons: Array<{ bg: Phaser.GameObjects.Rectangle; activate: () => void }> = [];
+  private overlayButtons: Array<{ bg: Phaser.GameObjects.Rectangle; activate: () => void; label: string }> = [];
+  private access?: BattleAccessView;
+  private turretAccess: TurretAccessState = { slots: [], menu: null };
+  private inspection: UnitInspectionState | null = null;
+  private overlayTitle = '';
+  private overlayDescription = '';
   private overlayFocus = 0;
   private towerMenuOpen = false;
   private epochBanner?: Phaser.GameObjects.Container;
+  private epochTimers: Phaser.Time.TimerEvent[] = [];
+  private xpTween?: Phaser.Tweens.Tween;
+  private openingHintPending = false;
   private hp: Record<string, { fill: Phaser.GameObjects.Rectangle; text: Phaser.GameObjects.Text }> = {};
 
   constructor() { super({ key: 'UIScene' }); }
@@ -78,13 +90,19 @@ export class UIScene extends Phaser.Scene {
     this.abilityButtons = []; this.abilityTexts = []; this.speedButtons = []; this.cooldowns = [0, 0];
     this.hp = {}; this.overlay = undefined; this.overlayButtons = []; this.overlayFocus = 0; this.speed = 1;
     this.scoutWave = undefined; this.scoutPinned = false; this.scoutHover = false; this.scoutRevision = '';
-    this.towerMenuOpen = false; this.epochBanner = undefined;
+    this.towerMenuOpen = false; this.epochBanner = undefined; this.epochTimers = []; this.xpTween = undefined;
+    this.openingHintPending = !openingHintCompleted;
+    this.turretAccess = { slots: [], menu: null }; this.inspection = null;
     this.buildHUD(); this.listenToBattle(); this.refreshEpoch();
+    this.access = new BattleAccessView(() => { this.scale.getParentBounds(); this.scale.refresh(); }, event => this.nativeShortcut(event)); this.syncAccessibleControls();
     // One sentence for a first-time commander, once per session, standing until the first order.
-    if (!openingHintShown) { openingHintShown = true; this.showFeedback('Rekrutiere deine erste Truppe: Karte anklicken oder Q W E R drücken.', 14000); }
+    this.showOpeningHint();
     const keyboard = (event: KeyboardEvent) => this.onKey(event);
     this.input.keyboard?.on('keydown', keyboard);
-    this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => { this.input.keyboard?.off('keydown', keyboard); this.feedbackTimer?.remove(); });
+    this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
+      this.input.keyboard?.off('keydown', keyboard); this.feedbackTimer?.remove(); this.clearEpochPresentation();
+      this.access?.destroy(); this.access = undefined;
+    });
   }
 
   private text(x: number, y: number, value: string, size = 16, color = C.text): Phaser.GameObjects.Text {
@@ -187,7 +205,16 @@ export class UIScene extends Phaser.Scene {
       // Reaching a new age is the biggest moment of a battle; give it a stage and repeat it in the HUD.
       if (previous !== epoch.id) { this.announceEpoch(epoch); this.pulseEpochHud(); }
     });
-    on('turretMenuOpen', (open: boolean) => { this.towerMenuOpen = open; });
+    on('turretMenuOpen', (open: boolean) => { this.towerMenuOpen = open; if (!open) this.turretAccess.menu = null; this.syncAccessibleControls(); });
+    on('updateTurretAccess', (state: TurretAccessState) => {
+      const changed = state.slots.find(slot => { const old = this.turretAccess.slots.find(old => old.index === slot.index); return old?.occupied && (old.level !== slot.level || !slot.occupied); });
+      this.turretAccess = state; this.syncAccessibleControls();
+      if (changed) this.access?.announce(changed.occupied ? `${changed.name} auf Bauplatz ${changed.index + 1}: Stufe ${changed.level}.` : `Turm verkauft. Bauplatz ${changed.index + 1} ist frei.`);
+    });
+    on('updateUnitInspection', (state: UnitInspectionState | null) => {
+      const changed = state?.uid !== this.inspection?.uid; this.inspection = state; this.syncAccessibleControls();
+      if (changed && state) this.access?.announce(this.inspectionDescription());
+    });
     on('updateEpochReady', (ready: boolean) => {
       // Say it once, the moment the experience is there; the button stays lit afterwards.
       const unlocked = ready && !this.epochReady && !this.gameOver;
@@ -206,6 +233,9 @@ export class UIScene extends Phaser.Scene {
     on('turretPlacementFailed', (message: string) => this.showFeedback(message));
     on('feedback', (message: string) => this.showFeedback(message));
     on('commandFailed', (message: string) => this.showFeedback(message));
+    on('purchaseCompleted', () => {
+      openingHintCompleted = true; this.openingHintPending = false; this.hideFeedback();
+    });
     on('selectTurret', (index: number) => { this.selectedTurretIndex = index; this.refreshStates(); });
     on('gameOver', (result: Result) => this.showResult(result));
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => listeners.forEach(([event, fn]) => this.events.off(event, fn)));
@@ -235,6 +265,7 @@ export class UIScene extends Phaser.Scene {
   }
 
   private updateXP(): void {
+    this.xpTween?.remove(); this.xpTween = undefined;
     const threshold = this.currentEpoch.xpToNext;
     this.xpText.setText(threshold > 0 ? `${Math.floor(this.xp)} / ${threshold} EP` : 'Höchste Epoche erreicht');
     this.xpFill.width = threshold > 0 ? 174 * Phaser.Math.Clamp(this.xp / threshold, 0, 1) : 174;
@@ -243,7 +274,7 @@ export class UIScene extends Phaser.Scene {
   /** A short banner across the battlefield: an age changes a few times per battle, so it may take the stage. */
   private announceEpoch(epoch: Epoch): void {
     const reduced = this.registry.get('settings')?.reducedMotion === true;
-    this.epochBanner?.destroy();
+    this.clearEpochPresentation();
     const title = this.add.text(640, 306, (epochNames[epoch.id] || epoch.name).toUpperCase(),
       { fontFamily: 'Georgia, "Times New Roman", serif', fontSize: '34px', color: '#f0d8a9' }).setOrigin(0.5).setLetterSpacing(2);
     const banner = this.add.container(0, 0, [
@@ -256,7 +287,7 @@ export class UIScene extends Phaser.Scene {
     ]).setDepth(300);
     this.epochBanner = banner;
     const clear = () => { if (this.epochBanner === banner) this.epochBanner = undefined; banner.destroy(); };
-    if (reduced) { this.time.delayedCall(1600, clear); return; }
+    if (reduced) { this.epochTimers.push(this.time.delayedCall(1600, clear)); return; }
     banner.setAlpha(0);
     title.setScale(0.92);
     this.tweens.add({ targets: banner, alpha: 1, duration: 200, ease: 'Quad.easeOut' });
@@ -268,16 +299,28 @@ export class UIScene extends Phaser.Scene {
   private pulseEpochHud(): void {
     const reduced = this.registry.get('settings')?.reducedMotion === true;
     for (const card of [...this.unitCards, ...this.turretCards]) card.bg.setStrokeStyle(2, C.gold, 0.95);
-    this.time.delayedCall(620, () => this.refreshStates());
+    this.epochTimers.push(this.time.delayedCall(620, () => this.refreshStates()));
     this.epochText.setColor('#f0d8a9');
-    this.time.delayedCall(reduced ? 620 : 220, () => this.epochText.setColor(C.text));
+    this.epochTimers.push(this.time.delayedCall(reduced ? 620 : 220, () => this.epochText.setColor(C.text)));
     if (reduced) return;
-    this.time.delayedCall(380, () => this.epochText.setColor('#f0d8a9'));
-    this.time.delayedCall(620, () => this.epochText.setColor(C.text));
+    this.epochTimers.push(this.time.delayedCall(380, () => this.epochText.setColor('#f0d8a9')));
+    this.epochTimers.push(this.time.delayedCall(620, () => this.epochText.setColor(C.text)));
     // The bar was full a moment ago: let the player watch that experience being spent.
     const target = this.xpFill.width;
     this.xpFill.width = 174;
-    this.tweens.add({ targets: this.xpFill, width: target, duration: 560, ease: 'Quad.easeOut' });
+    this.xpTween = this.tweens.add({ targets: this.xpFill, width: target, duration: 560, ease: 'Quad.easeOut',
+      onComplete: () => { this.xpTween = undefined; } });
+  }
+
+  private clearEpochPresentation(): void {
+    this.xpTween?.remove(); this.xpTween = undefined;
+    this.epochTimers.forEach(timer => timer.remove()); this.epochTimers = [];
+    if (this.epochBanner?.active) {
+      this.tweens.killTweensOf([this.epochBanner, ...this.epochBanner.list]);
+      this.epochBanner.destroy(); this.epochBanner = undefined;
+    }
+    this.epochBanner = undefined;
+    if (this.epochText?.active) this.epochText.setColor(C.text);
   }
 
   private refreshStates(): void {
@@ -293,7 +336,7 @@ export class UIScene extends Phaser.Scene {
       this.evolveText.setColor(this.epochReady ? '#f0d8a9' : '#9baaa9');
     }
     this.abilityButtons.forEach((button, i) => button.setFillStyle(this.cooldowns[i] <= 0 ? C.card : 0x101d27));
-    this.updateSpeed(this.speed);
+    this.updateSpeed(this.speed); this.syncAccessibleControls();
   }
 
   private recruit(slot: number): void {
@@ -302,8 +345,6 @@ export class UIScene extends Phaser.Scene {
     this.tooltip.setVisible(false);
     const unit = this.units[this.unitCards[slot]?.index]; if (!unit) return;
     if (this.gold < unit.goldCost) { this.showFeedback(`Noch ${Math.ceil(unit.goldCost - this.gold)} Gold für ${unitNames[unit.id]} nötig.`); return; }
-    // A carried out order answers every standing hint; a rejection during the spawn still speaks up.
-    this.hideFeedback();
     this.events.emit('spawnUnit', unit.id);
   }
   private selectTower(slot: number): void {
@@ -313,7 +354,7 @@ export class UIScene extends Phaser.Scene {
     if (this.gold < tower.goldCost) { this.showFeedback(`Für ${turretNames[tower.id]} fehlen ${Math.ceil(tower.goldCost - this.gold)} Gold.`); return; }
     const index = card.index === this.selectedTurretIndex ? -1 : card.index;
     this.events.emit('selectTurret', index);
-    this.showFeedback(index >= 0 ? `${turretNames[tower.id]}: Wähle einen markierten Bauplatz. Escape bricht ab.` : 'Bauauswahl aufgehoben.');
+    this.showFeedback(index >= 0 ? `${turretNames[tower.id]}: Bauplatz wählen oder 4 / 5 / 6 drücken. Escape bricht ab.` : 'Bauauswahl aufgehoben.');
   }
   private advanceEpoch(): void {
     if (this.paused || this.gameOver || this.currentEpoch.xpToNext <= 0) return;
@@ -329,15 +370,19 @@ export class UIScene extends Phaser.Scene {
   private updateCooldown(index: number, remaining: number): void {
     this.cooldowns[index] = remaining;
     const locked = index === 1 && ['stone', 'castle'].includes(this.currentEpoch.id);
-    this.abilityTexts[index].setText(locked ? 'AB RENAISSANCE' : remaining > 0 ? `${Math.ceil(remaining / 1000)} s` : 'BEREIT')
-      .setColor(locked || remaining > 0 ? C.muted : '#92c9b7');
+    const label = locked ? 'AB RENAISSANCE' : remaining > 0 ? `${Math.ceil(remaining / 1000)} s` : 'BEREIT';
+    const changed = this.abilityTexts[index].text !== label;
+    this.abilityTexts[index].setText(label).setColor(locked || remaining > 0 ? C.muted : '#92c9b7');
     this.abilityButtons[index].setFillStyle(locked || remaining > 0 ? 0x101d27 : C.card);
+    // Battle publishes cooldown milliseconds every frame; native labels only change once per second.
+    if (changed) this.syncAccessibleControls();
   }
   private setScoutPinned(pinned: boolean): void {
     if (this.paused || this.gameOver) return;
     this.scoutPinned = pinned;
     if (!pinned) this.scoutHover = false;
-    this.refreshScoutVisibility();
+    this.refreshScoutVisibility(); this.syncAccessibleControls();
+    if (pinned) this.access?.announce(this.scoutDescription());
   }
   private refreshScoutVisibility(): void {
     this.scout?.setVisible(!this.paused && !this.gameOver && !!this.scoutWave?.plan && (this.scoutPinned || this.scoutHover));
@@ -388,12 +433,13 @@ export class UIScene extends Phaser.Scene {
     this.refreshScoutVisibility();
     this.enemyEpochText.setText(`GEGNER · ${(epochNames[wave.enemyEpoch] || wave.enemyEpoch).toUpperCase()}`);
     this.incomeText.setText(`+${wave.incomePerSecond.toLocaleString('de-DE', { maximumFractionDigits: 1 })} / s`);
-    this.timerText.setText(this.formatTime(wave.elapsedMs)); this.armyText.setText(`${wave.army} / ${wave.armyLimit}`);
+    this.timerText.setText(this.formatTime(wave.elapsedMs)); this.armyText.setText(`${wave.army} / ${wave.armyLimit}`); this.syncAccessibleControls();
   }
   private updateSpeed(speed: number): void {
     this.speed = speed;
     this.speedButtons.forEach((button, index) => button.setFillStyle([1, 2, 4][index] === speed ? 0x3f4436 : C.card)
       .setStrokeStyle(1, [1, 2, 4][index] === speed ? C.gold : C.border));
+    this.syncAccessibleControls();
   }
   private showTooltip(card: Card, tower: boolean): void {
     if (this.gameOver || this.paused || card.index < 0) return;
@@ -407,25 +453,35 @@ export class UIScene extends Phaser.Scene {
     if (this.gameOver) return;
     const translated = message.replace('Not enough gold!', 'Nicht genug Gold.');
     this.feedbackText.setText(translated).setFontSize(translated.length > 84 ? 12 : 14); this.feedback.setVisible(true);
-    this.feedbackTimer?.remove(); this.feedbackTimer = this.time.delayedCall(durationMs, () => this.feedback.setVisible(false));
+    this.access?.announce(translated);
+    this.feedbackTimer?.remove(); this.feedbackTimer = undefined;
+    if (durationMs > 0) this.feedbackTimer = this.time.delayedCall(durationMs, () => {
+      this.feedback.setVisible(false); this.showOpeningHint();
+    });
   }
-  private hideFeedback(): void { this.feedbackTimer?.remove(); this.feedback.setVisible(false); }
+  private showOpeningHint(): void {
+    if (this.openingHintPending && !this.gameOver) this.showFeedback('Rekrutiere deine erste Truppe: Karte anklicken oder Q W E R drücken.', 0);
+  }
+  private hideFeedback(): void { this.feedbackTimer?.remove(); this.feedbackTimer = undefined; this.feedback.setVisible(false); }
 
-  private requestPause(): void { if (!this.gameOver) this.events.emit('togglePause'); }
+  private requestPause(): void { if (!this.gameOver && !isPortraitBlocked()) this.events.emit('togglePause'); }
   private setPaused(paused: boolean): void {
     if (this.gameOver) return;
     this.paused = paused; this.tooltip.setVisible(false); this.overlay?.destroy(); this.overlay = undefined;
+    if (paused) { this.clearEpochPresentation(); this.updateXP(); }
     if (paused) { this.scoutPinned = false; this.scoutHover = false; }
     this.refreshScoutVisibility();
     this.overlayButtons = []; this.overlayFocus = 0;
-    if (!paused) return;
+    if (!paused) { this.syncAccessibleControls(); return; }
     this.overlay = this.makeOverlay('Eine Pause für deinen Plan.', 'PAUSIERT', 'Die Schlacht wartet auf dich.');
     this.overlayButton(514, 392, 252, 'Weiterspielen', () => this.requestPause());
     this.overlayButton(514, 448, 252, 'Zum Hauptmenü', () => this.returnToMenu());
     this.overlay.add(this.text(640, 538, 'Leertaste oder Escape zum Fortsetzen', 12, C.muted).setOrigin(0.5));
+    this.syncAccessibleControls();
   }
   private makeOverlay(title: string, eyebrow: string, description: string): Phaser.GameObjects.Container {
     this.overlayButtons = []; this.overlayFocus = 0;
+    this.overlayTitle = eyebrow + ' · ' + title; this.overlayDescription = description;
     const blocker = this.rect(0, 0, 1280, 720, 0x03090f, 0.82).setInteractive();
     const panel = this.rect(354, 173, 572, 394, C.panel).setStrokeStyle(1, C.gold, 0.6);
     const line = this.rect(608, 205, 64, 2, C.gold);
@@ -454,12 +510,13 @@ export class UIScene extends Phaser.Scene {
       action();
     };
     bg.on('pointerover', () => this.focusOverlay(index)).on('pointerdown', activate);
-    this.overlayButtons.push({ bg, activate });
+    this.overlayButtons.push({ bg, activate, label: title });
     this.overlay?.add([bg, this.text(x + width / 2, y + 21.5, title, 15).setOrigin(0.5)]);
     this.focusOverlay(this.overlayFocus);
   }
   private showResult(result: Result): void {
     this.gameOver = true; this.paused = false; this.tooltip.setVisible(false); this.feedback.setVisible(false); this.overlay?.destroy();
+    this.clearEpochPresentation(); this.updateXP();
     this.scoutPinned = false; this.scoutHover = false; this.refreshScoutVisibility();
     const won = result?.winner === 'player';
     this.overlay = this.makeOverlay(won ? 'Dein Reich besteht.' : 'Ein Reich fällt. Ein neues wartet.', won ? 'SIEG' : 'NIEDERLAGE',
@@ -470,22 +527,25 @@ export class UIScene extends Phaser.Scene {
       + `   ·   ${waves} ${waves === 1 ? 'Welle' : 'Wellen'}   ·   ${streak}`, 13, '#c3d0cf').setOrigin(0.5));
     this.overlayButton(514, 392, 252, 'Noch eine Schlacht', () => this.restart());
     this.overlayButton(514, 448, 252, 'Zum Hauptmenü', () => this.returnToMenu());
-    // A defeat with the enemy fortress already half destroyed was lost at the finish: point to the assault group.
-    const tip = won ? 'Andere Taktik. Neue Herausforderung.'
-      // Somebody who never recruited needs the first step, not a formation lesson.
-      : (result?.kills ?? 0) === 0 ? 'Tipp: Ohne eigene Truppen fällt jede Basis. Rekrutiere früh mit Q W E R.'
-        : (result?.enemyFortress ?? 1) < 0.5 ? 'Tipp: Sammle Gold und stürme die Festung mit einer geschlossenen Gruppe.'
-          : 'Tipp: Halte Fernkämpfer hinter einer starken Front.';
+    const tip = won ? 'Andere Taktik. Neue Herausforderung.' : defeatTip(result || {});
     this.overlay.add(this.text(640, 538, tip, 12, C.muted).setOrigin(0.5));
+    this.overlayDescription += ' ' + tip; this.syncAccessibleControls();
   }
   private restart(): void { this.scene.stop('BattleScene'); this.scene.restart(); this.scene.launch('BattleScene'); }
   private returnToMenu(): void { this.scene.stop('BattleScene'); this.scene.start('MenuScene'); }
-  private onKey(event: KeyboardEvent): void {
+  private nativeShortcut(event: KeyboardEvent): boolean {
+    if (event.key === 'Escape' && this.selectedTurretIndex < 0 && !this.towerMenuOpen && !this.scoutPinned && !this.inspection) return false;
+    this.onKey(event, true); return true;
+  }
+  private onKey(event: KeyboardEvent, fromNative = false): void {
+    if (isPortraitBlocked()) { event.preventDefault(); return; }
+    if (!fromNative && (event.target as HTMLElement | null)?.closest?.('[data-battle-access], input, textarea, select, [contenteditable="true"]')) return;
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
     const key = event.key.toLowerCase();
     const pauseKey = event.code === 'Space' || event.code === 'Escape';
     const overlayOpen = !!this.overlay?.active && (this.paused || this.gameOver);
     const overlayKey = overlayOpen && ['arrowup', 'arrowdown', 'tab', 'enter'].includes(key);
-    if (!pauseKey && !overlayKey && !['q', 'w', 'e', 'r', 'a', 's', 'd', 'f', 'g', 'u', 'i', '1', '2', '3'].includes(key)) return;
+    if (!pauseKey && !overlayKey && !['q', 'w', 'e', 'r', 'a', 's', 'd', 'f', 'g', 'u', 'i', 'b', '1', '2', '3', '4', '5', '6', 'arrowleft', 'arrowright'].includes(key)) return;
     if (!consumeKeyboardEvent(event) || event.repeat) return;
     if (overlayOpen) {
       if (overlayKey) {
@@ -503,14 +563,82 @@ export class UIScene extends Phaser.Scene {
     // An open tower menu is the closest dialog: Escape dismisses it before it reaches the pause screen.
     if (event.code === 'Escape' && this.towerMenuOpen && !this.paused) { event.preventDefault(); this.events.emit('closeTurretMenu'); return; }
     if (event.code === 'Escape' && this.scoutPinned) { event.preventDefault(); this.setScoutPinned(false); return; }
+    if (event.code === 'Escape' && this.inspection) { event.preventDefault(); this.events.emit('clearUnitInspection'); return; }
     if (pauseKey) { event.preventDefault(); this.requestPause(); return; }
     if (this.paused) return;
+    if (key === 'b') { event.preventDefault(); this.access?.toggleOpen(); return; }
+    if (['4', '5', '6'].includes(key)) { event.preventDefault(); this.events.emit('activateTurretSlot', Number(key) - 4); return; }
+    if (key === 'arrowleft' || key === 'arrowright') { event.preventDefault(); this.events.emit('inspectUnit', key === 'arrowleft' ? -1 : 1); return; }
     if (key === 'i') { event.preventDefault(); this.setScoutPinned(!this.scoutPinned); return; }
     const unit = ['q', 'w', 'e', 'r'].indexOf(key), tower = ['a', 's', 'd'].indexOf(key);
     if (unit >= 0) { this.recruit(unit); return; } if (tower >= 0) { this.selectTower(tower); return; }
     if (key === 'f') this.useAbility(0); if (key === 'g') this.useAbility(1); if (key === 'u') this.advanceEpoch();
     if (['1', '2', '3'].includes(key)) this.events.emit('setSimulationSpeed', [1, 2, 4][Number(key) - 1]);
   }
+  private inspectionDescription(): string {
+    const unit = this.inspection;
+    return unit ? `${unit.side === 'player' ? 'Deine Einheit' : 'Gegner'}: ${unit.name}. ${Math.ceil(unit.hp)} von ${unit.maxHp} Lebenspunkten. ${unit.damage} Schaden, ${unit.range} Reichweite. ${unit.role}`
+      : 'Mit Pfeil links/rechts oder den Tasten unten lebende Einheiten beider Seiten inspizieren.';
+  }
+
+  private scoutDescription(): string {
+    const plan = this.scoutWave?.plan;
+    return plan ? `Aufklärung · Welle ${plan.number}: ${plan.title}. ${plan.roster.map(entry => entry.count + ' ' + (unitNames[entry.id] || entry.id)).join(', ')}. ${plan.advice}` : '';
+  }
+
+  /** Read real display geometry, so native and canvas pointer targets never disagree. */
+  private turretDialogPresentation(): { canvas: CanvasDialogGeometry; description: string } | undefined {
+    const menu = this.scene.get('BattleScene').children.list.find((child): child is Phaser.GameObjects.Container =>
+      child instanceof Phaser.GameObjects.Container && !!child.getByName('turret-upgrade'));
+    if (!menu) return;
+    const controls = ['upgrade', 'sell', 'close'].map(id => ({ id, object: menu.getByName('turret-' + id) }));
+    if (!controls.every(control => control.object instanceof Phaser.GameObjects.Rectangle || control.object instanceof Phaser.GameObjects.Text)) return;
+    const buttons = controls.map(({ id, object }) => ({ id, ...(object as Phaser.GameObjects.Rectangle | Phaser.GameObjects.Text).getBounds() }));
+    const description = menu.list.filter((child): child is Phaser.GameObjects.Text => child instanceof Phaser.GameObjects.Text)
+      .map(text => text.text).filter(text => text.length > 1).join('. ');
+    return { canvas: { bounds: menu.getBounds(), buttons }, description };
+  }
+
+  private syncAccessibleControls(): void {
+    if (!this.access) return;
+    const inactive = this.paused || this.gameOver || isPortraitBlocked();
+    const unitButtons = this.unitCards.map((card, slot) => ({ id: card.id, label: `${unitNames[card.id] || card.id} · ${this.units[card.index]?.goldCost ?? 0} Gold`, disabled: inactive, activate: () => this.recruit(slot) }));
+    const towerButtons = this.turretCards.map((card, slot) => ({ id: card.id, label: `${turretNames[card.id] || card.id} · ${this.turrets[card.index]?.goldCost ?? 0} Gold`, disabled: inactive, pressed: card.index === this.selectedTurretIndex, activate: () => this.selectTower(slot) }));
+    const slots = this.turretAccess.slots.length ? this.turretAccess.slots : [0, 1, 2].map(index => ({ index, occupied: false, name: 'frei', level: 0 }));
+    const placementButtons = slots.map(slot => ({ id: 'slot-' + slot.index, label: `Bauplatz ${slot.index + 1} · ${slot.occupied ? slot.name + ', Stufe ' + slot.level : 'frei'} · Taste ${slot.index + 4}`, disabled: inactive, activate: () => this.events.emit('activateTurretSlot', slot.index) }));
+    let dialog: AccessDialog | null = null;
+    if (this.overlay?.active && (this.paused || this.gameOver)) {
+      dialog = { id: this.gameOver ? 'result' : 'pause', title: this.overlayTitle, description: this.overlayDescription,
+        buttons: this.overlayButtons.map((button, index) => ({ id: 'overlay-' + index, label: button.label, activate: button.activate, focus: () => this.focusOverlay(index) })),
+        escape: () => { if (this.paused) this.requestPause(); } };
+    } else if (this.towerMenuOpen && this.turretAccess.menu) {
+      const tower = this.turretAccess.menu, presentation = this.turretDialogPresentation();
+      dialog = { id: 'tower-' + tower.slotIndex, title: `${tower.name} · Stufe ${tower.level}`,
+        canvas: presentation?.canvas, description: `Bauplatz ${tower.slotIndex + 1}. Gold: ${Math.floor(this.gold)}. ${presentation?.description || ''}`.trim(),
+        buttons: [
+          { id: 'upgrade', label: tower.upgradeCost === null ? 'Höchste Turmstufe erreicht' : `Turm verbessern · ${tower.upgradeCost} Gold`, disabled: inactive || !tower.canUpgrade, activate: () => this.events.emit('turretMenuAction', 'upgrade') },
+          { id: 'sell', label: `Turm verkaufen · ${tower.sellRefund} Gold zurück`, disabled: inactive, activate: () => this.events.emit('turretMenuAction', 'sell') },
+          { id: 'close', label: 'Turmmenü schließen', activate: () => this.events.emit('closeTurretMenu') }], escape: () => this.events.emit('closeTurretMenu') };
+
+    }
+    this.access.update({ blocked: isPortraitBlocked(), status: `${epochNames[this.currentEpoch.id]} · ${Math.floor(this.gold)} Gold · Armee ${this.scoutWave?.army ?? 0}/${this.scoutWave?.armyLimit ?? 24} · ${this.waveText.text}`,
+      announcement: '', pause: { id: 'pause', label: 'Pause', disabled: this.gameOver, activate: () => this.requestPause() }, dialog,
+      groups: [
+        { id: 'units', label: 'Truppen', buttons: unitButtons },
+        { id: 'build', label: 'Bauen', buttons: [...towerButtons, ...placementButtons], description: this.selectedTurretIndex >= 0 ? 'Turm gewählt. Jetzt Bauplatz 1, 2 oder 3 wählen.' : 'Erst Turmtyp, dann freien Bauplatz wählen. Belegte Plätze öffnen Ausbau und Verkauf.' },
+        { id: 'commands', label: 'Befehle', buttons: [
+          { id: 'evolve', label: this.currentEpoch.xpToNext <= 0 ? 'Höchste Epoche erreicht' : 'Epoche weiterentwickeln', disabled: inactive || this.currentEpoch.xpToNext <= 0, activate: () => this.advanceEpoch() },
+          ...['Meteorregen', 'Artillerie'].map((label, index) => ({ id: 'ability-' + index, label: `${label} · ${this.abilityTexts[index].text}`, disabled: inactive, activate: () => this.useAbility(index) })),
+          ...[1, 2, 4].map(speed => ({ id: 'speed-' + speed, label: `${speed}× Tempo`, disabled: inactive, pressed: this.speed === speed, activate: () => this.events.emit('setSimulationSpeed', speed) })),
+          { id: 'scout', label: this.scoutPinned ? 'Aufklärung schließen' : 'Wellenaufklärung', pressed: this.scoutPinned, disabled: inactive, activate: () => this.setScoutPinned(!this.scoutPinned) }],
+          description: this.scoutPinned ? this.scoutDescription() : undefined },
+        { id: 'inspect', label: 'Einheiten', description: this.inspectionDescription(), buttons: [
+          { id: 'previous', label: 'Vorherige Einheit', disabled: inactive, activate: () => this.events.emit('inspectUnit', -1) },
+          { id: 'next', label: 'Nächste Einheit', disabled: inactive, activate: () => this.events.emit('inspectUnit', 1) },
+          { id: 'clear', label: 'Inspektion schließen', disabled: !this.inspection, activate: () => this.events.emit('clearUnitInspection') }] }],
+    });
+  }
+
   private formatTime(milliseconds: number): string {
     const seconds = Math.floor(milliseconds / 1000);
     return `${Math.floor(seconds / 60).toString().padStart(2, '0')}:${(seconds % 60).toString().padStart(2, '0')}`;

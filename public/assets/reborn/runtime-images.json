@@ -1,0 +1,1110 @@
+{
+  "version": 1,
+  "encoding": "webp-lossless-exact",
+  "passed": true,
+  "count": 110,
+  "sourceBytes": 35364252,
+  "bytes": 22992008,
+  "images": {
+    "units/clubman.png": {
+      "file": "units/clubman.webp",
+      "sourceSha256": "476ab667ae297a7c2331aca425f597003553c43bf896d0a3a98063923b8ec273",
+      "sha256": "53d8c2d41d2ee7b12105cc8a935347b95395ab6891993f4214d464e7a9151c5b",
+      "sourceBytes": 281266,
+      "bytes": 195578,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/clubman.png": {
+      "file": "units-enemy/clubman.webp",
+      "sourceSha256": "eef80f4f779f70a75acf649d62cdd86b27f1e074102c023845e44aaa90441bf9",
+      "sha256": "c79af31b3273b3eed64277a5f24d9092148e9f71150898833574bdb17ebf33a8",
+      "sourceBytes": 279866,
+      "bytes": 196916,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/spearman.png": {
+      "file": "units/spearman.webp",
+      "sourceSha256": "2428c3d0be10fa65b675c5baf122593550cb1809d62fc7e3e441eff927f5c662",
+      "sha256": "b47925100c4be81db129d8ca12c95e0e4b5a1c52d1f54f5fb53e31b97ccc2e95",
+      "sourceBytes": 305653,
+      "bytes": 223764,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/spearman.png": {
+      "file": "units-enemy/spearman.webp",
+      "sourceSha256": "14eb0e2cba2bcb2239d0e9b566f748557754d5945f9e407bdb2a67783a570bc9",
+      "sha256": "b7ef9ddc6eb610bfe8c11cb9ec0ce5dda1657c4b8630e3d19f22b158983e99d5",
+      "sourceBytes": 302836,
+      "bytes": 222546,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/slinger.png": {
+      "file": "units/slinger.webp",
+      "sourceSha256": "3f8dc1b3bd55fcaf3cf8825baca3519555b0912d361dc2e655139b9335dba16e",
+      "sha256": "99b8d6afabac0428ba759bda6879108a2c97ab63a6793ef597a209fb58855cd4",
+      "sourceBytes": 254479,
+      "bytes": 180104,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/slinger.png": {
+      "file": "units-enemy/slinger.webp",
+      "sourceSha256": "ffb19f4f9ed8b51a01e126b2ea7acffce4346a51cf223dd86b8c1b07eef26a67",
+      "sha256": "d4b1e16cff9cbbeb56705f642d836f51524b38d3b78984885f1720039b8e3770",
+      "sourceBytes": 253793,
+      "bytes": 181708,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/dino-rider.png": {
+      "file": "units/dino-rider.webp",
+      "sourceSha256": "c005208aab8594de0f471c1e9dab2696954b88abb4f8babb8e29315db1f11d6d",
+      "sha256": "935eba01d26598fb7d6e63b36c3ecf86903bf4cf728db31ecbae5298e7094518",
+      "sourceBytes": 353644,
+      "bytes": 287286,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/dino-rider.png": {
+      "file": "units-enemy/dino-rider.webp",
+      "sourceSha256": "e07afefe6a07219d6def6d7f9afe197226af10292f5d2a01efda1fb17998c44b",
+      "sha256": "8f3128bbc82760a2927b0599cd1868ee72e432b68f8bc1340e5d42c9df43d352",
+      "sourceBytes": 353758,
+      "bytes": 288578,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/swordsman.png": {
+      "file": "units/swordsman.webp",
+      "sourceSha256": "900492e70995eb94a3f4549fd33ac67760d034f3c8a9a14ebaf67fd2d7206aec",
+      "sha256": "d5259daeb7cdc815f26c573f8eac707760af70b26e5765b1da9caa78472bed2b",
+      "sourceBytes": 331722,
+      "bytes": 247208,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/swordsman.png": {
+      "file": "units-enemy/swordsman.webp",
+      "sourceSha256": "fe3889becaa2a5e02db6074ef5f1964d6e7d504d280387cfcaed9d3900beef27",
+      "sha256": "41c8c88087b6c69e017a0554743ebb88894eb82e4087264f32010ae9d7e02240",
+      "sourceBytes": 328148,
+      "bytes": 249080,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/archer.png": {
+      "file": "units/archer.webp",
+      "sourceSha256": "15ea6cd515233c00c238f3b59638670f0fbecc1a3edf570cc09937ede85ddc95",
+      "sha256": "bf5d809b21225567aecab17551a57c4dd8a9e458a6d1ddc249a7c70b91f92ea0",
+      "sourceBytes": 281960,
+      "bytes": 207812,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/archer.png": {
+      "file": "units-enemy/archer.webp",
+      "sourceSha256": "5e0e1f72e4a07926e01f0e813962cc578e4e13a2a5e0c5b3244da1417538fb37",
+      "sha256": "346556be5a736649ce7670da65583adc51d0d9b28f17cc9ccc79c6f0d68f94b4",
+      "sourceBytes": 279536,
+      "bytes": 206686,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/knight.png": {
+      "file": "units/knight.webp",
+      "sourceSha256": "cf8623622707f75cf8d6889c1fe89c1272a4905850134dc00edf26a0bef110be",
+      "sha256": "00c1a641820e116723e52cd79f5347113a75e961cd2329975fc390d1fddc8501",
+      "sourceBytes": 339475,
+      "bytes": 263634,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/knight.png": {
+      "file": "units-enemy/knight.webp",
+      "sourceSha256": "4e4cc2617d878a5c275b48a9f3f152690984bc876736aab9052b6ee9b6352548",
+      "sha256": "4e1a70a6fdce6a551ee86af45920de3686100559030c2e43a6e0b8219411bb15",
+      "sourceBytes": 339226,
+      "bytes": 263950,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/ballista.png": {
+      "file": "units/ballista.webp",
+      "sourceSha256": "386c8cc57fab121f8d6740079cc9465fd75bbc12fc9ae45f78141cd8369da2d6",
+      "sha256": "8bad9fe53aa8d17c52de50696df7d1c0070c03d9f60311df88605f7c54de3ee5",
+      "sourceBytes": 254452,
+      "bytes": 203740,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/ballista.png": {
+      "file": "units-enemy/ballista.webp",
+      "sourceSha256": "51be96d76b8cf26c9498587215dcd03e546e6d8e3a41adf369c8e5bd96f7b852",
+      "sha256": "cb38d59c92c3250ca350ed6d3a14b19256fcad47b61705c5fd284c48576ea60d",
+      "sourceBytes": 253858,
+      "bytes": 204620,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/musketeer.png": {
+      "file": "units/musketeer.webp",
+      "sourceSha256": "ea1aa708b7f86f84a9b2b34f7a11b1614ef2ca910462deefe81604c443894f84",
+      "sha256": "b4c65e66ba53109a4ea3506166b0191f4869bbc78b48d107f1ba055d3ae2510b",
+      "sourceBytes": 320960,
+      "bytes": 233556,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/musketeer.png": {
+      "file": "units-enemy/musketeer.webp",
+      "sourceSha256": "a1ec2d7103e7688a8fec66ad0a3e0d508f8d2fd29d9c73a187c0c51325b33ccb",
+      "sha256": "9e380b17a3b19ac32f37778ea70279fa948ff6ae1e82d90c9d03a16720c4674f",
+      "sourceBytes": 314326,
+      "bytes": 233250,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/cavalry.png": {
+      "file": "units/cavalry.webp",
+      "sourceSha256": "3f104c35591951181f5f6e368b723e1e6f585b9df160ba36f85fdf9b38252664",
+      "sha256": "9b3a3f7984153450a530cb726459737f5a0ff7abbc12a9c288946a5ef2244a44",
+      "sourceBytes": 358156,
+      "bytes": 281534,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/cavalry.png": {
+      "file": "units-enemy/cavalry.webp",
+      "sourceSha256": "fbb58a230cff20edff72e0da77775689bce14a988279e79dea110f868d910439",
+      "sha256": "ebcce3ce05ef5b75444a0f2d31f7e9c500b4d913e6650edcefec35799ca2ed69",
+      "sourceBytes": 356513,
+      "bytes": 285390,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/cannon.png": {
+      "file": "units/cannon.webp",
+      "sourceSha256": "524692431535b84f6abe58b8400e49e2a049bed773b987cb15008e636df56d3f",
+      "sha256": "291660c22fed89503d34cd96669b229733a2914bb8b46dc8caf76bcbddfff74b",
+      "sourceBytes": 181867,
+      "bytes": 140146,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/cannon.png": {
+      "file": "units-enemy/cannon.webp",
+      "sourceSha256": "9b81a0895551a7acd716d470dadbd38750792a762713989ab6b8f78ab8a70af6",
+      "sha256": "45fc4827dd5bbe5cda3d4bfd12db863199db693c566b7ce958407d987c375dc6",
+      "sourceBytes": 181583,
+      "bytes": 138838,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/duelist.png": {
+      "file": "units/duelist.webp",
+      "sourceSha256": "28e5eb0442ed34bd6d7740c665c9cf2fffef448193d13cbca7a66e0c9a9dfb36",
+      "sha256": "ea98133ae99fd346b2f50f09f8c76e1fae11002fe84454ff53067057e85b4097",
+      "sourceBytes": 297826,
+      "bytes": 221292,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/duelist.png": {
+      "file": "units-enemy/duelist.webp",
+      "sourceSha256": "77ee46a41713627c4465480f923cd1f72be4cede7cee38698f7c637f63690f8e",
+      "sha256": "0bd04f398a510315593dfefcc03184a5dfd7ca8535995f44d1d82817440010ed",
+      "sourceBytes": 295652,
+      "bytes": 221346,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/rifleman.png": {
+      "file": "units/rifleman.webp",
+      "sourceSha256": "a6b3064555facc2c21c22fa93fd22e6882f021b06957a56b676f56e84006e4da",
+      "sha256": "8c2372f5a682e64d9e0809088adeb0149b4817dbd6379ad1246e48b2f4bbd710",
+      "sourceBytes": 293250,
+      "bytes": 215514,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/rifleman.png": {
+      "file": "units-enemy/rifleman.webp",
+      "sourceSha256": "25f0a781de01b5e2cb4e495f8e128823153311e795d588e4132f06ee8993ddc6",
+      "sha256": "7b62bd834f5f63f34fb85c2e5ab596d0ea6f5ce785f6c2aaa2fdd9af6953e7be",
+      "sourceBytes": 289876,
+      "bytes": 214038,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/grenadier.png": {
+      "file": "units/grenadier.webp",
+      "sourceSha256": "73649e8b6b5999f857df63ccf3ed6b5cd41c3acd084f6ea77e875bf650889745",
+      "sha256": "6f188ead27d47b4783463de0abb72bb5bd807f90d1b5107ac790521a7122e7c2",
+      "sourceBytes": 255961,
+      "bytes": 189634,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/grenadier.png": {
+      "file": "units-enemy/grenadier.webp",
+      "sourceSha256": "77b69fbd9db8fac41dec40c5b2516dc26b06b551470293539f0cc84579d4481e",
+      "sha256": "328a69471fc5e40b2ac7fb1ea74e184190ad74c95494a7ef5dfb3388943d2d6e",
+      "sourceBytes": 252581,
+      "bytes": 187560,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/tank.png": {
+      "file": "units/tank.webp",
+      "sourceSha256": "6f97a7626efa38274056f4729e025a432e71e421754f666120ae38669024e8cc",
+      "sha256": "97a26d2fbc8fb7dd6ccfe77e441b16d0ae60784932ae255cd0ef799369ca95a4",
+      "sourceBytes": 266977,
+      "bytes": 220956,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/tank.png": {
+      "file": "units-enemy/tank.webp",
+      "sourceSha256": "290f4a37cb446743f596dd24d38319b15f0a4aeedddc5706ad4eb85be05c3437",
+      "sha256": "b5033c41e5ffd5918ec5e2b7be2cdb7b5f8c3bc4db896878b740746b223b6ca7",
+      "sourceBytes": 263543,
+      "bytes": 222708,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/sniper.png": {
+      "file": "units/sniper.webp",
+      "sourceSha256": "eebb5060fa0c3a3ddc428eadc86392a3b5bff1a9920988e6fc14fc5ed31a5a88",
+      "sha256": "3980ded13d3312dd1dd86cb0635c09acdeea6e540ac119365621e2eb2f87a494",
+      "sourceBytes": 354454,
+      "bytes": 247168,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/sniper.png": {
+      "file": "units-enemy/sniper.webp",
+      "sourceSha256": "989c2d21c0aceddd91b815698b1855ee2725e880ceb0925bfcf697e3fc67b08a",
+      "sha256": "19fb5b3d5de269f1f6c427975c0d95a51bfa29b6b16491c52f721e2f27c0d4f1",
+      "sourceBytes": 354298,
+      "bytes": 246780,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/laser-soldier.png": {
+      "file": "units/laser-soldier.webp",
+      "sourceSha256": "83052af3e033c739ee03beebf91d15d95099b23b8145be5b7455ee8c53a242cf",
+      "sha256": "f514302ccbaf927464a7f6094ccf4d76ad17795c95ba0557b3db2118ec1eea76",
+      "sourceBytes": 298061,
+      "bytes": 218308,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/laser-soldier.png": {
+      "file": "units-enemy/laser-soldier.webp",
+      "sourceSha256": "220bdc26b7d03b7c4ff35c964a6a83115a5821c907559acfaa976c6ea5bef320",
+      "sha256": "7174aa94b0065fd523af3ae865cd6698318252e83588131e24dd317bcba97714",
+      "sourceBytes": 297982,
+      "bytes": 220578,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/mech.png": {
+      "file": "units/mech.webp",
+      "sourceSha256": "120896279ad0e3efca69eac48a9dee5402879cb933d23309bf36819827cc8789",
+      "sha256": "2c4eb508b7552f549f73d1ddd0d82cbccbea643a71af83e13a6106cff0d8aa22",
+      "sourceBytes": 291429,
+      "bytes": 216204,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/mech.png": {
+      "file": "units-enemy/mech.webp",
+      "sourceSha256": "fe9a3a083475d62463a9162277a554e07b8d9943c90dc4d212566ead06617254",
+      "sha256": "a8c697c5c13e9a26796238a2077f5848668b82540c2befe73252457d8e2170db",
+      "sourceBytes": 291805,
+      "bytes": 218804,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/plasma-trooper.png": {
+      "file": "units/plasma-trooper.webp",
+      "sourceSha256": "efeec6bd7f9c73042923a7aa02cf02a38eeb9076c8894a2ffc32d74bd88a00fb",
+      "sha256": "cbd5f0578b7c596b3fbf0fe31063593d94b92589cd1ccd663d88e76eaa1cd6b2",
+      "sourceBytes": 320453,
+      "bytes": 240236,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/plasma-trooper.png": {
+      "file": "units-enemy/plasma-trooper.webp",
+      "sourceSha256": "4bd8f6fc18b8dbf92666a0e8c302437f08471eea2c515fe59119001574198bb1",
+      "sha256": "5d53eca9ad25a026323bffa56d8d142b27305de8ee1bca0889e702aad5259174",
+      "sourceBytes": 321364,
+      "bytes": 242272,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units/super-heavy.png": {
+      "file": "units/super-heavy.webp",
+      "sourceSha256": "9b054815a5c9408cd5e4c52aff1b568171c1e532c7a789cb659c985be57b6d9f",
+      "sha256": "1a1eff7b6afdd467196083ae1d0d418177ed89a330f15f9ac0e55c911d90e773",
+      "sourceBytes": 454339,
+      "bytes": 304080,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "units-enemy/super-heavy.png": {
+      "file": "units-enemy/super-heavy.webp",
+      "sourceSha256": "df7a8dc0ffb112f7aebdcb4ed67480027262a1e58c4e250ecfcd4cf86baad982",
+      "sha256": "b7dcd27c41eb78be4291256d46f3e32c75b81c4dd7b725853fb495673dd7b3d7",
+      "sourceBytes": 454823,
+      "bytes": 305994,
+      "width": 4096,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "backgrounds/stone.png": {
+      "file": "backgrounds/stone.webp",
+      "sourceSha256": "4f6a38d257a0c1076f01b5ea5ebe7f19f9fed97d00c7bb0b053bf98453435fe4",
+      "sha256": "8b8c1872fdd6f896ed3042a1cfef437bacaae552d8a313388f55d87cc116eac0",
+      "sourceBytes": 1839104,
+      "bytes": 948496,
+      "width": 1600,
+      "height": 900,
+      "rgbaIdentical": true
+    },
+    "bases/stone.png": {
+      "file": "bases/stone.webp",
+      "sourceSha256": "424e64aa4220a74d5a22fd8552ed9bad55d0bb675d537624d8e3f437813c21f4",
+      "sha256": "0a400abe1bab36bab01f8b20ab152848262029fb1cd20656a7d439da83aec02c",
+      "sourceBytes": 273545,
+      "bytes": 137514,
+      "width": 512,
+      "height": 512,
+      "rgbaIdentical": true
+    },
+    "bases-enemy/stone.png": {
+      "file": "bases-enemy/stone.webp",
+      "sourceSha256": "5e789a0263643d4f662543e513c8ec319c10416d68e089b7c9da4596c62f7205",
+      "sha256": "bc811a7cac6de991e53fac97d64066f06f61921b702ae453c69f2eabb43c8131",
+      "sourceBytes": 273288,
+      "bytes": 136682,
+      "width": 512,
+      "height": 512,
+      "rgbaIdentical": true
+    },
+    "towers/stone-1.png": {
+      "file": "towers/stone-1.webp",
+      "sourceSha256": "954c508549d1e111b356c41be85d763f03097665ca2c22cd0762e741dd4f5bc4",
+      "sha256": "670cceb423721d098af924e73f606cbcc5a8143ceca3a3af0fae3eb835d95c74",
+      "sourceBytes": 46869,
+      "bytes": 22712,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "towers/stone-2.png": {
+      "file": "towers/stone-2.webp",
+      "sourceSha256": "0fa10c747070148926fc9474ceff9c6eed24da55dc1291400e8ce8b10e5ee602",
+      "sha256": "1ec17196c5f7179cd4095766ff701af000b0c77a24ad6e43a3a77944d1dda907",
+      "sourceBytes": 48269,
+      "bytes": 24274,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "towers/stone-3.png": {
+      "file": "towers/stone-3.webp",
+      "sourceSha256": "201c6750a5f5fae14f0826c222f10f0a66dd0081c4de8bb03758d69ac1e588c1",
+      "sha256": "6ad55741667215cc0aef208da211552254e575c73c17ea1a7ef64cb9b39880bb",
+      "sourceBytes": 65336,
+      "bytes": 33594,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "backgrounds/castle.png": {
+      "file": "backgrounds/castle.webp",
+      "sourceSha256": "885f431c77ecd44f0493f908c186f339dd86abb267d7b36145f22957f7908efe",
+      "sha256": "48a569657faa55cf07911ff6519a7e9822746c5e1821b846ab5212f1782fce35",
+      "sourceBytes": 1840608,
+      "bytes": 954018,
+      "width": 1600,
+      "height": 900,
+      "rgbaIdentical": true
+    },
+    "bases/castle.png": {
+      "file": "bases/castle.webp",
+      "sourceSha256": "35468a334b49c100c8a30d07f87935d3f1c9be7892000b54ca46882a3a963ca6",
+      "sha256": "47658169d31bfbb3acba88120885ee27f1163abf09938f3423764b6c90226333",
+      "sourceBytes": 299072,
+      "bytes": 152494,
+      "width": 512,
+      "height": 512,
+      "rgbaIdentical": true
+    },
+    "bases-enemy/castle.png": {
+      "file": "bases-enemy/castle.webp",
+      "sourceSha256": "76c1e8b12b216b33142a4c87a4dac90cf6f8fdad9c382518df644b674f610951",
+      "sha256": "bd433b2c95da518ac2f2511b25458f3560c6a5342130aa75a9f6edaba60e1a38",
+      "sourceBytes": 300262,
+      "bytes": 154560,
+      "width": 512,
+      "height": 512,
+      "rgbaIdentical": true
+    },
+    "towers/castle-1.png": {
+      "file": "towers/castle-1.webp",
+      "sourceSha256": "04f1fe0041d5094634c1a986f5968397f020f5be12e1efc701e599335b5fa25b",
+      "sha256": "71771a99369aee985bc112ecdae1bf43f5ec8723e263761063897e58593c3038",
+      "sourceBytes": 71162,
+      "bytes": 34366,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "towers/castle-2.png": {
+      "file": "towers/castle-2.webp",
+      "sourceSha256": "035f4d1e973a6be02d4dee399658af795bbfe00ee1c8d7638f61234422ccdd74",
+      "sha256": "77f00748b001c1dc6b7e3e392c4f07194cc3e82776997818a2592d506bc2711b",
+      "sourceBytes": 42881,
+      "bytes": 19724,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "towers/castle-3.png": {
+      "file": "towers/castle-3.webp",
+      "sourceSha256": "20850b94fccd60997ae0a13ec45962770329715cc57f6e4ede907ab9d743bf7e",
+      "sha256": "1fccea47b0e60a60c06a1055ecbc4e38154e34e7cd7675e69458c56199608026",
+      "sourceBytes": 55748,
+      "bytes": 27820,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "backgrounds/renaissance.png": {
+      "file": "backgrounds/renaissance.webp",
+      "sourceSha256": "f425856159a807538728c2f0869f237f60539081ca94c8cbf27731d21c46ab09",
+      "sha256": "c43c395f3e8f88138cff0076d6c024b23bd989855b9ac7147911e0bbe6143e81",
+      "sourceBytes": 1863622,
+      "bytes": 976328,
+      "width": 1600,
+      "height": 900,
+      "rgbaIdentical": true
+    },
+    "bases/renaissance.png": {
+      "file": "bases/renaissance.webp",
+      "sourceSha256": "cea185ea4edbfaf1d9877a982100f950771f7ca16f59309260f874c070537313",
+      "sha256": "3eeb285a92c1e7196ddb621106e6c13d7acf15ef68776f1e1f5a0772a6aca7ea",
+      "sourceBytes": 290477,
+      "bytes": 148800,
+      "width": 512,
+      "height": 512,
+      "rgbaIdentical": true
+    },
+    "bases-enemy/renaissance.png": {
+      "file": "bases-enemy/renaissance.webp",
+      "sourceSha256": "38a3dbf134dcc0ff42e428a7790489c471fb6ee0ffd5f278d09dbce69bf35403",
+      "sha256": "9221cb4f42dcac6d30909afc8e5f8f91b0fe4be4a5df18d87c67ea0e3fa8e882",
+      "sourceBytes": 293346,
+      "bytes": 150674,
+      "width": 512,
+      "height": 512,
+      "rgbaIdentical": true
+    },
+    "towers/renaissance-1.png": {
+      "file": "towers/renaissance-1.webp",
+      "sourceSha256": "25c97ddc13272f1696b06dec2f3301a07dd14ff99f3f96c37d56588aa8498f4b",
+      "sha256": "e3c68aa81c46c48659a1def9067d6dda0c8b99208b0f16eaf0c00ce355a80e0a",
+      "sourceBytes": 40545,
+      "bytes": 19390,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "towers/renaissance-2.png": {
+      "file": "towers/renaissance-2.webp",
+      "sourceSha256": "6697ff88ab44658e0e56a6f469d71ca357dc750be0128cc578c9e5626bab2ee1",
+      "sha256": "c451cf7a6f4b5a2e44cacccaaeabd0b5fa46cecc3e309c2e6ea9f37cd5107222",
+      "sourceBytes": 74325,
+      "bytes": 37322,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "towers/renaissance-3.png": {
+      "file": "towers/renaissance-3.webp",
+      "sourceSha256": "3236a2c203d01cfb9b698df0c4ab2d88d88fa428d467efb9ea73431567d59c13",
+      "sha256": "ab6641fccb00435c8a3928d8c8406af6e13350019afc89eab20aad2bd81c3010",
+      "sourceBytes": 64655,
+      "bytes": 32428,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "backgrounds/modern.png": {
+      "file": "backgrounds/modern.webp",
+      "sourceSha256": "c9c3a4d85f95ea39ac716c9669c10ee717d8785370dd41747e8462314441e8f8",
+      "sha256": "4809ed665ff5bad30bcd86973e1cd1063ce042b8d62a28b6e6c7704477e507e0",
+      "sourceBytes": 1861801,
+      "bytes": 971824,
+      "width": 1600,
+      "height": 900,
+      "rgbaIdentical": true
+    },
+    "bases/modern.png": {
+      "file": "bases/modern.webp",
+      "sourceSha256": "92431e33bd6b7ff77c27ae8fe3289a8c43956e78fb4d102aa3e094786d14ddd4",
+      "sha256": "e7dfa4da033176b566c8b8bdf3ab13969ad7a557c305e3833f3d41a38a156f82",
+      "sourceBytes": 272030,
+      "bytes": 135564,
+      "width": 512,
+      "height": 512,
+      "rgbaIdentical": true
+    },
+    "bases-enemy/modern.png": {
+      "file": "bases-enemy/modern.webp",
+      "sourceSha256": "f492da37a9a49ed21e67b44fae0c5b8bfa6183ab0b833f1c6df13b04ace16ac9",
+      "sha256": "89403608a49a1d6a3437effb74121e9ec541e3d9037c7df3733df035411f4c21",
+      "sourceBytes": 272416,
+      "bytes": 137014,
+      "width": 512,
+      "height": 512,
+      "rgbaIdentical": true
+    },
+    "towers/modern-1.png": {
+      "file": "towers/modern-1.webp",
+      "sourceSha256": "d1d4d47525f677c5a2b7a03e389a85e41b18e93d91552a7a53325f847f58d89a",
+      "sha256": "2b94344d28473dc6de270723022f2a8ac18070e34de45f938b22c43648148de2",
+      "sourceBytes": 43814,
+      "bytes": 20954,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "towers/modern-2.png": {
+      "file": "towers/modern-2.webp",
+      "sourceSha256": "a130eaa430fbf64fcd5a29c882abe35515778facedd8e6762f2203bfd0cf998c",
+      "sha256": "77a1a32f61a85704f5f517978be9f297932b468368adacc4f0163f3d188b9659",
+      "sourceBytes": 44065,
+      "bytes": 21052,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "towers/modern-3.png": {
+      "file": "towers/modern-3.webp",
+      "sourceSha256": "615750767bdf931728ee7182f94ab5e99d500405a1b08af0f04c8b0cbf84bab0",
+      "sha256": "e6235d2e420bc09793555d36733066c7424844193c2a4c9e21385c355ae8ee8c",
+      "sourceBytes": 46201,
+      "bytes": 22810,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "backgrounds/future.png": {
+      "file": "backgrounds/future.webp",
+      "sourceSha256": "a996b5c56821a60b48b33e25746bbabf769dd8d7af25d824b7ecf206752cfa39",
+      "sha256": "e8dfddab77ebf9d2096483a867ff92764254da29efdb2ee35ed80cf764bbbd63",
+      "sourceBytes": 1860461,
+      "bytes": 970288,
+      "width": 1600,
+      "height": 900,
+      "rgbaIdentical": true
+    },
+    "bases/future.png": {
+      "file": "bases/future.webp",
+      "sourceSha256": "f510f4f712d6330a7444f82abd89681d072eaa706fabe908a60be4d9ea545955",
+      "sha256": "1bf771ca7aa0cc3c594461e6c5689edab849a532d592bc683244a3b9179babbd",
+      "sourceBytes": 248586,
+      "bytes": 122768,
+      "width": 512,
+      "height": 512,
+      "rgbaIdentical": true
+    },
+    "bases-enemy/future.png": {
+      "file": "bases-enemy/future.webp",
+      "sourceSha256": "3bea07602c9d3b3199afd3c4577c398be17d19809cff0a081899f71e8b3f0aa4",
+      "sha256": "d82a069d9bf260785860926411cefa953abc4dbede1b45a91693958bc1cb00a3",
+      "sourceBytes": 251610,
+      "bytes": 126042,
+      "width": 512,
+      "height": 512,
+      "rgbaIdentical": true
+    },
+    "towers/future-1.png": {
+      "file": "towers/future-1.webp",
+      "sourceSha256": "38686b322f085358a6ed3d536fb3043976689ce93f1de446257f0e1e09287962",
+      "sha256": "297385942577a3871a6149970bf6decf32a31936985adbbb2b4d89b07d7552e0",
+      "sourceBytes": 42760,
+      "bytes": 20156,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "towers/future-2.png": {
+      "file": "towers/future-2.webp",
+      "sourceSha256": "8d794eebb4d6490958d252f4b5ef0a93a504177bd2c6d0d352fa3224ddf84a39",
+      "sha256": "243b91faf66e7378c076c10b5959550a1b251cd21039513d9e6ba62d428dab5f",
+      "sourceBytes": 43582,
+      "bytes": 20676,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "towers/future-3.png": {
+      "file": "towers/future-3.webp",
+      "sourceSha256": "fc84f51009091ac6b431d67b829040dee902e154fe7c0d0d397139a3bf88be43",
+      "sha256": "3a9a96172208f3609f912725c74588cdc9cbacebd2a79f4afbd6d041a5324d96",
+      "sourceBytes": 48031,
+      "bytes": 23252,
+      "width": 256,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/clubman.png": {
+      "file": "reactions/clubman.webp",
+      "sourceSha256": "24753e6241c21f63356ed993a649f4bea48ce9c97bea4c1e7b6bd3360da0113a",
+      "sha256": "56b2f310c9e3084f352b64bf16ea59532c8641e6e9c5ab38f807854632856420",
+      "sourceBytes": 218701,
+      "bytes": 147148,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/clubman.png": {
+      "file": "reactions-enemy/clubman.webp",
+      "sourceSha256": "c52ef842c5ae9aa025bdfb7b0c1dad3bf8bad1a250a23286a7741f36f5d62b6d",
+      "sha256": "3aa4a935752453dc694f016323361b95f6d6c7b366ad8d0dc47f2c7c31dbc796",
+      "sourceBytes": 217847,
+      "bytes": 147524,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/spearman.png": {
+      "file": "reactions/spearman.webp",
+      "sourceSha256": "ed6ce3be9bd7548594564ddf10f10d472b1cac91efd54695a8c36fa1195bef23",
+      "sha256": "ba1ae713195e5acb2bd43adfda28c2e1d804c93b1aa0981a82ab13d2a5aa8a4a",
+      "sourceBytes": 247675,
+      "bytes": 171492,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/spearman.png": {
+      "file": "reactions-enemy/spearman.webp",
+      "sourceSha256": "f1f42f7b5c17827d14693c8c7ada16d2904357a8a0d79479f04a8391c6b40116",
+      "sha256": "768584c8c9112a90a766b1e823d5ddd5f7c416dc4eede8ebb4cdb71ff2b77fad",
+      "sourceBytes": 245268,
+      "bytes": 171252,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/slinger.png": {
+      "file": "reactions/slinger.webp",
+      "sourceSha256": "87ce6dda055423c85ee559f5515d45ca8d4e2c4493ace3cbfa3f0d11dadc08f4",
+      "sha256": "68e2b5662b7bb554257aefdf3cd5c6172c648e9e64468e13159befafc8bfc36b",
+      "sourceBytes": 213931,
+      "bytes": 143586,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/slinger.png": {
+      "file": "reactions-enemy/slinger.webp",
+      "sourceSha256": "d2aee1b55a3255371dbf23a4232e4ebb6f4a601ee1ab9f64ac8a447df4fef2c8",
+      "sha256": "13da222bcd491ed4266ffb5c83b18ba0b97b35633bf28cb0675df8f153fba979",
+      "sourceBytes": 213059,
+      "bytes": 143732,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/dino-rider.png": {
+      "file": "reactions/dino-rider.webp",
+      "sourceSha256": "c0d66ba829b5e800ec4b3852156ab0d6453335cf8a60bf01ecf0f85d523597d9",
+      "sha256": "fec6bf5542b4ff58ba3efebc947354672bdcd9799e46913144ee8c3863a70b8c",
+      "sourceBytes": 335785,
+      "bytes": 240914,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/dino-rider.png": {
+      "file": "reactions-enemy/dino-rider.webp",
+      "sourceSha256": "8c5d97374e434fd342676f702c6034e88fd5e86f3a113cb02c28b47b9ace9015",
+      "sha256": "c139635eac89c8af470634e66ed1975400c73c71790b950ef0ac863d7625e20b",
+      "sourceBytes": 335879,
+      "bytes": 241748,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/swordsman.png": {
+      "file": "reactions/swordsman.webp",
+      "sourceSha256": "732b7f9851c47f32a675b126c1a55c18c006375c5a37503918559046c3a8ca01",
+      "sha256": "0b2d2a495d4787d2ae726cac376322ed7b835267df1066dda221bf494794bb31",
+      "sourceBytes": 263332,
+      "bytes": 187636,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/swordsman.png": {
+      "file": "reactions-enemy/swordsman.webp",
+      "sourceSha256": "68496cb3f57dfd5fecf8b2702f9e9288c054a7856426195e9420257bc177df49",
+      "sha256": "fd91534dc83fb7b4d2c3d461badf9dfdf975ed9add38f8084e811120ca747dab",
+      "sourceBytes": 261431,
+      "bytes": 189566,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/archer.png": {
+      "file": "reactions/archer.webp",
+      "sourceSha256": "0bb2ee9f2b1b4c0f6f8e5380ef258cbc73c95ba35e57195fcb3c127d65fae9a4",
+      "sha256": "113672111622a774aa049b1320ab1d4aeeee49a8d65383e2c13454267eca9c99",
+      "sourceBytes": 235107,
+      "bytes": 166172,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/archer.png": {
+      "file": "reactions-enemy/archer.webp",
+      "sourceSha256": "ef1980f447a7864bb391fe08d0f9dcdf6d361da113732edb6dd55c1ab4633592",
+      "sha256": "0af543aaff5ba1f5785fd7d381b14265e4af31e67a7ee68dd3fdc23c55822acd",
+      "sourceBytes": 231893,
+      "bytes": 165790,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/knight.png": {
+      "file": "reactions/knight.webp",
+      "sourceSha256": "95eb4bd9d7a230e0abd63a8e096ad886ccc1b5f669b09f4461bbca428f0c7df3",
+      "sha256": "b965217f79f1cacf19ae27fd14ca0fa2c55986a73fc984a93dc91d249a6028c1",
+      "sourceBytes": 313761,
+      "bytes": 218040,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/knight.png": {
+      "file": "reactions-enemy/knight.webp",
+      "sourceSha256": "ebb5544a9f597332f1518bba1641880afc6d22ef8e5041ab3caca3eaabbfa2ea",
+      "sha256": "82028b755333d2c621cffa3e843bd260d3b3f488511f44751cbeb923b3ca47c6",
+      "sourceBytes": 312347,
+      "bytes": 218526,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/ballista.png": {
+      "file": "reactions/ballista.webp",
+      "sourceSha256": "e4c5a98e29b9ecfe15bd0a70b75db6bcd1192fb962d191e688ed7215c9fe6b9b",
+      "sha256": "21026e198b0d88198a5098a0a93b871f043954d89288bfe91ebbd2ea03bbe373",
+      "sourceBytes": 273847,
+      "bytes": 200752,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/ballista.png": {
+      "file": "reactions-enemy/ballista.webp",
+      "sourceSha256": "df524f349b7a6b39335cf14945a093ed3aa72be1b7ab12a868eac8d394f2d132",
+      "sha256": "8b2647dca1c062c695aca516d5e2626f06e4cfb1881542d86430461f4cde5620",
+      "sourceBytes": 273974,
+      "bytes": 200618,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/musketeer.png": {
+      "file": "reactions/musketeer.webp",
+      "sourceSha256": "ec80c902c1197d676ac42a5ae7875f90fa3e34567b67e02959cffbc2b780240c",
+      "sha256": "ba9bc4050f64737af3e8c91fb4ae1301579bfd6371eba372d5bfd956ba1e8712",
+      "sourceBytes": 249687,
+      "bytes": 173952,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/musketeer.png": {
+      "file": "reactions-enemy/musketeer.webp",
+      "sourceSha256": "6c1f46ae35d0e14d73fb23b13b3777e431e0bbff7193963c0b30923c9fe6af10",
+      "sha256": "8d1c4f59f1791e6162a655a1041e19c6943f4914b050a1ce8eca172ffbef0134",
+      "sourceBytes": 246130,
+      "bytes": 173284,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/cavalry.png": {
+      "file": "reactions/cavalry.webp",
+      "sourceSha256": "c69c0131c20e8872c03d69348f67b49d95995f04257ca6674cc93b4ac28315ac",
+      "sha256": "560d0979380a60eeb89b93fcfcd6704b0a90de5e205197fccfacfa366258d900",
+      "sourceBytes": 334435,
+      "bytes": 236004,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/cavalry.png": {
+      "file": "reactions-enemy/cavalry.webp",
+      "sourceSha256": "9d9b0156729ab57352a026aedce9ffba76c52ee9b25b3af37b99a23319b2318d",
+      "sha256": "f62474a171a48f3ef86c632cc223f092b832eeb44470f87b93cc0be31993b3c0",
+      "sourceBytes": 332959,
+      "bytes": 236694,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/cannon.png": {
+      "file": "reactions/cannon.webp",
+      "sourceSha256": "66832c7519a686bca15b5d7f63795dfbecf9db5e7d199baaa6892efad74086d2",
+      "sha256": "85979a33f3d2f676510036357c00b342a6a437e52ae13b6b15b0b0f65fb5bbe1",
+      "sourceBytes": 188462,
+      "bytes": 134914,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/cannon.png": {
+      "file": "reactions-enemy/cannon.webp",
+      "sourceSha256": "5512c12032de7eebd7795b5609523664b1d9390f1d574c7ba0ee4ddbd7637226",
+      "sha256": "230d94d8fb11decdd31799dcc78e00142d9d2754b16ed67650bfa0860e8444f7",
+      "sourceBytes": 188075,
+      "bytes": 134768,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/duelist.png": {
+      "file": "reactions/duelist.webp",
+      "sourceSha256": "c0256731f9d98c7315c63f4edfa52e3f95f629406a2e50e681aebc5da1626c19",
+      "sha256": "c6f52da8eb60f7e9141fa62435b56ec19976ea6f1e17a828a7b6ce06ceacea2c",
+      "sourceBytes": 243398,
+      "bytes": 169444,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/duelist.png": {
+      "file": "reactions-enemy/duelist.webp",
+      "sourceSha256": "4e478576f6c1fa89e194fc8bebbcf5aee889c0e1d91e67cd91bf8e9d5fda3e91",
+      "sha256": "4fa64a37bc54f5984415ae8d52878426e8773495f7c61dd056aadbfc0f09f9a6",
+      "sourceBytes": 241651,
+      "bytes": 169524,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/rifleman.png": {
+      "file": "reactions/rifleman.webp",
+      "sourceSha256": "9f6f0abbdfe789053e3044fe92d4a1a04c1ce17162a4e90045fd6ae45b693cca",
+      "sha256": "85daafb0ef75d8f055e64592bb1e46920ab6d34eb46c62c6254e4be232c0f04f",
+      "sourceBytes": 223170,
+      "bytes": 154548,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/rifleman.png": {
+      "file": "reactions-enemy/rifleman.webp",
+      "sourceSha256": "d950f96b39160980ddab733c6e6bd9aedbbc7e925e346347655908d0b146a0f2",
+      "sha256": "43ef3077de53e6cc03e08d7a8f22ab3554e2a30fd216c593613be4eead333af6",
+      "sourceBytes": 220801,
+      "bytes": 154574,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/grenadier.png": {
+      "file": "reactions/grenadier.webp",
+      "sourceSha256": "317e50886f3e3322c4301ceaab20c931f70f2337b2339b859c2c07821fb4de37",
+      "sha256": "9f5bba170d2717d1b7ac9cb8f4ea3cffe19e975dc66c6d87451dcd263e398af9",
+      "sourceBytes": 210050,
+      "bytes": 145626,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/grenadier.png": {
+      "file": "reactions-enemy/grenadier.webp",
+      "sourceSha256": "891c1c49a93522438f45e29fa354545995b210a292557eb02dce23b7d0f91ff2",
+      "sha256": "d8b05e5764d536e86d781c698993920dc50f7bc94eea907ca6717145f32a1788",
+      "sourceBytes": 207955,
+      "bytes": 145572,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/tank.png": {
+      "file": "reactions/tank.webp",
+      "sourceSha256": "c92ebed6c73c5c49158e0e6bf71c2d3ff434f6c74c553c3cac67408b1f083a35",
+      "sha256": "716f11d878e79852e780dc13cfcfd2f97c4602f1969fc9254f947d93005fae13",
+      "sourceBytes": 297700,
+      "bytes": 228598,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/tank.png": {
+      "file": "reactions-enemy/tank.webp",
+      "sourceSha256": "6ea574eb1994af4087a6a2bd31b4b07350cf01bd57e8ca729460cf8f59f21bb4",
+      "sha256": "93a6c8f4aeea5436f9f98e757362bf3c2d2008b03b8b37ff3907ae5d58ee11b6",
+      "sourceBytes": 293161,
+      "bytes": 232944,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/sniper.png": {
+      "file": "reactions/sniper.webp",
+      "sourceSha256": "4b43dfd584c0a8c3e05eebb668efeb8bfc5b93d5edeb3ff998d4a5233f55cdda",
+      "sha256": "d3a40bc1078b584d6b1bcd1c714dcb392edf2e68b6ff6af490d99f931f595488",
+      "sourceBytes": 255228,
+      "bytes": 172376,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/sniper.png": {
+      "file": "reactions-enemy/sniper.webp",
+      "sourceSha256": "8843260dec5ddb16c796877916de7b60912f65ca7e27e87797ec58d0a1a904c0",
+      "sha256": "1f3129e2848c2324f5bd7a0f7b46c391774140415ff68e2864c7749a06a90e99",
+      "sourceBytes": 255089,
+      "bytes": 173030,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/laser-soldier.png": {
+      "file": "reactions/laser-soldier.webp",
+      "sourceSha256": "9d936ede44cd7a5a720d64a19d5a898a4b7e85ece3d605ff35c7baa59b50b56d",
+      "sha256": "fcd138b1f3d3c3714c9353ffc3a0dd064ef2dc82ea36675e24627147c174b423",
+      "sourceBytes": 230060,
+      "bytes": 160594,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/laser-soldier.png": {
+      "file": "reactions-enemy/laser-soldier.webp",
+      "sourceSha256": "5941521b498d881a1cf724fd1e5b4f80a091459acdb43e88fb775f2f4264d766",
+      "sha256": "ed01dc30ca219bea0dbd969ec7f65701fa8097f5f90b5d7538ce01ad463daf42",
+      "sourceBytes": 229415,
+      "bytes": 162308,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/mech.png": {
+      "file": "reactions/mech.webp",
+      "sourceSha256": "aa882a299ba322fa5f670e7d3645df955a5f0a2949b1ee24fc3f191b2023128b",
+      "sha256": "3d9c7d48a20d0b1a8456766185bbd3d5dfcfaa37008f2971cc32ed0e1788cb85",
+      "sourceBytes": 278069,
+      "bytes": 190246,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/mech.png": {
+      "file": "reactions-enemy/mech.webp",
+      "sourceSha256": "26e803a25e65b38ca0d21466b407640ac2939a6768b85c0272dab818fcef5cb3",
+      "sha256": "4bd7d2c0485ef564b37b84ce3f45b7fadad6f738ec0c5b145a6bc7d01e5be7aa",
+      "sourceBytes": 277899,
+      "bytes": 193418,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/plasma-trooper.png": {
+      "file": "reactions/plasma-trooper.webp",
+      "sourceSha256": "2cf98c14a9b442a323b660cfdefc140a847e569899f20b9b12e62770b02aebcd",
+      "sha256": "6cfb3cbf7f841ef0bf6d0fe2bfbbad4d1f07f01203420cd3d5a845449514654d",
+      "sourceBytes": 246259,
+      "bytes": 173946,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/plasma-trooper.png": {
+      "file": "reactions-enemy/plasma-trooper.webp",
+      "sourceSha256": "7c0edd5f3e1707cba872b70b81c24b9348a3f978e673cc6364b2bde84f27a4a3",
+      "sha256": "89169c87b5be8f861a87245b94a05786f8f8a4a0c7eecb63d5d7dc703dfc938e",
+      "sourceBytes": 245634,
+      "bytes": 176408,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions/super-heavy.png": {
+      "file": "reactions/super-heavy.webp",
+      "sourceSha256": "e7c3abab80230d3d5bb590a3bb7001bb9fc5961cc58671ffd6f89a8d03701a68",
+      "sha256": "d96b5db28675346ec248e3ee5450a978b53713497a83c82b7252147a5de2b660",
+      "sourceBytes": 347340,
+      "bytes": 224798,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    },
+    "reactions-enemy/super-heavy.png": {
+      "file": "reactions-enemy/super-heavy.webp",
+      "sourceSha256": "638ef8fa797c3e96cc4e24474bd5741cf0ea2c673c8d1171d0763ff3e8bb21ae",
+      "sha256": "b7b8ad6eb4e5d5028d994b8e46a5d4371888c18f0f339980888ca44929ce33d5",
+      "sourceBytes": 347566,
+      "bytes": 226950,
+      "width": 3072,
+      "height": 256,
+      "rgbaIdentical": true
+    }
+  }
+}

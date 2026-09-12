@@ -85,3 +85,12 @@ art/qa/releases/*/previous-dist/
 # Compiled Python bytecode from the Blender tooling
 __pycache__/
 *.pyc
+
+# Local reversible staging backups
+art/blender/candidates/animation-v3/runtime-stage/.runtime-assets-transactions/
+
+# Keep the logs cited by the September 12 release evidence.
+!art/qa/fix-all-20260912/*.log
+!art/qa/fix-all-20260912/production/*.log
+!art/qa/fix-all-20260912/bot-logs/*.log
+!art/qa/fix-all-final-20260912/bot-logs/*.log

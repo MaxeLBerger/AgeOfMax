@@ -1,0 +1,45 @@
+{
+  "unit": "slinger",
+  "team": "enemy",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-slinger-enemy.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-slinger-enemy.blend",
+  "sourceSha256": "12208fda827e00a2e05519443251ae8ee4eabf55455eb21a2515de78270464b0",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-slinger-enemy.blend",
+  "sha256": "31e5d4bef83645c1ff3a8edb54a71149f534486be27cb25b2ad052894dcc84aa",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "slinger animation rig": "Study slinger-enemy / walk / slinger animation rig",
+      "Weapon muzzle / runtime socket": "Study slinger-enemy / walk / Weapon muzzle / runtime socket",
+      "Sling stone": "Study slinger-enemy / walk / Sling stone"
+    },
+    "attack": {
+      "slinger animation rig": "Study slinger-enemy / attack / slinger animation rig",
+      "Weapon muzzle / runtime socket": "Study slinger-enemy / attack / Weapon muzzle / runtime socket",
+      "Sling stone": "Study slinger-enemy / attack / Sling stone"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "slinger animation rig": "Reaction slinger-enemy / hit / slinger animation rig",
+      "Sling stone": "Reaction slinger-enemy / hit / Sling stone"
+    },
+    "death": {
+      "slinger animation rig": "Reaction slinger-enemy / death / slinger animation rig",
+      "Sling stone": "Reaction slinger-enemy / death / Sling stone"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

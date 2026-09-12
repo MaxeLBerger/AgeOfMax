@@ -3,7 +3,7 @@ import { EventEmitter } from 'node:events';
 
 jest.mock('phaser', () => ({
   __esModule: true,
-  default: { Scene: class {}, Geom: { Rectangle: class { static Contains(): boolean { return true; } } }, Scenes: { Events: { SHUTDOWN: 'shutdown' } }, Math: {
+  default: { Scene: class {}, Geom: { Rectangle: class { static Contains(): boolean { return true; } } }, Scenes: { Events: { SHUTDOWN: 'shutdown', POST_UPDATE: 'postupdate' } }, Math: {
     Clamp: (value: number, min: number, max: number) => Math.max(min, Math.min(max, value)),
     Distance: { Between: (x: number, y: number, tx: number, ty: number) => Math.hypot(tx - x, ty - y) },
     Angle: { Between: (x: number, y: number, tx: number, ty: number) => Math.atan2(ty - y, tx - x) },
@@ -11,6 +11,9 @@ jest.mock('phaser', () => ({
 }));
 
 import { BattleScene } from '../scenes/BattleScene';
+import { DIFFICULTY, FORTRESS_GUN } from '../game/combatRules';
+import { planEnemyWave } from '../game/enemyWaves';
+import type { UnitType } from '../game/types';
 import unitData from '../../data/units.json';
 
 function sprite(id: string, side = 'player') {
@@ -34,6 +37,7 @@ function sprite(id: string, side = 'player') {
 function harness() {
   const battle = new BattleScene() as any;
   const events = new EventEmitter();
+  battle.events = new EventEmitter();
   const timerCallbacks: Array<() => void> = [];
   const scheduled: Array<{ at: number; callback: () => void }> = [];
   let clockTime = 0;
@@ -48,6 +52,9 @@ function harness() {
     for (const timer of due) { scheduled.splice(scheduled.indexOf(timer), 1); timer.callback(); }
   };
   battle.tweens = { timeScale: 1, killTweensOf: jest.fn() };
+  // The tower menu registers a dismiss handler on the scene input and stamps the current frame.
+  battle.game = { loop: { frame: 0 } };
+  battle.input = { on: jest.fn(), off: jest.fn() };
   battle.physics = { world: { timeScale: 1 }, pause: jest.fn(), resume: jest.fn(),
     velocityFromRotation: (angle: number, speed: number, velocity: any) => Object.assign(velocity, { x: Math.cos(angle) * speed, y: Math.sin(angle) * speed }) };
   const group = () => ({ children: { entries: [] as any[] }, countActive: function () { return this.children.entries.filter(unit => unit.active).length; }, killAndHide: jest.fn() });
@@ -58,7 +65,7 @@ function harness() {
   battle.music = { playBattleMusic: jest.fn(), stop: jest.fn() };
   battle.killStreakManager = { registerKill: () => 0, reset: jest.fn() };
   battle.goldFeedback = { showGoldGain: jest.fn() };
-  for (const method of ['createHealthBar', 'updateHealthBar', 'destroyHealthBar', 'showFloatingDamage', 'showDeathEffect', 'showGoldParticles', 'updateBaseHealthBar', 'updateBackground', 'hideTurretGrid', 'closeTurretMenu', 'updateAllHealthBars', 'updateSpecialCooldowns', 'updateTurrets', 'spawnMuzzleFlash', 'animateRangedAttack', 'updateUnitPresentation']) battle[method] = jest.fn();
+  for (const method of ['createHealthBar', 'updateHealthBar', 'destroyHealthBar', 'showFloatingDamage', 'showDeathEffect', 'showGoldParticles', 'updateBaseHealthBar', 'updateBackground', 'hideTurretGrid', 'closeTurretMenu', 'updateAllHealthBars', 'updateSpecialCooldowns', 'updateTurrets', 'updateFortressGun', 'spawnMuzzleFlash', 'animateRangedAttack', 'updateUnitPresentation']) battle[method] = jest.fn();
   return { battle, events, timerCallbacks, advanceClock };
 }
 
@@ -251,7 +258,7 @@ describe('Battle gameplay integration', () => {
     battle.spawnUnitByData('player', unitData[0]);
     expect(battle.gold).toBe(500);
     expect(battle.playerUnits.get).not.toHaveBeenCalled();
-    expect(failure).toHaveBeenCalledWith('Ausgang belegt – kurz warten');
+    expect(failure).toHaveBeenCalledWith('Ausgang belegt: warte einen Moment.');
     battle.playerUnits.children.entries[1].active = false;
     expect(battle.findFormationSpawn('player', 'clubman')).toEqual({ x: 140, y: 500, row: 1 });
   });
@@ -417,15 +424,29 @@ describe('Battle gameplay integration', () => {
     expect(battle.enemyBase.maxHp).toBe(4200);
   });
 
-  it('removes only its own UI subscriptions during restart, preserving UI listeners', () => {
+  it('removes only its own UI and presentation listeners during restart', () => {
     const { battle, events } = harness();
     const listener = jest.fn(); events.on('spawnUnit', listener);
+    const otherPresentation = jest.fn();
+    battle.events.on('postupdate', battle.updateUnitPresentation);
+    battle.events.on('postupdate', otherPresentation);
     battle.listenToUIEvents();
     expect(events.listenerCount('spawnUnit')).toBe(2);
+    battle.events.emit('postupdate');
+    expect(battle.updateUnitPresentation).toHaveBeenCalledTimes(1);
     battle.shutdownBattle();
-    expect(events.listenerCount('spawnUnit')).toBe(1);
+    expect(events.listeners('spawnUnit')).toEqual([listener]);
+    expect(battle.events.listeners('postupdate')).toEqual([otherPresentation]);
+    battle.events.emit('postupdate');
+    expect(battle.updateUnitPresentation).toHaveBeenCalledTimes(1);
+    expect(otherPresentation).toHaveBeenCalledTimes(2);
     battle.listenToUIEvents();
+    battle.events.on('postupdate', battle.updateUnitPresentation);
     expect(events.listenerCount('spawnUnit')).toBe(2);
+    expect(battle.events.listenerCount('postupdate')).toBe(2);
+    battle.shutdownBattle();
+    expect(events.listeners('spawnUnit')).toEqual([listener]);
+    expect(battle.events.listeners('postupdate')).toEqual([otherPresentation]);
   });
 
   it('does not charge gold when the army is full and rejects locked epoch units', () => {
@@ -475,6 +496,7 @@ describe('Battle gameplay integration', () => {
       const object: any = new EventEmitter();
       Object.assign(object, { x, y, text, list: [], active: true });
       for (const method of ['setDepth', 'setOrigin', 'setStrokeStyle', 'setFillStyle', 'setColor']) object[method] = () => object;
+      object.setName = (name: string) => { object.name = name; return object; };
       object.setInteractive = () => { object.input = { enabled: true }; return object; };
       object.disableInteractive = () => { if (object.input) object.input.enabled = false; return object; };
       object.setText = (text: string) => { object.text = text; return object; };
@@ -490,7 +512,7 @@ describe('Battle gameplay integration', () => {
     battle.gold = 50;
     battle.showTurretMenu(slot, 0, 2);
     const menu = battle.turretMenuContainer;
-    const upgrade = menu.list.find((child: any) => child.x === -60 && child.text === '');
+    const upgrade = menu.list.find((child: any) => child.name === 'turret-upgrade');
     expect(upgrade.input?.enabled ?? false).toBe(false);
     expect(events.listenerCount('updateGold')).toBe(1);
     battle.addGold(16);
@@ -522,6 +544,81 @@ describe('Battle gameplay integration', () => {
     battle.fireTurretProjectile(slot, enemy);
     expect(enemy.getData('hp')).toBe(enemy.maxHp - 16);
     expect(battle.launchProjectile).not.toHaveBeenCalled();
+  });
+
+  it('lets the enemy fortress gun hit the closest attacker in range on its own clock, and stay silent when disabled', () => {
+    const { battle } = harness();
+    battle.updateFortressGun = (BattleScene.prototype as any).updateFortressGun.bind(battle);
+    const shots: any[] = [];
+    battle.projectiles.get = jest.fn(() => { const shot = sprite('slinger'); shots.push(shot); return shot; });
+    const near = sprite('clubman'); near.x = 1180 - 150;
+    const far = sprite('spearman'); far.x = 1180 - FORTRESS_GUN.range - 1;
+    battle.playerUnits.children.entries = [far, near];
+    battle.enemyEpochIndex = 1;
+    const previous = DIFFICULTY.medium.enemyGun;
+    try {
+      DIFFICULTY.medium.enemyGun = 0;
+      battle.simulationTime = 10000;
+      battle.updateFortressGun();
+      expect(shots).toHaveLength(0);
+      DIFFICULTY.medium.enemyGun = 1.5;
+      battle.updateFortressGun();
+      expect(shots).toHaveLength(1);
+      expect(shots[0].getData('owner')).toBe('enemy');
+      expect(shots[0].getData('damage')).toBe(Math.round(FORTRESS_GUN.damage[1] * 1.5));
+      expect(shots[0].getData('splash')).toBe(FORTRESS_GUN.splash);
+      expect(shots[0].texture.key).toBe('arrow');
+      expect(shots[0].body.velocity.x).toBeLessThan(0);
+      battle.simulationTime += FORTRESS_GUN.intervalMs - 1;
+      battle.updateFortressGun();
+      expect(shots).toHaveLength(1);
+      // The remaining troop stands one pixel beyond the gun's reach.
+      battle.simulationTime += 1;
+      near.active = false;
+      battle.updateFortressGun();
+      expect(shots).toHaveLength(1);
+      // A fortress below a quarter of its hit points falls silent; at exactly a quarter it still fires.
+      near.active = true;
+      battle.simulationTime += FORTRESS_GUN.intervalMs;
+      battle.enemyBase.hp = battle.enemyBase.maxHp * FORTRESS_GUN.silentBelow - 1;
+      battle.updateFortressGun();
+      expect(shots).toHaveLength(1);
+      battle.enemyBase.hp = battle.enemyBase.maxHp * FORTRESS_GUN.silentBelow;
+      battle.updateFortressGun();
+      expect(shots).toHaveLength(2);
+    } finally {
+      DIFFICULTY.medium.enemyGun = previous;
+    }
+  });
+
+  it('strengthens every further wave of the final enemy epoch and announces that strength in advance', () => {
+    const { battle, events } = harness();
+    const updates: any[] = []; events.on('updateWave', update => updates.push(update));
+    battle.spawnUnitByData = jest.fn();
+    battle.makeWavePlan = (number: number) => planEnemyWave(number, 'medium', 'future', unitData as UnitType[]);
+    battle.wavePlan = battle.makeWavePlan(1);
+    const surge = DIFFICULTY.medium.lateSurge;
+    battle.simulationTime = 12000; battle.updateWaves();
+    expect(battle.waveSurge).toBe(1);
+    expect(updates.at(-1).surge).toBe(1);
+    battle.simulationTime = 40000; battle.updateWaves();
+    expect(battle.wavePhase).toBe('respite');
+    expect(updates.at(-1).surge).toBeCloseTo(1 + surge);
+    battle.simulationTime = 56000; battle.updateWaves();
+    expect(battle.waveSurge).toBeCloseTo(1 + surge);
+    expect(updates.at(-1).surge).toBeCloseTo(1 + surge);
+  });
+
+  it('applies the difficulty and wave strength to the hit points and damage of arriving enemies', () => {
+    const { battle } = harness();
+    const recycled = sprite('clubman', 'enemy'); recycled.active = false;
+    battle.enemyUnits.children.entries = [recycled]; battle.enemyUnits.get = () => recycled;
+    battle.waveSurge = 1.5;
+    const clubman = unitData.find(unit => unit.id === 'clubman')!;
+    expect(battle.spawnUnitByData('enemy', clubman)).toBe(true);
+    const stats = DIFFICULTY.medium.enemyStats * 1.5;
+    expect(recycled.getData('hp')).toBe(Math.round(clubman.hp * stats));
+    expect(recycled.getData('damage')).toBe(Math.round(clubman.damage * stats));
   });
 
   it('uses distinct laser and plasma shots for future towers', () => {

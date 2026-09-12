@@ -1,0 +1,117 @@
+{
+  "setup": "Epoch/gold/starting positions set; ordinary unit HP, damage, speed, real approach and contact thereafter.",
+  "records": [
+    [
+      {
+        "id": "dino-rider",
+        "side": "player",
+        "x": 594.133333333335,
+        "y": 500,
+        "frame": 12,
+        "hp": 188,
+        "maxHp": 210,
+        "collider": {
+          "x": 538.133333333335,
+          "width": 100
+        }
+      },
+      {
+        "id": "dino-rider",
+        "side": "enemy",
+        "x": 685.866666666665,
+        "y": 500,
+        "frame": 12,
+        "hp": 211,
+        "maxHp": 231,
+        "collider": {
+          "x": 641.866666666665,
+          "width": 100
+        }
+      }
+    ],
+    [
+      {
+        "id": "knight",
+        "side": "player",
+        "x": 598.6666666666652,
+        "y": 500,
+        "frame": 12,
+        "hp": 288,
+        "maxHp": 330,
+        "collider": {
+          "x": 562.6666666666652,
+          "width": 75
+        }
+      },
+      {
+        "id": "knight",
+        "side": "enemy",
+        "x": 681.3333333333358,
+        "y": 500,
+        "frame": 12,
+        "hp": 325,
+        "maxHp": 363,
+        "collider": {
+          "x": 642.3333333333358,
+          "width": 75
+        }
+      }
+    ],
+    [
+      {
+        "id": "cavalry",
+        "side": "player",
+        "x": 598.0666666666671,
+        "y": 500,
+        "frame": 12,
+        "hp": 374,
+        "maxHp": 440,
+        "collider": {
+          "x": 561.0666666666671,
+          "width": 76
+        }
+      },
+      {
+        "id": "cavalry",
+        "side": "enemy",
+        "x": 681.9333333333329,
+        "y": 500,
+        "frame": 12,
+        "hp": 424,
+        "maxHp": 484,
+        "collider": {
+          "x": 642.9333333333329,
+          "width": 76
+        }
+      }
+    ],
+    [
+      {
+        "id": "super-heavy",
+        "side": "player",
+        "x": 605.0999999999981,
+        "y": 500,
+        "frame": 12,
+        "hp": 1813,
+        "maxHp": 2000,
+        "collider": {
+          "x": 577.0999999999981,
+          "width": 56
+        }
+      },
+      {
+        "id": "super-heavy",
+        "side": "enemy",
+        "x": 674.9000000000019,
+        "y": 500,
+        "frame": 12,
+        "hp": 2030,
+        "maxHp": 2200,
+        "collider": {
+          "x": 646.9000000000019,
+          "width": 56
+        }
+      }
+    ]
+  ]
+}

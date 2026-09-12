@@ -1,0 +1,41 @@
+{
+  "unit": "spearman",
+  "team": "enemy",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-spearman-enemy.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-spearman-enemy.blend",
+  "sourceSha256": "33727abec33091bddd95cd782a7d505af14475581e6d302a8751a8d065d2e540",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-spearman-enemy.blend",
+  "sha256": "fc33398a0bd285fbedc51c8e64643af7607251ac91760783875e87db93b86e7a",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "spearman animation rig": "Melee spearman-enemy / walk / spearman animation rig",
+      "Weapon muzzle / runtime socket": "Melee spearman-enemy / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "spearman animation rig": "Melee spearman-enemy / attack / spearman animation rig",
+      "Weapon muzzle / runtime socket": "Melee spearman-enemy / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "spearman animation rig": "Reaction spearman-enemy / hit / spearman animation rig"
+    },
+    "death": {
+      "spearman animation rig": "Reaction spearman-enemy / death / spearman animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

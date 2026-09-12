@@ -1,9 +1,6 @@
 {
-  "passed": false,
-  "issues": [
-    "mech",
-    "mech-enemy"
-  ],
+  "passed": true,
+  "issues": [],
   "units": {
     "ballista": {
       "passed": true,
@@ -251,6 +248,7 @@
         ]
       ],
       "team_socket_max_error_raw_pixels": 0,
+      "metadata_socket_rounding_max_error_raw_pixels": 0.0,
       "gait": {
         "nominalSpeedPxPerSecond": 27,
         "referenceDisplayScale": 0.51,
@@ -507,6 +505,7 @@
         ]
       ],
       "team_socket_max_error_raw_pixels": 0.0,
+      "metadata_socket_rounding_max_error_raw_pixels": 0.0,
       "gait": {
         "nominalSpeedPxPerSecond": 27,
         "referenceDisplayScale": 0.51,
@@ -518,7 +517,7 @@
       }
     },
     "mech": {
-      "passed": false,
+      "passed": true,
       "source_sha256": "619fe46a9cf5fa1518d33489c67946c27639bcce6eded4c452c7b93d85dbbff9",
       "production_unchanged": true,
       "mesh_count": 44,
@@ -739,6 +738,7 @@
         ]
       ],
       "team_socket_max_error_raw_pixels": 0,
+      "metadata_socket_rounding_max_error_raw_pixels": 0.0010000000000047748,
       "gait": {
         "nominalSpeedPxPerSecond": 34,
         "referenceDisplayScale": 0.57,
@@ -753,7 +753,7 @@
       }
     },
     "mech-enemy": {
-      "passed": false,
+      "passed": true,
       "source_sha256": "a0f0b1791ae6e5f0d155f1851420eee41013f67a0727ea4461e080e5e59d4668",
       "production_unchanged": true,
       "mesh_count": 44,
@@ -974,6 +974,7 @@
         ]
       ],
       "team_socket_max_error_raw_pixels": 0.0,
+      "metadata_socket_rounding_max_error_raw_pixels": 0.0010000000000047748,
       "gait": {
         "nominalSpeedPxPerSecond": 34,
         "referenceDisplayScale": 0.57,

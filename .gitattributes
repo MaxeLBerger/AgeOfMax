@@ -1,0 +1,15 @@
+# These files are bound by SHA-256 in the recorded release acceptance.
+/art/qa/fix-all-20260912/** -text whitespace=cr-at-eol
+/art/qa/fix-all-final-20260912/** -text whitespace=cr-at-eol
+/public/assets/reborn/runtime-images.json -text whitespace=cr-at-eol
+/public/assets/reborn/reaction-metadata.json -text whitespace=cr-at-eol
+/public/assets/reborn/gait-metadata.json -text whitespace=cr-at-eol
+/public/assets/reborn/weapon-sockets.json -text whitespace=cr-at-eol
+/README.md -text whitespace=cr-at-eol
+/docs/FIXES_2026-09-12.md -text whitespace=cr-at-eol
+/docs/BLENDER_ART.md -text whitespace=cr-at-eol
+
+# Collapse generated evidence and image exports in GitHub reviews.
+/art/qa/**/*.json linguist-generated=true
+/art/blender/candidates/**/*.json linguist-generated=true
+/public/assets/reborn/** linguist-generated=true

@@ -1,0 +1,7 @@
+{
+  "completed": false,
+  "scope": "Initial real UI play, interrupted by a QA environment reload, not a completed match.",
+  "cause": "Vite detected the stage tsconfig rewrite at 2026-09-12 15:27:47 Europe/Berlin and forced a full reload. The full repeated attempt uses a separate immutable client.",
+  "logSource": ".cache/continuation-20260912/manual-dev.log",
+  "replacement": "manual-final/"
+}

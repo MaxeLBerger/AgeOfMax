@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "completedAt": "2026-09-12T15:04:41.674019+00:00",
+  "passed": true,
+  "scope": "Measured-body collision/formation/melee fix, before subsequent Root reaction/audio/loading integration; not full-game or AAA acceptance.",
+  "technicalSetup": "48 pairs use explicit nonlethal HP to observe both sides; 4 representative pairs use ordinary HP/damage/speed. Starting epoch/gold/positions are setup, not an earned match.",
+  "checks": [
+    {
+      "command": "node node_modules/jest/bin/jest.js --runInBand src/__tests__/battleGameplay.test.ts src/__tests__/combatRules.test.ts src/__tests__/unitBody.test.ts --silent",
+      "exitCode": 0,
+      "testsPassed": 58,
+      "suitesPassed": 3,
+      "log": "jest-focused.log"
+    },
+    {
+      "command": "node node_modules/typescript/bin/tsc --noEmit --project tsconfig.json",
+      "exitCode": 0,
+      "log": "typescript.log"
+    },
+    {
+      "command": "node node_modules/eslint/bin/eslint.js src/scenes/BattleScene.ts src/game/unitBody.ts src/game/combatRules.ts src/__tests__/battleGameplay.test.ts src/__tests__/combatRules.test.ts src/__tests__/unitBody.test.ts e2e/melee-body.spec.ts",
+      "exitCode": 0,
+      "log": "eslint.log"
+    },
+    {
+      "command": "node node_modules/@playwright/test/cli.js test --config art/qa/melee-body-fix-20260912/playwright.config.ts",
+      "exitCode": 0,
+      "testsPassed": 2,
+      "pairsPassed": 48,
+      "log": "browser.log",
+      "note": "Executed before the three dense-formation/ordinary-stats checks were added to this test file."
+    },
+    {
+      "command": "node node_modules/@playwright/test/cli.js test --config art/qa/melee-body-fix-20260912/playwright.config.ts --grep \"Dense|Representative\"",
+      "exitCode": 0,
+      "testsPassed": 3,
+      "log": "browser-formation.log"
+    },
+    {
+      "command": "node node_modules/@playwright/test/cli.js test --config art/qa/melee-body-fix-20260912/playwright-animation.config.ts",
+      "exitCode": 0,
+      "testsPassed": 16,
+      "log": "animation-browser.log"
+    }
+  ],
+  "intermediateIntegrationCheck": {
+    "command": "node node_modules/typescript/bin/tsc --noEmit --project art/qa/melee-body-fix-20260912/tsconfig.qa.json",
+    "exitCode": 2,
+    "log": "typescript-qa.log",
+    "issue": "TS18048 in concurrently authored src/game/UnitReactions.ts:25. Root reported fixing the previous-value guard. Rerun deliberately deferred until Root completes integration; no pass fabricated."
+  },
+  "contactTests": {
+    "1x": {
+      "pairs": 24,
+      "allDamageBoth": true,
+      "allInRange": true,
+      "allMeleeContactFrame12": true,
+      "minColliderGapPixels": 2.4000000000005457,
+      "report": "contacts-1x.json"
+    },
+    "4x": {
+      "pairs": 24,
+      "allDamageBoth": true,
+      "allInRange": true,
+      "allMeleeContactFrame12": true,
+      "minColliderGapPixels": 0,
+      "report": "contacts-4x.json"
+    }
+  },
+  "formationTests": {
+    "1x": {
+      "speed": 1,
+      "units": 24,
+      "samples": 1081,
+      "minFriendlyBodyGap": 3.4479148814609744,
+      "minOpponentBodyGap": 5.333333333343489,
+      "maxRowDrift": 0,
+      "moved": true
+    },
+    "4x": {
+      "speed": 4,
+      "units": 24,
+      "samples": 186,
+      "minFriendlyBodyGap": 2.4072934973625024,
+      "minOpponentBodyGap": 2,
+      "maxRowDrift": 0,
+      "moved": true
+    }
+  },
+  "ordinaryContacts": [
+    {
+      "id": "dino-rider",
+      "anchorGapPixels": 91.73333333332994,
+      "file": "dino-rider-ordinary-contact.png"
+    },
+    {
+      "id": "knight",
+      "anchorGapPixels": 82.66666666667061,
+      "file": "knight-ordinary-contact.png"
+    },
+    {
+      "id": "cavalry",
+      "anchorGapPixels": 83.86666666666588,
+      "file": "cavalry-ordinary-contact.png"
+    },
+    {
+      "id": "super-heavy",
+      "anchorGapPixels": 69.80000000000382,
+      "file": "super-heavy-ordinary-contact.png"
+    }
+  ],
+  "personalVisualReview": {
+    "completed": true,
+    "files": [
+      "dino-rider-ordinary-contact.jpg",
+      "knight-ordinary-contact.jpg",
+      "cavalry-ordinary-contact.jpg",
+      "super-heavy-ordinary-contact.jpg"
+    ],
+    "finding": "Mounted bodies and Titan torsos remain visually separate in the real attack. Weapon/arm motion can cross the intentional body-free gap."
+  },
+  "unchangedBalancing": "No HP, damage, attack interval, income, wave or price changes; physical density and time to contact change and require the planned balance rerun.",
+  "followUp": "Root final integration checks and six bounded bot matches after reaction/assets changes; Root personally plays final version.",
+  "evidenceSha256": {
+    "animation-browser-results.json": "d3ba1d28f6ef146098d96b7921df889c8d870716cbdf91bcaa742fd5a8f049be",
+    "animation-browser.log": "4394d5a91d1093c5e8057a4259cdfaf34eb4329b476fa2ccbf6554cd433f1614",
+    "body-envelope-contact-review.jpg": "bdff31e2f2324b5ab2b5f0ecda7b1f59872d79fb186c74e913a7fdd79ed40429",
+    "body-projection.json": "f302e7cbf09be73c0025217ac6896d9ed5b83faf16931d8a61380c6ad2467ad0",
+    "browser-formation.log": "29d7b5c83f0285fc4f664a6e38c009871d37cd0b60272a4cf9f25bfe9cad89d2",
+    "browser.log": "120ac31fcc983f9c16c1fc42da4123236864e2f85adf6d5eeef9b1fb73409cb3",
+    "cavalry-contact-review.jpg": "3657f72d82c26814beaee34c98d3acb69722873a5b31e8119498883d3f0fd532",
+    "cavalry-contact.png": "319d38c991366f17b9b483f8daf52bcd917fd122ccb08e64182227afc2be148f",
+    "cavalry-ordinary-contact.jpg": "49df7e010b92aa61969db59fe64ff234a951c81761793e8ee01a62ddd2c25766",
+    "cavalry-ordinary-contact.png": "75ebd4fa767ac36812ceba9f6ba36edc73f311468752f9bf86b3c61ef28d0b28",
+    "contacts-1x.json": "ea07cf547c12a48324277e4904955d86551ff1f8d556b07d070402c6a2f84e95",
+    "contacts-4x.json": "398c7e63936f28104cebf1e1a01a8696590c0b0541eb6d6f60de67661b4b5a7c",
+    "dino-rider-contact-review.jpg": "232ca4c301c217a1c22b877d0da722dc4089d1819e3a39d10a0177fc08ef1a57",
+    "dino-rider-contact.png": "145a43a5f4b7853890849a62747f6e3a52f0aab6c17ed1912aac8ce93142ec24",
+    "dino-rider-ordinary-contact.jpg": "c2ca2b3503d38963941e59e32eb7bc4234146f37ee1b2c3cbd9863daad48ab17",
+    "dino-rider-ordinary-contact.png": "01dfa5536cd78ac68394124dd3701c45680aae4be6f75106a9c7f87e4090bf86",
+    "formation-1x.json": "c07f828b266cc736d2ff229b7ed5fccc354460eb805b08dc1ce40d43ecd2ade0",
+    "formation-4x.json": "c4c012bf8d7949059fb9d04a4570bb0a248d2c562463fdb7aa62a8585504f1e4",
+    "jest-focused.log": "e54ffa6ac9ff863af84fc9bd3c1b3d87cd43931c81c5aefd21d70662bdff8d74",
+    "knight-contact-review.jpg": "06f3e8751bffe3ac6addda163aad705960d38fb2e5a003841d8b823386f27254",
+    "knight-contact.png": "d28564e1f78847480fea14150e0f838eb6fcbecbcb5b5f6e91ed2d03e550a927",
+    "knight-ordinary-contact.jpg": "0cda8c13731c537c1001b378eb9773977af215bd9b80fd87f545ba64bee77c0c",
+    "knight-ordinary-contact.png": "b13ff03625a7029174dca6da1a2bb04aff49159cd0b32d953edbe831ac1aff63",
+    "mesh-inventory.json": "321e0ac74e847299d45567d77b92bb4b21decb86caa428637e59c291bba364c7",
+    "ordinary-contact.json": "8cf9defa091b512189376dd389d5f640c7bbff784a5f5868017f048c6ec4f7bd",
+    "super-heavy-contact-review.jpg": "b70f44b01c1b304fc1984bd5fc5adfdb27092628f8637581c845a7765c45cafd",
+    "super-heavy-contact.png": "da7211c5d9a08b1b67778a6e02a63df1c70893c9284c36b728db8efa1097e1cc",
+    "super-heavy-ordinary-contact.jpg": "109490def40a10741a7caae37d7e6842106565faed5e4cf9d8a5d074fb0b6321",
+    "super-heavy-ordinary-contact.png": "96832eb21bf3d9a8db4d6abdd0f2146bc853b355e0201a7e5c686a10c1bc8498",
+    "tsconfig.qa.json": "422e0aadaf171e43e426098b4b3265d15fa2b9648a5c0c0c93a0699447147d80",
+    "typescript-qa.log": "f5c6fc9dfd99d6f9d1d01b66d850154fd893dc13607c59331fcaaa1f08772060"
+  }
+}

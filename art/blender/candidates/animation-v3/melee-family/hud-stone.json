@@ -1,0 +1,18 @@
+[
+  {
+    "texture": "clubman",
+    "file": "art/blender/candidates/animation-v3/melee-family/clubman/clubman-16.png"
+  },
+  {
+    "texture": "clubman-enemy",
+    "file": "art/blender/candidates/animation-v3/melee-family/clubman-enemy/clubman-enemy-16.png"
+  },
+  {
+    "texture": "spearman",
+    "file": "art/blender/candidates/animation-v3/melee-family/spearman/spearman-16.png"
+  },
+  {
+    "texture": "spearman-enemy",
+    "file": "art/blender/candidates/animation-v3/melee-family/spearman-enemy/spearman-enemy-16.png"
+  }
+]

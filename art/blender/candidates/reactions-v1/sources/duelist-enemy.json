@@ -1,0 +1,41 @@
+{
+  "unit": "duelist",
+  "team": "enemy",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-duelist-enemy.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-duelist-enemy.blend",
+  "sourceSha256": "78cacfa8ee48a8b8cc907a6021419cb783ea2ab0991fe62ab8fce1a9755bfc76",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-duelist-enemy.blend",
+  "sha256": "407053a44a37d7a32b6315bdf60820bfce7a8ea7040566eaae0ba316d3a1feb7",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "duelist animation rig": "Melee duelist-enemy / walk / duelist animation rig",
+      "Weapon muzzle / runtime socket": "Melee duelist-enemy / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "duelist animation rig": "Melee duelist-enemy / attack / duelist animation rig",
+      "Weapon muzzle / runtime socket": "Melee duelist-enemy / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "duelist animation rig": "Reaction duelist-enemy / hit / duelist animation rig"
+    },
+    "death": {
+      "duelist animation rig": "Reaction duelist-enemy / death / duelist animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

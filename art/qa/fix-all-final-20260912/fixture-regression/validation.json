@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "completedAt": "2026-09-12T16:26:49.830797+00:00",
+  "passed": true,
+  "cause": "The previous technical fixture parked recruits behind their own fortress at x=-2000-index*300. Those living units correctly retained their row exit reservations, blocking the fourth player recruit.",
+  "change": "Only e2e/melee-body.spec.ts: normal paid recruitment, free on-screen staging columns (player300..630/enemy980..650,110px apart), then the original dense positions. Real movement, body-gap and row-drift assertions remain unchanged. Measurements are attached to each run instead of overwriting old QA files.",
+  "productFilesUnchangedSinceSpawnFix": {
+    "src/scenes/BattleScene.ts": true,
+    "src/game/unitBody.ts": true
+  },
+  "sourceHashes": {
+    "src/scenes/BattleScene.ts": "ab94da3a88cc84dbdc252771d7c17a1ad2b47c5dbf455a9fe354c5ca45fa7487",
+    "src/game/unitBody.ts": "34751195a1b9d6cd1819961c6248851eaed26d58015ec15158cf546ed683d39e",
+    "e2e/melee-body.spec.ts": "d243aba6e46efc885832585ce86c2835f67d48a8a1bbcb5012665c7a195a588b"
+  },
+  "command": "C:/Program Files/nodejs/node.exe node_modules/@playwright/test/cli.js test --config art/qa/fix-all-final-20260912/fixture-regression/playwright.config.ts",
+  "exitCode": 0,
+  "browserStats": {
+    "startTime": "2026-09-12T16:20:05.097Z",
+    "duration": 43248.351,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "measurements": [
+    {
+      "path": "art/qa/fix-all-final-20260912/fixture-regression/test-results/melee-body-Dense-mixed-for-31106-al-space-on-every-row-at-4x-chromium/formation-4x.json",
+      "sha256": "460f1a20168e252b8310efa60c4dda684e8baa040102f11385e3e1d1602fa3e6",
+      "speed": 4,
+      "units": 24,
+      "samples": 146,
+      "minFriendlyBodyGap": 0.6655099380905085,
+      "minOpponentBodyGap": 2,
+      "maxRowDrift": 0,
+      "moved": true
+    },
+    {
+      "path": "art/qa/fix-all-final-20260912/fixture-regression/test-results/melee-body-Dense-mixed-for-79905-al-space-on-every-row-at-1x-chromium/formation-1x.json",
+      "sha256": "f1561a7fa3dc47e459f50e7be922779117eb99ad42d5cca7d7145272023fa267",
+      "speed": 1,
+      "units": 24,
+      "samples": 1389,
+      "minFriendlyBodyGap": 3.366666666667925,
+      "minOpponentBodyGap": 5.333333333343489,
+      "maxRowDrift": 0,
+      "moved": true
+    }
+  ],
+  "logs": [
+    {
+      "path": "art/qa/fix-all-final-20260912/fixture-regression/browser-results.json",
+      "sha256": "4d51d2b06c8ede38ef19ad3331886fa4b383cc1575d887816a7f861690cea085"
+    },
+    {
+      "path": "art/qa/fix-all-final-20260912/fixture-regression/browser.stdout.log",
+      "sha256": "add3eee4e46e2246a173b8025a49b6a0e39c1d0b9f6eec8fba40ee53f4194f4e"
+    },
+    {
+      "path": "art/qa/fix-all-final-20260912/fixture-regression/browser.stderr.log",
+      "sha256": "83d9567f80a44e59ddc0dadc6032e330974b3674846448acc13a212780ba4463"
+    },
+    {
+      "path": "art/qa/fix-all-final-20260912/fixture-regression/browser.exit-code.txt",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    }
+  ],
+  "limits": "This is a technical24-unit formation fixture, including the existing nonlethal test HP; not a self-play match. No game product code or balance value was changed."
+}

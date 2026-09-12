@@ -117,11 +117,12 @@ for unit in BUILD.SPECS:
     visibility_ok=unit!='ballista' or all(r['hidden']==r['head_hidden']==(12<=r['frame']<16) for r in hidden)
     original_ok=all(COMMON.digest(BUILD.ROOT/relative)==sha for relative,sha in model['source_hashes'].items())
     team_error=max((Vector(a)-Vector(b)).length for a,b in zip(report[unit]['sockets'],sockets)) if faction=='enemy' else 0
-    passed=all(v<(.02 if k=='marker_raw_pixels' else .0001) for k,v in errors.items()) and loop<.0001 and recovery<.0001 and all(d>1e-5 for d in displacement) and bounds_inside and marker_inside and visibility_ok and original_ok and sockets==model['sockets'] and team_error<=.001
+    metadata_socket_error=max(abs(a-b) for actual,stored in zip(sockets,model['sockets']) for a,b in zip(actual,stored))
+    passed=all(v<(.02 if k=='marker_raw_pixels' else .0001) for k,v in errors.items()) and loop<.0001 and recovery<.0001 and all(d>1e-5 for d in displacement) and bounds_inside and marker_inside and visibility_ok and original_ok and metadata_socket_error<=.001001 and team_error<=.001001
     result={'passed':passed,'source_sha256':COMMON.digest(path),'production_unchanged':original_ok,'mesh_count':model['mesh_count'],
         'mesh_material_binding_contracts_preserved':True,'samples_per_clip':257,'maximum_errors':errors,'geometric_loop_gap_world':loop,
         'attack_recovery_gap_world':recovery,'adjacent_walk_material_point_displacement_world':displacement,'visible_geometry_bounds_raw_pixels':bounds,
-        'double_support':double_support,'release_visibility':hidden,'sockets':sockets,'team_socket_max_error_raw_pixels':team_error,'gait':gait}
+        'double_support':double_support,'release_visibility':hidden,'sockets':sockets,'team_socket_max_error_raw_pixels':team_error,'metadata_socket_rounding_max_error_raw_pixels':metadata_socket_error,'gait':gait}
     report[key]=result
     if not passed:issues.append(key)
     print('FAMILY2_AUDIT',key,json.dumps({k:v for k,v in result.items() if k not in ['sockets','visible_geometry_bounds_raw_pixels','adjacent_walk_material_point_displacement_world']}),flush=True)

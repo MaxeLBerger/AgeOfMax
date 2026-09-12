@@ -1,0 +1,41 @@
+{
+  "unit": "musketeer",
+  "team": "player",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-musketeer.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-musketeer.blend",
+  "sourceSha256": "325158c973967714e6361e52765f15118cd448d87ca939ad0d1a636d0063f7d6",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-musketeer.blend",
+  "sha256": "1475d5d64da45c25f03847ed284d52451c8291851b82c18fbb7eedef472a6396",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "musketeer animation rig": "Study musketeer / walk / musketeer animation rig",
+      "Weapon muzzle / runtime socket": "Study musketeer / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "musketeer animation rig": "Study musketeer / attack / musketeer animation rig",
+      "Weapon muzzle / runtime socket": "Study musketeer / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "musketeer animation rig": "Reaction musketeer / hit / musketeer animation rig"
+    },
+    "death": {
+      "musketeer animation rig": "Reaction musketeer / death / musketeer animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

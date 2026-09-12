@@ -1,4 +1,5 @@
 import Phaser from 'phaser';
+import { menuRange } from '../ui/MenuAccessView';
 import { MusicManager } from '../utils/MusicManager';
 import { UI, displayText, loadGameSettings, saveGameSettings, menuBackdrop, menuButton, menuHeader, menuKeyboard, uiText, type GameSettings, type MenuButton } from '../ui/theme';
 
@@ -35,12 +36,12 @@ export class SettingsScene extends Phaser.Scene {
     this.saveStatus.setText(persisted ? 'Einstellungen gespeichert.' : 'Für diese Sitzung gespeichert. Gerätespeicher nicht verfügbar.');
   }
 
-  private smallButton(x: number, y: number, label: string, action: () => void): void {
+  private smallButton(x: number, y: number, label: string, action: () => void, accessLabel: string): void {
     const area = this.add.rectangle(x, y, 38, 38, UI.panelHover).setStrokeStyle(1, UI.line).setInteractive({ useHandCursor: true });
     const text = uiText(this, x, y - 1, label, 24, UI.text).setOrigin(0.5);
     const focus = (active: boolean) => area.setStrokeStyle(active ? 2 : 1, active ? UI.gold : UI.line);
     area.on('pointerover', () => focus(true)).on('pointerout', () => focus(false)).on('pointerdown', action);
-    this.buttons.push({ area, label: text, focus, activate: action });
+    this.buttons.push({ area, label: text, focus, activate: action, accessLabel });
   }
 
   private createSlider(y: number, title: string, description: string, key: 'musicVolume' | 'sfxVolume'): void {
@@ -63,8 +64,9 @@ export class SettingsScene extends Phaser.Scene {
     };
     trackTarget.on('pointerdown', (pointer: Phaser.Input.Pointer) => change((pointer.worldX - x) / width));
     handle.on('drag', (_pointer: Phaser.Input.Pointer, dragX: number) => change((dragX - x) / width));
-    this.smallButton(399, y, '−', () => change(this.settings[key] - 0.1));
-    this.smallButton(757, y, '+', () => change(this.settings[key] + 0.1));
+    this.smallButton(399, y, '−', () => change(this.settings[key] - 0.1), title + ' leiser');
+    this.smallButton(757, y, '+', () => change(this.settings[key] + 0.1), title + ' lauter');
+    menuRange(this, { label: key === 'musicVolume' ? 'Musiklautstärke' : 'Effektlautstärke', area: trackTarget, value: () => this.settings[key], change });
   }
 
   private createMotionToggle(): void {
@@ -75,6 +77,8 @@ export class SettingsScene extends Phaser.Scene {
       button.label.setText(this.settings.reducedMotion ? 'Ein' : 'Aus');
       this.persist();
     });
+    button.accessLabel = 'Bewegung reduzieren';
+    button.accessPressed = () => this.settings.reducedMotion;
     this.buttons.push(button);
   }
 }

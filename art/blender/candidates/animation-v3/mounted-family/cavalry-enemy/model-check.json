@@ -1,0 +1,585 @@
+{
+  "passed": true,
+  "unit": "cavalry",
+  "faction": "enemy",
+  "source_hashes": {
+    "source": "46541e9488faaaf07ed7a2c1b478a16c234a1a446b6488348d76ae2458a78134",
+    "sheet": "595f5b16d7ca10a7019d30f58f21150abbd7c9c428a78e23ddc9dcc936b35e5f",
+    "sockets": "40f9fe76b2dd2d54b9a4161df792571ce9d83a900e5c6ee36a699743a29444a4"
+  },
+  "production_unchanged": true,
+  "actions": {
+    "walk": {
+      "Mounted study / body and saddle": "Mounted cavalry-enemy / walk / Mounted study / body and saddle",
+      "cavalry animation rig": "Mounted cavalry-enemy / walk / cavalry animation rig",
+      "Weapon muzzle / runtime socket": "Mounted cavalry-enemy / walk / Weapon muzzle / runtime socket",
+      "Cloven hoof": "Mounted cavalry-enemy / walk / Cloven hoof",
+      "Lower mount leg": "Mounted cavalry-enemy / walk / Lower mount leg",
+      "Mount knee": "Mounted cavalry-enemy / walk / Mount knee",
+      "Upper mount leg": "Mounted cavalry-enemy / walk / Upper mount leg",
+      "Cloven hoof.001": "Mounted cavalry-enemy / walk / Cloven hoof.001",
+      "Lower mount leg.001": "Mounted cavalry-enemy / walk / Lower mount leg.001",
+      "Mount knee.001": "Mounted cavalry-enemy / walk / Mount knee.001",
+      "Upper mount leg.001": "Mounted cavalry-enemy / walk / Upper mount leg.001",
+      "Cloven hoof.002": "Mounted cavalry-enemy / walk / Cloven hoof.002",
+      "Lower mount leg.002": "Mounted cavalry-enemy / walk / Lower mount leg.002",
+      "Mount knee.002": "Mounted cavalry-enemy / walk / Mount knee.002",
+      "Upper mount leg.002": "Mounted cavalry-enemy / walk / Upper mount leg.002",
+      "Cloven hoof.003": "Mounted cavalry-enemy / walk / Cloven hoof.003",
+      "Lower mount leg.003": "Mounted cavalry-enemy / walk / Lower mount leg.003",
+      "Mount knee.003": "Mounted cavalry-enemy / walk / Mount knee.003",
+      "Upper mount leg.003": "Mounted cavalry-enemy / walk / Upper mount leg.003",
+      "Flowing horse tail": "Mounted cavalry-enemy / walk / Flowing horse tail"
+    },
+    "attack": {
+      "Mounted study / body and saddle": "Mounted cavalry-enemy / attack / Mounted study / body and saddl",
+      "cavalry animation rig": "Mounted cavalry-enemy / attack / cavalry animation rig",
+      "Weapon muzzle / runtime socket": "Mounted cavalry-enemy / attack / Weapon muzzle / runtime socket",
+      "Cloven hoof": "Mounted cavalry-enemy / attack / Cloven hoof",
+      "Lower mount leg": "Mounted cavalry-enemy / attack / Lower mount leg",
+      "Mount knee": "Mounted cavalry-enemy / attack / Mount knee",
+      "Upper mount leg": "Mounted cavalry-enemy / attack / Upper mount leg",
+      "Cloven hoof.001": "Mounted cavalry-enemy / attack / Cloven hoof.001",
+      "Lower mount leg.001": "Mounted cavalry-enemy / attack / Lower mount leg.001",
+      "Mount knee.001": "Mounted cavalry-enemy / attack / Mount knee.001",
+      "Upper mount leg.001": "Mounted cavalry-enemy / attack / Upper mount leg.001",
+      "Cloven hoof.002": "Mounted cavalry-enemy / attack / Cloven hoof.002",
+      "Lower mount leg.002": "Mounted cavalry-enemy / attack / Lower mount leg.002",
+      "Mount knee.002": "Mounted cavalry-enemy / attack / Mount knee.002",
+      "Upper mount leg.002": "Mounted cavalry-enemy / attack / Upper mount leg.002",
+      "Cloven hoof.003": "Mounted cavalry-enemy / attack / Cloven hoof.003",
+      "Lower mount leg.003": "Mounted cavalry-enemy / attack / Lower mount leg.003",
+      "Mount knee.003": "Mounted cavalry-enemy / attack / Mount knee.003",
+      "Upper mount leg.003": "Mounted cavalry-enemy / attack / Upper mount leg.003",
+      "Flowing horse tail": "Mounted cavalry-enemy / attack / Flowing horse tail"
+    }
+  },
+  "gait": {
+    "nominalSpeedPxPerSecond": 67,
+    "referenceDisplayScale": 0.51,
+    "cycleDistancePixels": 34.84,
+    "nominalCycleDurationMs": 520,
+    "motionKind": "mounted",
+    "stanceFraction": 0.6,
+    "doubleSupportFrames": [
+      0,
+      4
+    ]
+  },
+  "sockets": [
+    [
+      211.328,
+      93.921
+    ],
+    [
+      211.073,
+      93.553
+    ],
+    [
+      210.964,
+      94.366
+    ],
+    [
+      211.073,
+      94.209
+    ],
+    [
+      211.328,
+      93.921
+    ],
+    [
+      211.575,
+      95.345
+    ],
+    [
+      211.674,
+      96.901
+    ],
+    [
+      211.575,
+      96.001
+    ],
+    [
+      211.328,
+      93.921
+    ],
+    [
+      214.728,
+      108.802
+    ],
+    [
+      215.172,
+      125.649
+    ],
+    [
+      223.461,
+      133.191
+    ],
+    [
+      236.863,
+      143.549
+    ],
+    [
+      230.805,
+      131.568
+    ],
+    [
+      222.997,
+      120.53
+    ],
+    [
+      216.538,
+      105.595
+    ]
+  ],
+  "topology_and_materials_preserved": true,
+  "weapon_extension": {
+    "method": "Actual cylinder axis; shaft stretches from fixed rear endpoint, head/socket/bindings rigidly translated",
+    "axis_in_rider_rig": [
+      0.883787989616394,
+      2.518655506378309e-08,
+      0.46788761019706726
+    ],
+    "extension_in_rider_rig": 1.5,
+    "extension_world": 0.9599999451885608,
+    "original_shaft_length_in_rider_rig": 1.9235390728486568,
+    "shaft_longitudinal_scale": 1.7798125970888554,
+    "modified_object_transforms": [
+      "Long ash spear",
+      "Spear socket",
+      "Knapped spearhead"
+    ],
+    "original_world_matrices": {
+      "Long ash spear": [
+        [
+          -2.7975287864023812e-08,
+          -0.29944807291030884,
+          0.5656242966651917,
+          0.07600000500679016
+        ],
+        [
+          0.6399999856948853,
+          -2.934286058575708e-08,
+          1.6119395596092545e-08,
+          -0.2239999920129776
+        ],
+        [
+          1.8390803546708412e-08,
+          0.5656242966651917,
+          0.29944807291030884,
+          1.8883998394012451
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Spear socket": [
+        [
+          4.831865396681678e-08,
+          -0.2994483411312103,
+          0.5656241774559021,
+          0.5591999292373657
+        ],
+        [
+          0.6399999856948853,
+          8.804708073739675e-08,
+          -8.059039657837275e-09,
+          -0.2239999920129776
+        ],
+        [
+          -7.404420188095173e-08,
+          0.5656241774559021,
+          0.2994483411312103,
+          2.147599697113037
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Knapped spearhead": [
+        [
+          0.6399999856948853,
+          0.0,
+          0.0,
+          -0.18000000715255737
+        ],
+        [
+          0.0,
+          0.6399999856948853,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.6399999856948853,
+          1.0499999523162842
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "rest_world_matrices": {
+      "Long ash spear": [
+        [
+          -2.7975287864023812e-08,
+          -0.299448162317276,
+          1.0067051649093628,
+          0.5002181529998779
+        ],
+        [
+          0.6399999856948853,
+          -3.768220224742436e-08,
+          2.0831729230508245e-08,
+          -0.2239999771118164
+        ],
+        [
+          2.78267009434785e-08,
+          0.5656243562698364,
+          0.5329615473747253,
+          2.1129860877990723
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Spear socket": [
+        [
+          2.0090654118121165e-07,
+          -0.2994484007358551,
+          0.5656241178512573,
+          1.4076364040374756
+        ],
+        [
+          0.6399999856948853,
+          2.086269290657583e-07,
+          -1.1687476586530465e-07,
+          -0.22399994730949402
+        ],
+        [
+          -1.2969759666248137e-07,
+          0.5656241178512573,
+          0.2994484007358551,
+          2.596771717071533
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Knapped spearhead": [
+        [
+          0.6399999856948853,
+          0.0,
+          0.0,
+          0.6684364080429077
+        ],
+        [
+          0.0,
+          0.6399999856948853,
+          0.0,
+          2.4179094282317237e-08
+        ],
+        [
+          0.0,
+          0.0,
+          0.6399999856948853,
+          1.4991719722747803
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "topology_hashes": {
+    "Arched equine neck": "c30f79d4a1303fd363738067a2d2ada5c9bee53c50b44db24e91b7fd2063be68",
+    "Boot sole": "c5e2e782f3e5af5419a58a712c0d9006fbb668c31db6912299ba3fe2eeee835e",
+    "Boot sole.001": "c5e2e782f3e5af5419a58a712c0d9006fbb668c31db6912299ba3fe2eeee835e",
+    "Broad leather girdle": "9f773923399b6b4f96d2d605ecb73c584f406cd401f776beeadac490ce51c01a",
+    "Bronze belt buckle": "6c86794ac6fb0d75493ea7059fbfe823e6fb497ed8c4393758b9cde4f1e33318",
+    "Calf": "8f5ee8142f33b88e025c2657af4ca63c9ed0607e114bec5334c312ed4b6b34d3",
+    "Calf.001": "8f5ee8142f33b88e025c2657af4ca63c9ed0607e114bec5334c312ed4b6b34d3",
+    "Cloven hoof": "48bcff699a35c9b10c39ea8a8ccdb4a6307739c9f98b2d5bb16a2d282f694627",
+    "Cloven hoof.001": "bddf11d71fd279a252520a70fe9f0e998157254b9ec9462e9f92fe27493501c4",
+    "Cloven hoof.002": "dae5a7f00d3223642212a3cb17de16683c44acd0694b6438f4c68c84da871f15",
+    "Cloven hoof.003": "cd47544708b5f424675efd33a20c48b651c430348e9e7e0889c000289a47c2d1",
+    "Cocked hat crown": "0678027a00593f160a88435b7d0a7bbdc7e0382afa8625464c1a17f804f698a4",
+    "Deltoid": "eccd89c4e3424f11a1ce387c06cff10a9147cd3a90ba46382e3ba222977e5a3b",
+    "Deltoid.001": "a827cedb30d25d211d7cd6685b1814dfa11dbf5c81027449ebfa256751ade487",
+    "Ear": "d10d71ad15642b1cd5c62866e0fbc47e38e60926f3414c9fca2f4610f154e123",
+    "Elbow": "b88ee5904d689c7532f0ecf561bcbc82dda15f52f3cac75cfa4d1952f58277a8",
+    "Elbow.001": "57efb94f21b1ace00f9e87dba0fb53bb34dcee9d919cf6139256cf0f109ab179",
+    "Eye glint": "3c14bc4c900b9c51f18da4f9748acbafe1c96994cc8acaa4910f7ff902263243",
+    "Eye glint.001": "f2438e7a8a538dee41ebb04c6799830b65bdc08506c43104186c4e5e9f69e38f",
+    "Eye pupil": "2fecf87ff2159c7ab990fa5cad2cc1f287360ae6fd91b08ed58838a4009f5ad7",
+    "Eye pupil.001": "28d8ac2c6b0d7fdc940d4755fe40ea20b62ce0439ac64a7c3750eb0dbf353533",
+    "Eye socket": "14404837215a88e5937cf35a9da8f53fe4e1d5e94c48b58ff69135bf39f7c2dc",
+    "Eye socket.001": "ff78a105dbaccb36fb347c87751b85c43aa4c0ab401218cdc81d38d2c9ee9bf7",
+    "Fingers": "2163ac85a18be4a07d4148012c4e9bda17e6276666e12939a655ee8f993f928e",
+    "Fingers.001": "2163ac85a18be4a07d4148012c4e9bda17e6276666e12939a655ee8f993f928e",
+    "Fingers.002": "2163ac85a18be4a07d4148012c4e9bda17e6276666e12939a655ee8f993f928e",
+    "Fingers.003": "2163ac85a18be4a07d4148012c4e9bda17e6276666e12939a655ee8f993f928e",
+    "Fingers.004": "2163ac85a18be4a07d4148012c4e9bda17e6276666e12939a655ee8f993f928e",
+    "Fingers.005": "2163ac85a18be4a07d4148012c4e9bda17e6276666e12939a655ee8f993f928e",
+    "Forearm": "520d1f0ccdbbe48781c6a8b5804a0b983f2a6da56c4407a9d331ba7e85e52db7",
+    "Forearm.001": "520d1f0ccdbbe48781c6a8b5804a0b983f2a6da56c4407a9d331ba7e85e52db7",
+    "Gold tabard hem": "b43457042d36c35ec01d971226a28581a0a4e9ccabf34cbf23e142880aa22a80",
+    "Hand": "276e4cb4bdb0e3acfb21db19e35f6622c8a23c4ac623e719b317bfe0111f3d00",
+    "Hand.001": "2e0981ac3b6e9a654a55225d6f13422bcd169828f71063e44cdf8fb8808608a0",
+    "Hat braid": "0caec161d40bff1975483e4b3b2312814610dc764405c00edc70c03954414ea1",
+    "Horse ear": "7ceac9009d56f40bb3123c9e7133f29150a8b9016fc644918f1d44f4f5aa84b4",
+    "Horse ear.001": "69b5dac8f35d68de84556da1a8d02c0e06c7a278f1267bedeea4cb0915d47cab",
+    "Horse head": "5bf1085c55d74fc8fc2c8918631b94170e453185105eda4b0a41405917ce0612",
+    "Jaw": "1292a21d9f6dc4b1de0f57efcfbea0474b65fc9cef8f3ba02b0f12b095fa71e5",
+    "Knapped spearhead": "8972073b0288b5c54df1a310bb5f9b341527b6df9a6127d846b773e4aa1faa36",
+    "Knee": "fbf4652904f16542063090878c0832ca9a94d027066151c777935e0fafcf8c35",
+    "Knee.001": "d53ea0f684cd7f66466f7a54f6ec53bdb3e0dfc090ff557036b7ed666133971e",
+    "Leather boot": "b57a4fb76afe8b7ef7ca4fb01e8b3f7897c6dfbadaeeada6c2d5269804c9df7f",
+    "Leather boot.001": "b88ee5904d689c7532f0ecf561bcbc82dda15f52f3cac75cfa4d1952f58277a8",
+    "Leather saddle": "42ebbbe5e7726a8570f2279d5ef4ebad2e05e167d100ff4a1ccc4713cf425c7b",
+    "Leather vambrace": "afb6378ead8536995051c157d6d59e295e1bb800aa2ce0bf64caa71c98bd4daa",
+    "Leather vambrace.001": "afb6378ead8536995051c157d6d59e295e1bb800aa2ce0bf64caa71c98bd4daa",
+    "Leg binding": "be674cad9ed93b92d12c1fc4c2445d8658735830c0be689336ebb65575ce1303",
+    "Leg binding.001": "be674cad9ed93b92d12c1fc4c2445d8658735830c0be689336ebb65575ce1303",
+    "Leg binding.002": "be674cad9ed93b92d12c1fc4c2445d8658735830c0be689336ebb65575ce1303",
+    "Leg binding.003": "be674cad9ed93b92d12c1fc4c2445d8658735830c0be689336ebb65575ce1303",
+    "Long ash spear": "36720db48ec6ebd3c7ece9a080f2ed90a20482f6253645bdbce1a43ab9811f72",
+    "Lower mount leg": "05df7bd1302dd2aad0e91eb13abcdbec3021bd907245ac442cea6223e2c0b8ee",
+    "Lower mount leg.001": "05df7bd1302dd2aad0e91eb13abcdbec3021bd907245ac442cea6223e2c0b8ee",
+    "Lower mount leg.002": "05df7bd1302dd2aad0e91eb13abcdbec3021bd907245ac442cea6223e2c0b8ee",
+    "Lower mount leg.003": "05df7bd1302dd2aad0e91eb13abcdbec3021bd907245ac442cea6223e2c0b8ee",
+    "Mount breast": "5bf1085c55d74fc8fc2c8918631b94170e453185105eda4b0a41405917ce0612",
+    "Mount eye": "71d49f4237acb131a396c602f308e618ee185652212138f0909c2cd23e30fb5e",
+    "Mount eye.001": "9c12cdd23212311a5d21525030946f72235177da70a21323e1057804b56fc1c3",
+    "Mount knee": "2ccd28cb3b8f655446fc376f34e563c8963ff5ee26e249a8f52edfb8188cbbde",
+    "Mount knee.001": "8722d5e5e9ad14fc7658f1e7c6d7d3350196fe685663137b15b25418649c8b94",
+    "Mount knee.002": "52d4db329f339ae7169197e21629dc50e2683e92bf2cd300f461c471bfb39d0c",
+    "Mount knee.003": "95aa345b53c15a6a17ee4bc0e9406890391c3a22be71b05f27eab687f9fc7b3c",
+    "Moustache": "40ce427409c576201b1eee904d3cf26ef2c6046ba35f8e5667880de113e152f9",
+    "Mouth": "1b986134545cb573b645668d37a206fa0f1d76df8a6873a4e7b9daa73c8a3585",
+    "Neck": "c1014be994a4a04f20a1861b369043192236a28da2b9bd7b9c3f601f266ca3a3",
+    "Nose": "00f48fa60cd1daeba047ff2549d8fb060292bb79784348a6e209fbf413d5dcd3",
+    "Ostrich feather": "af940441bc2626f65b0cf81d3d1d60c103998ac03389451521dfee5651225573",
+    "Powerful haunch": "b241066b869b6a6817bdfc8d79a754d07d800e09452f55e6e9367d92742d3b67",
+    "Saddle blanket": "a6848bb43251670ec499452d8597127b68844954e317ff5e023cf8b1493ca4d7",
+    "Sculpted brow": "fed37d7fef1f60161b64d18a72783f2a420ba084de8920d612d487cc37075333",
+    "Sculpted brow.001": "fed37d7fef1f60161b64d18a72783f2a420ba084de8920d612d487cc37075333",
+    "Sculpted chest waist and shoulders": "dccad04689e687e3bd4b5c920becab928de46d12120d6f3d191368b203d892ac",
+    "Sculpted mount ribcage": "8722d5e5e9ad14fc7658f1e7c6d7d3350196fe685663137b15b25418649c8b94",
+    "Sculpted skull": "9528c0c1c5ffe52aa3b16a69e52bad95fe744ec2b7b4d74fc6bf07366e9cc129",
+    "Shaped pelvis": "cb5629077fddb3d9b1a9dd06185b8766afa74be6f82389eeb1aaba92e48959a4",
+    "Shaped thigh": "d9fc5b73fe7a7fdb58965631a3d753635afbe5da66c92c2401c5998bfd92547f",
+    "Shaped thigh.001": "d9fc5b73fe7a7fdb58965631a3d753635afbe5da66c92c2401c5998bfd92547f",
+    "Spear socket": "27efdeb337c592ef5a37f748918900a419b28d8892d032242037af3b75251a75",
+    "Split tailored tabard": "b9fa0306cf93ce809dc4a6ee8800a77d50b290ee606a02eeafdc6c5b1a25d5ec",
+    "Split tailored tabard.001": "6024a57b2af299ab600b314fd430a9a52d7eea74ef301dc0d403311c21ce5a5f",
+    "Sweeping felt hat brim": "bddf11d71fd279a252520a70fe9f0e998157254b9ec9462e9f92fe27493501c4",
+    "Upper arm": "d1a0ea6dc7aec3a0682ba1110d72817bf4369be60c45bcea5bc9e26ca730d1ca",
+    "Upper arm.001": "d1a0ea6dc7aec3a0682ba1110d72817bf4369be60c45bcea5bc9e26ca730d1ca",
+    "Upper mount leg": "92b5729fb1513a90fd830ab79e2d38d6a7ae3dbb7f9eee9b746569c740468ba1",
+    "Upper mount leg.001": "92b5729fb1513a90fd830ab79e2d38d6a7ae3dbb7f9eee9b746569c740468ba1",
+    "Upper mount leg.002": "92b5729fb1513a90fd830ab79e2d38d6a7ae3dbb7f9eee9b746569c740468ba1",
+    "Upper mount leg.003": "92b5729fb1513a90fd830ab79e2d38d6a7ae3dbb7f9eee9b746569c740468ba1",
+    "Velvet muzzle": "152228eae09bf1297e66b6c228166238377d786dd9b6cc4523d8a605cbe2bc09",
+    "Wind folded cloak": "08bd23a3fc6a2495379594497d16de3a9bd2363b459661e1ca0babde92c9dfd8"
+  },
+  "original_bones_preserved": {
+    "root": [
+      [
+        0.0,
+        0.0,
+        0.11999999731779099
+      ],
+      [
+        0.0,
+        0.0,
+        1.0299999713897705
+      ],
+      null
+    ],
+    "spine": [
+      [
+        0.0,
+        0.0,
+        1.0299999713897705
+      ],
+      [
+        0.0,
+        0.0,
+        1.840000033378601
+      ],
+      "root"
+    ],
+    "head": [
+      [
+        0.0,
+        0.0,
+        1.840000033378601
+      ],
+      [
+        0.0,
+        0.0,
+        2.3399999141693115
+      ],
+      "spine"
+    ],
+    "arm.near": [
+      [
+        0.0,
+        -0.32199999690055847,
+        1.7799999713897705
+      ],
+      [
+        0.03500000014901161,
+        -0.3564999997615814,
+        1.3700000047683716
+      ],
+      "spine"
+    ],
+    "forearm.near": [
+      [
+        0.03500000014901161,
+        -0.3564999997615814,
+        1.3700000047683716
+      ],
+      [
+        0.33000001311302185,
+        -0.3449999988079071,
+        1.149999976158142
+      ],
+      "arm.near"
+    ],
+    "arm.far": [
+      [
+        0.0,
+        0.32199999690055847,
+        1.7799999713897705
+      ],
+      [
+        0.03500000014901161,
+        0.3564999997615814,
+        1.3700000047683716
+      ],
+      "spine"
+    ],
+    "forearm.far": [
+      [
+        0.03500000014901161,
+        0.3564999997615814,
+        1.3700000047683716
+      ],
+      [
+        0.33000001311302185,
+        0.3449999988079071,
+        1.149999976158142
+      ],
+      "arm.far"
+    ],
+    "thigh.near": [
+      [
+        0.0,
+        -0.23000000417232513,
+        1.0299999713897705
+      ],
+      [
+        0.0,
+        -0.23000000417232513,
+        0.5699999928474426
+      ],
+      "root"
+    ],
+    "shin.near": [
+      [
+        0.0,
+        -0.23000000417232513,
+        0.5699999928474426
+      ],
+      [
+        0.03999999910593033,
+        -0.23000000417232513,
+        0.14000000059604645
+      ],
+      "thigh.near"
+    ],
+    "thigh.far": [
+      [
+        0.0,
+        0.23000000417232513,
+        1.0299999713897705
+      ],
+      [
+        0.0,
+        0.23000000417232513,
+        0.5699999928474426
+      ],
+      "root"
+    ],
+    "shin.far": [
+      [
+        0.0,
+        0.23000000417232513,
+        0.5699999928474426
+      ],
+      [
+        0.03999999910593033,
+        0.23000000417232513,
+        0.14000000059604645
+      ],
+      "thigh.far"
+    ]
+  },
+  "cycle_distance_world": 1.1474571488794028,
+  "bearing_feet": [
+    [
+      "Cloven hoof"
+    ],
+    [
+      "Cloven hoof.001"
+    ],
+    [
+      "Cloven hoof.002"
+    ],
+    [
+      "Cloven hoof.003"
+    ]
+  ],
+  "foot_offsets": [
+    0,
+    0.5,
+    0.5,
+    0
+  ],
+  "forelimb_feet": [],
+  "weapon_grip_rest": [
+    0.4000000059604645,
+    -0.3499999940395355,
+    1.309999942779541
+  ],
+  "weapon_bone": "mounted.weapon",
+  "shield": false,
+  "shield_grip_rest": [
+    0.20000000298023224,
+    -0.48500001430511475,
+    1.4299999475479126
+  ],
+  "anatomy_change": "Four original leg chains articulated individually, diagonal trot pairs"
+}

@@ -1,0 +1,113 @@
+{
+  "unit": "knight",
+  "team": "player",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-knight.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-knight.blend",
+  "sourceSha256": "274513d89ec13a9dd64639e2068f5c58aa3d3d11ec02602428135199503aae73",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-knight.blend",
+  "sha256": "0ec351f9cfde05916c3f7e60d2699ef34cf76d218d16d7d7920fc2998792b3f9",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "Mounted study / body and saddle": "Mounted knight / walk / Mounted study / body and saddle",
+      "knight animation rig": "Mounted knight / walk / knight animation rig",
+      "Weapon muzzle / runtime socket": "Mounted knight / walk / Weapon muzzle / runtime socket",
+      "Cloven hoof": "Mounted knight / walk / Cloven hoof",
+      "Lower mount leg": "Mounted knight / walk / Lower mount leg",
+      "Mount knee": "Mounted knight / walk / Mount knee",
+      "Upper mount leg": "Mounted knight / walk / Upper mount leg",
+      "Cloven hoof.001": "Mounted knight / walk / Cloven hoof.001",
+      "Lower mount leg.001": "Mounted knight / walk / Lower mount leg.001",
+      "Mount knee.001": "Mounted knight / walk / Mount knee.001",
+      "Upper mount leg.001": "Mounted knight / walk / Upper mount leg.001",
+      "Cloven hoof.002": "Mounted knight / walk / Cloven hoof.002",
+      "Lower mount leg.002": "Mounted knight / walk / Lower mount leg.002",
+      "Mount knee.002": "Mounted knight / walk / Mount knee.002",
+      "Upper mount leg.002": "Mounted knight / walk / Upper mount leg.002",
+      "Cloven hoof.003": "Mounted knight / walk / Cloven hoof.003",
+      "Lower mount leg.003": "Mounted knight / walk / Lower mount leg.003",
+      "Mount knee.003": "Mounted knight / walk / Mount knee.003",
+      "Upper mount leg.003": "Mounted knight / walk / Upper mount leg.003",
+      "Flowing horse tail": "Mounted knight / walk / Flowing horse tail"
+    },
+    "attack": {
+      "Mounted study / body and saddle": "Mounted knight / attack / Mounted study / body and saddle",
+      "knight animation rig": "Mounted knight / attack / knight animation rig",
+      "Weapon muzzle / runtime socket": "Mounted knight / attack / Weapon muzzle / runtime socket",
+      "Cloven hoof": "Mounted knight / attack / Cloven hoof",
+      "Lower mount leg": "Mounted knight / attack / Lower mount leg",
+      "Mount knee": "Mounted knight / attack / Mount knee",
+      "Upper mount leg": "Mounted knight / attack / Upper mount leg",
+      "Cloven hoof.001": "Mounted knight / attack / Cloven hoof.001",
+      "Lower mount leg.001": "Mounted knight / attack / Lower mount leg.001",
+      "Mount knee.001": "Mounted knight / attack / Mount knee.001",
+      "Upper mount leg.001": "Mounted knight / attack / Upper mount leg.001",
+      "Cloven hoof.002": "Mounted knight / attack / Cloven hoof.002",
+      "Lower mount leg.002": "Mounted knight / attack / Lower mount leg.002",
+      "Mount knee.002": "Mounted knight / attack / Mount knee.002",
+      "Upper mount leg.002": "Mounted knight / attack / Upper mount leg.002",
+      "Cloven hoof.003": "Mounted knight / attack / Cloven hoof.003",
+      "Lower mount leg.003": "Mounted knight / attack / Lower mount leg.003",
+      "Mount knee.003": "Mounted knight / attack / Mount knee.003",
+      "Upper mount leg.003": "Mounted knight / attack / Upper mount leg.003",
+      "Flowing horse tail": "Mounted knight / attack / Flowing horse tail"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "Mounted study / body and saddle": "Reaction knight / hit / Mounted study / body and saddle",
+      "knight animation rig": "Reaction knight / hit / knight animation rig",
+      "Cloven hoof": "Reaction knight / hit / Cloven hoof",
+      "Lower mount leg": "Reaction knight / hit / Lower mount leg",
+      "Mount knee": "Reaction knight / hit / Mount knee",
+      "Upper mount leg": "Reaction knight / hit / Upper mount leg",
+      "Cloven hoof.001": "Reaction knight / hit / Cloven hoof.001",
+      "Lower mount leg.001": "Reaction knight / hit / Lower mount leg.001",
+      "Mount knee.001": "Reaction knight / hit / Mount knee.001",
+      "Upper mount leg.001": "Reaction knight / hit / Upper mount leg.001",
+      "Cloven hoof.002": "Reaction knight / hit / Cloven hoof.002",
+      "Lower mount leg.002": "Reaction knight / hit / Lower mount leg.002",
+      "Mount knee.002": "Reaction knight / hit / Mount knee.002",
+      "Upper mount leg.002": "Reaction knight / hit / Upper mount leg.002",
+      "Cloven hoof.003": "Reaction knight / hit / Cloven hoof.003",
+      "Lower mount leg.003": "Reaction knight / hit / Lower mount leg.003",
+      "Mount knee.003": "Reaction knight / hit / Mount knee.003",
+      "Upper mount leg.003": "Reaction knight / hit / Upper mount leg.003",
+      "Flowing horse tail": "Reaction knight / hit / Flowing horse tail"
+    },
+    "death": {
+      "Mounted study / body and saddle": "Reaction knight / death / Mounted study / body and saddle",
+      "knight animation rig": "Reaction knight / death / knight animation rig",
+      "Cloven hoof": "Reaction knight / death / Cloven hoof",
+      "Lower mount leg": "Reaction knight / death / Lower mount leg",
+      "Mount knee": "Reaction knight / death / Mount knee",
+      "Upper mount leg": "Reaction knight / death / Upper mount leg",
+      "Cloven hoof.001": "Reaction knight / death / Cloven hoof.001",
+      "Lower mount leg.001": "Reaction knight / death / Lower mount leg.001",
+      "Mount knee.001": "Reaction knight / death / Mount knee.001",
+      "Upper mount leg.001": "Reaction knight / death / Upper mount leg.001",
+      "Cloven hoof.002": "Reaction knight / death / Cloven hoof.002",
+      "Lower mount leg.002": "Reaction knight / death / Lower mount leg.002",
+      "Mount knee.002": "Reaction knight / death / Mount knee.002",
+      "Upper mount leg.002": "Reaction knight / death / Upper mount leg.002",
+      "Cloven hoof.003": "Reaction knight / death / Cloven hoof.003",
+      "Lower mount leg.003": "Reaction knight / death / Lower mount leg.003",
+      "Mount knee.003": "Reaction knight / death / Mount knee.003",
+      "Upper mount leg.003": "Reaction knight / death / Upper mount leg.003",
+      "Flowing horse tail": "Reaction knight / death / Flowing horse tail"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

@@ -1,0 +1,310 @@
+{
+  "at": "2026-09-12T15:42:51.174Z",
+  "passed": true,
+  "scope": "Root individually inspected all five epoch overview JPGs, all 20 types and both factions. Authored falls are readable and faction materials stay coherent; this is no AAA acceptance or final in-game acceptance.",
+  "overviews": [
+    {
+      "file": "art/blender/candidates/reactions-v1/review/overview-stone.jpg",
+      "sha256": "9eba3ac41901af04c626e1b748fe1570373639c4f2713723e8851e87c24f7869"
+    },
+    {
+      "file": "art/blender/candidates/reactions-v1/review/overview-castle.jpg",
+      "sha256": "903610a70c90c5cea34a53c2f328cef259af10eb106cdbfd17e2c63f2f8eca76"
+    },
+    {
+      "file": "art/blender/candidates/reactions-v1/review/overview-renaissance.jpg",
+      "sha256": "4572f54b76e4be7ea130b5426e9e4d4a6a54f3fafc865728d6b330a072fc1359"
+    },
+    {
+      "file": "art/blender/candidates/reactions-v1/review/overview-modern.jpg",
+      "sha256": "8bd1fd186a2c831828d78411f9330853404b74ca838f25ae06f81334f7d898ac"
+    },
+    {
+      "file": "art/blender/candidates/reactions-v1/review/overview-future.jpg",
+      "sha256": "dbe27d94dc51885314bc6182e48f30490ed47348691fcd4bf5543ea244c69921"
+    }
+  ],
+  "sourcesUnchanged": true,
+  "files": [
+    {
+      "file": "reactions/clubman.png",
+      "bytes": 218701,
+      "sha256": "24753e6241c21f63356ed993a649f4bea48ce9c97bea4c1e7b6bd3360da0113a",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-clubman.blend",
+      "sourceSha256": "ede7f9323ee6236de4e4f023c6a20577635ea064ce8dd24153ac3d555a16ac77"
+    },
+    {
+      "file": "reactions-enemy/clubman.png",
+      "bytes": 217847,
+      "sha256": "c52ef842c5ae9aa025bdfb7b0c1dad3bf8bad1a250a23286a7741f36f5d62b6d",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-clubman-enemy.blend",
+      "sourceSha256": "3eb67bf18dd6883f78fd85ea56257ca878ff9ed4f3546caac8539812311d2f26"
+    },
+    {
+      "file": "reactions/spearman.png",
+      "bytes": 247675,
+      "sha256": "ed6ce3be9bd7548594564ddf10f10d472b1cac91efd54695a8c36fa1195bef23",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-spearman.blend",
+      "sourceSha256": "5af057e77dfb867b56cd2151e7c1d97f419f238e7c6849a01ee039facb7b8600"
+    },
+    {
+      "file": "reactions-enemy/spearman.png",
+      "bytes": 245268,
+      "sha256": "f1f42f7b5c17827d14693c8c7ada16d2904357a8a0d79479f04a8391c6b40116",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-spearman-enemy.blend",
+      "sourceSha256": "fc33398a0bd285fbedc51c8e64643af7607251ac91760783875e87db93b86e7a"
+    },
+    {
+      "file": "reactions/slinger.png",
+      "bytes": 213931,
+      "sha256": "87ce6dda055423c85ee559f5515d45ca8d4e2c4493ace3cbfa3f0d11dadc08f4",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-slinger.blend",
+      "sourceSha256": "ab206c3ad35cf275b3c856d54bd68758f4fa13a8535338575fe539906343fd43"
+    },
+    {
+      "file": "reactions-enemy/slinger.png",
+      "bytes": 213059,
+      "sha256": "d2aee1b55a3255371dbf23a4232e4ebb6f4a601ee1ab9f64ac8a447df4fef2c8",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-slinger-enemy.blend",
+      "sourceSha256": "31e5d4bef83645c1ff3a8edb54a71149f534486be27cb25b2ad052894dcc84aa"
+    },
+    {
+      "file": "reactions/dino-rider.png",
+      "bytes": 335785,
+      "sha256": "c0d66ba829b5e800ec4b3852156ab0d6453335cf8a60bf01ecf0f85d523597d9",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-dino-rider.blend",
+      "sourceSha256": "41aa3a15cfd0893f0fbfed7ca479b6d6cd7aaedc6063d26d6c9f8ae89f48ba28"
+    },
+    {
+      "file": "reactions-enemy/dino-rider.png",
+      "bytes": 335879,
+      "sha256": "8c5d97374e434fd342676f702c6034e88fd5e86f3a113cb02c28b47b9ace9015",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-dino-rider-enemy.blend",
+      "sourceSha256": "1f0b4175fcc28fc7b9b2b709227f65b8584561526821d8f4b880e7eda2daf56e"
+    },
+    {
+      "file": "reactions/swordsman.png",
+      "bytes": 263332,
+      "sha256": "732b7f9851c47f32a675b126c1a55c18c006375c5a37503918559046c3a8ca01",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-swordsman.blend",
+      "sourceSha256": "17f70991daf8a553c3bb8339657a79428743b264268ac3ef5bce4696c3f644ec"
+    },
+    {
+      "file": "reactions-enemy/swordsman.png",
+      "bytes": 261431,
+      "sha256": "68496cb3f57dfd5fecf8b2702f9e9288c054a7856426195e9420257bc177df49",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-swordsman-enemy.blend",
+      "sourceSha256": "8a68f6217cd3f2c1584591cd8d9eb27129cf9a1e12338254d010378c76d69c8d"
+    },
+    {
+      "file": "reactions/archer.png",
+      "bytes": 235107,
+      "sha256": "0bb2ee9f2b1b4c0f6f8e5380ef258cbc73c95ba35e57195fcb3c127d65fae9a4",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-archer.blend",
+      "sourceSha256": "46edffbe1172dbc04fcc79f0b67e320d92f8567ec2ece98c1d74eb84a0661e4a"
+    },
+    {
+      "file": "reactions-enemy/archer.png",
+      "bytes": 231893,
+      "sha256": "ef1980f447a7864bb391fe08d0f9dcdf6d361da113732edb6dd55c1ab4633592",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-archer-enemy.blend",
+      "sourceSha256": "ba7b6e572f6a04a8f0c5a18873d8df78af6d841f107291a6ba7ae708ed2f36c2"
+    },
+    {
+      "file": "reactions/knight.png",
+      "bytes": 313761,
+      "sha256": "95eb4bd9d7a230e0abd63a8e096ad886ccc1b5f669b09f4461bbca428f0c7df3",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-knight.blend",
+      "sourceSha256": "0ec351f9cfde05916c3f7e60d2699ef34cf76d218d16d7d7920fc2998792b3f9"
+    },
+    {
+      "file": "reactions-enemy/knight.png",
+      "bytes": 312347,
+      "sha256": "ebb5544a9f597332f1518bba1641880afc6d22ef8e5041ab3caca3eaabbfa2ea",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-knight-enemy.blend",
+      "sourceSha256": "91373da24e0184591beb0312f270a3d28ba880d0fad218c669b9e49aab7087e3"
+    },
+    {
+      "file": "reactions/ballista.png",
+      "bytes": 273847,
+      "sha256": "e4c5a98e29b9ecfe15bd0a70b75db6bcd1192fb962d191e688ed7215c9fe6b9b",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-ballista.blend",
+      "sourceSha256": "13041f1c4a9c048afcc156de5a374ea381a97a751396b71c56bbf94822c81cdb"
+    },
+    {
+      "file": "reactions-enemy/ballista.png",
+      "bytes": 273974,
+      "sha256": "df524f349b7a6b39335cf14945a093ed3aa72be1b7ab12a868eac8d394f2d132",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-ballista-enemy.blend",
+      "sourceSha256": "70123846688416d8d2ab90ee5c39d31cfe20b19afc3a9afe8869ce88d60fec10"
+    },
+    {
+      "file": "reactions/musketeer.png",
+      "bytes": 249687,
+      "sha256": "ec80c902c1197d676ac42a5ae7875f90fa3e34567b67e02959cffbc2b780240c",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-musketeer.blend",
+      "sourceSha256": "1475d5d64da45c25f03847ed284d52451c8291851b82c18fbb7eedef472a6396"
+    },
+    {
+      "file": "reactions-enemy/musketeer.png",
+      "bytes": 246130,
+      "sha256": "6c1f46ae35d0e14d73fb23b13b3777e431e0bbff7193963c0b30923c9fe6af10",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-musketeer-enemy.blend",
+      "sourceSha256": "c41498c074cd6eb36557bb0ab914e7bb7477c89acc242d1cde0518260923ee6a"
+    },
+    {
+      "file": "reactions/cavalry.png",
+      "bytes": 334435,
+      "sha256": "c69c0131c20e8872c03d69348f67b49d95995f04257ca6674cc93b4ac28315ac",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-cavalry.blend",
+      "sourceSha256": "701767a7fd9b130be74e6fb6d9812280a1a08c57ee9b6996b9a826b3c14f002e"
+    },
+    {
+      "file": "reactions-enemy/cavalry.png",
+      "bytes": 332959,
+      "sha256": "9d9b0156729ab57352a026aedce9ffba76c52ee9b25b3af37b99a23319b2318d",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-cavalry-enemy.blend",
+      "sourceSha256": "30ea7b0516c9d24dd4ad957c2fc26ca708f4eb61fb3dee116f5476763dd74c69"
+    },
+    {
+      "file": "reactions/cannon.png",
+      "bytes": 188462,
+      "sha256": "66832c7519a686bca15b5d7f63795dfbecf9db5e7d199baaa6892efad74086d2",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-cannon.blend",
+      "sourceSha256": "9da3a030e298066f9994586fd4a49446839d0880a17bd9be45ca57460e346826"
+    },
+    {
+      "file": "reactions-enemy/cannon.png",
+      "bytes": 188075,
+      "sha256": "5512c12032de7eebd7795b5609523664b1d9390f1d574c7ba0ee4ddbd7637226",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-cannon-enemy.blend",
+      "sourceSha256": "cdc85d280222f8f43aeb39e68f4524dfd16546074ff9de73ec77878e2734c645"
+    },
+    {
+      "file": "reactions/duelist.png",
+      "bytes": 243398,
+      "sha256": "c0256731f9d98c7315c63f4edfa52e3f95f629406a2e50e681aebc5da1626c19",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-duelist.blend",
+      "sourceSha256": "e191b50fee4eb32be8cc66e57f0e524811b8212bea1a0897293b10cd485f5b57"
+    },
+    {
+      "file": "reactions-enemy/duelist.png",
+      "bytes": 241651,
+      "sha256": "4e478576f6c1fa89e194fc8bebbcf5aee889c0e1d91e67cd91bf8e9d5fda3e91",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-duelist-enemy.blend",
+      "sourceSha256": "407053a44a37d7a32b6315bdf60820bfce7a8ea7040566eaae0ba316d3a1feb7"
+    },
+    {
+      "file": "reactions/rifleman.png",
+      "bytes": 223170,
+      "sha256": "9f6f0abbdfe789053e3044fe92d4a1a04c1ce17162a4e90045fd6ae45b693cca",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-rifleman.blend",
+      "sourceSha256": "bf7b309290e5e1b16531abc61289e2d2750e286a975d971a3955b125ff837294"
+    },
+    {
+      "file": "reactions-enemy/rifleman.png",
+      "bytes": 220801,
+      "sha256": "d950f96b39160980ddab733c6e6bd9aedbbc7e925e346347655908d0b146a0f2",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-rifleman-enemy.blend",
+      "sourceSha256": "fab540340f93d6ce3d3e871644db9590023e13c08a5ab0a20a65358334785021"
+    },
+    {
+      "file": "reactions/grenadier.png",
+      "bytes": 210050,
+      "sha256": "317e50886f3e3322c4301ceaab20c931f70f2337b2339b859c2c07821fb4de37",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-grenadier.blend",
+      "sourceSha256": "12edce3a10c14fb61a6b3005cd13ced630d7524b6f7bc9c2cc28d26a0cd79c40"
+    },
+    {
+      "file": "reactions-enemy/grenadier.png",
+      "bytes": 207955,
+      "sha256": "891c1c49a93522438f45e29fa354545995b210a292557eb02dce23b7d0f91ff2",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-grenadier-enemy.blend",
+      "sourceSha256": "72e77f7ed261f92607fc49dc7f2b749561131a5f16f9694440a1eb58a2bb8e1f"
+    },
+    {
+      "file": "reactions/tank.png",
+      "bytes": 297700,
+      "sha256": "c92ebed6c73c5c49158e0e6bf71c2d3ff434f6c74c553c3cac67408b1f083a35",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-tank.blend",
+      "sourceSha256": "3e2ab149819970e0e5815478f729c4d135d359ed8bbf97e65dfc43fb79341611"
+    },
+    {
+      "file": "reactions-enemy/tank.png",
+      "bytes": 293161,
+      "sha256": "6ea574eb1994af4087a6a2bd31b4b07350cf01bd57e8ca729460cf8f59f21bb4",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-tank-enemy.blend",
+      "sourceSha256": "01883f74669ba180dc668ef5c0245b47231cead1c3a4c38b325e4324cdd6b8d4"
+    },
+    {
+      "file": "reactions/sniper.png",
+      "bytes": 255228,
+      "sha256": "4b43dfd584c0a8c3e05eebb668efeb8bfc5b93d5edeb3ff998d4a5233f55cdda",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-sniper.blend",
+      "sourceSha256": "fb3ffebf8e83067a7b0da97b14cab5b600406d340e7fb31fbabdad589d9b1504"
+    },
+    {
+      "file": "reactions-enemy/sniper.png",
+      "bytes": 255089,
+      "sha256": "8843260dec5ddb16c796877916de7b60912f65ca7e27e87797ec58d0a1a904c0",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-sniper-enemy.blend",
+      "sourceSha256": "7c16e2d88a71b40fb01e9e4b55d8394ece4f3ce4b6a36fe06f9d73a1c30d1cb5"
+    },
+    {
+      "file": "reactions/laser-soldier.png",
+      "bytes": 230060,
+      "sha256": "9d936ede44cd7a5a720d64a19d5a898a4b7e85ece3d605ff35c7baa59b50b56d",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-laser-soldier.blend",
+      "sourceSha256": "93394c5581874c702ce1385e9a5a21b61db024087e49da38cb25228350f68159"
+    },
+    {
+      "file": "reactions-enemy/laser-soldier.png",
+      "bytes": 229415,
+      "sha256": "5941521b498d881a1cf724fd1e5b4f80a091459acdb43e88fb775f2f4264d766",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-laser-soldier-enemy.blend",
+      "sourceSha256": "746fc59e49567cde5ec9de62ba7775ff2561f2ad6d1b246a5e1721ddfc644ef8"
+    },
+    {
+      "file": "reactions/mech.png",
+      "bytes": 278069,
+      "sha256": "aa882a299ba322fa5f670e7d3645df955a5f0a2949b1ee24fc3f191b2023128b",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-mech.blend",
+      "sourceSha256": "76672187250f9a67f4b3fd15f3fc13a5ea80f4c089e02c85f4876028d299b1c5"
+    },
+    {
+      "file": "reactions-enemy/mech.png",
+      "bytes": 277899,
+      "sha256": "26e803a25e65b38ca0d21466b407640ac2939a6768b85c0272dab818fcef5cb3",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-mech-enemy.blend",
+      "sourceSha256": "9d106b0f8f692204972096aea775a2b34b422b2113cd6bf36317a39a6524163d"
+    },
+    {
+      "file": "reactions/plasma-trooper.png",
+      "bytes": 246259,
+      "sha256": "2cf98c14a9b442a323b660cfdefc140a847e569899f20b9b12e62770b02aebcd",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-plasma-trooper.blend",
+      "sourceSha256": "5e937075b3f87b0d96c57bcae0471d9b603a93f4830c71ad6844b0272e9ba108"
+    },
+    {
+      "file": "reactions-enemy/plasma-trooper.png",
+      "bytes": 245634,
+      "sha256": "7c0edd5f3e1707cba872b70b81c24b9348a3f978e673cc6364b2bde84f27a4a3",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-plasma-trooper-enemy.blend",
+      "sourceSha256": "aea93a398d02ea639f74e634392535ffadd97aaeb01936f2d9f81a54e00b54af"
+    },
+    {
+      "file": "reactions/super-heavy.png",
+      "bytes": 347340,
+      "sha256": "e7c3abab80230d3d5bb590a3bb7001bb9fc5961cc58671ffd6f89a8d03701a68",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-super-heavy.blend",
+      "sourceSha256": "1d866f958f00312bdeeb354c0f2b7cc08ae1e4259e38d7ece92e1a518c42cdce"
+    },
+    {
+      "file": "reactions-enemy/super-heavy.png",
+      "bytes": 347566,
+      "sha256": "638ef8fa797c3e96cc4e24474bd5741cf0ea2c673c8d1171d0763ff3e8bb21ae",
+      "source": "art/blender/candidates/reactions-v1/sources/unit-super-heavy-enemy.blend",
+      "sourceSha256": "626c65b91af9ef8a851791dd5275822b53712a9c445c3885d64e35f8c6454755"
+    }
+  ]
+}

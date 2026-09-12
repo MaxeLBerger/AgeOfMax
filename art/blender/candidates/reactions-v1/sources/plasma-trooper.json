@@ -1,0 +1,41 @@
+{
+  "unit": "plasma-trooper",
+  "team": "player",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-plasma-trooper.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-plasma-trooper.blend",
+  "sourceSha256": "9e55ba35fa62b4d3cdafad3c3ae409955d4fe2796d3dba12bdfb83345ae1cb6b",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-plasma-trooper.blend",
+  "sha256": "5e937075b3f87b0d96c57bcae0471d9b603a93f4830c71ad6844b0272e9ba108",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "plasma-trooper animation rig": "Study plasma-trooper / walk / plasma-trooper animation rig",
+      "Weapon muzzle / runtime socket": "Study plasma-trooper / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "plasma-trooper animation rig": "Study plasma-trooper / attack / plasma-trooper animation rig",
+      "Weapon muzzle / runtime socket": "Study plasma-trooper / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "plasma-trooper animation rig": "Reaction plasma-trooper / hit / plasma-trooper animation rig"
+    },
+    "death": {
+      "plasma-trooper animation rig": "Reaction plasma-trooper / death / plasma-trooper animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

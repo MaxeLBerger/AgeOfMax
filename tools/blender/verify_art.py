@@ -12,7 +12,7 @@ OUT = ROOT / 'public/assets/reborn'
 EPOCHS = ['stone', 'castle', 'renaissance', 'modern', 'future']
 UNITS = json.loads((ROOT / 'data/units.json').read_text())
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('--frames',type=int,choices=[8,16],default=8)
+parser.add_argument('--frames',type=int,choices=[8,16],default=16)
 FRAME_COUNT = parser.parse_args().frames
 CLIP_FRAMES = FRAME_COUNT // 2
 issues = []

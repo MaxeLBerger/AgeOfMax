@@ -4,7 +4,7 @@ param(
     [ValidateSet('player','enemy','both')][string]$Faction='both',
     [string]$Unit='',
     [ValidateRange(8,4096)][int]$Samples=48,
-    [ValidateSet(8,16)][int]$Frames=8,
+    [ValidateSet(8,16)][int]$Frames=16,
     [string]$BlenderPath=''
 )
 $ErrorActionPreference='Stop'
@@ -33,4 +33,6 @@ try {
         & ./.conda/python.exe tools/blender/verify_art.py --frames $Frames
         if ($LASTEXITCODE -ne 0) { throw 'Rendered art contract validation failed.' }
     }
+    & ./.conda/python.exe tools/blender/encode_runtime_images.py
+    if ($LASTEXITCODE -ne 0) { throw 'Lossless runtime image encoding failed.' }
 } finally { Pop-Location }

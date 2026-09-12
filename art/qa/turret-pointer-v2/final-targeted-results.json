@@ -1,0 +1,558 @@
+{
+  "config": {
+    "configFile": "G:\\Repositories\\AgeOfMax\\art\\qa\\turret-pointer-v2\\playwright.review.config.ts",
+    "rootDir": "G:/Repositories/AgeOfMax/e2e",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "G:\\Repositories\\AgeOfMax\\e2e\\check-assets.ts",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "G:/Repositories/AgeOfMax/test-results/turret-pointer-v2",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "G:/Repositories/AgeOfMax/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "accessibility-controls.spec.ts",
+      "file": "accessibility-controls.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "All three building plots, upgrades and sale are reachable through real keyboard commands",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 29669,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\nCall Log:\n- Timeout 30000ms exceeded while waiting on the predicate",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\nCall Log:\n- Timeout 30000ms exceeded while waiting on the predicate\n    at sceneActive (G:\\Repositories\\AgeOfMax\\e2e\\game-fixture.ts:27:3)\n    at openMenu (G:\\Repositories\\AgeOfMax\\e2e\\game-fixture.ts:40:3)\n    at startBattle (G:\\Repositories\\AgeOfMax\\e2e\\game-fixture.ts:45:3)\n    at G:\\Repositories\\AgeOfMax\\e2e\\accessibility-controls.spec.ts:4:3",
+                    "location": {
+                      "file": "G:\\Repositories\\AgeOfMax\\e2e\\game-fixture.ts",
+                      "column": 3,
+                      "line": 27
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39mgame-fixture.ts:27\n\n  25 |\n  26 | export async function sceneActive(page: Page, key: string): Promise<void> {\n> 27 |   await expect.poll(() => page.evaluate(key => window.__AGE_OF_MAX__?.scene.isActive(key) ?? false, key), { timeout: 30000 }).toBe(true);\n     |   ^\n  28 | }\n  29 |\n  30 | /** Pointer coordinates are converted from the 1280×720 game world after every resize. */"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "G:\\Repositories\\AgeOfMax\\e2e\\game-fixture.ts",
+                        "column": 3,
+                        "line": 27
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\nCall Log:\n- Timeout 30000ms exceeded while waiting on the predicate\n\n   at game-fixture.ts:27\n\n  25 |\n  26 | export async function sceneActive(page: Page, key: string): Promise<void> {\n> 27 |   await expect.poll(() => page.evaluate(key => window.__AGE_OF_MAX__?.scene.isActive(key) ?? false, key), { timeout: 30000 }).toBe(true);\n     |   ^\n  28 | }\n  29 |\n  30 | /** Pointer coordinates are converted from the 1280×720 game world after every resize. */\n    at sceneActive (G:\\Repositories\\AgeOfMax\\e2e\\game-fixture.ts:27:3)\n    at openMenu (G:\\Repositories\\AgeOfMax\\e2e\\game-fixture.ts:40:3)\n    at startBattle (G:\\Repositories\\AgeOfMax\\e2e\\game-fixture.ts:45:3)\n    at G:\\Repositories\\AgeOfMax\\e2e\\accessibility-controls.spec.ts:4:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T16:01:56.658Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "G:\\Repositories\\AgeOfMax\\test-results\\turret-pointer-v2\\accessibility-controls-All-2b80f-ough-real-keyboard-commands-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "G:\\Repositories\\AgeOfMax\\test-results\\turret-pointer-v2\\accessibility-controls-All-2b80f-ough-real-keyboard-commands-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "G:\\Repositories\\AgeOfMax\\e2e\\game-fixture.ts",
+                    "column": 3,
+                    "line": 27
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3fc2bb758a773c0b0d34-618ca7acc49e8c106e66",
+          "file": "accessibility-controls.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "Small landscape touch controls",
+          "file": "accessibility-controls.spec.ts",
+          "line": 54,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Native touch targets build, inspect and survive portrait pause without hidden actions",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4355,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-09-12T16:02:28.249Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "runtime-errors",
+                          "contentType": "application/json",
+                          "body": "W10="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3fc2bb758a773c0b0d34-dc542ddeeb8db854a647",
+              "file": "accessibility-controls.spec.ts",
+              "line": 56,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "battle-controls.spec.ts",
+      "file": "battle-controls.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Technical setup: tower selection cancels, build spends gold, upgrade caps at three and sale frees the slot",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3740,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T16:02:32.985Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9aebe4ace4f449075d88-8b9b21c1c0f32475b1e0",
+          "file": "battle-controls.spec.ts",
+          "line": 66,
+          "column": 1
+        },
+        {
+          "title": "An open upgrade menu becomes usable when real income reaches its price",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6660,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T16:02:36.742Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9aebe4ace4f449075d88-e18e6e3e38d3f6f3a4d5",
+          "file": "battle-controls.spec.ts",
+          "line": 106,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "progression-results.spec.ts",
+      "file": "progression-results.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Technical setup: all five epoch catalogs recruit the right units and build all fifteen tower types",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14014,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T16:02:43.439Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "65332b845a20a4433421-68f78d5d1418b670a883",
+          "file": "progression-results.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "scout-accessibility.spec.ts",
+      "file": "scout-accessibility.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Native pinned intelligence keeps battle orders, construction-first Escape and explicit close available",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3631,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T16:02:57.481Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b26414f1c5bc97f5bff8-13cdd5ee257b130f76c3",
+          "file": "scout-accessibility.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "turret-pointer-alignment.spec.ts",
+      "file": "turret-pointer-alignment.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Tower pointer targets follow the real canvas after resizing and leave the pause dialog usable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3739,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T16:03:01.143Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ada4c73c4fef1c68ae0a-e3d92c18957b450537c9",
+          "file": "turret-pointer-alignment.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "wave-tactics.spec.ts",
+      "file": "wave-tactics.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Wave intelligence is a nonmodal announcement with keyboard, hover, pin and Escape priorities",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4291,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T16:03:04.921Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d2a6d716b40c49cff255-3ac1357c1dc2a786d693",
+          "file": "wave-tactics.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "Technical XP and wave-boundary setup: player evolution cannot change a committed upcoming enemy epoch or roster",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3353,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T16:03:09.227Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d2a6d716b40c49cff255-20c6a8c88c5756e7b588",
+          "file": "wave-tactics.spec.ts",
+          "line": 115,
+          "column": 1
+        },
+        {
+          "title": "Technical epoch-boundary setup: all five intelligence cards fit at 900px and show their real enemy portraits",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4005,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T16:03:12.593Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d2a6d716b40c49cff255-9b20636bfd0eed02e50d",
+          "file": "wave-tactics.spec.ts",
+          "line": 217,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-12T16:01:54.690Z",
+    "duration": 82210.16500000001,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

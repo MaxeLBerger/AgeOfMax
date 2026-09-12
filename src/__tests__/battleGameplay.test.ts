@@ -3,7 +3,7 @@ import { EventEmitter } from 'node:events';
 
 jest.mock('phaser', () => ({
   __esModule: true,
-  default: { Scene: class {}, Geom: { Rectangle: class { static Contains(): boolean { return true; } } }, Scenes: { Events: { SHUTDOWN: 'shutdown' } }, Math: {
+  default: { Scene: class {}, Core: { Events: { HIDDEN: 'hidden' } }, Geom: { Rectangle: class { static Contains(): boolean { return true; } } }, Scenes: { Events: { SHUTDOWN: 'shutdown', POST_UPDATE: 'postupdate' } }, Math: {
     Clamp: (value: number, min: number, max: number) => Math.max(min, Math.min(max, value)),
     Distance: { Between: (x: number, y: number, tx: number, ty: number) => Math.hypot(tx - x, ty - y) },
     Angle: { Between: (x: number, y: number, tx: number, ty: number) => Math.atan2(ty - y, tx - x) },
@@ -11,7 +11,8 @@ jest.mock('phaser', () => ({
 }));
 
 import { BattleScene } from '../scenes/BattleScene';
-import { DIFFICULTY, FORTRESS_GUN } from '../game/combatRules';
+import { DIFFICULTY, FORTRESS_GUN, formationGap } from '../game/combatRules';
+import { bodySeparation, meleeReach, BODY_CLEARANCE, unitBody } from '../game/unitBody';
 import { planEnemyWave } from '../game/enemyWaves';
 import type { UnitType } from '../game/types';
 import unitData from '../../data/units.json';
@@ -21,7 +22,7 @@ function sprite(id: string, side = 'player') {
   const data: Record<string, any> = { ...definition, unitId: id, side, uid: Math.random(), maxHp: definition.hp,
     attackSpeed: definition.attackSpeed, lastAttackTime: -Infinity, hp: definition.hp, cost: definition.goldCost };
   const value: any = { active: true, x: 600, y: 500, unitData: definition, currentHp: definition.hp, maxHp: definition.hp,
-    body: { enable: true, velocity: { x: 0, y: 0 } },
+    body: { enable: true, checkCollision: { up: true, down: true }, velocity: { x: 0, y: 0 } },
     getData: (key: string) => data[key], setData: (key: any, v: any) => { typeof key === 'string' ? data[key] = v : Object.assign(data, key); return value; },
   };
   for (const key of ['clearTint', 'setTint', 'setScale', 'setDepth', 'setAcceleration', 'setRotation', 'setAlpha', 'setOrigin', 'setFrame', 'setSize', 'setOffset', 'setInteractive', 'setFlipX']) value[key] = () => value;
@@ -37,6 +38,7 @@ function sprite(id: string, side = 'player') {
 function harness() {
   const battle = new BattleScene() as any;
   const events = new EventEmitter();
+  battle.events = new EventEmitter();
   const timerCallbacks: Array<() => void> = [];
   const scheduled: Array<{ at: number; callback: () => void }> = [];
   let clockTime = 0;
@@ -52,7 +54,7 @@ function harness() {
   };
   battle.tweens = { timeScale: 1, killTweensOf: jest.fn() };
   // The tower menu registers a dismiss handler on the scene input and stamps the current frame.
-  battle.game = { loop: { frame: 0 } };
+  battle.game = { loop: { frame: 0 }, events: new EventEmitter() };
   battle.input = { on: jest.fn(), off: jest.fn() };
   battle.physics = { world: { timeScale: 1 }, pause: jest.fn(), resume: jest.fn(),
     velocityFromRotation: (angle: number, speed: number, velocity: any) => Object.assign(velocity, { x: Math.cos(angle) * speed, y: Math.sin(angle) * speed }) };
@@ -60,8 +62,8 @@ function harness() {
   battle.playerUnits = group(); battle.enemyUnits = group(); battle.projectiles = group();
   battle.playerBase = { hp: 4200, maxHp: 4200, x: 100, side: 'player' };
   battle.enemyBase = { hp: 4200, maxHp: 4200, x: 1180, side: 'enemy' };
-  battle.soundEffects = { playUnitSpawn: jest.fn(), playXPGain: jest.fn(), play: jest.fn(), playCombat: jest.fn(), playGoldCollect: jest.fn(), playEpochAdvance: jest.fn(), stopAll: jest.fn() };
-  battle.music = { playBattleMusic: jest.fn(), stop: jest.fn() };
+  battle.soundEffects = { playUnitSpawn: jest.fn(), playXPGain: jest.fn(), play: jest.fn(), playCombat: jest.fn(), playGoldCollect: jest.fn(), playEpochAdvance: jest.fn(), stopAll: jest.fn(), setPaused: jest.fn() };
+  battle.music = { playBattleMusic: jest.fn(), stop: jest.fn(), setPaused: jest.fn() };
   battle.killStreakManager = { registerKill: () => 0, reset: jest.fn() };
   battle.goldFeedback = { showGoldGain: jest.fn() };
   for (const method of ['createHealthBar', 'updateHealthBar', 'destroyHealthBar', 'showFloatingDamage', 'showDeathEffect', 'showGoldParticles', 'updateBaseHealthBar', 'updateBackground', 'hideTurretGrid', 'closeTurretMenu', 'updateAllHealthBars', 'updateSpecialCooldowns', 'updateTurrets', 'updateFortressGun', 'spawnMuzzleFlash', 'animateRangedAttack', 'updateUnitPresentation']) battle[method] = jest.fn();
@@ -69,6 +71,171 @@ function harness() {
 }
 
 describe('Battle gameplay integration', () => {
+
+  it('uses both body surfaces for mixed melee acquisition and the delayed hit on either faction', () => {
+    for (const [first, second] of [['clubman', 'dino-rider'], ['clubman', 'knight'], ['spearman', 'cavalry'], ['clubman', 'super-heavy']]) {
+      for (const reverse of [false, true]) {
+        const { battle, advanceClock } = harness();
+        const player = sprite(reverse ? second : first), enemy = sprite(reverse ? first : second, 'enemy');
+        const gap = bodySeparation(player.getData('unitId'), 'player', 0, enemy.getData('unitId'), 'enemy', 1) + BODY_CLEARANCE;
+        player.setPosition(600 - gap / 2, 493); enemy.setPosition(600 + gap / 2, 507);
+        player.setData('formationRow', 0); enemy.setData('formationRow', 2);
+        battle.playerUnits.children.entries = [player]; battle.enemyUnits.children.entries = [enemy];
+        // Nonlethal HP permits independently observing both callbacks even for Titan vs infantry.
+        player.setData('hp', 10000); enemy.setData('hp', 10000);
+        expect(battle.unitCanReach(player, enemy)).toBe(true);
+        expect(battle.unitCanReach(enemy, player)).toBe(true);
+        battle.updateRangedUnits(1000 / 60);
+        expect(player.body.velocity.x).toBe(0); expect(enemy.body.velocity.x).toBe(0);
+        advanceClock(159);
+        expect(player.getData('hp')).toBe(10000); expect(enemy.getData('hp')).toBe(10000);
+        advanceClock(1);
+        expect(player.getData('hp')).toBeLessThan(10000); expect(enemy.getData('hp')).toBeLessThan(10000);
+      }
+    }
+  });
+
+  it('cancels a large-body melee windup immediately outside its surface reach', () => {
+    const { battle, advanceClock } = harness();
+    const player = sprite('clubman'), enemy = sprite('dino-rider', 'enemy');
+    const range = meleeReach('clubman', 'player', 0, 'dino-rider', 'enemy', 1, 34);
+    enemy.x = player.x + range;
+    battle.attackUnit(player, enemy);
+    enemy.x += 0.01;
+    advanceClock(160);
+    expect(enemy.getData('hp')).toBe(enemy.maxHp);
+  });
+
+  it('keeps opposing measured bodies apart through normal and accelerated approach, then resumes after death', () => {
+    for (const step of [1000 / 60, 4000 / 60]) {
+      for (const [first, second] of [['dino-rider', 'dino-rider'], ['knight', 'clubman'], ['cavalry', 'spearman'], ['super-heavy', 'clubman']]) {
+        const { battle } = harness();
+        const player = sprite(first), enemy = sprite(second, 'enemy');
+        player.setPosition(450, 500); enemy.setPosition(830, 500);
+        player.setData('formationRow', 1); enemy.setData('formationRow', 1);
+        battle.playerUnits.children.entries = [player]; battle.enemyUnits.children.entries = [enemy];
+        const minimum = unitBody(first).front + unitBody(second).front + BODY_CLEARANCE;
+        for (let frame = 0; frame < 600; frame++) {
+          battle.updateRangedUnits(step);
+          player.x += player.body.velocity.x * step / 1000;
+          enemy.x += enemy.body.velocity.x * step / 1000;
+          expect(enemy.x - player.x).toBeGreaterThanOrEqual(minimum - 1e-6);
+        }
+        expect(battle.unitCanReach(player, enemy)).toBe(true);
+        expect(battle.unitCanReach(enemy, player)).toBe(true);
+        const stopped = player.x;
+        enemy.active = false; battle.updateRangedUnits(step);
+        player.x += player.body.velocity.x * step / 1000;
+        expect(player.x).toBeGreaterThan(stopped);
+      }
+    }
+  });
+
+  it('keeps every ground-row spawn outside an opposing large body, retreating inside the fortress', () => {
+    for (const row of [0, 1, 2]) {
+      const { battle } = harness();
+      const enemy = sprite('dino-rider', 'enemy'); enemy.setPosition(180, 500);
+      battle.enemyUnits.children.entries = [enemy];
+      battle.playerUnits.children.entries = [0, 1, 2].filter(index => index !== row).map(index => {
+        const unit = sprite('clubman'); unit.x = 150 - index * 10; unit.setData('formationRow', index); return unit;
+      });
+      const spawn = battle.findFormationSpawn('player', 'clubman');
+      expect(spawn).toEqual({ x: 115, y: 493 + row * 7, row });
+      expect(enemy.x - spawn.x).toBeGreaterThanOrEqual(unitBody('clubman').front + unitBody('dino-rider').front + BODY_CLEARANCE);
+      enemy.active = false;
+      expect(battle.findFormationSpawn('player', 'clubman')).toEqual({ x: 150 - row * 10, y: 493 + row * 7, row });
+    }
+  });
+
+  it('fits every defender body inside either besieged fortress without crossing or overlapping an attacker', () => {
+    for (const defender of unitData) for (const attacker of unitData.filter(unit => unit.type === 'melee')) {
+      const mirrored: number[] = [];
+      for (const side of ['player', 'enemy'] as const) {
+        const { battle } = harness();
+        const direction = side === 'player' ? 1 : -1, baseX = side === 'player' ? 100 : 1180;
+        const opponent = sprite(attacker.id, side === 'player' ? 'enemy' : 'player');
+        opponent.x = baseX + direction * 93;
+        (side === 'player' ? battle.enemyUnits : battle.playerUnits).children.entries = [opponent];
+        const spawn = battle.findFormationSpawn(side, defender.id);
+        expect(spawn).not.toBeNull();
+        mirrored.push(spawn.x);
+        const profile = unitBody(defender.id);
+        const left = spawn.x - (side === 'player' ? profile.rear : profile.front);
+        const right = spawn.x + (side === 'player' ? profile.front : profile.rear);
+        expect(left).toBeGreaterThanOrEqual(Math.max(0, baseX - 118) + BODY_CLEARANCE);
+        expect(right).toBeLessThanOrEqual(Math.min(1280, baseX + 118) - BODY_CLEARANCE);
+        expect(direction * (opponent.x - spawn.x)).toBeGreaterThanOrEqual(profile.front + unitBody(attacker.id).front + BODY_CLEARANCE);
+        expect(opponent.x).toBe(baseX + direction * 93);
+      }
+      expect(mirrored[0] + mirrored[1]).toBe(1280);
+    }
+  });
+
+  it('retains three paid exit slots under siege, rejects a fourth, and reuses a vacated slot on either side', () => {
+    for (const side of ['player', 'enemy'] as const) {
+      const { battle } = harness();
+      const direction = side === 'player' ? 1 : -1, baseX = side === 'player' ? 100 : 1180;
+      const opponent = sprite('dino-rider', side === 'player' ? 'enemy' : 'player');
+      opponent.x = baseX + direction * 93;
+      (side === 'player' ? battle.enemyUnits : battle.playerUnits).children.entries = [opponent];
+      const group = side === 'player' ? battle.playerUnits : battle.enemyUnits;
+      group.get = jest.fn(() => { const unit = sprite('clubman', side); group.children.entries.push(unit); return unit; });
+      battle.gold = 500;
+      for (let index = 0; index < 3; index++) expect(battle.spawnUnitByData(side, unitData[0])).toBe(true);
+      expect(new Set(group.children.entries.map((unit: any) => unit.getData('formationRow'))).size).toBe(3);
+      for (const unit of group.children.entries) {
+        expect(direction * (opponent.x - unit.x)).toBeGreaterThanOrEqual(unitBody('clubman').front + unitBody('dino-rider').front + BODY_CLEARANCE);
+      }
+      expect(battle.spawnUnitByData(side, unitData[0])).toBe(false);
+      expect(group.get).toHaveBeenCalledTimes(3);
+      expect(battle.gold).toBe(side === 'player' ? 350 : 500);
+      expect(battle.spawnQueue).toHaveLength(0);
+      group.children.entries[1].active = false;
+      expect(battle.spawnUnitByData(side, unitData[0])).toBe(true);
+      expect(group.children.entries[3].getData('formationRow')).toBe(1);
+      expect(battle.gold).toBe(side === 'player' ? 300 : 500);
+    }
+  });
+
+  it('does not squeeze a reserve behind occupied normal exits or cross a foe when no visible reserve fits', () => {
+    for (const side of ['player', 'enemy'] as const) {
+      const { battle } = harness();
+      const direction = side === 'player' ? 1 : -1, exitX = side === 'player' ? 150 : 1130;
+      const group = side === 'player' ? battle.playerUnits : battle.enemyUnits;
+      const opposition = side === 'player' ? battle.enemyUnits : battle.playerUnits;
+      const opponent = sprite('dino-rider', side === 'player' ? 'enemy' : 'player');
+      opponent.x = side === 'player' ? 193 : 1087;
+      opposition.children.entries = [opponent];
+      group.children.entries = [0, 1, 2].map(row => {
+        const unit = sprite('clubman', side); unit.x = exitX - direction * row * 10; unit.setData('formationRow', row); return unit;
+      });
+      expect(battle.findFormationSpawn(side, 'clubman')).toBeNull();
+      group.children.entries = [];
+      // A deeply invading enemy leaves no physical room on the defender's side.
+      opponent.x = side === 'player' ? 60 : 1220;
+      group.get = jest.fn(); battle.gold = 500;
+      expect(battle.spawnUnitByData(side, unitData[0])).toBe(false);
+      expect(group.get).not.toHaveBeenCalled();
+      expect(battle.gold).toBe(500);
+      expect(battle.spawnQueue).toHaveLength(0);
+      opponent.active = false;
+      expect(battle.findFormationSpawn(side, 'clubman')).toEqual({ x: exitX, y: 493, row: 0 });
+    }
+  });
+
+  it('pauses both audio managers when hidden and preserves pause until an explicit resume', () => {
+    const { battle } = harness();
+    battle.handleGameHidden();
+    expect(battle.paused).toBe(true);
+    expect(battle.soundEffects.setPaused).toHaveBeenLastCalledWith(true);
+    expect(battle.music.setPaused).toHaveBeenLastCalledWith(true);
+    battle.handleGameHidden();
+    expect(battle.soundEffects.setPaused).toHaveBeenCalledTimes(1);
+    battle.setPaused(false);
+    expect(battle.soundEffects.setPaused).toHaveBeenLastCalledWith(false);
+    expect(battle.music.setPaused).toHaveBeenLastCalledWith(false);
+  });
+
   it('does not apply base damage on every frame between attacks', () => {
     const { battle, advanceClock } = harness();
     const clubman = sprite('clubman'); clubman.x = 1090;
@@ -298,7 +465,7 @@ describe('Battle gameplay integration', () => {
         for (const row of [0, 1, 2]) {
           const line = troops.filter(troop => troop.getData('formationRow') === row).sort((a, b) => b.x - a.x);
           for (let index = 1; index < line.length; index++) {
-            const gap = line[index - 1].getData('unitId') === 'dino-rider' || line[index].getData('unitId') === 'dino-rider' ? 36 : 24;
+            const gap = formationGap(line[index].getData('unitId'), line[index - 1].getData('unitId'));
             expect(line[index - 1].x - line[index].x).toBeGreaterThanOrEqual(gap - 0.000001);
           }
         }
@@ -423,15 +590,29 @@ describe('Battle gameplay integration', () => {
     expect(battle.enemyBase.maxHp).toBe(4200);
   });
 
-  it('removes only its own UI subscriptions during restart, preserving UI listeners', () => {
+  it('removes only its own UI and presentation listeners during restart', () => {
     const { battle, events } = harness();
     const listener = jest.fn(); events.on('spawnUnit', listener);
+    const otherPresentation = jest.fn();
+    battle.events.on('postupdate', battle.updateUnitPresentation);
+    battle.events.on('postupdate', otherPresentation);
     battle.listenToUIEvents();
     expect(events.listenerCount('spawnUnit')).toBe(2);
+    battle.events.emit('postupdate');
+    expect(battle.updateUnitPresentation).toHaveBeenCalledTimes(1);
     battle.shutdownBattle();
-    expect(events.listenerCount('spawnUnit')).toBe(1);
+    expect(events.listeners('spawnUnit')).toEqual([listener]);
+    expect(battle.events.listeners('postupdate')).toEqual([otherPresentation]);
+    battle.events.emit('postupdate');
+    expect(battle.updateUnitPresentation).toHaveBeenCalledTimes(1);
+    expect(otherPresentation).toHaveBeenCalledTimes(2);
     battle.listenToUIEvents();
+    battle.events.on('postupdate', battle.updateUnitPresentation);
     expect(events.listenerCount('spawnUnit')).toBe(2);
+    expect(battle.events.listenerCount('postupdate')).toBe(2);
+    battle.shutdownBattle();
+    expect(events.listeners('spawnUnit')).toEqual([listener]);
+    expect(battle.events.listeners('postupdate')).toEqual([otherPresentation]);
   });
 
   it('does not charge gold when the army is full and rejects locked epoch units', () => {
@@ -494,14 +675,18 @@ describe('Battle gameplay integration', () => {
     battle.closeTurretMenu = (BattleScene.prototype as any).closeTurretMenu.bind(battle);
     const slot = { x: 235, y: 521, occupied: true, level: 1,
       turretData: { id: 'wooden-spike', name: 'Palisade', damage: 16, range: 145, attackSpeed: 1.6, goldCost: 100 } };
+    battle.turretGrid = [[{ occupied: false }, { occupied: false }, slot]];
+    const access: any[] = []; events.on('updateTurretAccess', value => access.push(value));
     battle.gold = 50;
     battle.showTurretMenu(slot, 0, 2);
+    expect(access.at(-1).menu).toMatchObject({ slotIndex: 2, level: 1, upgradeCost: 60, canUpgrade: false, sellRefund: 70 });
     const menu = battle.turretMenuContainer;
     const upgrade = menu.list.find((child: any) => child.name === 'turret-upgrade');
     expect(upgrade.input?.enabled ?? false).toBe(false);
     expect(events.listenerCount('updateGold')).toBe(1);
     battle.addGold(16);
     expect(upgrade.input.enabled).toBe(true);
+    expect(access.at(-1).menu.canUpgrade).toBe(true);
     battle.addGold(-10);
     expect(upgrade.input.enabled).toBe(false);
     battle.addGold(10);
@@ -509,6 +694,8 @@ describe('Battle gameplay integration', () => {
     expect(slot.level).toBe(2);
     expect(battle.gold).toBe(6);
     expect(menu.active).toBe(false);
+    expect(access.at(-1).menu).toBeNull();
+    expect(access.at(-1).slots[2].level).toBe(2);
     expect(events.listenerCount('updateGold')).toBe(0);
   });
 

@@ -1,0 +1,720 @@
+{
+  "passed": true,
+  "units": {
+    "ballista": {
+      "source_sha256": "6127514a5a29ee3685ac9d5d9422e5ac65a8cd88acb27181f5cf12ce676ebf92",
+      "sheet_sha256": "00533de5d945daa90d6f1b94bd531eadefb9c71dc8cfa88ef10e485a7b2ca41f",
+      "frame_count": 16,
+      "unique_walk_frames": 8,
+      "unique_attack_frames": 8,
+      "frame_size": [
+        256,
+        256
+      ],
+      "sheet_size": [
+        4096,
+        256
+      ],
+      "bounds": [
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          209,
+          249
+        ],
+        [
+          58,
+          127,
+          206,
+          249
+        ],
+        [
+          58,
+          127,
+          205,
+          249
+        ],
+        [
+          58,
+          127,
+          200,
+          249
+        ],
+        [
+          58,
+          127,
+          207,
+          249
+        ],
+        [
+          58,
+          127,
+          194,
+          249
+        ],
+        [
+          58,
+          127,
+          192,
+          249
+        ]
+      ],
+      "gait": {
+        "nominalSpeedPxPerSecond": 27,
+        "referenceDisplayScale": 0.51,
+        "cycleDistancePixels": 3.5511541572134764,
+        "nominalCycleDurationMs": 131.52422804494358,
+        "motionKind": "wheel-or-track",
+        "stanceFraction": 0,
+        "doubleSupportFrames": []
+      },
+      "closure_render_difference": {
+        "walk": {
+          "mean_absolute_rgb_on_alpha": 0.8236315925638467,
+          "pixels_delta_over_12": 91,
+          "alpha_byte_equal": true
+        },
+        "attack": {
+          "mean_absolute_rgb_on_alpha": 7.391802491037439e-05,
+          "pixels_delta_over_12": 0,
+          "alpha_byte_equal": true
+        }
+      },
+      "adjacent_walk_image_deltas": [
+        {
+          "mean_absolute_rgb_on_alpha": 0.6565074439395618,
+          "pixels_delta_over_12": 23,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.6453625756904445,
+          "pixels_delta_over_12": 26,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.6281483122830341,
+          "pixels_delta_over_12": 25,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.6462720756668884,
+          "pixels_delta_over_12": 15,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.6141400709219859,
+          "pixels_delta_over_12": 15,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.6341535505800636,
+          "pixels_delta_over_12": 18,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.6490489381348107,
+          "pixels_delta_over_12": 22,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.9770586279507923,
+          "pixels_delta_over_12": 104,
+          "alpha_byte_equal": false
+        }
+      ],
+      "production_unchanged": true
+    },
+    "ballista-enemy": {
+      "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+      "sheet_sha256": "e4bfac718b897fa13547183eb65fd9c74beafb6cd7630fc25fa0b90315d6c685",
+      "frame_count": 16,
+      "unique_walk_frames": 8,
+      "unique_attack_frames": 8,
+      "frame_size": [
+        256,
+        256
+      ],
+      "sheet_size": [
+        4096,
+        256
+      ],
+      "bounds": [
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          213,
+          249
+        ],
+        [
+          58,
+          127,
+          209,
+          249
+        ],
+        [
+          58,
+          127,
+          206,
+          249
+        ],
+        [
+          58,
+          127,
+          205,
+          249
+        ],
+        [
+          58,
+          127,
+          200,
+          249
+        ],
+        [
+          58,
+          127,
+          207,
+          249
+        ],
+        [
+          58,
+          127,
+          194,
+          249
+        ],
+        [
+          58,
+          127,
+          192,
+          249
+        ]
+      ],
+      "gait": {
+        "nominalSpeedPxPerSecond": 27,
+        "referenceDisplayScale": 0.51,
+        "cycleDistancePixels": 3.5511541572134764,
+        "nominalCycleDurationMs": 131.52422804494358,
+        "motionKind": "wheel-or-track",
+        "stanceFraction": 0,
+        "doubleSupportFrames": []
+      },
+      "closure_render_difference": {
+        "walk": {
+          "mean_absolute_rgb_on_alpha": 0.8198987323058727,
+          "pixels_delta_over_12": 90,
+          "alpha_byte_equal": true
+        },
+        "attack": {
+          "mean_absolute_rgb_on_alpha": 0.00014783604982074878,
+          "pixels_delta_over_12": 0,
+          "alpha_byte_equal": true
+        }
+      },
+      "adjacent_walk_image_deltas": [
+        {
+          "mean_absolute_rgb_on_alpha": 0.6543647715098452,
+          "pixels_delta_over_12": 23,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.6454733421946536,
+          "pixels_delta_over_12": 26,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.626708028657951,
+          "pixels_delta_over_12": 24,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.6456439813788517,
+          "pixels_delta_over_12": 15,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.6166149527186762,
+          "pixels_delta_over_12": 15,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.6279465011453484,
+          "pixels_delta_over_12": 16,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.6477562326869806,
+          "pixels_delta_over_12": 21,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 0.9779821936532564,
+          "pixels_delta_over_12": 103,
+          "alpha_byte_equal": false
+        }
+      ],
+      "production_unchanged": true
+    },
+    "mech": {
+      "source_sha256": "619fe46a9cf5fa1518d33489c67946c27639bcce6eded4c452c7b93d85dbbff9",
+      "sheet_sha256": "dc993fe97a5dddd77b5249e3b447936c665416e9d06b99d10b3a1981b125b479",
+      "frame_count": 16,
+      "unique_walk_frames": 8,
+      "unique_attack_frames": 8,
+      "frame_size": [
+        256,
+        256
+      ],
+      "sheet_size": [
+        4096,
+        256
+      ],
+      "bounds": [
+        [
+          84,
+          89,
+          199,
+          243
+        ],
+        [
+          84,
+          90,
+          200,
+          243
+        ],
+        [
+          84,
+          91,
+          199,
+          243
+        ],
+        [
+          84,
+          90,
+          199,
+          243
+        ],
+        [
+          84,
+          89,
+          198,
+          243
+        ],
+        [
+          84,
+          90,
+          198,
+          243
+        ],
+        [
+          84,
+          91,
+          198,
+          236
+        ],
+        [
+          84,
+          90,
+          199,
+          238
+        ],
+        [
+          84,
+          89,
+          199,
+          243
+        ],
+        [
+          84,
+          89,
+          199,
+          243
+        ],
+        [
+          84,
+          89,
+          200,
+          243
+        ],
+        [
+          84,
+          89,
+          200,
+          243
+        ],
+        [
+          84,
+          89,
+          198,
+          243
+        ],
+        [
+          84,
+          89,
+          195,
+          243
+        ],
+        [
+          84,
+          89,
+          197,
+          243
+        ],
+        [
+          84,
+          89,
+          199,
+          243
+        ]
+      ],
+      "gait": {
+        "nominalSpeedPxPerSecond": 34,
+        "referenceDisplayScale": 0.57,
+        "cycleDistancePixels": 17.68,
+        "nominalCycleDurationMs": 520,
+        "motionKind": "mechanical-biped",
+        "stanceFraction": 0.6,
+        "doubleSupportFrames": [
+          0,
+          4
+        ]
+      },
+      "closure_render_difference": {
+        "walk": {
+          "mean_absolute_rgb_on_alpha": 0.0001151012891344383,
+          "pixels_delta_over_12": 0,
+          "alpha_byte_equal": true
+        },
+        "attack": {
+          "mean_absolute_rgb_on_alpha": 0.0001151012891344383,
+          "pixels_delta_over_12": 0,
+          "alpha_byte_equal": true
+        }
+      },
+      "adjacent_walk_image_deltas": [
+        {
+          "mean_absolute_rgb_on_alpha": 14.105476748948211,
+          "pixels_delta_over_12": 2771,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 16.573106432493365,
+          "pixels_delta_over_12": 2930,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 15.863317757009346,
+          "pixels_delta_over_12": 3148,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 18.182898344673504,
+          "pixels_delta_over_12": 3576,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 13.472261880481339,
+          "pixels_delta_over_12": 2746,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 18.15120203898877,
+          "pixels_delta_over_12": 3277,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 17.52275509469288,
+          "pixels_delta_over_12": 3337,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 19.65447377067134,
+          "pixels_delta_over_12": 3460,
+          "alpha_byte_equal": false
+        }
+      ],
+      "production_unchanged": true
+    },
+    "mech-enemy": {
+      "source_sha256": "a0f0b1791ae6e5f0d155f1851420eee41013f67a0727ea4461e080e5e59d4668",
+      "sheet_sha256": "09ce87b5a396f87a50f71152dd40b1331eb17379d9f41ad4ebda5d00a963ef3b",
+      "frame_count": 16,
+      "unique_walk_frames": 8,
+      "unique_attack_frames": 8,
+      "frame_size": [
+        256,
+        256
+      ],
+      "sheet_size": [
+        4096,
+        256
+      ],
+      "bounds": [
+        [
+          84,
+          89,
+          199,
+          243
+        ],
+        [
+          84,
+          90,
+          200,
+          243
+        ],
+        [
+          84,
+          91,
+          199,
+          243
+        ],
+        [
+          84,
+          90,
+          199,
+          243
+        ],
+        [
+          84,
+          89,
+          198,
+          243
+        ],
+        [
+          84,
+          90,
+          198,
+          243
+        ],
+        [
+          84,
+          91,
+          198,
+          236
+        ],
+        [
+          84,
+          90,
+          199,
+          238
+        ],
+        [
+          84,
+          89,
+          199,
+          243
+        ],
+        [
+          84,
+          89,
+          199,
+          243
+        ],
+        [
+          84,
+          89,
+          200,
+          243
+        ],
+        [
+          84,
+          89,
+          200,
+          243
+        ],
+        [
+          84,
+          89,
+          198,
+          243
+        ],
+        [
+          84,
+          89,
+          195,
+          243
+        ],
+        [
+          84,
+          89,
+          197,
+          243
+        ],
+        [
+          84,
+          89,
+          199,
+          243
+        ]
+      ],
+      "gait": {
+        "nominalSpeedPxPerSecond": 34,
+        "referenceDisplayScale": 0.57,
+        "cycleDistancePixels": 17.68,
+        "nominalCycleDurationMs": 520,
+        "motionKind": "mechanical-biped",
+        "stanceFraction": 0.6,
+        "doubleSupportFrames": [
+          0,
+          4
+        ]
+      },
+      "closure_render_difference": {
+        "walk": {
+          "mean_absolute_rgb_on_alpha": 0.00023020257826887665,
+          "pixels_delta_over_12": 0,
+          "alpha_byte_equal": true
+        },
+        "attack": {
+          "mean_absolute_rgb_on_alpha": 7.673419275629221e-05,
+          "pixels_delta_over_12": 0,
+          "alpha_byte_equal": true
+        }
+      },
+      "adjacent_walk_image_deltas": [
+        {
+          "mean_absolute_rgb_on_alpha": 14.055735507651066,
+          "pixels_delta_over_12": 2825,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 16.525180902512634,
+          "pixels_delta_over_12": 2987,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 15.76019541206457,
+          "pixels_delta_over_12": 3211,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 18.108459429267796,
+          "pixels_delta_over_12": 3645,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 13.44873886736012,
+          "pixels_delta_over_12": 2814,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 18.113866501343253,
+          "pixels_delta_over_12": 3334,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 17.47458054295384,
+          "pixels_delta_over_12": 3386,
+          "alpha_byte_equal": false
+        },
+        {
+          "mean_absolute_rgb_on_alpha": 19.607125908078704,
+          "pixels_delta_over_12": 3514,
+          "alpha_byte_equal": false
+        }
+      ],
+      "production_unchanged": true
+    }
+  },
+  "claims": "Isolated Blender animation study; not a production promotion or full game playthrough."
+}

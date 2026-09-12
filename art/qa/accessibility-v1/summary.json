@@ -1,0 +1,202 @@
+{
+  "recordedAt": "2026-09-12T15:32:57.994817+00:00",
+  "url": "http://127.0.0.1:5194/",
+  "scope": "Working-tree WebP client; technical UI/input/semantics checks, not an earned match or screen-reader certification.",
+  "stats": {
+    "startTime": "2026-09-12T15:25:56.038Z",
+    "duration": 195180.18500000003,
+    "expected": 18,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "checks": [
+    {
+      "title": "All three building plots, upgrades and sale are reachable through real keyboard commands",
+      "file": "accessibility-controls.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Native recruit Space activates once and retains keyboard focus across live gold updates",
+      "file": "accessibility-controls.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Keyboard inspection reaches both teams, discards recycled identities and clears on pause",
+      "file": "accessibility-controls.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Native cooldown labels follow real recovery without replacing the focused ability control",
+      "file": "accessibility-controls.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Native touch targets build, inspect and survive portrait pause without hidden actions",
+      "file": "accessibility-controls.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Native menus expose help and difficulty semantics without replaying Enter across scenes",
+      "file": "menu-accessibility.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Named native ranges keep the original button order and persist real keyboard volume changes once",
+      "file": "menu-accessibility.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "A 44-pixel menu route reaches settings and a named difficulty on a small landscape phone",
+      "file": "menu-accessibility.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Boot loads the complete five-epoch texture contract and sixteen real frames per troop",
+      "file": "menus-assets.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Malformed weapon data shows a recoverable loading error and the reload control retries the real export",
+      "file": "menus-assets.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Menus support keyboard navigation, audible live volume, resize-aware clicks and persisted settings",
+      "file": "menus-assets.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "The easy choice reaches a fresh battle with its own economy and working HUD",
+      "file": "menus-assets.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "The medium choice reaches a fresh battle with its own economy and working HUD",
+      "file": "menus-assets.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "The hard choice reaches a fresh battle with its own economy and working HUD",
+      "file": "menus-assets.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Blocked browser storage keeps settings, recruitment, debug toggles and menu restart usable for the session",
+      "file": "menus-assets.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Pause overlay supports visible keyboard focus, pointer handoff and a clean return through the menu",
+      "file": "overlay-keyboard.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Technical terminal setup: victory overlay accepts keyboard restart and menu return with fresh commands",
+      "file": "overlay-keyboard.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Technical terminal setup: defeat overlay accepts keyboard restart and menu return with fresh commands",
+      "file": "overlay-keyboard.spec.ts",
+      "status": "expected",
+      "runs": [
+        "passed"
+      ]
+    }
+  ],
+  "typeScript": "Source and both new E2E files passed",
+  "eslint": "Eight owned TypeScript files passed",
+  "sourceSha256": {
+    "src/scenes/UIScene.ts": "ed1f0e7785cf32d6892a28c27e8dff686807b668a1820879b6a5d9000e070ef1",
+    "src/scenes/SettingsScene.ts": "be8117aaa4dd3d7aad061bae5337b749e168c961ace6c200b117eb7f69f36ee6",
+    "src/scenes/DifficultyScene.ts": "37bba2c3012ca560db70ecfbfeadaf68f72af869894e7e9ec7d6cd79a83826b3",
+    "src/utils/UnitSelectionSystem.ts": "cfdc51b1b22f895f89bd0b4a24d17aa656ef7b337c0c815fc21540df925673e3",
+    "src/ui/BattleAccessView.ts": "5dc68ae5e682d674b0da0df41ab89a6e84b2e8c16ba2f35996823a9fab2762da",
+    "src/ui/MenuAccessView.ts": "18057a08eac72a690fcf0e8ea00bc2c236c40988932bf1053f38110fa97f5f72",
+    "src/ui/battleAccess.ts": "43373ccf6f8c9d10a56707af52ee4ca0a710c5ec1e807bf2297d61e7e9f7e5aa",
+    "src/ui/theme.ts": "23cda7e112ba39e7beefe13a1a7597405daf2d005c58d5573fca9b2feaaa81fb",
+    "index.html": "a919f909ee2fdb33cc91066b227e57cd89877390868c13657262cb62fc59b7d5",
+    "e2e/accessibility-controls.spec.ts": "cfe92c84683001f84716b54cfcf99c42d2b82cc5f4daaa9b471fa0e52ec98548",
+    "e2e/menu-accessibility.spec.ts": "f0bf7d4433687244a72b4c3e3b357f439b43bcf1ef2d6c64cbf8449ef9566f4d"
+  },
+  "screenshots": [
+    "landscape-568-touch-inspection.png",
+    "landscape-568-native-settings.png"
+  ],
+  "viewportChecks": {
+    "landscape": [
+      568,
+      320
+    ],
+    "portrait": [
+      320,
+      568
+    ],
+    "resizedDesktop": [
+      900,
+      680
+    ],
+    "nativeTouchTargetMinimumCssPx": 44,
+    "actualFieldBoundsWorldY": [
+      82,
+      552
+    ],
+    "fieldTopToleranceCssPx": 1
+  },
+  "limitations": [
+    "Semantic DOM and real keyboard/touch controls tested in Chrome; an actual NVDA/VoiceOver session was not run.",
+    "Technical gold/wave/reuse/cooldown fixtures are explicitly isolated from natural playthrough evidence."
+  ]
+}

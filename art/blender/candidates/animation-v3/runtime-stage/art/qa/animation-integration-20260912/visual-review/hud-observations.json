@@ -1,0 +1,532 @@
+{
+  "kind": "supplemental technical lineup; no earned match",
+  "url": "http://127.0.0.1:5195/",
+  "capturedAt": "2026-09-12T13:48:29.613Z",
+  "epochs": [
+    {
+      "epoch": "stone",
+      "simulationTime": 4607.449999999977,
+      "simulationSpeed": 1,
+      "paused": false,
+      "playerCount": 4,
+      "enemyCount": 4,
+      "cards": [
+        {
+          "id": "clubman",
+          "texture": "clubman",
+          "frame": "portrait"
+        },
+        {
+          "id": "spearman",
+          "texture": "spearman",
+          "frame": "portrait"
+        },
+        {
+          "id": "slinger",
+          "texture": "slinger",
+          "frame": "portrait"
+        },
+        {
+          "id": "dino-rider",
+          "texture": "dino-rider",
+          "frame": "portrait"
+        }
+      ],
+      "actors": [
+        {
+          "id": "clubman",
+          "side": "player",
+          "texture": "clubman",
+          "x": 265.999999999999,
+          "y": 493,
+          "frame": 1,
+          "scale": 0.43
+        },
+        {
+          "id": "spearman",
+          "side": "player",
+          "texture": "spearman",
+          "x": 368.6999999999995,
+          "y": 500,
+          "frame": 1,
+          "scale": 0.43
+        },
+        {
+          "id": "slinger",
+          "side": "player",
+          "texture": "slinger",
+          "x": 471.40000000000157,
+          "y": 507,
+          "frame": 1,
+          "scale": 0.43
+        },
+        {
+          "id": "dino-rider",
+          "side": "player",
+          "texture": "dino-rider",
+          "x": 601.7000000000021,
+          "y": 493,
+          "frame": 1,
+          "scale": 0.51
+        },
+        {
+          "id": "clubman",
+          "side": "enemy",
+          "texture": "clubman-enemy",
+          "x": 1014.0000000000015,
+          "y": 493,
+          "frame": 1,
+          "scale": 0.43
+        },
+        {
+          "id": "spearman",
+          "side": "enemy",
+          "texture": "spearman-enemy",
+          "x": 911.3000000000005,
+          "y": 500,
+          "frame": 1,
+          "scale": 0.43
+        },
+        {
+          "id": "slinger",
+          "side": "enemy",
+          "texture": "slinger-enemy",
+          "x": 808.5999999999984,
+          "y": 507,
+          "frame": 1,
+          "scale": 0.43
+        },
+        {
+          "id": "dino-rider",
+          "side": "enemy",
+          "texture": "dino-rider-enemy",
+          "x": 678.2999999999979,
+          "y": 493,
+          "frame": 1,
+          "scale": 0.51
+        }
+      ],
+      "errors": []
+    },
+    {
+      "epoch": "castle",
+      "simulationTime": 4222.39666666669,
+      "simulationSpeed": 1,
+      "paused": false,
+      "playerCount": 4,
+      "enemyCount": 4,
+      "cards": [
+        {
+          "id": "swordsman",
+          "texture": "swordsman",
+          "frame": "portrait"
+        },
+        {
+          "id": "archer",
+          "texture": "archer",
+          "frame": "portrait"
+        },
+        {
+          "id": "knight",
+          "texture": "knight",
+          "frame": "portrait"
+        },
+        {
+          "id": "ballista",
+          "texture": "ballista",
+          "frame": "portrait"
+        }
+      ],
+      "actors": [
+        {
+          "id": "swordsman",
+          "side": "player",
+          "texture": "swordsman",
+          "x": 263.00000000000034,
+          "y": 493,
+          "frame": 7,
+          "scale": 0.43
+        },
+        {
+          "id": "archer",
+          "side": "player",
+          "texture": "archer",
+          "x": 363.99999999999864,
+          "y": 500,
+          "frame": 7,
+          "scale": 0.43
+        },
+        {
+          "id": "knight",
+          "side": "player",
+          "texture": "knight",
+          "x": 485.00000000000114,
+          "y": 507,
+          "frame": 7,
+          "scale": 0.51
+        },
+        {
+          "id": "ballista",
+          "side": "player",
+          "texture": "ballista",
+          "x": 535,
+          "y": 493,
+          "frame": 0,
+          "scale": 0.51
+        },
+        {
+          "id": "swordsman",
+          "side": "enemy",
+          "texture": "swordsman-enemy",
+          "x": 1016.9999999999982,
+          "y": 493,
+          "frame": 7,
+          "scale": 0.43
+        },
+        {
+          "id": "archer",
+          "side": "enemy",
+          "texture": "archer-enemy",
+          "x": 916.0000000000014,
+          "y": 500,
+          "frame": 7,
+          "scale": 0.43
+        },
+        {
+          "id": "knight",
+          "side": "enemy",
+          "texture": "knight-enemy",
+          "x": 795.0000000000023,
+          "y": 507,
+          "frame": 7,
+          "scale": 0.51
+        },
+        {
+          "id": "ballista",
+          "side": "enemy",
+          "texture": "ballista-enemy",
+          "x": 745,
+          "y": 493,
+          "frame": 0,
+          "scale": 0.51
+        }
+      ],
+      "errors": []
+    },
+    {
+      "epoch": "renaissance",
+      "simulationTime": 4313.323333333352,
+      "simulationSpeed": 1,
+      "paused": false,
+      "playerCount": 4,
+      "enemyCount": 4,
+      "cards": [
+        {
+          "id": "musketeer",
+          "texture": "musketeer",
+          "frame": "portrait"
+        },
+        {
+          "id": "cavalry",
+          "texture": "cavalry",
+          "frame": "portrait"
+        },
+        {
+          "id": "cannon",
+          "texture": "cannon",
+          "frame": "portrait"
+        },
+        {
+          "id": "duelist",
+          "texture": "duelist",
+          "frame": "portrait"
+        }
+      ],
+      "actors": [
+        {
+          "id": "musketeer",
+          "side": "player",
+          "texture": "musketeer",
+          "x": 266.6666666666656,
+          "y": 493,
+          "frame": 1,
+          "scale": 0.43
+        },
+        {
+          "id": "cavalry",
+          "side": "player",
+          "texture": "cavalry",
+          "x": 403.1666666666672,
+          "y": 500,
+          "frame": 1,
+          "scale": 0.51
+        },
+        {
+          "id": "cannon",
+          "side": "player",
+          "texture": "cannon",
+          "x": 435.4166666666669,
+          "y": 507,
+          "frame": 0,
+          "scale": 0.51
+        },
+        {
+          "id": "duelist",
+          "side": "player",
+          "texture": "duelist",
+          "x": 589.8333333333312,
+          "y": 493,
+          "frame": 1,
+          "scale": 0.43
+        },
+        {
+          "id": "musketeer",
+          "side": "enemy",
+          "texture": "musketeer-enemy",
+          "x": 1013.3333333333348,
+          "y": 493,
+          "frame": 1,
+          "scale": 0.43
+        },
+        {
+          "id": "cavalry",
+          "side": "enemy",
+          "texture": "cavalry-enemy",
+          "x": 876.8333333333328,
+          "y": 500,
+          "frame": 1,
+          "scale": 0.51
+        },
+        {
+          "id": "cannon",
+          "side": "enemy",
+          "texture": "cannon-enemy",
+          "x": 844.5833333333338,
+          "y": 507,
+          "frame": 0,
+          "scale": 0.51
+        },
+        {
+          "id": "duelist",
+          "side": "enemy",
+          "texture": "duelist-enemy",
+          "x": 690.1666666666688,
+          "y": 493,
+          "frame": 1,
+          "scale": 0.43
+        }
+      ],
+      "errors": []
+    },
+    {
+      "epoch": "modern",
+      "simulationTime": 4145.133333333347,
+      "simulationSpeed": 1,
+      "paused": false,
+      "playerCount": 4,
+      "enemyCount": 4,
+      "cards": [
+        {
+          "id": "rifleman",
+          "texture": "rifleman",
+          "frame": "portrait"
+        },
+        {
+          "id": "grenadier",
+          "texture": "grenadier",
+          "frame": "portrait"
+        },
+        {
+          "id": "tank",
+          "texture": "tank",
+          "frame": "portrait"
+        },
+        {
+          "id": "sniper",
+          "texture": "sniper",
+          "frame": "portrait"
+        }
+      ],
+      "actors": [
+        {
+          "id": "rifleman",
+          "side": "player",
+          "texture": "rifleman",
+          "x": 264.7333333333328,
+          "y": 493,
+          "frame": 7,
+          "scale": 0.43
+        },
+        {
+          "id": "grenadier",
+          "side": "player",
+          "texture": "grenadier",
+          "x": 364.6499999999986,
+          "y": 500,
+          "frame": 7,
+          "scale": 0.43
+        },
+        {
+          "id": "tank",
+          "side": "player",
+          "texture": "tank",
+          "x": 461.51666666666574,
+          "y": 507,
+          "frame": 1,
+          "scale": 0.51
+        },
+        {
+          "id": "sniper",
+          "side": "player",
+          "texture": "sniper",
+          "x": 535,
+          "y": 493,
+          "frame": 0,
+          "scale": 0.43
+        },
+        {
+          "id": "rifleman",
+          "side": "enemy",
+          "texture": "rifleman-enemy",
+          "x": 1015.2666666666657,
+          "y": 493,
+          "frame": 7,
+          "scale": 0.43
+        },
+        {
+          "id": "grenadier",
+          "side": "enemy",
+          "texture": "grenadier-enemy",
+          "x": 915.3500000000014,
+          "y": 500,
+          "frame": 7,
+          "scale": 0.43
+        },
+        {
+          "id": "tank",
+          "side": "enemy",
+          "texture": "tank-enemy",
+          "x": 818.4833333333343,
+          "y": 507,
+          "frame": 1,
+          "scale": 0.51
+        },
+        {
+          "id": "sniper",
+          "side": "enemy",
+          "texture": "sniper-enemy",
+          "x": 745,
+          "y": 493,
+          "frame": 0,
+          "scale": 0.43
+        }
+      ],
+      "errors": []
+    },
+    {
+      "epoch": "future",
+      "simulationTime": 4341.850000000012,
+      "simulationSpeed": 1,
+      "paused": false,
+      "playerCount": 4,
+      "enemyCount": 4,
+      "cards": [
+        {
+          "id": "laser-soldier",
+          "texture": "laser-soldier",
+          "frame": "portrait"
+        },
+        {
+          "id": "mech",
+          "texture": "mech",
+          "frame": "portrait"
+        },
+        {
+          "id": "plasma-trooper",
+          "texture": "plasma-trooper",
+          "frame": "portrait"
+        },
+        {
+          "id": "super-heavy",
+          "texture": "super-heavy",
+          "frame": "portrait"
+        }
+      ],
+      "actors": [
+        {
+          "id": "laser-soldier",
+          "side": "player",
+          "texture": "laser-soldier",
+          "x": 272.80000000000075,
+          "y": 493,
+          "frame": 0,
+          "scale": 0.43
+        },
+        {
+          "id": "mech",
+          "side": "player",
+          "texture": "mech",
+          "x": 362.39999999999975,
+          "y": 500,
+          "frame": 0,
+          "scale": 0.57
+        },
+        {
+          "id": "plasma-trooper",
+          "side": "player",
+          "texture": "plasma-trooper",
+          "x": 433.49999999999994,
+          "y": 507,
+          "frame": 0,
+          "scale": 0.43
+        },
+        {
+          "id": "super-heavy",
+          "side": "player",
+          "texture": "super-heavy",
+          "x": 569.099999999999,
+          "y": 493,
+          "frame": 0,
+          "scale": 0.57
+        },
+        {
+          "id": "laser-soldier",
+          "side": "enemy",
+          "texture": "laser-soldier-enemy",
+          "x": 1007.200000000003,
+          "y": 493,
+          "frame": 0,
+          "scale": 0.43
+        },
+        {
+          "id": "mech",
+          "side": "enemy",
+          "texture": "mech-enemy",
+          "x": 917.5999999999965,
+          "y": 500,
+          "frame": 0,
+          "scale": 0.57
+        },
+        {
+          "id": "plasma-trooper",
+          "side": "enemy",
+          "texture": "plasma-trooper-enemy",
+          "x": 846.4999999999998,
+          "y": 507,
+          "frame": 0,
+          "scale": 0.43
+        },
+        {
+          "id": "super-heavy",
+          "side": "enemy",
+          "texture": "super-heavy-enemy",
+          "x": 710.900000000001,
+          "y": 493,
+          "frame": 0,
+          "scale": 0.57
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

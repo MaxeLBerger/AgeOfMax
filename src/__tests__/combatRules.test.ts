@@ -7,12 +7,13 @@ import type { UnitType } from '../game/types';
 const unit = (id: string) => units.find(value => value.id === id)! as UnitType;
 
 describe('Combat rules', () => {
-  it('keeps infantry 24px apart and leaves at least 36px around heavy vehicles', () => {
-    expect(formationFootprint('clubman')).toBe(24);
-    expect(formationFootprint('tank')).toBe(36);
-    expect(formationGap('clubman', 'spearman')).toBe(24);
-    expect(formationGap('tank', 'rifleman')).toBe(36);
-    expect(formationGap('rifleman', 'tank')).toBe(36);
+  it('spaces the actual body surfaces in the correct follower/leader order', () => {
+    expect(formationFootprint('clubman')).toBe(32);
+    expect(formationFootprint('tank')).toBe(84);
+    expect(formationGap('clubman', 'spearman')).toBe(36);
+    expect(formationGap('tank', 'rifleman')).toBe(56);
+    expect(formationGap('rifleman', 'tank')).toBe(69);
+    expect(formationGap('clubman', 'dino-rider')).toBe(79);
   });
 
   it('treats all attack intervals as seconds, with the same cadence against bases and troops', () => {

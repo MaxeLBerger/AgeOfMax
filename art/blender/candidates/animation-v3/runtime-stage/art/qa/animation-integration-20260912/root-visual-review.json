@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "scope": "Root personally inspected all five full HUDs and the Dino/Titan contact examples after independent actual-animation capture. Technical arrangement, not an earned match. Migration acceptance with documented remaining quality issues.",
+  "reviewedAt": "2026-09-12T14:05:44.140Z",
+  "epochs": 5,
+  "types": 20,
+  "factions": 2,
+  "imageHashes": {
+    "visual-review/stone-hud-review.jpg": "cfb7070732260c3c36b8046cfca948f1618ec704aa86ba862f0c43b985ef4c25",
+    "visual-review/castle-hud-review.jpg": "777386cab16f5b47f7a0669816decbe5fec9791d65e85f5415f3c614164724a9",
+    "visual-review/renaissance-hud-review.jpg": "7745005df54a0044ab78704cfce18f285d8fca3578cf14561e311563de9d16a9",
+    "visual-review/modern-hud-review.jpg": "4357b4fb0a9c6d5d81ce1b5e7f9caf2d1cdfda54811b9c083bb36c587987787e",
+    "visual-review/future-hud-review.jpg": "f0c7bb683a05503bf38f844ab3d8dd18af5e1e2cab935c4380c5ad508ecf84bf",
+    "visual-review/stone-dino-rider-combat-review.jpg": "9dfe136e2322d585aa33d0306416a85601d89edd4334720014b9684940e0ef37",
+    "visual-review/future-super-heavy-combat-review.jpg": "d2a6c6aa1ad321a48390850717efa96871fbcf60f8ba2734764d3ef914af53d2"
+  },
+  "summarySha256": "2c5b566bc98116ae18dc40c8b64e6d43cb21364d6dec965c12355c20e14fcf01",
+  "productionMenuAndBattleViewed": true,
+  "aaaAchieved": false,
+  "remainingIssues": [
+    "Large opposing melee sprites overlap because existing 28x44-world-pixel bodies and anchor-based attack ranges do not model their visible torso/mount size. Same spacing logic as 8-frame main; the visual severity of changed poses is not asserted identical.",
+    "Attack/walk clips and grounded stop selection are present; authored hit/death clips and smooth blended transitions remain future art work.",
+    "This session is not an independent device-performance, audio-listening or player-enjoyment study."
+  ]
+}

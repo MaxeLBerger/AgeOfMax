@@ -1,0 +1,41 @@
+{
+  "unit": "laser-soldier",
+  "team": "player",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-laser-soldier.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-laser-soldier.blend",
+  "sourceSha256": "30a5509e260c27bd4b7e38846cca96223c9b0457420ce8fc0c528415d8c4e8a7",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-laser-soldier.blend",
+  "sha256": "93394c5581874c702ce1385e9a5a21b61db024087e49da38cb25228350f68159",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "laser-soldier animation rig": "Study laser-soldier / walk / laser-soldier animation rig",
+      "Weapon muzzle / runtime socket": "Study laser-soldier / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "laser-soldier animation rig": "Study laser-soldier / attack / laser-soldier animation rig",
+      "Weapon muzzle / runtime socket": "Study laser-soldier / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "laser-soldier animation rig": "Reaction laser-soldier / hit / laser-soldier animation rig"
+    },
+    "death": {
+      "laser-soldier animation rig": "Reaction laser-soldier / death / laser-soldier animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

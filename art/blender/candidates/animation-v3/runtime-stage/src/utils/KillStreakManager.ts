@@ -3,6 +3,8 @@
 export class KillStreakManager {
   private scene: Phaser.Scene;
   private currentStreak: number = 0;
+  /** Longest streak of the running battle; the result screen reports it. */
+  bestStreak: number = 0;
   private lastKillTime: number = 0;
   private readonly STREAK_TIMEOUT = 5000; // 5 seconds
   private streakText?: Phaser.GameObjects.Text;
@@ -11,7 +13,7 @@ export class KillStreakManager {
     this.scene = scene;
   }
   
-  registerKill(gold: number, now: number = this.scene.time.now): number {
+  registerKill(gold: number, now: number = this.scene.time.now, bonusShare = 1): number {
     
     // Reset streak if timeout expired
     if (now - this.lastKillTime > this.STREAK_TIMEOUT) {
@@ -19,15 +21,17 @@ export class KillStreakManager {
     }
     
     this.currentStreak++;
+    this.bestStreak = Math.max(this.bestStreak, this.currentStreak);
     this.lastKillTime = now;
     
     // Calculate bonus multiplier
     const multiplier = this.getMultiplier();
-    const bonusGold = Math.floor(gold * (multiplier - 1));
+    // Preserve the calibrated payout, including both rounding steps.
+    const bonusGold = Math.round(Math.floor(gold * (multiplier - 1)) * bonusShare);
     
-    // Show streak feedback
-    if (this.currentStreak > 1) {
-      this.showStreakFeedback();
+    // Report the exact bonus paid for this kill after the difficulty adjustment.
+    if (bonusGold > 0) {
+      this.showStreakFeedback(bonusGold);
     }
     
     return bonusGold;
@@ -40,14 +44,13 @@ export class KillStreakManager {
     return 1.0;
   }
   
-  private showStreakFeedback() {
+  private showStreakFeedback(bonusGold: number) {
     // Remove old streak text
     if (this.streakText) {
       this.streakText.destroy();
     }
     
-    const multiplier = this.getMultiplier();
-    const streakMsg = `${this.currentStreak}er-Serie  ·  +${Math.floor((multiplier - 1) * 100)} % Gold`;
+    const streakMsg = `${this.currentStreak}er-Serie  ·  +${bonusGold} Gold`;
     
     this.streakText = this.scene.add.text(
       this.scene.cameras.main.centerX,
@@ -82,6 +85,7 @@ export class KillStreakManager {
   
   reset() {
     this.currentStreak = 0;
+    this.bestStreak = 0;
     this.lastKillTime = 0;
     if (this.streakText) {
       this.streakText.destroy();

@@ -1,0 +1,7 @@
+{
+  "at": "2026-09-12T16:59:35.456Z",
+  "startedAfter": "2026-09-12T16:23:06.520Z",
+  "recordedObservation": "A fresh 76-case full run reached at least case46 with no failure output observed. At the next continuation its process session and local server processes were gone; no completion report was written. The still-present browser-results.json described the older74/76 run and was not treated as a completed new result.",
+  "cause": "Unknown; local processes were no longer active. No assertion that the browser cases passed.",
+  "action": "Fresh full run launched after production and QA servers were restored at approximately16:58UTC. Use only its completed browser-results.json for final acceptance."
+}

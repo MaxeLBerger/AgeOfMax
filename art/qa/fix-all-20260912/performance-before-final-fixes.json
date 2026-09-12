@@ -1,0 +1,130 @@
+{
+  "at": "2026-09-12T15:45:17.879Z",
+  "scope": "Real Chrome rendering of deliberately arranged 48 invulnerable ranged troops; real physics/projectiles/FX/audio. Fourfold CPU throttling approximates contention, not a measured physical mobile device.",
+  "passed": true,
+  "sourcesStable": true,
+  "sourceHashes": {
+    "src/scenes/BattleScene.ts": "4e41e2827110dc1731e86c939609ec83db2bc5f94c29acd30fc550bcc5fd2452",
+    "src/scenes/UIScene.ts": "ed1f0e7785cf32d6892a28c27e8dff686807b668a1820879b6a5d9000e070ef1",
+    "src/game/unitBody.ts": "34751195a1b9d6cd1819961c6248851eaed26d58015ec15158cf546ed683d39e",
+    "src/game/UnitReactions.ts": "f6683c3b7f0e6ac78a929ba0263feb73ba470b68f553c700e95071217738fe63",
+    "src/audio/SoundEngine.ts": "b9457a78daabb7d3ab4139d025d1e62eebf41b26e19792c4448b81a286606103",
+    "public/assets/reborn/runtime-images.json": "1763c18a617e12dc90ae3ca681f9332e8b414b3bafffc50c7d98453b80828457"
+  },
+  "scenarios": [
+    {
+      "name": "desktop-1x",
+      "width": 1280,
+      "height": 720,
+      "speed": 1,
+      "cpu": 1,
+      "bootMs": 2124,
+      "setup": {
+        "units": 48,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Ti SUPER (0x00002689) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "reducedMotion": false
+      },
+      "durationMs": 10000.29999999702,
+      "frames": 3600,
+      "fps": 359.98920032409757,
+      "p50Ms": 2.7999999970197678,
+      "p95Ms": 3,
+      "p99Ms": 3.3999999910593033,
+      "maxFrameMs": 5.0999999940395355,
+      "maxObjects": 209,
+      "maxEffects": 76,
+      "maxShots": 10,
+      "minUnits": 48,
+      "paused": false,
+      "gameOver": false,
+      "frameBudget": {
+        "minFps": 55,
+        "maxP95Ms": 33.5
+      },
+      "meetsFrameBudget": true,
+      "jsHeapBytes": 34299484,
+      "mainThreadBusySeconds": 3.5500779999999996,
+      "errors": []
+    },
+    {
+      "name": "desktop-4x",
+      "width": 1280,
+      "height": 720,
+      "speed": 4,
+      "cpu": 1,
+      "bootMs": 2000,
+      "setup": {
+        "units": 48,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Ti SUPER (0x00002689) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "reducedMotion": false
+      },
+      "durationMs": 10001.5,
+      "frames": 3593,
+      "fps": 359.2461130830375,
+      "p50Ms": 2.7999999970197678,
+      "p95Ms": 3.2000000029802322,
+      "p99Ms": 3.7000000029802322,
+      "maxFrameMs": 13.400000005960464,
+      "maxObjects": 157,
+      "maxEffects": 25,
+      "maxShots": 10,
+      "minUnits": 48,
+      "paused": false,
+      "gameOver": false,
+      "frameBudget": {
+        "minFps": 55,
+        "maxP95Ms": 33.5
+      },
+      "meetsFrameBudget": true,
+      "jsHeapBytes": 30112080,
+      "mainThreadBusySeconds": 3.7854099999999997,
+      "errors": []
+    },
+    {
+      "name": "compact-throttled",
+      "width": 740,
+      "height": 360,
+      "speed": 4,
+      "cpu": 4,
+      "bootMs": 1929,
+      "setup": {
+        "units": 48,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Ti SUPER (0x00002689) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "viewport": {
+          "width": 740,
+          "height": 360
+        },
+        "reducedMotion": false
+      },
+      "durationMs": 10025.20000000298,
+      "frames": 1349,
+      "fps": 134.56090651554072,
+      "p50Ms": 6.600000008940697,
+      "p95Ms": 12.399999991059303,
+      "p99Ms": 20.599999994039536,
+      "maxFrameMs": 36,
+      "maxObjects": 157,
+      "maxEffects": 21,
+      "maxShots": 10,
+      "minUnits": 48,
+      "paused": false,
+      "gameOver": false,
+      "frameBudget": {
+        "minFps": 30,
+        "maxP95Ms": 67
+      },
+      "meetsFrameBudget": true,
+      "jsHeapBytes": 62989356,
+      "mainThreadBusySeconds": 9.954799,
+      "errors": []
+    }
+  ]
+}

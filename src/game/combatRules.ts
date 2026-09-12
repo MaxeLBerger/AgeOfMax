@@ -1,4 +1,5 @@
 import type { UnitType } from './types';
+import { followingDistance, unitBody } from './unitBody';
 
 export type Difficulty = 'easy' | 'medium' | 'hard';
 
@@ -48,13 +49,15 @@ export const EPOCH_INCOME = [8, 15, 26, 42, 68];
 export const BASE_HP = [4200, 5600, 7600, 10000, 14000];
 export const FORMATION_OFFSETS = [-7, 0, 7] as const;
 
-/** Centre spacing in screen pixels; mounted troops and engines need more room. */
+/** Physical body length in world pixels, excluding weapons. */
 export function formationFootprint(id: string): number {
-  return ['dino-rider', 'knight', 'cavalry', 'tank', 'ballista', 'cannon', 'mech', 'super-heavy'].includes(id) ? 36 : 24;
+  const body = unitBody(id);
+  return body.front + body.rear;
 }
 
-export function formationGap(firstId: string, secondId: string): number {
-  return Math.max(formationFootprint(firstId), formationFootprint(secondId));
+/** Ordered arguments: the following troop, then the troop in front of it. */
+export function formationGap(followerId: string, leaderId: string): number {
+  return followingDistance(followerId, leaderId);
 }
 
 

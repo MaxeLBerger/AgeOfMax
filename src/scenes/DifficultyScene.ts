@@ -48,7 +48,8 @@ export class DifficultyScene extends Phaser.Scene {
       };
       area.on('pointerover', () => focus(true)).on('pointerout', () => focus(false)).on('pointerdown', select);
       this.choices.push({ level: definition.level, area, marker });
-      nav.push({ area, label: marker, activate: select, focus });
+      nav.push({ area, label: marker, activate: select, focus, accessLabel: definition.title + ' · ' + definition.subtitle,
+        accessDescription: definition.description.replace('\n', ' ') + ' ' + definition.traits.join('. '), accessPressed: () => this.selected === definition.level });
     });
     this.updateSelection();
     const back = menuButton(this, 80, 587, 210, 48, 'Zurück', () => { if (!this.starting) this.scene.start('MenuScene'); });
@@ -66,21 +67,14 @@ export class DifficultyScene extends Phaser.Scene {
     });
   }
 
-  private async startGame(): Promise<void> {
+  private startGame(): void {
     if (this.starting) return;
     this.starting = true;
     this.registry.set('difficulty', this.selected);
     const loading = uiText(this, 640, 182, 'Die Schlacht wird vorbereitet …', 16, UI.goldText).setOrigin(0.5);
     try {
       const keys = this.scene.manager.keys;
-      if (!keys.BattleScene) {
-        const { BattleScene } = await import('./BattleScene');
-        this.scene.add('BattleScene', BattleScene, false);
-      }
-      if (!keys.UIScene) {
-        const { UIScene } = await import('./UIScene');
-        this.scene.add('UIScene', UIScene, false);
-      }
+      if (!keys.BattleScene || !keys.UIScene) throw new Error('The registered gameplay scenes are missing.');
       if (!this.scene.isActive()) return;
       // Queued operations run in order: UI subscribes before battle emits its initial state.
       this.scene.stop('UIScene');

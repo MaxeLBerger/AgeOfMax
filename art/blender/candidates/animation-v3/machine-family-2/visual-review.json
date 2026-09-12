@@ -1,0 +1,18 @@
+{
+  "status": "family_owner_reviewed_awaiting_root_acceptance",
+  "reviewed_at": "2026-09-12T12:58:41.683691+00:00",
+  "actual_images_viewed": [
+    "browser-contact-review.jpg",
+    "hud-castle-animations.jpg",
+    "hud-future-animations.jpg"
+  ],
+  "findings": [
+    "Both faction palettes and portrait crops remain readable at battle scale.",
+    "Ballista release shows the empty weapon with its physical release socket in front.",
+    "Mech contact pose keeps its broad feet on the ground and its mechanism attached."
+  ],
+  "limitations": [
+    "Single-frame HUD evidence is not a complete 16-frame game playthrough.",
+    "Geometric and video playback audits supplement these still-image observations; final runtime integration is pending."
+  ]
+}

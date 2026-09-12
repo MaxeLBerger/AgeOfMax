@@ -1,0 +1,251 @@
+{
+  "status": "sources_built_not_visually_accepted",
+  "sources": [
+    {
+      "unit": "sniper",
+      "team": "player",
+      "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-sniper.blend",
+      "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-sniper.blend",
+      "sourceSha256": "04514b38ba362fb618ca2431e7c3c185cfc40f9f7c98923d4dd7079ac347a904",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-sniper.blend",
+      "sha256": "fb3ffebf8e83067a7b0da97b14cab5b600406d340e7fb31fbabdad589d9b1504",
+      "geometryPreserved": true,
+      "cameraPreserved": true,
+      "originalActionsRetained": {
+        "walk": {
+          "sniper animation rig": "Study sniper / walk / sniper animation rig",
+          "Weapon muzzle / runtime socket": "Study sniper / walk / Weapon muzzle / runtime socket"
+        },
+        "attack": {
+          "sniper animation rig": "Study sniper / attack / sniper animation rig",
+          "Weapon muzzle / runtime socket": "Study sniper / attack / Weapon muzzle / runtime socket"
+        }
+      },
+      "reactionActions": {
+        "hit": {
+          "sniper animation rig": "Reaction sniper / hit / sniper animation rig"
+        },
+        "death": {
+          "sniper animation rig": "Reaction sniper / death / sniper animation rig"
+        }
+      },
+      "motion": {
+        "hit": {
+          "sampledPoses": 65,
+          "exportSamples": 4
+        },
+        "death": {
+          "sampledPoses": 65,
+          "exportSamples": 8
+        }
+      },
+      "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+      "sourceUnchanged": true
+    },
+    {
+      "unit": "sniper",
+      "team": "enemy",
+      "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-sniper-enemy.blend",
+      "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-sniper-enemy.blend",
+      "sourceSha256": "cba30ed5045cae1ed70547951f9626f3daf37e44d1b8eb74ce2e803df5e20ae2",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-sniper-enemy.blend",
+      "sha256": "7c16e2d88a71b40fb01e9e4b55d8394ece4f3ce4b6a36fe06f9d73a1c30d1cb5",
+      "geometryPreserved": true,
+      "cameraPreserved": true,
+      "originalActionsRetained": {
+        "walk": {
+          "sniper animation rig": "Study sniper-enemy / walk / sniper animation rig",
+          "Weapon muzzle / runtime socket": "Study sniper-enemy / walk / Weapon muzzle / runtime socket"
+        },
+        "attack": {
+          "sniper animation rig": "Study sniper-enemy / attack / sniper animation rig",
+          "Weapon muzzle / runtime socket": "Study sniper-enemy / attack / Weapon muzzle / runtime socket"
+        }
+      },
+      "reactionActions": {
+        "hit": {
+          "sniper animation rig": "Reaction sniper-enemy / hit / sniper animation rig"
+        },
+        "death": {
+          "sniper animation rig": "Reaction sniper-enemy / death / sniper animation rig"
+        }
+      },
+      "motion": {
+        "hit": {
+          "sampledPoses": 65,
+          "exportSamples": 4
+        },
+        "death": {
+          "sampledPoses": 65,
+          "exportSamples": 8
+        }
+      },
+      "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+      "sourceUnchanged": true
+    },
+    {
+      "unit": "laser-soldier",
+      "team": "player",
+      "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-laser-soldier.blend",
+      "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-laser-soldier.blend",
+      "sourceSha256": "30a5509e260c27bd4b7e38846cca96223c9b0457420ce8fc0c528415d8c4e8a7",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-laser-soldier.blend",
+      "sha256": "93394c5581874c702ce1385e9a5a21b61db024087e49da38cb25228350f68159",
+      "geometryPreserved": true,
+      "cameraPreserved": true,
+      "originalActionsRetained": {
+        "walk": {
+          "laser-soldier animation rig": "Study laser-soldier / walk / laser-soldier animation rig",
+          "Weapon muzzle / runtime socket": "Study laser-soldier / walk / Weapon muzzle / runtime socket"
+        },
+        "attack": {
+          "laser-soldier animation rig": "Study laser-soldier / attack / laser-soldier animation rig",
+          "Weapon muzzle / runtime socket": "Study laser-soldier / attack / Weapon muzzle / runtime socket"
+        }
+      },
+      "reactionActions": {
+        "hit": {
+          "laser-soldier animation rig": "Reaction laser-soldier / hit / laser-soldier animation rig"
+        },
+        "death": {
+          "laser-soldier animation rig": "Reaction laser-soldier / death / laser-soldier animation rig"
+        }
+      },
+      "motion": {
+        "hit": {
+          "sampledPoses": 65,
+          "exportSamples": 4
+        },
+        "death": {
+          "sampledPoses": 65,
+          "exportSamples": 8
+        }
+      },
+      "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+      "sourceUnchanged": true
+    },
+    {
+      "unit": "laser-soldier",
+      "team": "enemy",
+      "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-laser-soldier-enemy.blend",
+      "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-laser-soldier-enemy.blend",
+      "sourceSha256": "667b00515f31d1525ab173d8e1add2f886a000f0f47f4ebb3ea43115174bff79",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-laser-soldier-enemy.blend",
+      "sha256": "746fc59e49567cde5ec9de62ba7775ff2561f2ad6d1b246a5e1721ddfc644ef8",
+      "geometryPreserved": true,
+      "cameraPreserved": true,
+      "originalActionsRetained": {
+        "walk": {
+          "laser-soldier animation rig": "Study laser-soldier-enemy / walk / laser-soldier animation rig",
+          "Weapon muzzle / runtime socket": "Study laser-soldier-enemy / walk / Weapon muzzle / runtime sock"
+        },
+        "attack": {
+          "laser-soldier animation rig": "Study laser-soldier-enemy / attack / laser-soldier animation ri",
+          "Weapon muzzle / runtime socket": "Study laser-soldier-enemy / attack / Weapon muzzle / runtime so"
+        }
+      },
+      "reactionActions": {
+        "hit": {
+          "laser-soldier animation rig": "Reaction laser-soldier-enemy / hit / laser-soldier animation ri"
+        },
+        "death": {
+          "laser-soldier animation rig": "Reaction laser-soldier-enemy / death / laser-soldier animation "
+        }
+      },
+      "motion": {
+        "hit": {
+          "sampledPoses": 65,
+          "exportSamples": 4
+        },
+        "death": {
+          "sampledPoses": 65,
+          "exportSamples": 8
+        }
+      },
+      "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+      "sourceUnchanged": true
+    },
+    {
+      "unit": "plasma-trooper",
+      "team": "player",
+      "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-plasma-trooper.blend",
+      "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-plasma-trooper.blend",
+      "sourceSha256": "9e55ba35fa62b4d3cdafad3c3ae409955d4fe2796d3dba12bdfb83345ae1cb6b",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-plasma-trooper.blend",
+      "sha256": "5e937075b3f87b0d96c57bcae0471d9b603a93f4830c71ad6844b0272e9ba108",
+      "geometryPreserved": true,
+      "cameraPreserved": true,
+      "originalActionsRetained": {
+        "walk": {
+          "plasma-trooper animation rig": "Study plasma-trooper / walk / plasma-trooper animation rig",
+          "Weapon muzzle / runtime socket": "Study plasma-trooper / walk / Weapon muzzle / runtime socket"
+        },
+        "attack": {
+          "plasma-trooper animation rig": "Study plasma-trooper / attack / plasma-trooper animation rig",
+          "Weapon muzzle / runtime socket": "Study plasma-trooper / attack / Weapon muzzle / runtime socket"
+        }
+      },
+      "reactionActions": {
+        "hit": {
+          "plasma-trooper animation rig": "Reaction plasma-trooper / hit / plasma-trooper animation rig"
+        },
+        "death": {
+          "plasma-trooper animation rig": "Reaction plasma-trooper / death / plasma-trooper animation rig"
+        }
+      },
+      "motion": {
+        "hit": {
+          "sampledPoses": 65,
+          "exportSamples": 4
+        },
+        "death": {
+          "sampledPoses": 65,
+          "exportSamples": 8
+        }
+      },
+      "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+      "sourceUnchanged": true
+    },
+    {
+      "unit": "plasma-trooper",
+      "team": "enemy",
+      "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-plasma-trooper-enemy.blend",
+      "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-plasma-trooper-enemy.blend",
+      "sourceSha256": "94c15fee903cea064c3eb62c941b465521875eb6efb5abc5e98e6157eb73fe6e",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-plasma-trooper-enemy.blend",
+      "sha256": "aea93a398d02ea639f74e634392535ffadd97aaeb01936f2d9f81a54e00b54af",
+      "geometryPreserved": true,
+      "cameraPreserved": true,
+      "originalActionsRetained": {
+        "walk": {
+          "plasma-trooper animation rig": "Study plasma-trooper-enemy / walk / plasma-trooper animation ri",
+          "Weapon muzzle / runtime socket": "Study plasma-trooper-enemy / walk / Weapon muzzle / runtime soc"
+        },
+        "attack": {
+          "plasma-trooper animation rig": "Study plasma-trooper-enemy / attack / plasma-trooper animation ",
+          "Weapon muzzle / runtime socket": "Study plasma-trooper-enemy / attack / Weapon muzzle / runtime s"
+        }
+      },
+      "reactionActions": {
+        "hit": {
+          "plasma-trooper animation rig": "Reaction plasma-trooper-enemy / hit / plasma-trooper animation "
+        },
+        "death": {
+          "plasma-trooper animation rig": "Reaction plasma-trooper-enemy / death / plasma-trooper animatio"
+        }
+      },
+      "motion": {
+        "hit": {
+          "sampledPoses": 65,
+          "exportSamples": 4
+        },
+        "death": {
+          "sampledPoses": 65,
+          "exportSamples": 8
+        }
+      },
+      "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+      "sourceUnchanged": true
+    }
+  ]
+}

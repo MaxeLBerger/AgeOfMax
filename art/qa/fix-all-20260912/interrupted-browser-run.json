@@ -1,0 +1,19 @@
+{
+  "at": "2026-09-12T17:07:52.511Z",
+  "status": "unconfirmed prior full run; not used for acceptance",
+  "observation": "A previous full76 run reached at least case46 with no observed failure. After continuation the tool session and local processes were no longer active. The root-level report still described the older74/76 run.",
+  "correction": "Playwright resolves this relative JSON output name under the configuration directory, not the workspace root. Root did not locate/archive the completed output of the previous run before starting the new full run. Therefore it is unknown whether that previous run completed; saying no report was written was too strong.",
+  "acceptedRun": {
+    "actualOutput": ".cache/fix-all-20260912/art/qa/fix-all-20260912/browser-results.json",
+    "canonicalCopy": "art/qa/fix-all-20260912/browser-results.json",
+    "stats": {
+      "startTime": "2026-09-12T16:58:15.139Z",
+      "duration": 453824.828,
+      "expected": 76,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "scope": "Only the new completed76/76 result is used for release acceptance."
+}

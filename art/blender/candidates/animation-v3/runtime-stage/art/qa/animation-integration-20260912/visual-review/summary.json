@@ -1,0 +1,3164 @@
+{
+  "kind": "technical visual review; no earned playthrough",
+  "url": "http://127.0.0.1:5195/",
+  "startedAt": "2026-09-12T13:40:33.798Z",
+  "finishedAt": "2026-09-12T13:42:08.558Z",
+  "summary": {
+    "epochs": 5,
+    "unitTypes": 20,
+    "teamActors": 40,
+    "allTextures16": true,
+    "allActorsMoved": true,
+    "allActorsAttacked": true,
+    "allReleaseContacts12": true,
+    "errorCount": 0
+  },
+  "errors": [],
+  "epochs": [
+    {
+      "epoch": "stone",
+      "background": "stone-age-bg",
+      "bases": {
+        "player": "base-stone",
+        "enemy": "base-stone-enemy"
+      },
+      "cards": [
+        {
+          "id": "clubman",
+          "texture": "clubman",
+          "frame": "portrait",
+          "width": 75.83333333333333,
+          "height": 70
+        },
+        {
+          "id": "spearman",
+          "texture": "spearman",
+          "frame": "portrait",
+          "width": 75.83333333333333,
+          "height": 70
+        },
+        {
+          "id": "slinger",
+          "texture": "slinger",
+          "frame": "portrait",
+          "width": 75.83333333333333,
+          "height": 70
+        },
+        {
+          "id": "dino-rider",
+          "texture": "dino-rider",
+          "frame": "portrait",
+          "width": 67.09844559585493,
+          "height": 70
+        }
+      ],
+      "hud": "stone-hud-review.jpg",
+      "video": "stone-motion.webm",
+      "units": [
+        {
+          "id": "clubman",
+          "textures": [
+            {
+              "key": "clubman",
+              "source": "blob:http://127.0.0.1:5195/4cf5de0f-8237-4c57-bd77-2a71802b829c",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            },
+            {
+              "key": "clubman-enemy",
+              "source": "blob:http://127.0.0.1:5195/cd982adc-56d2-4c36-947d-a4bb4c8719e9",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 9,
+              "texture": "clubman",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": false,
+              "startX": 563,
+              "xEnd": 623.6666666666632,
+              "xMin": 563,
+              "xMax": 623.6666666666632,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 96,
+              "hpEnd": 70
+            },
+            {
+              "side": "enemy",
+              "uid": 10,
+              "texture": "clubman-enemy",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": true,
+              "startX": 717,
+              "xEnd": 656.3333333333368,
+              "xMin": 656.3333333333368,
+              "xMax": 717,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 106,
+              "hpEnd": 82
+            }
+          ],
+          "releases": 0,
+          "releasePostUpdateFrames": [],
+          "damageEvents": 4
+        },
+        {
+          "id": "spearman",
+          "textures": [
+            {
+              "key": "spearman",
+              "source": "blob:http://127.0.0.1:5195/b5c8a422-7029-4bf2-9b77-5bb60af73f14",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            },
+            {
+              "key": "spearman-enemy",
+              "source": "blob:http://127.0.0.1:5195/665c893b-cf35-4ff5-8af7-edc35d8e3055",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 11,
+              "texture": "spearman",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": false,
+              "startX": 553,
+              "xEnd": 613.166666666666,
+              "xMin": 553,
+              "xMax": 613.166666666666,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 125,
+              "hpEnd": 108
+            },
+            {
+              "side": "enemy",
+              "uid": 12,
+              "texture": "spearman-enemy",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": true,
+              "startX": 727,
+              "xEnd": 666.833333333334,
+              "xMin": 666.833333333334,
+              "xMax": 727,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 138,
+              "hpEnd": 123
+            }
+          ],
+          "releases": 0,
+          "releasePostUpdateFrames": [],
+          "damageEvents": 2
+        },
+        {
+          "id": "slinger",
+          "textures": [
+            {
+              "key": "slinger",
+              "source": "blob:http://127.0.0.1:5195/36458ca0-9ed3-4295-ab5d-081edc748166",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            },
+            {
+              "key": "slinger-enemy",
+              "source": "blob:http://127.0.0.1:5195/fcc154ba-3f6e-4ebd-8bb7-80afffba00bb",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 13,
+              "texture": "slinger",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": false,
+              "startX": 490,
+              "xEnd": 550.0000000000023,
+              "xMin": 490,
+              "xMax": 550.0000000000023,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 50,
+              "hpEnd": 30
+            },
+            {
+              "side": "enemy",
+              "uid": 14,
+              "texture": "slinger-enemy",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": true,
+              "startX": 790,
+              "xEnd": 729.9999999999977,
+              "xMin": 729.9999999999977,
+              "xMax": 790,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 55,
+              "hpEnd": 37
+            }
+          ],
+          "releases": 2,
+          "releasePostUpdateFrames": [
+            12
+          ],
+          "damageEvents": 2
+        },
+        {
+          "id": "dino-rider",
+          "textures": [
+            {
+              "key": "dino-rider",
+              "source": "blob:http://127.0.0.1:5195/ff29b4e8-f0c2-47eb-a2a0-570dcd51536b",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 185,
+                "height": 193
+              }
+            },
+            {
+              "key": "dino-rider-enemy",
+              "source": "blob:http://127.0.0.1:5195/b44fb98a-f89c-41ad-86a0-b18bb983c165",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 185,
+                "height": 193
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 15,
+              "texture": "dino-rider",
+              "scale": [
+                0.51,
+                0.51
+              ],
+              "flipX": false,
+              "startX": 563,
+              "xEnd": 623.9000000000019,
+              "xMin": 563,
+              "xMax": 623.9000000000019,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 210,
+              "hpEnd": 188
+            },
+            {
+              "side": "enemy",
+              "uid": 16,
+              "texture": "dino-rider-enemy",
+              "scale": [
+                0.51,
+                0.51
+              ],
+              "flipX": true,
+              "startX": 717,
+              "xEnd": 656.0999999999981,
+              "xMin": 656.0999999999981,
+              "xMax": 717,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 231,
+              "hpEnd": 211
+            }
+          ],
+          "releases": 0,
+          "releasePostUpdateFrames": [],
+          "damageEvents": 2
+        }
+      ]
+    },
+    {
+      "epoch": "castle",
+      "background": "castle-age-bg",
+      "bases": {
+        "player": "base-castle",
+        "enemy": "base-castle-enemy"
+      },
+      "cards": [
+        {
+          "id": "swordsman",
+          "texture": "swordsman",
+          "frame": "portrait",
+          "width": 75.83333333333333,
+          "height": 70
+        },
+        {
+          "id": "archer",
+          "texture": "archer",
+          "frame": "portrait",
+          "width": 75.83333333333333,
+          "height": 70
+        },
+        {
+          "id": "knight",
+          "texture": "knight",
+          "frame": "portrait",
+          "width": 72.2875816993464,
+          "height": 70
+        },
+        {
+          "id": "ballista",
+          "texture": "ballista",
+          "frame": "portrait",
+          "width": 89.09090909090908,
+          "height": 70
+        }
+      ],
+      "hud": "castle-hud-review.jpg",
+      "video": "castle-motion.webm",
+      "units": [
+        {
+          "id": "swordsman",
+          "textures": [
+            {
+              "key": "swordsman",
+              "source": "blob:http://127.0.0.1:5195/06d25b64-83a8-4940-b4b5-53c3e45b4ca3",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            },
+            {
+              "key": "swordsman-enemy",
+              "source": "blob:http://127.0.0.1:5195/8308704d-e102-44f5-a55d-7b8397b8fb27",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 9,
+              "texture": "swordsman",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": false,
+              "startX": 563,
+              "xEnd": 623.2000000000025,
+              "xMin": 563,
+              "xMax": 623.2000000000025,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 180,
+              "hpEnd": 124
+            },
+            {
+              "side": "enemy",
+              "uid": 10,
+              "texture": "swordsman-enemy",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": true,
+              "startX": 717,
+              "xEnd": 656.7999999999975,
+              "xMin": 656.7999999999975,
+              "xMax": 717,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 198,
+              "hpEnd": 148
+            }
+          ],
+          "releases": 0,
+          "releasePostUpdateFrames": [],
+          "damageEvents": 4
+        },
+        {
+          "id": "archer",
+          "textures": [
+            {
+              "key": "archer",
+              "source": "blob:http://127.0.0.1:5195/a813ee30-9bc0-4743-8869-9c5159744ece",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            },
+            {
+              "key": "archer-enemy",
+              "source": "blob:http://127.0.0.1:5195/c44055c9-b1fa-4ee2-8161-db60b2157631",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 11,
+              "texture": "archer",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": false,
+              "startX": 472.5,
+              "xEnd": 532.9499999999979,
+              "xMin": 472.5,
+              "xMax": 532.9499999999979,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 88,
+              "hpEnd": 53
+            },
+            {
+              "side": "enemy",
+              "uid": 12,
+              "texture": "archer-enemy",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": true,
+              "startX": 807.5,
+              "xEnd": 747.0500000000021,
+              "xMin": 747.0500000000021,
+              "xMax": 807.5,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 97,
+              "hpEnd": 65
+            }
+          ],
+          "releases": 2,
+          "releasePostUpdateFrames": [
+            12
+          ],
+          "damageEvents": 2
+        },
+        {
+          "id": "knight",
+          "textures": [
+            {
+              "key": "knight",
+              "source": "blob:http://127.0.0.1:5195/179b4bb9-fe4d-4bf2-8e6f-52d9b18458e2",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 158,
+                "height": 153
+              }
+            },
+            {
+              "key": "knight-enemy",
+              "source": "blob:http://127.0.0.1:5195/846845dc-3db0-441d-ac63-b762eefafbcc",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 158,
+                "height": 153
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 13,
+              "texture": "knight",
+              "scale": [
+                0.51,
+                0.51
+              ],
+              "flipX": false,
+              "startX": 562,
+              "xEnd": 622.4999999999975,
+              "xMin": 562,
+              "xMax": 622.4999999999975,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 330,
+              "hpEnd": 288
+            },
+            {
+              "side": "enemy",
+              "uid": 14,
+              "texture": "knight-enemy",
+              "scale": [
+                0.51,
+                0.51
+              ],
+              "flipX": true,
+              "startX": 718,
+              "xEnd": 657.5000000000025,
+              "xMin": 657.5000000000025,
+              "xMax": 718,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 363,
+              "hpEnd": 325
+            }
+          ],
+          "releases": 0,
+          "releasePostUpdateFrames": [],
+          "damageEvents": 2
+        },
+        {
+          "id": "ballista",
+          "textures": [
+            {
+              "key": "ballista",
+              "source": "blob:http://127.0.0.1:5195/54a2e34e-3f00-4ca0-b100-587805c75721",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 154,
+                "height": 121
+              }
+            },
+            {
+              "key": "ballista-enemy",
+              "source": "blob:http://127.0.0.1:5195/b24f8ba8-9375-4882-bfba-77cc98895bd3",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 154,
+                "height": 121
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 15,
+              "texture": "ballista",
+              "scale": [
+                0.51,
+                0.51
+              ],
+              "flipX": false,
+              "startX": 435,
+              "xEnd": 495.2999999999985,
+              "xMin": 435,
+              "xMax": 495.2999999999985,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 150,
+              "hpEnd": 84
+            },
+            {
+              "side": "enemy",
+              "uid": 16,
+              "texture": "ballista-enemy",
+              "scale": [
+                0.51,
+                0.51
+              ],
+              "flipX": true,
+              "startX": 845,
+              "xEnd": 784.6999999999939,
+              "xMin": 784.6999999999939,
+              "xMax": 845,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 165,
+              "hpEnd": 105
+            }
+          ],
+          "releases": 2,
+          "releasePostUpdateFrames": [
+            12
+          ],
+          "damageEvents": 2
+        }
+      ]
+    },
+    {
+      "epoch": "renaissance",
+      "background": "renaissance-bg",
+      "bases": {
+        "player": "base-renaissance",
+        "enemy": "base-renaissance-enemy"
+      },
+      "cards": [
+        {
+          "id": "musketeer",
+          "texture": "musketeer",
+          "frame": "portrait",
+          "width": 75.83333333333333,
+          "height": 70
+        },
+        {
+          "id": "cavalry",
+          "texture": "cavalry",
+          "frame": "portrait",
+          "width": 69.125,
+          "height": 70
+        },
+        {
+          "id": "cannon",
+          "texture": "cannon",
+          "frame": "portrait",
+          "width": 89.64912280701755,
+          "height": 70
+        },
+        {
+          "id": "duelist",
+          "texture": "duelist",
+          "frame": "portrait",
+          "width": 75.83333333333333,
+          "height": 70
+        }
+      ],
+      "hud": "renaissance-hud-review.jpg",
+      "video": "renaissance-motion.webm",
+      "units": [
+        {
+          "id": "musketeer",
+          "textures": [
+            {
+              "key": "musketeer",
+              "source": "blob:http://127.0.0.1:5195/73179ef5-b14c-4331-9249-accc25b7601d",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            },
+            {
+              "key": "musketeer-enemy",
+              "source": "blob:http://127.0.0.1:5195/2f9f804f-3899-4541-a22b-e3ec509f302e",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 9,
+              "texture": "musketeer",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": false,
+              "startX": 455,
+              "xEnd": 515.6666666666686,
+              "xMin": 455,
+              "xMax": 515.6666666666686,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 140,
+              "hpEnd": 74
+            },
+            {
+              "side": "enemy",
+              "uid": 10,
+              "texture": "musketeer-enemy",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": true,
+              "startX": 825,
+              "xEnd": 764.3333333333368,
+              "xMin": 764.3333333333368,
+              "xMax": 825,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 154,
+              "hpEnd": 94
+            }
+          ],
+          "releases": 2,
+          "releasePostUpdateFrames": [
+            12
+          ],
+          "damageEvents": 2
+        },
+        {
+          "id": "cavalry",
+          "textures": [
+            {
+              "key": "cavalry",
+              "source": "blob:http://127.0.0.1:5195/15fec4da-a8b0-41db-9a16-18069ad8afc0",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 158,
+                "height": 160
+              }
+            },
+            {
+              "key": "cavalry-enemy",
+              "source": "blob:http://127.0.0.1:5195/2df26386-e1e1-45c9-8c9b-5715d485fcd0",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 158,
+                "height": 160
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 11,
+              "texture": "cavalry",
+              "scale": [
+                0.51,
+                0.51
+              ],
+              "flipX": false,
+              "startX": 561,
+              "xEnd": 621.3000000000004,
+              "xMin": 561,
+              "xMax": 621.3000000000004,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 440,
+              "hpEnd": 374
+            },
+            {
+              "side": "enemy",
+              "uid": 12,
+              "texture": "cavalry-enemy",
+              "scale": [
+                0.51,
+                0.51
+              ],
+              "flipX": true,
+              "startX": 719,
+              "xEnd": 658.6999999999996,
+              "xMin": 658.6999999999996,
+              "xMax": 719,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 484,
+              "hpEnd": 424
+            }
+          ],
+          "releases": 0,
+          "releasePostUpdateFrames": [],
+          "damageEvents": 2
+        },
+        {
+          "id": "cannon",
+          "textures": [
+            {
+              "key": "cannon",
+              "source": "blob:http://127.0.0.1:5195/7f23693a-3969-4517-a729-b7f1c3bc86af",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 146,
+                "height": 114
+              }
+            },
+            {
+              "key": "cannon-enemy",
+              "source": "blob:http://127.0.0.1:5195/fe8f475e-7420-4041-93a4-b665ee693698",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 146,
+                "height": 114
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 13,
+              "texture": "cannon",
+              "scale": [
+                0.51,
+                0.51
+              ],
+              "flipX": false,
+              "startX": 430,
+              "xEnd": 490.4166666666694,
+              "xMin": 430,
+              "xMax": 490.4166666666694,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 230,
+              "hpEnd": 125
+            },
+            {
+              "side": "enemy",
+              "uid": 14,
+              "texture": "cannon-enemy",
+              "scale": [
+                0.51,
+                0.51
+              ],
+              "flipX": true,
+              "startX": 850,
+              "xEnd": 789.5833333333388,
+              "xMin": 789.5833333333388,
+              "xMax": 850,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 253,
+              "hpEnd": 158
+            }
+          ],
+          "releases": 2,
+          "releasePostUpdateFrames": [
+            12
+          ],
+          "damageEvents": 2
+        },
+        {
+          "id": "duelist",
+          "textures": [
+            {
+              "key": "duelist",
+              "source": "blob:http://127.0.0.1:5195/637a7547-70cd-43c4-a229-f3e8ee71c90c",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            },
+            {
+              "key": "duelist-enemy",
+              "source": "blob:http://127.0.0.1:5195/793ace31-b0b3-40e1-9c83-0e0974659e1b",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 15,
+              "texture": "duelist",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": false,
+              "startX": 559,
+              "xEnd": 619.3166666666643,
+              "xMin": 559,
+              "xMax": 619.3166666666643,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 245,
+              "hpEnd": 159
+            },
+            {
+              "side": "enemy",
+              "uid": 16,
+              "texture": "duelist-enemy",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": true,
+              "startX": 721,
+              "xEnd": 660.6833333333357,
+              "xMin": 660.6833333333357,
+              "xMax": 721,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 270,
+              "hpEnd": 192
+            }
+          ],
+          "releases": 0,
+          "releasePostUpdateFrames": [],
+          "damageEvents": 4
+        }
+      ]
+    },
+    {
+      "epoch": "modern",
+      "background": "modern-bg",
+      "bases": {
+        "player": "base-modern",
+        "enemy": "base-modern-enemy"
+      },
+      "cards": [
+        {
+          "id": "rifleman",
+          "texture": "rifleman",
+          "frame": "portrait",
+          "width": 75.83333333333333,
+          "height": 70
+        },
+        {
+          "id": "grenadier",
+          "texture": "grenadier",
+          "frame": "portrait",
+          "width": 75.83333333333333,
+          "height": 70
+        },
+        {
+          "id": "tank",
+          "texture": "tank",
+          "frame": "portrait",
+          "width": 87.02702702702703,
+          "height": 70
+        },
+        {
+          "id": "sniper",
+          "texture": "sniper",
+          "frame": "portrait",
+          "width": 75.83333333333333,
+          "height": 70
+        }
+      ],
+      "hud": "modern-hud-review.jpg",
+      "video": "modern-motion.webm",
+      "units": [
+        {
+          "id": "rifleman",
+          "textures": [
+            {
+              "key": "rifleman",
+              "source": "blob:http://127.0.0.1:5195/ac02883b-edaa-4d07-b369-a6b651838674",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            },
+            {
+              "key": "rifleman-enemy",
+              "source": "blob:http://127.0.0.1:5195/13d4da68-e014-4771-ae41-b4cac9336bb7",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 9,
+              "texture": "rifleman",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": false,
+              "startX": 457.5,
+              "xEnd": 517.6333333333346,
+              "xMin": 457.5,
+              "xMax": 517.6333333333346,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 320,
+              "hpEnd": 253
+            },
+            {
+              "side": "enemy",
+              "uid": 10,
+              "texture": "rifleman-enemy",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": true,
+              "startX": 822.5,
+              "xEnd": 762.3666666666654,
+              "xMin": 762.3666666666654,
+              "xMax": 822.5,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 352,
+              "hpEnd": 291
+            }
+          ],
+          "releases": 4,
+          "releasePostUpdateFrames": [
+            12
+          ],
+          "damageEvents": 2
+        },
+        {
+          "id": "grenadier",
+          "textures": [
+            {
+              "key": "grenadier",
+              "source": "blob:http://127.0.0.1:5195/85e519e0-5a85-40bb-8d98-bab0f26a356d",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            },
+            {
+              "key": "grenadier-enemy",
+              "source": "blob:http://127.0.0.1:5195/92874449-4df2-4f65-808a-6b9a504ecf29",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 11,
+              "texture": "grenadier",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": false,
+              "startX": 455,
+              "xEnd": 515.4499999999979,
+              "xMin": 455,
+              "xMax": 515.4499999999979,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 260,
+              "hpEnd": 155
+            },
+            {
+              "side": "enemy",
+              "uid": 12,
+              "texture": "grenadier-enemy",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": true,
+              "startX": 825,
+              "xEnd": 764.5500000000021,
+              "xMin": 764.5500000000021,
+              "xMax": 825,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 286,
+              "hpEnd": 191
+            }
+          ],
+          "releases": 2,
+          "releasePostUpdateFrames": [
+            12
+          ],
+          "damageEvents": 2
+        },
+        {
+          "id": "tank",
+          "textures": [
+            {
+              "key": "tank",
+              "source": "blob:http://127.0.0.1:5195/d33f54c4-0ecb-4437-8999-f1e47b53acb7",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 184,
+                "height": 148
+              }
+            },
+            {
+              "key": "tank-enemy",
+              "source": "blob:http://127.0.0.1:5195/1eb3df86-2cf7-4abe-9d24-56cf7ae9666e",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 184,
+                "height": 148
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 13,
+              "texture": "tank",
+              "scale": [
+                0.51,
+                0.51
+              ],
+              "flipX": false,
+              "startX": 485,
+              "xEnd": 545.4499999999982,
+              "xMin": 485,
+              "xMax": 545.4499999999982,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 800,
+              "hpEnd": 688
+            },
+            {
+              "side": "enemy",
+              "uid": 14,
+              "texture": "tank-enemy",
+              "scale": [
+                0.51,
+                0.51
+              ],
+              "flipX": true,
+              "startX": 795,
+              "xEnd": 734.5500000000018,
+              "xMin": 734.5500000000018,
+              "xMax": 795,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 880,
+              "hpEnd": 778
+            }
+          ],
+          "releases": 2,
+          "releasePostUpdateFrames": [
+            12
+          ],
+          "damageEvents": 2
+        },
+        {
+          "id": "sniper",
+          "textures": [
+            {
+              "key": "sniper",
+              "source": "blob:http://127.0.0.1:5195/a0f455c7-d767-466a-b4ac-0a17291eb424",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            },
+            {
+              "key": "sniper-enemy",
+              "source": "blob:http://127.0.0.1:5195/ba076fc1-5e44-43f5-9e51-bff9db077a6d",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 15,
+              "texture": "sniper",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": false,
+              "startX": 395,
+              "xEnd": 455.0000000000023,
+              "xMin": 395,
+              "xMax": 455.0000000000023,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 170,
+              "hpEnd": 5
+            },
+            {
+              "side": "enemy",
+              "uid": 16,
+              "texture": "sniper-enemy",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": true,
+              "startX": 885,
+              "xEnd": 824.9999999999977,
+              "xMin": 824.9999999999977,
+              "xMax": 885,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 187,
+              "hpEnd": 37
+            }
+          ],
+          "releases": 2,
+          "releasePostUpdateFrames": [
+            12
+          ],
+          "damageEvents": 2
+        }
+      ]
+    },
+    {
+      "epoch": "future",
+      "background": "future-bg",
+      "bases": {
+        "player": "base-future",
+        "enemy": "base-future-enemy"
+      },
+      "cards": [
+        {
+          "id": "laser-soldier",
+          "texture": "laser-soldier",
+          "frame": "portrait",
+          "width": 75.83333333333333,
+          "height": 70
+        },
+        {
+          "id": "mech",
+          "texture": "mech",
+          "frame": "portrait",
+          "width": 52.15686274509804,
+          "height": 70
+        },
+        {
+          "id": "plasma-trooper",
+          "texture": "plasma-trooper",
+          "frame": "portrait",
+          "width": 75.83333333333333,
+          "height": 70
+        },
+        {
+          "id": "super-heavy",
+          "texture": "super-heavy",
+          "frame": "portrait",
+          "width": 64.61538461538461,
+          "height": 70
+        }
+      ],
+      "hud": "future-hud-review.jpg",
+      "video": "future-motion.webm",
+      "units": [
+        {
+          "id": "laser-soldier",
+          "textures": [
+            {
+              "key": "laser-soldier",
+              "source": "blob:http://127.0.0.1:5195/731b0d7c-17ad-4e6a-8847-8ea6df6219c9",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            },
+            {
+              "key": "laser-soldier-enemy",
+              "source": "blob:http://127.0.0.1:5195/2bc857e9-9e5a-4834-9029-4e6982a0f912",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 9,
+              "texture": "laser-soldier",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": false,
+              "startX": 435,
+              "xEnd": 495.80000000000086,
+              "xMin": 435,
+              "xMax": 495.80000000000086,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 480,
+              "hpEnd": 381
+            },
+            {
+              "side": "enemy",
+              "uid": 10,
+              "texture": "laser-soldier-enemy",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": true,
+              "startX": 845,
+              "xEnd": 784.2000000000035,
+              "xMin": 784.2000000000035,
+              "xMax": 845,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 528,
+              "hpEnd": 438
+            }
+          ],
+          "releases": 4,
+          "releasePostUpdateFrames": [
+            12
+          ],
+          "damageEvents": 2
+        },
+        {
+          "id": "mech",
+          "textures": [
+            {
+              "key": "mech",
+              "source": "blob:http://127.0.0.1:5195/d985e637-ba96-4ca3-8036-580ca3474c51",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 114,
+                "height": 153
+              }
+            },
+            {
+              "key": "mech-enemy",
+              "source": "blob:http://127.0.0.1:5195/8a357205-4046-42b9-8bfa-ba44d2ca9b26",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 114,
+                "height": 153
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 11,
+              "texture": "mech",
+              "scale": [
+                0.57,
+                0.57
+              ],
+              "flipX": false,
+              "startX": 497.5,
+              "xEnd": 557.5666666666682,
+              "xMin": 497.5,
+              "xMax": 557.5666666666682,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 1200,
+              "hpEnd": 1035
+            },
+            {
+              "side": "enemy",
+              "uid": 12,
+              "texture": "mech-enemy",
+              "scale": [
+                0.57,
+                0.57
+              ],
+              "flipX": true,
+              "startX": 782.5,
+              "xEnd": 722.4333333333277,
+              "xMin": 722.4333333333277,
+              "xMax": 782.5,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 1320,
+              "hpEnd": 1170
+            }
+          ],
+          "releases": 2,
+          "releasePostUpdateFrames": [
+            12
+          ],
+          "damageEvents": 2
+        },
+        {
+          "id": "plasma-trooper",
+          "textures": [
+            {
+              "key": "plasma-trooper",
+              "source": "blob:http://127.0.0.1:5195/9f0f8294-43bd-41b4-a960-70628186da2e",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            },
+            {
+              "key": "plasma-trooper-enemy",
+              "source": "blob:http://127.0.0.1:5195/b2568cb7-f4f5-4f53-b387-29e5862a52b6",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 104,
+                "height": 96
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 13,
+              "texture": "plasma-trooper",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": false,
+              "startX": 425,
+              "xEnd": 485.199999999999,
+              "xMin": 425,
+              "xMax": 485.199999999999,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 400,
+              "hpEnd": 224
+            },
+            {
+              "side": "enemy",
+              "uid": 14,
+              "texture": "plasma-trooper-enemy",
+              "scale": [
+                0.43,
+                0.43
+              ],
+              "flipX": true,
+              "startX": 855,
+              "xEnd": 794.7999999999961,
+              "xMin": 794.7999999999961,
+              "xMax": 855,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 440,
+              "hpEnd": 280
+            }
+          ],
+          "releases": 2,
+          "releasePostUpdateFrames": [
+            12
+          ],
+          "damageEvents": 2
+        },
+        {
+          "id": "super-heavy",
+          "textures": [
+            {
+              "key": "super-heavy",
+              "source": "blob:http://127.0.0.1:5195/f2da7da3-0806-4b0a-bc07-30ded7125019",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 144,
+                "height": 156
+              }
+            },
+            {
+              "key": "super-heavy-enemy",
+              "source": "blob:http://127.0.0.1:5195/3fdbb4f1-f97c-4396-9a46-c9fe9af8169c",
+              "width": 4096,
+              "height": 256,
+              "numericFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "portrait": {
+                "width": 144,
+                "height": 156
+              }
+            }
+          ],
+          "actors": [
+            {
+              "side": "player",
+              "uid": 15,
+              "texture": "super-heavy",
+              "scale": [
+                0.57,
+                0.57
+              ],
+              "flipX": false,
+              "startX": 558,
+              "xEnd": 618.4499999999982,
+              "xMin": 558,
+              "xMax": 618.4499999999982,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 2000,
+              "hpEnd": 1813
+            },
+            {
+              "side": "enemy",
+              "uid": 16,
+              "texture": "super-heavy-enemy",
+              "scale": [
+                0.57,
+                0.57
+              ],
+              "flipX": true,
+              "startX": 722,
+              "xEnd": 661.5500000000018,
+              "xMin": 661.5500000000018,
+              "xMax": 722,
+              "walkFrames": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "attackFrames": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "hpStart": 2200,
+              "hpEnd": 2030
+            }
+          ],
+          "releases": 0,
+          "releasePostUpdateFrames": [],
+          "damageEvents": 2
+        }
+      ]
+    }
+  ],
+  "visualFindings": [
+    {
+      "severity": "visual polish",
+      "issue": "Large opposing melee silhouettes visibly overlap after the real approach reaches attack range.",
+      "examples": [
+        {
+          "id": "dino-rider",
+          "anchorGapPx": 32.2,
+          "scale": [
+            0.51,
+            0.51
+          ],
+          "displayFrameDimensionsIncludingTransparency": [
+            130.56,
+            130.56
+          ],
+          "observedFrames": {
+            "walk": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "attack": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        },
+        {
+          "id": "knight",
+          "anchorGapPx": 35,
+          "scale": [
+            0.51,
+            0.51
+          ],
+          "displayFrameDimensionsIncludingTransparency": [
+            130.56,
+            130.56
+          ],
+          "observedFrames": {
+            "walk": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "attack": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        },
+        {
+          "id": "cavalry",
+          "anchorGapPx": 37.4,
+          "scale": [
+            0.51,
+            0.51
+          ],
+          "displayFrameDimensionsIncludingTransparency": [
+            130.56,
+            130.56
+          ],
+          "observedFrames": {
+            "walk": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "attack": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        },
+        {
+          "id": "super-heavy",
+          "anchorGapPx": 43.1,
+          "scale": [
+            0.57,
+            0.57
+          ],
+          "displayFrameDimensionsIncludingTransparency": [
+            145.92,
+            145.92
+          ],
+          "observedFrames": {
+            "walk": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "attack": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        "stone-dino-rider-combat.png",
+        "castle-knight-combat.png",
+        "renaissance-cavalry-combat.png",
+        "future-super-heavy-combat.png"
+      ],
+      "scope": "Observed final presentation, not asserted to be introduced by the 16-frame migration. No gameplay change made."
+    }
+  ]
+}

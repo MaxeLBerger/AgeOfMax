@@ -7,7 +7,7 @@ const root = path.resolve(__dirname, '../..');
 const stage = path.join(root, 'art/blender/candidates/animation-v3/bow-throw-family');
 
 (async () => {
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless: true, executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
   try {
     const page = await browser.newPage({ viewport: { width: 1380, height: 1000 } });
     const errors = [];
@@ -28,7 +28,8 @@ const stage = path.join(root, 'art/blender/candidates/animation-v3/bow-throw-fam
         await video.play();
       }
     });
-    await page.waitForTimeout(3200);
+    // Wait for observed playback rather than assuming wall time equals media time.
+    await page.waitForFunction(() => window.studyPlayback.every(record => record.presented >= 20 && record.wraps >= 1), null, { timeout: 20000 });
     const videos = await page.evaluate(() => [...document.querySelectorAll('video')].map((video, index) => ({
       ...window.studyPlayback[index], width: video.videoWidth, height: video.videoHeight,
       duration: video.duration, currentTime: video.currentTime, paused: video.paused,

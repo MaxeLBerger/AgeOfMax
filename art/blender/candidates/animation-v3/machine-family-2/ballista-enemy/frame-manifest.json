@@ -1,0 +1,128 @@
+{
+  "00.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "b054d40e68b5c91239ee3d5957270c5dad4ffc0223b5e6025dedd9258c09cf6c",
+    "clip": "walk",
+    "action_frame": 0,
+    "samples": 48
+  },
+  "01.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "e11ddf9b40f765c041195871a0e7bf6771365bf9ab45163091a3399464c2c92e",
+    "clip": "walk",
+    "action_frame": 1,
+    "samples": 48
+  },
+  "02.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "f0efc1da8d89a9d93644bedfbea7461e603ac05675f86653e73df96bd5f71e59",
+    "clip": "walk",
+    "action_frame": 2,
+    "samples": 48
+  },
+  "03.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "d9c2267fa66919b8db4d690e38867c9fc0459dc24b7641c4bfab293038e7aa7a",
+    "clip": "walk",
+    "action_frame": 3,
+    "samples": 48
+  },
+  "04.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "77d6a96c4b1e42eae7af2f369690b82d7eedfded782b72b0a02229e63ffb6440",
+    "clip": "walk",
+    "action_frame": 4,
+    "samples": 48
+  },
+  "05.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "06be266f5720c98e65c46c42cff7c27e1b947728b6d28d575f724dcc42c87941",
+    "clip": "walk",
+    "action_frame": 5,
+    "samples": 48
+  },
+  "06.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "10eaff443030de78afafbb985b803ef4c9fcddffd46d566b0c5841e5335ce387",
+    "clip": "walk",
+    "action_frame": 6,
+    "samples": 48
+  },
+  "07.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "b75413e7022728777349370e93cd15a6ff82e0cae91a20a81829406ff8185eba",
+    "clip": "walk",
+    "action_frame": 7,
+    "samples": 48
+  },
+  "08.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "566ea03d1d5ece6ae140432ef5718ae6e2d86cbaa44ce238d7c845553d1e0eff",
+    "clip": "attack",
+    "action_frame": 0,
+    "samples": 48
+  },
+  "09.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "076b29ac8d8f7b0dc5b2e2fc74517ffe485ffc2eca35a0c9e6b06e8bc83436b1",
+    "clip": "attack",
+    "action_frame": 1,
+    "samples": 48
+  },
+  "10.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "f82ce95aa413c0bab03ddf694f62e6a0be3c6b1b5105b9d59e0b59c1e80a4d11",
+    "clip": "attack",
+    "action_frame": 2,
+    "samples": 48
+  },
+  "11.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "45dc4356827d116ea7f2ca4507a85588ab0d92686d5dd2b27c8aa667fecac58f",
+    "clip": "attack",
+    "action_frame": 3,
+    "samples": 48
+  },
+  "12.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "2d97b2d22f1c4b0003264c07ca9d8ca26b6afe25905d0473f5605d33254d53b2",
+    "clip": "attack",
+    "action_frame": 4,
+    "samples": 48
+  },
+  "13.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "9394ce3dc0b01c8e8629cc2dc769d5035a23fe0ce27e4b151b1fd9f7a0f24c2f",
+    "clip": "attack",
+    "action_frame": 5,
+    "samples": 48
+  },
+  "14.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "f374b96f0aa466a161fa38cb1a673c6f1e87de1bc8f77d03c0f97be7c1c31796",
+    "clip": "attack",
+    "action_frame": 6,
+    "samples": 48
+  },
+  "15.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "5db6c584af31b5d526bd77abd29863531c1e39cea7703a71ae0fac3e63625cbc",
+    "clip": "attack",
+    "action_frame": 7,
+    "samples": 48
+  },
+  "walk-closure.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "afaaa3e2850c384a4a06d304d4d1ba658c6c1739c8fb58bbcbc39a3d413d857a",
+    "clip": "walk",
+    "action_frame": 8,
+    "samples": 48
+  },
+  "attack-closure.png": {
+    "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "png_sha256": "fbdf000d8d0fa4928f8d23ccc47231e8467822a08a7788a4dd802a8776b7e2b7",
+    "clip": "attack",
+    "action_frame": 8,
+    "samples": 48
+  }
+}

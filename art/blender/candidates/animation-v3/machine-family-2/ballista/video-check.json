@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 640,
+        "height": 336,
+        "r_frame_rate": "200/1",
+        "nb_read_frames": "504"
+      }
+    ],
+    "format": {
+      "duration": "2.520000"
+    }
+  },
+  "source_sha256": "6127514a5a29ee3685ac9d5d9422e5ac65a8cd88acb27181f5cf12ce676ebf92",
+  "sha256": "f59766c741370d575deee56f69f7097285129f041ec6ec09de81b67f35b8524e",
+  "sampling_interval_ms": 5,
+  "walk_comparison_duration_ms": 1560,
+  "attack_comparison_duration_ms": 960,
+  "walk_cycle_ms": 131.52422804494358,
+  "attack_cycle_ms": 320,
+  "contact_first_attack_video_seconds": 1.72,
+  "timing": "Both comparisons sample the same clock; the nonintegral ballista wheel period has less than5ms video quantization. Interactive review uses continuous measured time.",
+  "seen_frames": {
+    "walk": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "attack": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  }
+}

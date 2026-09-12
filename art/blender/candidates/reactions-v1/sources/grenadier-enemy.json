@@ -1,0 +1,49 @@
+{
+  "unit": "grenadier",
+  "team": "enemy",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-grenadier-enemy.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-grenadier-enemy.blend",
+  "sourceSha256": "fa418ed28e10c3cc102971e3db2a3ba1eef2af219dc07089b685b031a16c743a",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-grenadier-enemy.blend",
+  "sha256": "72e77f7ed261f92607fc49dc7f2b749561131a5f16f9694440a1eb58a2bb8e1f",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "grenadier animation rig": "Study grenadier-enemy / walk / grenadier animation rig",
+      "Weapon muzzle / runtime socket": "Study grenadier-enemy / walk / Weapon muzzle / runtime socket",
+      "Segmented grenade": "Study grenadier-enemy / walk / Segmented grenade",
+      "Grenade lever": "Study grenadier-enemy / walk / Grenade lever"
+    },
+    "attack": {
+      "grenadier animation rig": "Study grenadier-enemy / attack / grenadier animation rig",
+      "Weapon muzzle / runtime socket": "Study grenadier-enemy / attack / Weapon muzzle / runtime socket",
+      "Segmented grenade": "Study grenadier-enemy / attack / Segmented grenade",
+      "Grenade lever": "Study grenadier-enemy / attack / Grenade lever"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "grenadier animation rig": "Reaction grenadier-enemy / hit / grenadier animation rig",
+      "Segmented grenade": "Reaction grenadier-enemy / hit / Segmented grenade",
+      "Grenade lever": "Reaction grenadier-enemy / hit / Grenade lever"
+    },
+    "death": {
+      "grenadier animation rig": "Reaction grenadier-enemy / death / grenadier animation rig",
+      "Segmented grenade": "Reaction grenadier-enemy / death / Segmented grenade",
+      "Grenade lever": "Reaction grenadier-enemy / death / Grenade lever"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

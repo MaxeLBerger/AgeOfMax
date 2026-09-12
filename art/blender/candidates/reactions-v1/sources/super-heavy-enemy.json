@@ -1,0 +1,41 @@
+{
+  "unit": "super-heavy",
+  "team": "enemy",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-super-heavy-enemy.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-super-heavy-enemy.blend",
+  "sourceSha256": "41110e4e0bd8c71686b7d276e843cc1ecbdbfc6b18ae728c210d49299768ce10",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-super-heavy-enemy.blend",
+  "sha256": "626c65b91af9ef8a851791dd5275822b53712a9c445c3885d64e35f8c6454755",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "super-heavy animation rig": "Melee super-heavy-enemy / walk / super-heavy animation rig",
+      "Weapon muzzle / runtime socket": "Melee super-heavy-enemy / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "super-heavy animation rig": "Melee super-heavy-enemy / attack / super-heavy animation rig",
+      "Weapon muzzle / runtime socket": "Melee super-heavy-enemy / attack / Weapon muzzle / runtime sock"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "super-heavy animation rig": "Reaction super-heavy-enemy / hit / super-heavy animation rig"
+    },
+    "death": {
+      "super-heavy animation rig": "Reaction super-heavy-enemy / death / super-heavy animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

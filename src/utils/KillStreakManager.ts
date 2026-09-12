@@ -13,7 +13,7 @@ export class KillStreakManager {
     this.scene = scene;
   }
   
-  registerKill(gold: number, now: number = this.scene.time.now): number {
+  registerKill(gold: number, now: number = this.scene.time.now, bonusShare = 1): number {
     
     // Reset streak if timeout expired
     if (now - this.lastKillTime > this.STREAK_TIMEOUT) {
@@ -26,11 +26,12 @@ export class KillStreakManager {
     
     // Calculate bonus multiplier
     const multiplier = this.getMultiplier();
-    const bonusGold = Math.floor(gold * (multiplier - 1));
+    // Preserve the calibrated payout, including both rounding steps.
+    const bonusGold = Math.round(Math.floor(gold * (multiplier - 1)) * bonusShare);
     
-    // Announce a streak only once it actually pays a bonus: "+0 %" is noise, not feedback.
-    if (multiplier > 1) {
-      this.showStreakFeedback();
+    // Report the exact bonus paid for this kill after the difficulty adjustment.
+    if (bonusGold > 0) {
+      this.showStreakFeedback(bonusGold);
     }
     
     return bonusGold;
@@ -43,15 +44,13 @@ export class KillStreakManager {
     return 1.0;
   }
   
-  private showStreakFeedback() {
+  private showStreakFeedback(bonusGold: number) {
     // Remove old streak text
     if (this.streakText) {
       this.streakText.destroy();
     }
     
-    const multiplier = this.getMultiplier();
-    // Binary fractions: floor turns the exact 20 % bonus into "+19 %".
-    const streakMsg = `${this.currentStreak}er-Serie  ·  +${Math.round((multiplier - 1) * 100)} % Gold`;
+    const streakMsg = `${this.currentStreak}er-Serie  ·  +${bonusGold} Gold`;
     
     this.streakText = this.scene.add.text(
       this.scene.cameras.main.centerX,

@@ -34,7 +34,7 @@ async function runMatch(opts) {
   const silent = () => {};
   console.log = silent; console.info = silent; console.debug = silent;
   const phaserUrl = performance.getEntriesByType('resource').map(entry => entry.name)
-    .find(url => new URL(url).pathname.endsWith('/node_modules/.vite/deps/phaser.js'));
+    .find(url => new URL(url).pathname.endsWith('/deps/phaser.js'));
   if (!phaserUrl) throw new Error('Live Phaser module not found.');
   const module = await import(phaserUrl);
   const Phaser = module.default?.__esModule ? module.default.default : module.default;

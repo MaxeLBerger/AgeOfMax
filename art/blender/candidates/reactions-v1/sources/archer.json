@@ -1,0 +1,49 @@
+{
+  "unit": "archer",
+  "team": "player",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-archer.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-archer.blend",
+  "sourceSha256": "0a9138ea79f48fbe3d4bb513307eae2016f8d885aa73ab1646ddf1062b45f29c",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-archer.blend",
+  "sha256": "46edffbe1172dbc04fcc79f0b67e320d92f8567ec2ece98c1d74eb84a0661e4a",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "archer animation rig": "Study archer / walk / archer animation rig",
+      "Weapon muzzle / runtime socket": "Study archer / walk / Weapon muzzle / runtime socket",
+      "Nocked arrow": "Study archer / walk / Nocked arrow",
+      "Arrowhead": "Study archer / walk / Arrowhead"
+    },
+    "attack": {
+      "archer animation rig": "Study archer / attack / archer animation rig",
+      "Weapon muzzle / runtime socket": "Study archer / attack / Weapon muzzle / runtime socket",
+      "Nocked arrow": "Study archer / attack / Nocked arrow",
+      "Arrowhead": "Study archer / attack / Arrowhead"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "archer animation rig": "Reaction archer / hit / archer animation rig",
+      "Nocked arrow": "Reaction archer / hit / Nocked arrow",
+      "Arrowhead": "Reaction archer / hit / Arrowhead"
+    },
+    "death": {
+      "archer animation rig": "Reaction archer / death / archer animation rig",
+      "Nocked arrow": "Reaction archer / death / Nocked arrow",
+      "Arrowhead": "Reaction archer / death / Arrowhead"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "errors": [],
+  "videos": [
+    {
+      "file": "ballista/motion-comparison.webm",
+      "presented": 434,
+      "wraps": 1,
+      "previous": 0.000085,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.004093,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "ballista-enemy/motion-comparison.webm",
+      "presented": 416,
+      "wraps": 1,
+      "previous": 0.000063,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.004373,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "mech/motion-comparison.webm",
+      "presented": 462,
+      "wraps": 1,
+      "previous": 0.000034,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.003999,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "mech-enemy/motion-comparison.webm",
+      "presented": 461,
+      "wraps": 1,
+      "previous": 0.000072,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.004272,
+      "paused": false,
+      "error": null
+    }
+  ],
+  "inspectedContactTimeSeconds": 1.72,
+  "productionChanged": false
+}

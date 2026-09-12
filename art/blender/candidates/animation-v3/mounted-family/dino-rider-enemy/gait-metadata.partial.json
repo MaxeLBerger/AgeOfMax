@@ -1,0 +1,14 @@
+{
+  "dino-rider": {
+    "nominalSpeedPxPerSecond": 58,
+    "referenceDisplayScale": 0.51,
+    "cycleDistancePixels": 30.16,
+    "nominalCycleDurationMs": 520,
+    "motionKind": "mounted",
+    "stanceFraction": 0.6,
+    "doubleSupportFrames": [
+      0,
+      4
+    ]
+  }
+}

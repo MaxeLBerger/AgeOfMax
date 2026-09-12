@@ -1,0 +1,793 @@
+{
+  "version": 1,
+  "createdAt": "2026-09-12T16:30:02.822335+00:00",
+  "kind": "Six authorized final-source mixed-strategy bot regressions following the bounded fortress spawn fix and fixture correction",
+  "passed": true,
+  "passedMeans": "All six paid technical matches ended naturally without recorded runtime/assets errors, with stable listed sources and durable independent outputs; the fixed formation regressions also passed. This is not broad balance or AAA acceptance.",
+  "environment": {
+    "QA_BASE_URL": "http://127.0.0.1:5194",
+    "QA_MAX_MINUTES": "24",
+    "QA_SPEED": "4",
+    "QA_REPORT_GROUP": "fix-all-final-20260912",
+    "QA_MODE": "mixed",
+    "QA_ABILITIES": "default enabled"
+  },
+  "command": "C:/Program Files/nodejs/node.exe tools/combat-playthrough.mjs; QA_DIFFICULTY and QA_SEED set per record; separate unique stdout/stderr/exit logs.",
+  "maximumConcurrentBotBrowsers": 2,
+  "allBotBrowsersClosed": true,
+  "sourceFingerprints": [
+    "70258962307d5ada24f9cbc4a21a7cf18eef3a8b1df202fabbd627aec1302d61"
+  ],
+  "sourceHashCount": 16,
+  "sourceHashes": {
+    "src/scenes/BattleScene.ts": "ab94da3a88cc84dbdc252771d7c17a1ad2b47c5dbf455a9fe354c5ca45fa7487",
+    "src/game/combatRules.ts": "a82a1b32461048d220f97ff984f74c52b601e6ff4633e1894cb78141a78b48ac",
+    "src/game/enemyWaves.ts": "d4fc45c05b92969c0a32521c1a889800cbf11318793ce0893b7f6fc82de57fda",
+    "src/game/BattleEffects.ts": "06769e65c0c6e2163109bd54b19bf10244c94f362c94207b0cde8ad9b98f5839",
+    "src/utils/KillStreakManager.ts": "736d17e013242fdfb1221b806c2fa2d631eebab081bf935414dd67d8efe48e06",
+    "data/units.json": "d0a35b91c5e2838785c7fe4dabae50f71a7686cd72b387cc1272fc07638b50c3",
+    "data/turrets.json": "88521fa5cfdd89e700f8e6fde0aa1d32c6a2aa07c5c17ad0ca8ebcec4c84f162",
+    "data/epochs.json": "a87321643ff35724fd92864653ea5fb0b62e9b335ecc171b10779c3f70b90151",
+    "public/assets/reborn/weapon-sockets.json": "69542fcad200832da5679339e75996d39646c4782cd020c5847cfeed37ad801d",
+    "public/assets/reborn/gait-metadata.json": "2697da8e4963b9208c665c5322c010784dc6d8a3548df225081a868f3fa57f2d",
+    "src/game/unitAnimation.ts": "0c06d3d773c71bfb6a7cbc841326bc23904b43ba594411e355291199c2a0d126",
+    "src/game/unitBody.ts": "34751195a1b9d6cd1819961c6248851eaed26d58015ec15158cf546ed683d39e",
+    "src/game/UnitReactions.ts": "f6683c3b7f0e6ac78a929ba0263feb73ba470b68f553c700e95071217738fe63",
+    "src/game/unitReactionLayout.ts": "da38bc5bd1f2ff04354f604039e7098eb658b1ca876aab82de5ad6ecebad64b3",
+    "src/scenes/UIScene.ts": "0fc210a49846df9ce6f017331bead2dd8121a4a8a466a0332f0722a1284a510c",
+    "tools/combat-playthrough.mjs": "08d3570d3aa4c0e40ad03787f2e7bc2cea3830f92d4d99dd403b3775d865e389"
+  },
+  "changedListedFilesSinceDiagnosticMatrix": [
+    "src/scenes/BattleScene.ts",
+    "src/scenes/UIScene.ts"
+  ],
+  "previousDiagnosticMatrix": {
+    "path": "art/qa/fix-all-20260912/bot-matrix-20260912T155028Z.json",
+    "sha256": "69b7520c88cc12b707ad348cf5e4e9e0bbe2785a40f51e5c490a0a00a58b74cb",
+    "sixReportsScreenshotsAndLogsUnchanged": true
+  },
+  "fixtureRegression": {
+    "path": "art/qa/fix-all-final-20260912/fixture-regression/validation.json",
+    "sha256": "f66f6998a2a9b5d8d00d17dea4f4224b9b0ca4d44f6f00477132ff7226617c41",
+    "passed": true,
+    "browserTests": 2,
+    "productFilesUnchanged": {
+      "src/scenes/BattleScene.ts": true,
+      "src/game/unitBody.ts": true
+    }
+  },
+  "outcomes": {
+    "player": 5,
+    "enemy": 1
+  },
+  "totals": {
+    "matches": 6,
+    "enemyAttempts": 601,
+    "enemyArrivals": 554,
+    "enemyBlockedAttempts": 47,
+    "fullySuppressedAttemptedWaves": 0
+  },
+  "records": [
+    {
+      "difficulty": "easy",
+      "seed": "101",
+      "winner": "player",
+      "seconds": 297.3333333333283,
+      "time": "4:57",
+      "gameOver": true,
+      "endedBy": "base-destroyed",
+      "kills": 58,
+      "recruits": 57,
+      "goldSpentOnUnits": 6990,
+      "playerHP": 7600,
+      "enemyHP": 0,
+      "minimumPlayerHpFraction": 1,
+      "finalPlayerEpoch": 2,
+      "finalEnemyEpoch": 1,
+      "finalWave": 7,
+      "sourcesStable": true,
+      "currentSourceHashesMatch": true,
+      "sourceFingerprint": "70258962307d5ada24f9cbc4a21a7cf18eef3a8b1df202fabbd627aec1302d61",
+      "sourceHashCount": 16,
+      "errors": [],
+      "exitCode": 0,
+      "paidCorrectly": true,
+      "playerBlockedOrders": 0,
+      "enemyAttempts": 60,
+      "enemyArrivals": 59,
+      "enemyBlockedAttempts": 1,
+      "fullySuppressedAttemptedWaves": [],
+      "observedEnemyBirths": 59,
+      "waves": [
+        {
+          "number": 1,
+          "epoch": "stone",
+          "attempted": 7,
+          "arrived": 7,
+          "blocked": 0
+        },
+        {
+          "number": 2,
+          "epoch": "stone",
+          "attempted": 8,
+          "arrived": 8,
+          "blocked": 0
+        },
+        {
+          "number": 3,
+          "epoch": "stone",
+          "attempted": 8,
+          "arrived": 7,
+          "blocked": 1
+        },
+        {
+          "number": 4,
+          "epoch": "stone",
+          "attempted": 9,
+          "arrived": 9,
+          "blocked": 0
+        },
+        {
+          "number": 5,
+          "epoch": "castle",
+          "attempted": 9,
+          "arrived": 9,
+          "blocked": 0
+        },
+        {
+          "number": 6,
+          "epoch": "castle",
+          "attempted": 10,
+          "arrived": 10,
+          "blocked": 0
+        },
+        {
+          "number": 7,
+          "epoch": "castle",
+          "attempted": 9,
+          "arrived": 9,
+          "blocked": 0
+        }
+      ],
+      "meteorCasts": 1,
+      "artilleryCasts": 0,
+      "report": "art/qa/fix-all-final-20260912/combat-easy-mixed-4x-seed-101-20260912T162210074Z-27a7c6b6.json",
+      "reportSha256": "5403589a3660780fd50a8cc4c0e54375993fc1ee13803f7a4e927f07bc44ebbd",
+      "screenshot": "art/qa/fix-all-final-20260912/combat-easy-mixed-4x-seed-101-20260912T162210074Z-27a7c6b6.png",
+      "screenshotSha256": "2dfb963a29f3f908fea93715a1a9f3583fb17402e892494f85319e8f9d6c94e3",
+      "logs": [
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/easy-101-20260912T182204821.exit-code.txt",
+          "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+          "bytes": 3
+        },
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/easy-101-20260912T182204821.stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/easy-101-20260912T182204821.stdout.log",
+          "sha256": "7a8d5ed86e78ae29ea591be91d46cf28928bb8aecabbe890e127d7e23fb63b6b",
+          "bytes": 55515
+        }
+      ],
+      "checksPassed": true
+    },
+    {
+      "difficulty": "easy",
+      "seed": "202",
+      "winner": "player",
+      "seconds": 275.3999999999886,
+      "time": "4:35",
+      "gameOver": true,
+      "endedBy": "base-destroyed",
+      "kills": 50,
+      "recruits": 52,
+      "goldSpentOnUnits": 5945,
+      "playerHP": 7600,
+      "enemyHP": 0,
+      "minimumPlayerHpFraction": 1,
+      "finalPlayerEpoch": 2,
+      "finalEnemyEpoch": 1,
+      "finalWave": 6,
+      "sourcesStable": true,
+      "currentSourceHashesMatch": true,
+      "sourceFingerprint": "70258962307d5ada24f9cbc4a21a7cf18eef3a8b1df202fabbd627aec1302d61",
+      "sourceHashCount": 16,
+      "errors": [],
+      "exitCode": 0,
+      "paidCorrectly": true,
+      "playerBlockedOrders": 0,
+      "enemyAttempts": 51,
+      "enemyArrivals": 50,
+      "enemyBlockedAttempts": 1,
+      "fullySuppressedAttemptedWaves": [],
+      "observedEnemyBirths": 50,
+      "waves": [
+        {
+          "number": 1,
+          "epoch": "stone",
+          "attempted": 7,
+          "arrived": 7,
+          "blocked": 0
+        },
+        {
+          "number": 2,
+          "epoch": "stone",
+          "attempted": 8,
+          "arrived": 8,
+          "blocked": 0
+        },
+        {
+          "number": 3,
+          "epoch": "stone",
+          "attempted": 8,
+          "arrived": 7,
+          "blocked": 1
+        },
+        {
+          "number": 4,
+          "epoch": "stone",
+          "attempted": 9,
+          "arrived": 9,
+          "blocked": 0
+        },
+        {
+          "number": 5,
+          "epoch": "castle",
+          "attempted": 9,
+          "arrived": 9,
+          "blocked": 0
+        },
+        {
+          "number": 6,
+          "epoch": "castle",
+          "attempted": 10,
+          "arrived": 10,
+          "blocked": 0
+        }
+      ],
+      "meteorCasts": 1,
+      "artilleryCasts": 0,
+      "report": "art/qa/fix-all-final-20260912/combat-easy-mixed-4x-seed-202-20260912T162214114Z-d67451a0.json",
+      "reportSha256": "3d88985278cbd45b501e13841ccc8a7ea9f3b0ca438a3bab4059e1b9989f2633",
+      "screenshot": "art/qa/fix-all-final-20260912/combat-easy-mixed-4x-seed-202-20260912T162214114Z-d67451a0.png",
+      "screenshotSha256": "96eb0835bb54f7e0364aae6028d116544c550a316d5d377719d759afed6bb9f5",
+      "logs": [
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/easy-202-20260912T182208707.exit-code.txt",
+          "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+          "bytes": 3
+        },
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/easy-202-20260912T182208707.stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/easy-202-20260912T182208707.stdout.log",
+          "sha256": "26808a76b7e44f40917becade529f7ca247bebf3a51a6909f20cd658262906bf",
+          "bytes": 50489
+        }
+      ],
+      "checksPassed": true
+    },
+    {
+      "difficulty": "medium",
+      "seed": "101",
+      "winner": "player",
+      "seconds": 265.53333333331904,
+      "time": "4:25",
+      "gameOver": true,
+      "endedBy": "base-destroyed",
+      "kills": 57,
+      "recruits": 50,
+      "goldSpentOnUnits": 6450,
+      "playerHP": 7600,
+      "enemyHP": 0,
+      "minimumPlayerHpFraction": 0.883095238095238,
+      "finalPlayerEpoch": 2,
+      "finalEnemyEpoch": 1,
+      "finalWave": 6,
+      "sourcesStable": true,
+      "currentSourceHashesMatch": true,
+      "sourceFingerprint": "70258962307d5ada24f9cbc4a21a7cf18eef3a8b1df202fabbd627aec1302d61",
+      "sourceHashCount": 16,
+      "errors": [],
+      "exitCode": 0,
+      "paidCorrectly": true,
+      "playerBlockedOrders": 0,
+      "enemyAttempts": 57,
+      "enemyArrivals": 57,
+      "enemyBlockedAttempts": 0,
+      "fullySuppressedAttemptedWaves": [],
+      "observedEnemyBirths": 57,
+      "waves": [
+        {
+          "number": 1,
+          "epoch": "stone",
+          "attempted": 8,
+          "arrived": 8,
+          "blocked": 0
+        },
+        {
+          "number": 2,
+          "epoch": "stone",
+          "attempted": 9,
+          "arrived": 9,
+          "blocked": 0
+        },
+        {
+          "number": 3,
+          "epoch": "stone",
+          "attempted": 9,
+          "arrived": 9,
+          "blocked": 0
+        },
+        {
+          "number": 4,
+          "epoch": "stone",
+          "attempted": 10,
+          "arrived": 10,
+          "blocked": 0
+        },
+        {
+          "number": 5,
+          "epoch": "castle",
+          "attempted": 10,
+          "arrived": 10,
+          "blocked": 0
+        },
+        {
+          "number": 6,
+          "epoch": "castle",
+          "attempted": 11,
+          "arrived": 11,
+          "blocked": 0
+        }
+      ],
+      "meteorCasts": 2,
+      "artilleryCasts": 0,
+      "report": "art/qa/fix-all-final-20260912/combat-medium-mixed-4x-seed-101-20260912T162354579Z-082fcb5c.json",
+      "reportSha256": "68c81b2c80d5de79906ee61c37932a15343e23c527940c7b3b31105b95247d30",
+      "screenshot": "art/qa/fix-all-final-20260912/combat-medium-mixed-4x-seed-101-20260912T162354579Z-082fcb5c.png",
+      "screenshotSha256": "28b882e68001b43e64b1712d63b4e7bdd2568e0080a39d1f05436df832eea960",
+      "logs": [
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/medium-101-20260912T182349632.exit-code.txt",
+          "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+          "bytes": 3
+        },
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/medium-101-20260912T182349632.stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/medium-101-20260912T182349632.stdout.log",
+          "sha256": "360736c64a89d4a651cac6290f210259cbca60ae8ac682c58101cfab15bb59d6",
+          "bytes": 53162
+        }
+      ],
+      "checksPassed": true
+    },
+    {
+      "difficulty": "medium",
+      "seed": "202",
+      "winner": "player",
+      "seconds": 274.8666666666551,
+      "time": "4:34",
+      "gameOver": true,
+      "endedBy": "base-destroyed",
+      "kills": 57,
+      "recruits": 51,
+      "goldSpentOnUnits": 6640,
+      "playerHP": 7600,
+      "enemyHP": 0,
+      "minimumPlayerHpFraction": 0.8840476190476191,
+      "finalPlayerEpoch": 2,
+      "finalEnemyEpoch": 1,
+      "finalWave": 6,
+      "sourcesStable": true,
+      "currentSourceHashesMatch": true,
+      "sourceFingerprint": "70258962307d5ada24f9cbc4a21a7cf18eef3a8b1df202fabbd627aec1302d61",
+      "sourceHashCount": 16,
+      "errors": [],
+      "exitCode": 0,
+      "paidCorrectly": true,
+      "playerBlockedOrders": 0,
+      "enemyAttempts": 57,
+      "enemyArrivals": 57,
+      "enemyBlockedAttempts": 0,
+      "fullySuppressedAttemptedWaves": [],
+      "observedEnemyBirths": 57,
+      "waves": [
+        {
+          "number": 1,
+          "epoch": "stone",
+          "attempted": 8,
+          "arrived": 8,
+          "blocked": 0
+        },
+        {
+          "number": 2,
+          "epoch": "stone",
+          "attempted": 9,
+          "arrived": 9,
+          "blocked": 0
+        },
+        {
+          "number": 3,
+          "epoch": "stone",
+          "attempted": 9,
+          "arrived": 9,
+          "blocked": 0
+        },
+        {
+          "number": 4,
+          "epoch": "stone",
+          "attempted": 10,
+          "arrived": 10,
+          "blocked": 0
+        },
+        {
+          "number": 5,
+          "epoch": "castle",
+          "attempted": 10,
+          "arrived": 10,
+          "blocked": 0
+        },
+        {
+          "number": 6,
+          "epoch": "castle",
+          "attempted": 11,
+          "arrived": 11,
+          "blocked": 0
+        }
+      ],
+      "meteorCasts": 2,
+      "artilleryCasts": 0,
+      "report": "art/qa/fix-all-final-20260912/combat-medium-mixed-4x-seed-202-20260912T162354536Z-d146d7f3.json",
+      "reportSha256": "4fe3eed30d49e941264e7f316c550696bac8fab602f8dd6280cbd50cd96ace3e",
+      "screenshot": "art/qa/fix-all-final-20260912/combat-medium-mixed-4x-seed-202-20260912T162354536Z-d146d7f3.png",
+      "screenshotSha256": "c95d5ff4e26fa516e410bddb76728d18742818e5229859ca182182945e9d81e0",
+      "logs": [
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/medium-202-20260912T182349309.exit-code.txt",
+          "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+          "bytes": 3
+        },
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/medium-202-20260912T182349309.stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/medium-202-20260912T182349309.stdout.log",
+          "sha256": "245aa1e2ec65fdb0db91a4ef8772a9c02f7e67564e22811e7d39ecaf351ccea7",
+          "bytes": 53773
+        }
+      ],
+      "checksPassed": true
+    },
+    {
+      "difficulty": "hard",
+      "seed": "101",
+      "winner": "player",
+      "seconds": 538.0000000000531,
+      "time": "8:58",
+      "gameOver": true,
+      "endedBy": "base-destroyed",
+      "kills": 138,
+      "recruits": 100,
+      "goldSpentOnUnits": 26530,
+      "playerHP": 14000,
+      "enemyHP": 0,
+      "minimumPlayerHpFraction": 0.8648214285714285,
+      "finalPlayerEpoch": 4,
+      "finalEnemyEpoch": 3,
+      "finalWave": 12,
+      "sourcesStable": true,
+      "currentSourceHashesMatch": true,
+      "sourceFingerprint": "70258962307d5ada24f9cbc4a21a7cf18eef3a8b1df202fabbd627aec1302d61",
+      "sourceHashCount": 16,
+      "errors": [],
+      "exitCode": 0,
+      "paidCorrectly": true,
+      "playerBlockedOrders": 2,
+      "enemyAttempts": 156,
+      "enemyArrivals": 138,
+      "enemyBlockedAttempts": 18,
+      "fullySuppressedAttemptedWaves": [],
+      "observedEnemyBirths": 138,
+      "waves": [
+        {
+          "number": 1,
+          "epoch": "stone",
+          "attempted": 10,
+          "arrived": 10,
+          "blocked": 0
+        },
+        {
+          "number": 2,
+          "epoch": "stone",
+          "attempted": 11,
+          "arrived": 11,
+          "blocked": 0
+        },
+        {
+          "number": 3,
+          "epoch": "stone",
+          "attempted": 11,
+          "arrived": 11,
+          "blocked": 0
+        },
+        {
+          "number": 4,
+          "epoch": "castle",
+          "attempted": 12,
+          "arrived": 12,
+          "blocked": 0
+        },
+        {
+          "number": 5,
+          "epoch": "castle",
+          "attempted": 12,
+          "arrived": 11,
+          "blocked": 1
+        },
+        {
+          "number": 6,
+          "epoch": "castle",
+          "attempted": 13,
+          "arrived": 12,
+          "blocked": 1
+        },
+        {
+          "number": 7,
+          "epoch": "renaissance",
+          "attempted": 13,
+          "arrived": 13,
+          "blocked": 0
+        },
+        {
+          "number": 8,
+          "epoch": "renaissance",
+          "attempted": 14,
+          "arrived": 13,
+          "blocked": 1
+        },
+        {
+          "number": 9,
+          "epoch": "renaissance",
+          "attempted": 14,
+          "arrived": 14,
+          "blocked": 0
+        },
+        {
+          "number": 10,
+          "epoch": "modern",
+          "attempted": 15,
+          "arrived": 9,
+          "blocked": 6
+        },
+        {
+          "number": 11,
+          "epoch": "modern",
+          "attempted": 15,
+          "arrived": 6,
+          "blocked": 9
+        },
+        {
+          "number": 12,
+          "epoch": "modern",
+          "attempted": 16,
+          "arrived": 16,
+          "blocked": 0
+        }
+      ],
+      "meteorCasts": 5,
+      "artilleryCasts": 3,
+      "report": "art/qa/fix-all-final-20260912/combat-hard-mixed-4x-seed-101-20260912T162512241Z-e87f9e4a.json",
+      "reportSha256": "afdff140d521937d027b42a5f6cb98c5fe1a5c8f3baeeb7294558833b46ba206",
+      "screenshot": "art/qa/fix-all-final-20260912/combat-hard-mixed-4x-seed-101-20260912T162512241Z-e87f9e4a.png",
+      "screenshotSha256": "41ab4df6efb9535a8e8608ae36593c111ce7c5cbd9d7fca07d9f45e0f45f064f",
+      "logs": [
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/hard-101-20260912T182507388.exit-code.txt",
+          "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+          "bytes": 3
+        },
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/hard-101-20260912T182507388.stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/hard-101-20260912T182507388.stdout.log",
+          "sha256": "3b829c5242e1988434c70aaf50e72a0c996e42218b6c7048788f72c7eb631372",
+          "bytes": 116518
+        }
+      ],
+      "checksPassed": true
+    },
+    {
+      "difficulty": "hard",
+      "seed": "202",
+      "winner": "enemy",
+      "seconds": 708.3999999999539,
+      "time": "11:48",
+      "gameOver": true,
+      "endedBy": "base-destroyed",
+      "kills": 171,
+      "recruits": 131,
+      "goldSpentOnUnits": 42700,
+      "playerHP": 0,
+      "enemyHP": 9323,
+      "minimumPlayerHpFraction": 0,
+      "finalPlayerEpoch": 4,
+      "finalEnemyEpoch": 4,
+      "finalWave": 16,
+      "sourcesStable": true,
+      "currentSourceHashesMatch": true,
+      "sourceFingerprint": "70258962307d5ada24f9cbc4a21a7cf18eef3a8b1df202fabbd627aec1302d61",
+      "sourceHashCount": 16,
+      "errors": [],
+      "exitCode": 0,
+      "paidCorrectly": true,
+      "playerBlockedOrders": 1,
+      "enemyAttempts": 220,
+      "enemyArrivals": 193,
+      "enemyBlockedAttempts": 27,
+      "fullySuppressedAttemptedWaves": [],
+      "observedEnemyBirths": 193,
+      "waves": [
+        {
+          "number": 1,
+          "epoch": "stone",
+          "attempted": 10,
+          "arrived": 10,
+          "blocked": 0
+        },
+        {
+          "number": 2,
+          "epoch": "stone",
+          "attempted": 11,
+          "arrived": 11,
+          "blocked": 0
+        },
+        {
+          "number": 3,
+          "epoch": "stone",
+          "attempted": 11,
+          "arrived": 11,
+          "blocked": 0
+        },
+        {
+          "number": 4,
+          "epoch": "castle",
+          "attempted": 12,
+          "arrived": 12,
+          "blocked": 0
+        },
+        {
+          "number": 5,
+          "epoch": "castle",
+          "attempted": 12,
+          "arrived": 12,
+          "blocked": 0
+        },
+        {
+          "number": 6,
+          "epoch": "castle",
+          "attempted": 13,
+          "arrived": 13,
+          "blocked": 0
+        },
+        {
+          "number": 7,
+          "epoch": "renaissance",
+          "attempted": 13,
+          "arrived": 13,
+          "blocked": 0
+        },
+        {
+          "number": 8,
+          "epoch": "renaissance",
+          "attempted": 14,
+          "arrived": 12,
+          "blocked": 2
+        },
+        {
+          "number": 9,
+          "epoch": "renaissance",
+          "attempted": 14,
+          "arrived": 10,
+          "blocked": 4
+        },
+        {
+          "number": 10,
+          "epoch": "modern",
+          "attempted": 15,
+          "arrived": 15,
+          "blocked": 0
+        },
+        {
+          "number": 11,
+          "epoch": "modern",
+          "attempted": 15,
+          "arrived": 15,
+          "blocked": 0
+        },
+        {
+          "number": 12,
+          "epoch": "modern",
+          "attempted": 16,
+          "arrived": 10,
+          "blocked": 6
+        },
+        {
+          "number": 13,
+          "epoch": "future",
+          "attempted": 16,
+          "arrived": 5,
+          "blocked": 11
+        },
+        {
+          "number": 14,
+          "epoch": "future",
+          "attempted": 16,
+          "arrived": 12,
+          "blocked": 4
+        },
+        {
+          "number": 15,
+          "epoch": "future",
+          "attempted": 16,
+          "arrived": 16,
+          "blocked": 0
+        },
+        {
+          "number": 16,
+          "epoch": "future",
+          "attempted": 16,
+          "arrived": 16,
+          "blocked": 0
+        }
+      ],
+      "meteorCasts": 4,
+      "artilleryCasts": 6,
+      "report": "art/qa/fix-all-final-20260912/combat-hard-mixed-4x-seed-202-20260912T162512359Z-5bf2ad08.json",
+      "reportSha256": "5ad479d0237d4f2f227aa92bb3498a70c29affec6e0193398f99758fba024fdf",
+      "screenshot": "art/qa/fix-all-final-20260912/combat-hard-mixed-4x-seed-202-20260912T162512359Z-5bf2ad08.png",
+      "screenshotSha256": "05bb703e7699f4521e4e405f56671a6b4b90e08447c84da654b5df421c858dc1",
+      "logs": [
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/hard-202-20260912T182507186.exit-code.txt",
+          "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+          "bytes": 3
+        },
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/hard-202-20260912T182507186.stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "art/qa/fix-all-final-20260912/bot-logs/hard-202-20260912T182507186.stdout.log",
+          "sha256": "61528f05344325c688f168c28c5b3c5e55e2136f6c141c63a32b6bfb1d431547",
+          "bytes": 157756
+        }
+      ],
+      "checksPassed": true
+    }
+  ],
+  "limits": [
+    "Six fixed-policy seeded technical bot matches are not self-play and not a representative human win rate.",
+    "The helper advances original game.headlessStep calls with virtual time and seeded Math.random/Phaser RNG. All player recruits pay normal prices. These tests do not measure real display/audio cadence or FPS.",
+    "Source stability binds the16 files listed by the helper, not a new independent hash of every runtime asset. Root owns complete asset/build/performance and genuine-playthrough validation.",
+    "The47 rejected enemy spawn attempts are counted exactly, but the current observer does not split rejection reasons into army cap versus occupied corridor. No attempted wave has zero arrivals.",
+    "The comparison with the preserved diagnostic matrix spans the final integrated source changes listed above; it is not a causal estimate of difficulty change from one parameter alone.",
+    "Only the mixed purchasing policy with automatic evolution and fixed threat-triggered abilities was exercised. No post-result retries, altered stats, resource injection or hidden reinforcement queue were used for these bot runs."
+  ]
+}

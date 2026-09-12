@@ -30,7 +30,7 @@ for(const side of ['player','enemy']){
 for(const old of b.children.list.slice())if(old.depth===-99){b.tweens.killTweensOf(old);old.destroy();}
 b.gold=1200;b.xp=0;b.setPaused(true);b.syncInitialStateToUI();
 game.scene.getScene('UIScene').overlay.setVisible(false);
-for(const group of [b.playerUnits,b.enemyUnits])for(const unit of group.getChildren())if(unit.active)unit.setFrame(6);
+for(const group of [b.playerUnits,b.enemyUnits])for(const unit of group.getChildren())if(unit.active)unit.setFrame(game.cache.json.get('gait-metadata')?.contactFrame ?? 6);
 },index);
 await page.waitForTimeout(150);
 await page.screenshot({path:'art/qa/visual-'+epoch+'-current.jpg',type:'jpeg',quality:88});

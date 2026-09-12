@@ -1,0 +1,596 @@
+{
+  "version": 1,
+  "status": "passed",
+  "attempt": 2,
+  "startedAt": "2026-09-12T13:34:43.536Z",
+  "completedAt": "2026-09-12T13:35:07.328Z",
+  "scope": "Actual static checks against isolated16frame Stage. Root records browser and real-play checks separately.",
+  "stage": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage",
+  "runner": {
+    "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\art\\qa\\animation-integration-20260912\\run-static-qa.mjs",
+    "sha256": "44ecf00b83babdea6ea3c13cbe8ba434e85724437d22679c0d8a123383b6ed50"
+  },
+  "runtimeManifestSha256Before": "723a98c116c37043627c82f91b550d74ec295e2c5084580b5abc85ff10623226",
+  "runtimeManifestSha256After": "723a98c116c37043627c82f91b550d74ec295e2c5084580b5abc85ff10623226",
+  "stageBoundFileHashes": {
+    "src/__tests__/battleGameplay.test.ts": "5a05fa413cd617cff8116853159b085859582a53db29b59bdcd7d43993ba8508",
+    "src/__tests__/combatRules.test.ts": "c43f4e5e5a131e62f110a31310784573c5da8169f7c7c7c148b3fe4917fc789a",
+    "src/__tests__/enemyWaves.test.ts": "0d1f79146d723fba392f101ed633082cf35d818339d46a8bda641a0955325b80",
+    "src/__tests__/gameHelpers.test.ts": "7334aed61512c79d715200dbfb503747533a0907e82e73e449aa1918a84e4ad6",
+    "src/__tests__/inputCommands.test.ts": "ad24265f976e3143179b835054c658dab8ec2199d9aac5af1673c9f374cd951f",
+    "src/__tests__/projectilePresentation.test.ts": "3a1a2c4bf73c1fddbd66cee6a6e3896656da5c622614806355ba84d0b7186e20",
+    "src/__tests__/unitAnimation.test.ts": "6b77ac5e22561484b1067bc7f4b96099643d7a41721f4b2becfcf9576fc40d81",
+    "src/__tests__/uxFeedback.test.ts": "5bd0ed1a2c17478bd89e653a5e99c6b5cf34bc54e96315bcb05a67911f113926",
+    "src/audio/SoundEngine.ts": "4e1a40da9ab1ed8620b1c24d585f76ea05dbae34f13acc67652b966fb22aff9c",
+    "src/game/BattleEffects.ts": "06769e65c0c6e2163109bd54b19bf10244c94f362c94207b0cde8ad9b98f5839",
+    "src/game/combatRules.ts": "b408a44367f370b7131d10fd6962481e3c34e7de40570f769497a6c57b4a7f0f",
+    "src/game/enemyWaves.ts": "d4fc45c05b92969c0a32521c1a889800cbf11318793ce0893b7f6fc82de57fda",
+    "src/game/projectilePresentation.ts": "9e5b8802c4bdd10baf524873c850bf74273ddcac7d99267f6727295c11ad9376",
+    "src/game/types.ts": "8ed28a1066e4649b1f8a32506c5d656238422c0dcc461c93ff108156459cdf7f",
+    "src/game/unitAnimation.ts": "0c06d3d773c71bfb6a7cbc841326bc23904b43ba594411e355291199c2a0d126",
+    "src/main.ts": "05b421d467722e01481b865ef3f3bc87bdd4c3bd8ea2afe3f782318cc48686ea",
+    "src/scenes/BattleScene.ts": "398ed7c0d1b34ea79fbdf0784117d550f8265c7af64ab5052b0dc8216b4cd784",
+    "src/scenes/BootScene.ts": "63b5c0dc166dbc7c776bd367c7e595f1c3af3728761e094aa4764602658ca5c0",
+    "src/scenes/CreditsScene.ts": "dfaa505ec3ddb3e4367eae4ce53c94ecdb0ccc2dfb6b1c6f265495ca59902cc9",
+    "src/scenes/DifficultyScene.ts": "bf048c6b3d6d59a0097e8aec7410db3b3901712a003cc84220e1d64189de3781",
+    "src/scenes/MenuScene.ts": "85a4e791e835d14a0a50676825927a30cf22e76b38b1cc864c3413d8fbec1f8b",
+    "src/scenes/SettingsScene.ts": "5c715fb9e1aefdd4402497c8df71540aa64011bbebecc8659af3ca6847694204",
+    "src/scenes/UIScene.ts": "013f243a787a6cbd4840158e8a08490b92d325106108e05db8ae1b766da435ee",
+    "src/ui/battleFeedback.ts": "1f5dff264da36181e3cb6c0756eb2d51a7a891f87a5fa6e7f326bf6fa88483d3",
+    "src/ui/catalog.ts": "022c0473847c86a861f428c21d06811112063d37b4bae9e205572999d4f419d4",
+    "src/ui/keyboard.ts": "1610462a2d742fcc67ceed29e8bc33a271486cd7c6a861880b09daf0fc426c8e",
+    "src/ui/theme.ts": "6ec58772f9ea65c74c92cd3300b60614635a6b39386632acee6ae1f8df25155b",
+    "src/ui/viewportGuard.ts": "4781c368836f0b460a658aa627c012aad4e7dc0a3e591c842ba74eca480c140b",
+    "src/utils/FormationManager.ts": "5ea69a1336069b994d6476d7815e1092550b6e9e692d8f4cbad704e8dc36a160",
+    "src/utils/GoldFeedbackSystem.ts": "b5768e139783f6f10f429d2e7434fe5f622d6426152254f26b26eb4847f0dac4",
+    "src/utils/KillStreakManager.ts": "736d17e013242fdfb1221b806c2fa2d631eebab081bf935414dd67d8efe48e06",
+    "src/utils/MusicManager.ts": "ce19990f993a55b138faf6913d7fc1b1891cdb15af3937198bf82b83c447a7e4",
+    "src/utils/SoundEffectsManager.ts": "17165a94a6b38c1b9e97fe7fdd5089e84fec2a5afa24f81857b668e230a4addb",
+    "src/utils/UnitSelectionSystem.ts": "dc491c97ff6638d6a05c83cf3767ba39602383641f2b953c3efbeb980a01f077",
+    "src/utils/XPFeedbackSystem.ts": "d68cb9aa24c31869f5e368c5f7446cc1d75f259aba0da37ae98121f78667e6c3",
+    "src/utils/__tests__/xpClamp.test.ts": "501ec10d5403581797467e628744d0fd17fb73dfab1dbe355366dcab1040b8e9",
+    "src/utils/gameHelpers.ts": "5f02dbfc8b1218fccabc8c8c7814f8786de5598174c233089296de6ccfe8be84",
+    "src/utils/logger.ts": "d22b1aee352f7f8bc3a5216da9bd221dab5566f8a5bac57a618f1902b500c1bb",
+    "src/utils/xpClamp.ts": "e76ba88ed28d2bfb4e0f8b7c55ebae795a6f241ae73e46fa1560713d14fdf80f",
+    "data/epochs.json": "a87321643ff35724fd92864653ea5fb0b62e9b335ecc171b10779c3f70b90151",
+    "data/turrets.json": "88521fa5cfdd89e700f8e6fde0aa1d32c6a2aa07c5c17ad0ca8ebcec4c84f162",
+    "data/units.json": "d0a35b91c5e2838785c7fe4dabae50f71a7686cd72b387cc1272fc07638b50c3",
+    "data/units.json.backup": "8dccd20d0cc7bc29a1734d322cc1624bad01604c3d3fd130cf18114a12953abe",
+    "e2e/audio-probe.ts": "2d351ce21816e97ea72a43833837078056c2000b051fdc3bd0ae9c57c13a74cc",
+    "e2e/battle-controls.spec.ts": "7053c84543e10086ddadcb57bbb0a28a39d3903b892c1f280713f9150e9cec84",
+    "e2e/catalog.ts": "815c24fec49a8eb3cf2a0fc5ef5781ae87f192f403b4450a34582a78c0fc915b",
+    "e2e/check-assets.ts": "729dd7a14ef7900ebdbbd93cb2d9a66e36e53f402456cbf7a8b02f44840bd0ee",
+    "e2e/game-fixture.ts": "681a33a41bfb56bd3d76f90cd3012994f74e8593c925378902171927ac985231",
+    "e2e/menus-assets.spec.ts": "d6a468877260d0fd2d2bb3074861e9ed64debc1cb9334b2364e52f285798e75b",
+    "e2e/overlay-keyboard.spec.ts": "ee2e3ff234383118f8d302d3b8781d5c3f0f77b715298dad7cd68a81ff27cd55",
+    "e2e/progression-results.spec.ts": "6c94bae10d108248fe2422aa7c0e77c9c2dc1d531f1661d715dba3d4b426fd05",
+    "e2e/unit-animation.spec.ts": "8a64a8264286e7c6a0aadfb5e6ac1bfde59a0efb9c9b5e5ab68409644a9c8146",
+    "e2e/ux-feedback.spec.ts": "aed2d93dbcfb9c2c778c4fa8617bb66f1b1a5b77de95ebdf1467b905476f21ab",
+    "e2e/vite.config.ts": "f2553350edba3c2abc83edbf3cf7f230665b60322e13913a47f363821012e4c5",
+    "e2e/wave-tactics.spec.ts": "15ccd311ea07d7503bc438414715fff0d3c7a457fd8ed8c8704fd0cf6599a62f",
+    "index.html": "fde003abff047ac0791cf01f0469040fe5700dad394e294920cdf4b6ea4b792e",
+    "package.json": "c1b05eead7dd55ebe4320cebc9671dc2e488361b46e8166d361756f72d358ee2",
+    "qa-snapshots/product-index.html": "fde003abff047ac0791cf01f0469040fe5700dad394e294920cdf4b6ea4b792e",
+    "qa-snapshots/playwright.config.ts": "24c6c07c2e08d55a538afd685530426c17d48ddb49bbc6e762d51f1f1a780708",
+    "qa-snapshots/e2e-vite.config.ts": "f2553350edba3c2abc83edbf3cf7f230665b60322e13913a47f363821012e4c5",
+    "qa-snapshots/root-tsconfig.json": "4fb5cdb66ee0293d82e8b2d35eaf8c561e8cd1f1f8e3e2bb3e92d9e5a41bdf77",
+    "qa-snapshots/package.json": "c1b05eead7dd55ebe4320cebc9671dc2e488361b46e8166d361756f72d358ee2",
+    "qa-snapshots/jest.config.js": "3bc37e16d8b8dc4daf348d63961401b95505fd268fa98558106e88af77931b2b",
+    "qa-snapshots/eslint.config.cjs": "fc0ea3f844f39850bb8e56dc0217c846137d0a116290d3ba256da0e2d79d7640",
+    "playwright.animation.config.ts": "f4dff5aa678722fa4523bf24bbb43481a8c4241c8342c535cce09df69e9ef305",
+    "vite.animation-qa.config.ts": "263a2024bd391be3b1ee674e076995b1b0336db8bac0d78369477b05920d83a1",
+    "tsconfig.qa.json": "a4c51c599e586b587a552e73e83f032381ef56a09aeb23a71e28ec5e8ec3a019",
+    "manifest.json": "56541ff28152a77fcc2b4f166425c166b89f1b946ff746f8b7dc3b78deb5540a",
+    "runtime-assets-manifest.json": "723a98c116c37043627c82f91b550d74ec295e2c5084580b5abc85ff10623226",
+    "public/assets/reborn/units/rifleman.png": "a6b3064555facc2c21c22fa93fd22e6882f021b06957a56b676f56e84006e4da",
+    "public/assets/reborn/units-enemy/rifleman.png": "25f0a781de01b5e2cb4e495f8e128823153311e795d588e4132f06ee8993ddc6",
+    "public/assets/reborn/units/sniper.png": "eebb5060fa0c3a3ddc428eadc86392a3b5bff1a9920988e6fc14fc5ed31a5a88",
+    "public/assets/reborn/units-enemy/sniper.png": "989c2d21c0aceddd91b815698b1855ee2725e880ceb0925bfcf697e3fc67b08a",
+    "public/assets/reborn/units/musketeer.png": "ea1aa708b7f86f84a9b2b34f7a11b1614ef2ca910462deefe81604c443894f84",
+    "public/assets/reborn/units-enemy/musketeer.png": "a1ec2d7103e7688a8fec66ad0a3e0d508f8d2fd29d9c73a187c0c51325b33ccb",
+    "public/assets/reborn/units/laser-soldier.png": "83052af3e033c739ee03beebf91d15d95099b23b8145be5b7455ee8c53a242cf",
+    "public/assets/reborn/units-enemy/laser-soldier.png": "220bdc26b7d03b7c4ff35c964a6a83115a5821c907559acfaa976c6ea5bef320",
+    "public/assets/reborn/units/plasma-trooper.png": "efeec6bd7f9c73042923a7aa02cf02a38eeb9076c8894a2ffc32d74bd88a00fb",
+    "public/assets/reborn/units-enemy/plasma-trooper.png": "4bd8f6fc18b8dbf92666a0e8c302437f08471eea2c515fe59119001574198bb1",
+    "public/assets/reborn/units/cannon.png": "524692431535b84f6abe58b8400e49e2a049bed773b987cb15008e636df56d3f",
+    "public/assets/reborn/units-enemy/cannon.png": "9b81a0895551a7acd716d470dadbd38750792a762713989ab6b8f78ab8a70af6",
+    "public/assets/reborn/units/tank.png": "6f97a7626efa38274056f4729e025a432e71e421754f666120ae38669024e8cc",
+    "public/assets/reborn/units-enemy/tank.png": "290f4a37cb446743f596dd24d38319b15f0a4aeedddc5706ad4eb85be05c3437",
+    "public/assets/reborn/units/clubman.png": "476ab667ae297a7c2331aca425f597003553c43bf896d0a3a98063923b8ec273",
+    "public/assets/reborn/units-enemy/clubman.png": "eef80f4f779f70a75acf649d62cdd86b27f1e074102c023845e44aaa90441bf9",
+    "public/assets/reborn/units/spearman.png": "2428c3d0be10fa65b675c5baf122593550cb1809d62fc7e3e441eff927f5c662",
+    "public/assets/reborn/units-enemy/spearman.png": "14eb0e2cba2bcb2239d0e9b566f748557754d5945f9e407bdb2a67783a570bc9",
+    "public/assets/reborn/units/swordsman.png": "900492e70995eb94a3f4549fd33ac67760d034f3c8a9a14ebaf67fd2d7206aec",
+    "public/assets/reborn/units-enemy/swordsman.png": "fe3889becaa2a5e02db6074ef5f1964d6e7d504d280387cfcaed9d3900beef27",
+    "public/assets/reborn/units/duelist.png": "28e5eb0442ed34bd6d7740c665c9cf2fffef448193d13cbca7a66e0c9a9dfb36",
+    "public/assets/reborn/units-enemy/duelist.png": "77ee46a41713627c4465480f923cd1f72be4cede7cee38698f7c637f63690f8e",
+    "public/assets/reborn/units/super-heavy.png": "9b054815a5c9408cd5e4c52aff1b568171c1e532c7a789cb659c985be57b6d9f",
+    "public/assets/reborn/units-enemy/super-heavy.png": "df7a8dc0ffb112f7aebdcb4ed67480027262a1e58c4e250ecfcd4cf86baad982",
+    "public/assets/reborn/units/archer.png": "15ea6cd515233c00c238f3b59638670f0fbecc1a3edf570cc09937ede85ddc95",
+    "public/assets/reborn/units-enemy/archer.png": "5e0e1f72e4a07926e01f0e813962cc578e4e13a2a5e0c5b3244da1417538fb37",
+    "public/assets/reborn/units/slinger.png": "3f8dc1b3bd55fcaf3cf8825baca3519555b0912d361dc2e655139b9335dba16e",
+    "public/assets/reborn/units-enemy/slinger.png": "ffb19f4f9ed8b51a01e126b2ea7acffce4346a51cf223dd86b8c1b07eef26a67",
+    "public/assets/reborn/units/grenadier.png": "73649e8b6b5999f857df63ccf3ed6b5cd41c3acd084f6ea77e875bf650889745",
+    "public/assets/reborn/units-enemy/grenadier.png": "77b69fbd9db8fac41dec40c5b2516dc26b06b551470293539f0cc84579d4481e",
+    "public/assets/reborn/units/ballista.png": "386c8cc57fab121f8d6740079cc9465fd75bbc12fc9ae45f78141cd8369da2d6",
+    "public/assets/reborn/units-enemy/ballista.png": "51be96d76b8cf26c9498587215dcd03e546e6d8e3a41adf369c8e5bd96f7b852",
+    "public/assets/reborn/units/mech.png": "120896279ad0e3efca69eac48a9dee5402879cb933d23309bf36819827cc8789",
+    "public/assets/reborn/units-enemy/mech.png": "fe9a3a083475d62463a9162277a554e07b8d9943c90dc4d212566ead06617254",
+    "public/assets/reborn/units/dino-rider.png": "c005208aab8594de0f471c1e9dab2696954b88abb4f8babb8e29315db1f11d6d",
+    "public/assets/reborn/units-enemy/dino-rider.png": "e07afefe6a07219d6def6d7f9afe197226af10292f5d2a01efda1fb17998c44b",
+    "public/assets/reborn/units/knight.png": "cf8623622707f75cf8d6889c1fe89c1272a4905850134dc00edf26a0bef110be",
+    "public/assets/reborn/units-enemy/knight.png": "4e4cc2617d878a5c275b48a9f3f152690984bc876736aab9052b6ee9b6352548",
+    "public/assets/reborn/units/cavalry.png": "3f104c35591951181f5f6e368b723e1e6f585b9df160ba36f85fdf9b38252664",
+    "public/assets/reborn/units-enemy/cavalry.png": "fbb58a230cff20edff72e0da77775689bce14a988279e79dea110f868d910439",
+    "public/assets/reborn/backgrounds/stone.png": "4f6a38d257a0c1076f01b5ea5ebe7f19f9fed97d00c7bb0b053bf98453435fe4",
+    "public/assets/reborn/bases/stone.png": "424e64aa4220a74d5a22fd8552ed9bad55d0bb675d537624d8e3f437813c21f4",
+    "public/assets/reborn/bases-enemy/stone.png": "5e789a0263643d4f662543e513c8ec319c10416d68e089b7c9da4596c62f7205",
+    "public/assets/reborn/towers/stone-1.png": "954c508549d1e111b356c41be85d763f03097665ca2c22cd0762e741dd4f5bc4",
+    "public/assets/reborn/towers/stone-2.png": "0fa10c747070148926fc9474ceff9c6eed24da55dc1291400e8ce8b10e5ee602",
+    "public/assets/reborn/towers/stone-3.png": "201c6750a5f5fae14f0826c222f10f0a66dd0081c4de8bb03758d69ac1e588c1",
+    "public/assets/reborn/backgrounds/castle.png": "885f431c77ecd44f0493f908c186f339dd86abb267d7b36145f22957f7908efe",
+    "public/assets/reborn/bases/castle.png": "35468a334b49c100c8a30d07f87935d3f1c9be7892000b54ca46882a3a963ca6",
+    "public/assets/reborn/bases-enemy/castle.png": "76c1e8b12b216b33142a4c87a4dac90cf6f8fdad9c382518df644b674f610951",
+    "public/assets/reborn/towers/castle-1.png": "04f1fe0041d5094634c1a986f5968397f020f5be12e1efc701e599335b5fa25b",
+    "public/assets/reborn/towers/castle-2.png": "035f4d1e973a6be02d4dee399658af795bbfe00ee1c8d7638f61234422ccdd74",
+    "public/assets/reborn/towers/castle-3.png": "20850b94fccd60997ae0a13ec45962770329715cc57f6e4ede907ab9d743bf7e",
+    "public/assets/reborn/backgrounds/renaissance.png": "f425856159a807538728c2f0869f237f60539081ca94c8cbf27731d21c46ab09",
+    "public/assets/reborn/bases/renaissance.png": "cea185ea4edbfaf1d9877a982100f950771f7ca16f59309260f874c070537313",
+    "public/assets/reborn/bases-enemy/renaissance.png": "38a3dbf134dcc0ff42e428a7790489c471fb6ee0ffd5f278d09dbce69bf35403",
+    "public/assets/reborn/towers/renaissance-1.png": "25c97ddc13272f1696b06dec2f3301a07dd14ff99f3f96c37d56588aa8498f4b",
+    "public/assets/reborn/towers/renaissance-2.png": "6697ff88ab44658e0e56a6f469d71ca357dc750be0128cc578c9e5626bab2ee1",
+    "public/assets/reborn/towers/renaissance-3.png": "3236a2c203d01cfb9b698df0c4ab2d88d88fa428d467efb9ea73431567d59c13",
+    "public/assets/reborn/backgrounds/modern.png": "c9c3a4d85f95ea39ac716c9669c10ee717d8785370dd41747e8462314441e8f8",
+    "public/assets/reborn/bases/modern.png": "92431e33bd6b7ff77c27ae8fe3289a8c43956e78fb4d102aa3e094786d14ddd4",
+    "public/assets/reborn/bases-enemy/modern.png": "f492da37a9a49ed21e67b44fae0c5b8bfa6183ab0b833f1c6df13b04ace16ac9",
+    "public/assets/reborn/towers/modern-1.png": "d1d4d47525f677c5a2b7a03e389a85e41b18e93d91552a7a53325f847f58d89a",
+    "public/assets/reborn/towers/modern-2.png": "a130eaa430fbf64fcd5a29c882abe35515778facedd8e6762f2203bfd0cf998c",
+    "public/assets/reborn/towers/modern-3.png": "615750767bdf931728ee7182f94ab5e99d500405a1b08af0f04c8b0cbf84bab0",
+    "public/assets/reborn/backgrounds/future.png": "a996b5c56821a60b48b33e25746bbabf769dd8d7af25d824b7ecf206752cfa39",
+    "public/assets/reborn/bases/future.png": "f510f4f712d6330a7444f82abd89681d072eaa706fabe908a60be4d9ea545955",
+    "public/assets/reborn/bases-enemy/future.png": "3bea07602c9d3b3199afd3c4577c398be17d19809cff0a081899f71e8b3f0aa4",
+    "public/assets/reborn/towers/future-1.png": "38686b322f085358a6ed3d536fb3043976689ce93f1de446257f0e1e09287962",
+    "public/assets/reborn/towers/future-2.png": "8d794eebb4d6490958d252f4b5ef0a93a504177bd2c6d0d352fa3224ddf84a39",
+    "public/assets/reborn/towers/future-3.png": "fc84f51009091ac6b431d67b829040dee902e154fe7c0d0d397139a3bf88be43",
+    "public/assets/reborn/gait-metadata.json": "2697da8e4963b9208c665c5322c010784dc6d8a3548df225081a868f3fa57f2d",
+    "public/assets/reborn/weapon-sockets.json": "69542fcad200832da5679339e75996d39646c4782cd020c5847cfeed37ad801d",
+    "vite.config.ts": "abd255e5b0a433849130f345be950f6c99015f76c3639bacbcf9aa6c97fa92ca",
+    "tools/production-smoke.mjs": "7276ff7f48f6e228649def3025fcb18e1defc56cd9ccb6c3425592950704d515",
+    "tools/visual-epoch.mjs": "7cedff57bfb59d6acd01a82f6243d4b88785f447a9bc36ada9efc722bb9ab561",
+    "tools/combat-playthrough.mjs": "dd8133497119e8d865bc05dc26b6a7a87b8412bf6a381004c7c3873d7decdcab",
+    "tools/blender/render.ps1": "f48f7a158e512567d053e05f378cc2ccf6c9634e4702133936c22df6e07ad0ba",
+    "tools/blender/export_scenes.py": "7d7ffaa23d547bdb239bc40d1eeecf79f67b7712501b89250d4a03b2d8c78bad",
+    "tools/blender/pack_sheets.py": "921a2f8ce48d128e16335995fea1fb81cc970fe3ea40e8912f707c93e6c873c3",
+    "tools/blender/verify_art.py": "e49e73b4351faaa91c33c7ba3e8abb538c052a2a61cb709b573af28d01fb6e78",
+    "tsconfig.json": "e8cdc8225e11737c76c1f098c7114f76e039234c055553edf21f45a98aaa0111"
+  },
+  "boundFilesUnchanged": true,
+  "changedBoundFiles": [],
+  "sourceTreeHash": "85112df60e1f42b0af27ca3a8848c9597a5ae559b9a6bedc1f4f4fc22bbf6959",
+  "commands": [
+    {
+      "key": "unit",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "G:\\Repositories\\AgeOfMax\\node_modules\\jest\\bin\\jest.js",
+        "--config",
+        "qa-snapshots/jest.config.js",
+        "--rootDir",
+        "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage",
+        "--runInBand",
+        "--cacheDirectory",
+        ".cache/jest",
+        "--json",
+        "--outputFile",
+        "art/qa/animation-integration-20260912/attempt-02/unit-results.json"
+      ],
+      "commandLine": "& 'C:\\Program Files\\nodejs\\node.exe' 'G:\\Repositories\\AgeOfMax\\node_modules\\jest\\bin\\jest.js' '--config' 'qa-snapshots/jest.config.js' '--rootDir' 'G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage' '--runInBand' '--cacheDirectory' '.cache/jest' '--json' '--outputFile' 'art/qa/animation-integration-20260912/attempt-02/unit-results.json'",
+      "cwd": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage",
+      "exitCode": 0,
+      "signal": null,
+      "durationMs": 17983,
+      "logFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\art\\qa\\animation-integration-20260912\\attempt-02\\unit.log",
+      "logSha256": "feaf7d8330e57a0d31577c6f5e154d6b8bbe64f543456e142b16cf6a9419a6fa"
+    },
+    {
+      "key": "types-source",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "G:\\Repositories\\AgeOfMax\\node_modules\\typescript\\bin\\tsc",
+        "-p",
+        "tsconfig.json",
+        "--noEmit"
+      ],
+      "commandLine": "& 'C:\\Program Files\\nodejs\\node.exe' 'G:\\Repositories\\AgeOfMax\\node_modules\\typescript\\bin\\tsc' '-p' 'tsconfig.json' '--noEmit'",
+      "cwd": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage",
+      "exitCode": 0,
+      "signal": null,
+      "durationMs": 8719,
+      "logFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\art\\qa\\animation-integration-20260912\\attempt-02\\types-source.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "key": "types-qa",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "G:\\Repositories\\AgeOfMax\\node_modules\\typescript\\bin\\tsc",
+        "-p",
+        "tsconfig.qa.json",
+        "--noEmit"
+      ],
+      "commandLine": "& 'C:\\Program Files\\nodejs\\node.exe' 'G:\\Repositories\\AgeOfMax\\node_modules\\typescript\\bin\\tsc' '-p' 'tsconfig.qa.json' '--noEmit'",
+      "cwd": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage",
+      "exitCode": 0,
+      "signal": null,
+      "durationMs": 15797,
+      "logFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\art\\qa\\animation-integration-20260912\\attempt-02\\types-qa.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "key": "lint",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "G:\\Repositories\\AgeOfMax\\node_modules\\eslint\\bin\\eslint.js",
+        "src",
+        "--ext",
+        ".ts",
+        "--config",
+        "qa-snapshots/eslint.config.cjs",
+        "--no-eslintrc",
+        "--resolve-plugins-relative-to",
+        "G:\\Repositories\\AgeOfMax",
+        "--max-warnings",
+        "0"
+      ],
+      "commandLine": "& 'C:\\Program Files\\nodejs\\node.exe' 'G:\\Repositories\\AgeOfMax\\node_modules\\eslint\\bin\\eslint.js' 'src' '--ext' '.ts' '--config' 'qa-snapshots/eslint.config.cjs' '--no-eslintrc' '--resolve-plugins-relative-to' 'G:\\Repositories\\AgeOfMax' '--max-warnings' '0'",
+      "cwd": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage",
+      "exitCode": 0,
+      "signal": null,
+      "durationMs": 12312,
+      "logFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\art\\qa\\animation-integration-20260912\\attempt-02\\lint.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "key": "production-build",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "G:\\Repositories\\AgeOfMax\\node_modules\\vite\\bin\\vite.js",
+        "build",
+        "--config",
+        "vite.config.ts"
+      ],
+      "commandLine": "& 'C:\\Program Files\\nodejs\\node.exe' 'G:\\Repositories\\AgeOfMax\\node_modules\\vite\\bin\\vite.js' 'build' '--config' 'vite.config.ts'",
+      "cwd": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage",
+      "exitCode": 0,
+      "signal": null,
+      "durationMs": 20470,
+      "logFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\art\\qa\\animation-integration-20260912\\attempt-02\\production-build.log",
+      "logSha256": "8be21f7d358f7adfebbf2f199bf2951f7bb4a5bb1a4eb00ff2e715d2cdecded1"
+    }
+  ],
+  "unit": {
+    "available": true,
+    "passed": 172,
+    "failed": 0,
+    "total": 172,
+    "suites": 9,
+    "allTestFilesUnderStage": true,
+    "testFiles": [
+      "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\__tests__\\battleGameplay.test.ts",
+      "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\__tests__\\enemyWaves.test.ts",
+      "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\__tests__\\uxFeedback.test.ts",
+      "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\__tests__\\unitAnimation.test.ts",
+      "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\__tests__\\inputCommands.test.ts",
+      "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\__tests__\\combatRules.test.ts",
+      "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\__tests__\\projectilePresentation.test.ts",
+      "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\__tests__\\gameHelpers.test.ts",
+      "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\utils\\__tests__\\xpClamp.test.ts"
+    ],
+    "failures": []
+  },
+  "build": {
+    "passed": true,
+    "fileCount": 74,
+    "runtimeAssetCount": 72,
+    "totalBytes": 26623369,
+    "runtimeMismatches": [],
+    "files": {
+      "assets/index-4csPTfjq.js": {
+        "sha256": "9f70a0f6c5b36806502ba37821cab284323d77635fc50c52c732c83166655242",
+        "bytes": 1618771
+      },
+      "assets/reborn/backgrounds/castle.png": {
+        "sha256": "885f431c77ecd44f0493f908c186f339dd86abb267d7b36145f22957f7908efe",
+        "bytes": 1840608
+      },
+      "assets/reborn/backgrounds/future.png": {
+        "sha256": "a996b5c56821a60b48b33e25746bbabf769dd8d7af25d824b7ecf206752cfa39",
+        "bytes": 1860461
+      },
+      "assets/reborn/backgrounds/modern.png": {
+        "sha256": "c9c3a4d85f95ea39ac716c9669c10ee717d8785370dd41747e8462314441e8f8",
+        "bytes": 1861801
+      },
+      "assets/reborn/backgrounds/renaissance.png": {
+        "sha256": "f425856159a807538728c2f0869f237f60539081ca94c8cbf27731d21c46ab09",
+        "bytes": 1863622
+      },
+      "assets/reborn/backgrounds/stone.png": {
+        "sha256": "4f6a38d257a0c1076f01b5ea5ebe7f19f9fed97d00c7bb0b053bf98453435fe4",
+        "bytes": 1839104
+      },
+      "assets/reborn/bases/castle.png": {
+        "sha256": "35468a334b49c100c8a30d07f87935d3f1c9be7892000b54ca46882a3a963ca6",
+        "bytes": 299072
+      },
+      "assets/reborn/bases/future.png": {
+        "sha256": "f510f4f712d6330a7444f82abd89681d072eaa706fabe908a60be4d9ea545955",
+        "bytes": 248586
+      },
+      "assets/reborn/bases/modern.png": {
+        "sha256": "92431e33bd6b7ff77c27ae8fe3289a8c43956e78fb4d102aa3e094786d14ddd4",
+        "bytes": 272030
+      },
+      "assets/reborn/bases/renaissance.png": {
+        "sha256": "cea185ea4edbfaf1d9877a982100f950771f7ca16f59309260f874c070537313",
+        "bytes": 290477
+      },
+      "assets/reborn/bases/stone.png": {
+        "sha256": "424e64aa4220a74d5a22fd8552ed9bad55d0bb675d537624d8e3f437813c21f4",
+        "bytes": 273545
+      },
+      "assets/reborn/bases-enemy/castle.png": {
+        "sha256": "76c1e8b12b216b33142a4c87a4dac90cf6f8fdad9c382518df644b674f610951",
+        "bytes": 300262
+      },
+      "assets/reborn/bases-enemy/future.png": {
+        "sha256": "3bea07602c9d3b3199afd3c4577c398be17d19809cff0a081899f71e8b3f0aa4",
+        "bytes": 251610
+      },
+      "assets/reborn/bases-enemy/modern.png": {
+        "sha256": "f492da37a9a49ed21e67b44fae0c5b8bfa6183ab0b833f1c6df13b04ace16ac9",
+        "bytes": 272416
+      },
+      "assets/reborn/bases-enemy/renaissance.png": {
+        "sha256": "38a3dbf134dcc0ff42e428a7790489c471fb6ee0ffd5f278d09dbce69bf35403",
+        "bytes": 293346
+      },
+      "assets/reborn/bases-enemy/stone.png": {
+        "sha256": "5e789a0263643d4f662543e513c8ec319c10416d68e089b7c9da4596c62f7205",
+        "bytes": 273288
+      },
+      "assets/reborn/gait-metadata.json": {
+        "sha256": "2697da8e4963b9208c665c5322c010784dc6d8a3548df225081a868f3fa57f2d",
+        "bytes": 6442
+      },
+      "assets/reborn/towers/castle-1.png": {
+        "sha256": "04f1fe0041d5094634c1a986f5968397f020f5be12e1efc701e599335b5fa25b",
+        "bytes": 71162
+      },
+      "assets/reborn/towers/castle-2.png": {
+        "sha256": "035f4d1e973a6be02d4dee399658af795bbfe00ee1c8d7638f61234422ccdd74",
+        "bytes": 42881
+      },
+      "assets/reborn/towers/castle-3.png": {
+        "sha256": "20850b94fccd60997ae0a13ec45962770329715cc57f6e4ede907ab9d743bf7e",
+        "bytes": 55748
+      },
+      "assets/reborn/towers/future-1.png": {
+        "sha256": "38686b322f085358a6ed3d536fb3043976689ce93f1de446257f0e1e09287962",
+        "bytes": 42760
+      },
+      "assets/reborn/towers/future-2.png": {
+        "sha256": "8d794eebb4d6490958d252f4b5ef0a93a504177bd2c6d0d352fa3224ddf84a39",
+        "bytes": 43582
+      },
+      "assets/reborn/towers/future-3.png": {
+        "sha256": "fc84f51009091ac6b431d67b829040dee902e154fe7c0d0d397139a3bf88be43",
+        "bytes": 48031
+      },
+      "assets/reborn/towers/modern-1.png": {
+        "sha256": "d1d4d47525f677c5a2b7a03e389a85e41b18e93d91552a7a53325f847f58d89a",
+        "bytes": 43814
+      },
+      "assets/reborn/towers/modern-2.png": {
+        "sha256": "a130eaa430fbf64fcd5a29c882abe35515778facedd8e6762f2203bfd0cf998c",
+        "bytes": 44065
+      },
+      "assets/reborn/towers/modern-3.png": {
+        "sha256": "615750767bdf931728ee7182f94ab5e99d500405a1b08af0f04c8b0cbf84bab0",
+        "bytes": 46201
+      },
+      "assets/reborn/towers/renaissance-1.png": {
+        "sha256": "25c97ddc13272f1696b06dec2f3301a07dd14ff99f3f96c37d56588aa8498f4b",
+        "bytes": 40545
+      },
+      "assets/reborn/towers/renaissance-2.png": {
+        "sha256": "6697ff88ab44658e0e56a6f469d71ca357dc750be0128cc578c9e5626bab2ee1",
+        "bytes": 74325
+      },
+      "assets/reborn/towers/renaissance-3.png": {
+        "sha256": "3236a2c203d01cfb9b698df0c4ab2d88d88fa428d467efb9ea73431567d59c13",
+        "bytes": 64655
+      },
+      "assets/reborn/towers/stone-1.png": {
+        "sha256": "954c508549d1e111b356c41be85d763f03097665ca2c22cd0762e741dd4f5bc4",
+        "bytes": 46869
+      },
+      "assets/reborn/towers/stone-2.png": {
+        "sha256": "0fa10c747070148926fc9474ceff9c6eed24da55dc1291400e8ce8b10e5ee602",
+        "bytes": 48269
+      },
+      "assets/reborn/towers/stone-3.png": {
+        "sha256": "201c6750a5f5fae14f0826c222f10f0a66dd0081c4de8bb03758d69ac1e588c1",
+        "bytes": 65336
+      },
+      "assets/reborn/units/archer.png": {
+        "sha256": "15ea6cd515233c00c238f3b59638670f0fbecc1a3edf570cc09937ede85ddc95",
+        "bytes": 281960
+      },
+      "assets/reborn/units/ballista.png": {
+        "sha256": "386c8cc57fab121f8d6740079cc9465fd75bbc12fc9ae45f78141cd8369da2d6",
+        "bytes": 254452
+      },
+      "assets/reborn/units/cannon.png": {
+        "sha256": "524692431535b84f6abe58b8400e49e2a049bed773b987cb15008e636df56d3f",
+        "bytes": 181867
+      },
+      "assets/reborn/units/cavalry.png": {
+        "sha256": "3f104c35591951181f5f6e368b723e1e6f585b9df160ba36f85fdf9b38252664",
+        "bytes": 358156
+      },
+      "assets/reborn/units/clubman.png": {
+        "sha256": "476ab667ae297a7c2331aca425f597003553c43bf896d0a3a98063923b8ec273",
+        "bytes": 281266
+      },
+      "assets/reborn/units/dino-rider.png": {
+        "sha256": "c005208aab8594de0f471c1e9dab2696954b88abb4f8babb8e29315db1f11d6d",
+        "bytes": 353644
+      },
+      "assets/reborn/units/duelist.png": {
+        "sha256": "28e5eb0442ed34bd6d7740c665c9cf2fffef448193d13cbca7a66e0c9a9dfb36",
+        "bytes": 297826
+      },
+      "assets/reborn/units/grenadier.png": {
+        "sha256": "73649e8b6b5999f857df63ccf3ed6b5cd41c3acd084f6ea77e875bf650889745",
+        "bytes": 255961
+      },
+      "assets/reborn/units/knight.png": {
+        "sha256": "cf8623622707f75cf8d6889c1fe89c1272a4905850134dc00edf26a0bef110be",
+        "bytes": 339475
+      },
+      "assets/reborn/units/laser-soldier.png": {
+        "sha256": "83052af3e033c739ee03beebf91d15d95099b23b8145be5b7455ee8c53a242cf",
+        "bytes": 298061
+      },
+      "assets/reborn/units/mech.png": {
+        "sha256": "120896279ad0e3efca69eac48a9dee5402879cb933d23309bf36819827cc8789",
+        "bytes": 291429
+      },
+      "assets/reborn/units/musketeer.png": {
+        "sha256": "ea1aa708b7f86f84a9b2b34f7a11b1614ef2ca910462deefe81604c443894f84",
+        "bytes": 320960
+      },
+      "assets/reborn/units/plasma-trooper.png": {
+        "sha256": "efeec6bd7f9c73042923a7aa02cf02a38eeb9076c8894a2ffc32d74bd88a00fb",
+        "bytes": 320453
+      },
+      "assets/reborn/units/rifleman.png": {
+        "sha256": "a6b3064555facc2c21c22fa93fd22e6882f021b06957a56b676f56e84006e4da",
+        "bytes": 293250
+      },
+      "assets/reborn/units/slinger.png": {
+        "sha256": "3f8dc1b3bd55fcaf3cf8825baca3519555b0912d361dc2e655139b9335dba16e",
+        "bytes": 254479
+      },
+      "assets/reborn/units/sniper.png": {
+        "sha256": "eebb5060fa0c3a3ddc428eadc86392a3b5bff1a9920988e6fc14fc5ed31a5a88",
+        "bytes": 354454
+      },
+      "assets/reborn/units/spearman.png": {
+        "sha256": "2428c3d0be10fa65b675c5baf122593550cb1809d62fc7e3e441eff927f5c662",
+        "bytes": 305653
+      },
+      "assets/reborn/units/super-heavy.png": {
+        "sha256": "9b054815a5c9408cd5e4c52aff1b568171c1e532c7a789cb659c985be57b6d9f",
+        "bytes": 454339
+      },
+      "assets/reborn/units/swordsman.png": {
+        "sha256": "900492e70995eb94a3f4549fd33ac67760d034f3c8a9a14ebaf67fd2d7206aec",
+        "bytes": 331722
+      },
+      "assets/reborn/units/tank.png": {
+        "sha256": "6f97a7626efa38274056f4729e025a432e71e421754f666120ae38669024e8cc",
+        "bytes": 266977
+      },
+      "assets/reborn/units-enemy/archer.png": {
+        "sha256": "5e0e1f72e4a07926e01f0e813962cc578e4e13a2a5e0c5b3244da1417538fb37",
+        "bytes": 279536
+      },
+      "assets/reborn/units-enemy/ballista.png": {
+        "sha256": "51be96d76b8cf26c9498587215dcd03e546e6d8e3a41adf369c8e5bd96f7b852",
+        "bytes": 253858
+      },
+      "assets/reborn/units-enemy/cannon.png": {
+        "sha256": "9b81a0895551a7acd716d470dadbd38750792a762713989ab6b8f78ab8a70af6",
+        "bytes": 181583
+      },
+      "assets/reborn/units-enemy/cavalry.png": {
+        "sha256": "fbb58a230cff20edff72e0da77775689bce14a988279e79dea110f868d910439",
+        "bytes": 356513
+      },
+      "assets/reborn/units-enemy/clubman.png": {
+        "sha256": "eef80f4f779f70a75acf649d62cdd86b27f1e074102c023845e44aaa90441bf9",
+        "bytes": 279866
+      },
+      "assets/reborn/units-enemy/dino-rider.png": {
+        "sha256": "e07afefe6a07219d6def6d7f9afe197226af10292f5d2a01efda1fb17998c44b",
+        "bytes": 353758
+      },
+      "assets/reborn/units-enemy/duelist.png": {
+        "sha256": "77ee46a41713627c4465480f923cd1f72be4cede7cee38698f7c637f63690f8e",
+        "bytes": 295652
+      },
+      "assets/reborn/units-enemy/grenadier.png": {
+        "sha256": "77b69fbd9db8fac41dec40c5b2516dc26b06b551470293539f0cc84579d4481e",
+        "bytes": 252581
+      },
+      "assets/reborn/units-enemy/knight.png": {
+        "sha256": "4e4cc2617d878a5c275b48a9f3f152690984bc876736aab9052b6ee9b6352548",
+        "bytes": 339226
+      },
+      "assets/reborn/units-enemy/laser-soldier.png": {
+        "sha256": "220bdc26b7d03b7c4ff35c964a6a83115a5821c907559acfaa976c6ea5bef320",
+        "bytes": 297982
+      },
+      "assets/reborn/units-enemy/mech.png": {
+        "sha256": "fe9a3a083475d62463a9162277a554e07b8d9943c90dc4d212566ead06617254",
+        "bytes": 291805
+      },
+      "assets/reborn/units-enemy/musketeer.png": {
+        "sha256": "a1ec2d7103e7688a8fec66ad0a3e0d508f8d2fd29d9c73a187c0c51325b33ccb",
+        "bytes": 314326
+      },
+      "assets/reborn/units-enemy/plasma-trooper.png": {
+        "sha256": "4bd8f6fc18b8dbf92666a0e8c302437f08471eea2c515fe59119001574198bb1",
+        "bytes": 321364
+      },
+      "assets/reborn/units-enemy/rifleman.png": {
+        "sha256": "25f0a781de01b5e2cb4e495f8e128823153311e795d588e4132f06ee8993ddc6",
+        "bytes": 289876
+      },
+      "assets/reborn/units-enemy/slinger.png": {
+        "sha256": "ffb19f4f9ed8b51a01e126b2ea7acffce4346a51cf223dd86b8c1b07eef26a67",
+        "bytes": 253793
+      },
+      "assets/reborn/units-enemy/sniper.png": {
+        "sha256": "989c2d21c0aceddd91b815698b1855ee2725e880ceb0925bfcf697e3fc67b08a",
+        "bytes": 354298
+      },
+      "assets/reborn/units-enemy/spearman.png": {
+        "sha256": "14eb0e2cba2bcb2239d0e9b566f748557754d5945f9e407bdb2a67783a570bc9",
+        "bytes": 302836
+      },
+      "assets/reborn/units-enemy/super-heavy.png": {
+        "sha256": "df7a8dc0ffb112f7aebdcb4ed67480027262a1e58c4e250ecfcd4cf86baad982",
+        "bytes": 454823
+      },
+      "assets/reborn/units-enemy/swordsman.png": {
+        "sha256": "fe3889becaa2a5e02db6074ef5f1964d6e7d504d280387cfcaed9d3900beef27",
+        "bytes": 328148
+      },
+      "assets/reborn/units-enemy/tank.png": {
+        "sha256": "290f4a37cb446743f596dd24d38319b15f0a4aeedddc5706ad4eb85be05c3437",
+        "bytes": 263543
+      },
+      "assets/reborn/weapon-sockets.json": {
+        "sha256": "69542fcad200832da5679339e75996d39646c4782cd020c5847cfeed37ad801d",
+        "bytes": 15044
+      },
+      "index.html": {
+        "sha256": "82fec45ba868f924115234044b0558b4d28c3d3cb1816166f15359bb0b145922",
+        "bytes": 2890
+      }
+    }
+  }
+}

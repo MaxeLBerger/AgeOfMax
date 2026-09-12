@@ -1,0 +1,36 @@
+{
+  "at": "2026-09-12T17:23:02.064Z",
+  "passed": true,
+  "stagedTree": "f9df1f5a7de11fbe13a2f6c74a9a0359016928e2",
+  "scope": "Separate checkout exported exclusively from Git index, fresh npm ci from committed lockfile. Prior76-case full browser run applies to unchanged runtime.",
+  "results": [
+    {
+      "name": "jest",
+      "exit": 0
+    },
+    {
+      "name": "typescript",
+      "exit": 0
+    },
+    {
+      "name": "typescript-qa",
+      "exit": 0
+    },
+    {
+      "name": "lint",
+      "exit": 0
+    },
+    {
+      "name": "build",
+      "exit": 0
+    }
+  ],
+  "jest": {
+    "passed": 187,
+    "failed": 0
+  },
+  "artifactErrors": [],
+  "packageErrors": [],
+  "packageFilesCompared": 116,
+  "notes": "After successful clean187Jest/bothTS/lint/build, fixed Git index line-ending preservation using explicit renormalize. Rebuilt once from corrected staged metadata; all116 shipped files and26 evidence artifacts are exact. Runtime TS unchanged."
+}

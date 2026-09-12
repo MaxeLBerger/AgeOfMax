@@ -1,0 +1,38 @@
+{
+  "recordedAt": "2026-09-12T16:06:04.296445+00:00",
+  "url": "http://127.0.0.1:5194/",
+  "scope": "Pointer/native UI regression corrections. Technical fixtures; no natural playthrough.",
+  "latestTargetedRun": {
+    "startTime": "2026-09-12T16:01:54.690Z",
+    "duration": 82210.16500000001,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  },
+  "unchangedSourceKeyboardConfirmation": {
+    "startTime": "2026-09-12T16:03:46.220Z",
+    "duration": 6858.801,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "validation": "All six original failed interaction cases and four additional keyboard/touch/resize/native-intelligence behaviors passed across the two unchanged-source runs. The single startup timeout is retained; the ten-case run itself was 9 passed / 1 startup timeout.",
+  "startupTimeout": "The first case did not reach MenuScene within 30000 ms. Screenshot shows the empty application background. No timeout threshold changed; same case then passed in 4.0 s with unchanged sources.",
+  "staticChecks": [
+    "Source TypeScript passed",
+    "ESLint passed for 3 changed TypeScript source files",
+    "Both new E2E files typechecked"
+  ],
+  "sourceSha256": {
+    "src/scenes/UIScene.ts": "0fc210a49846df9ce6f017331bead2dd8121a4a8a466a0332f0722a1284a510c",
+    "src/ui/BattleAccessView.ts": "73d6996bfdf6a7f00e052cf33131bbe970dab9e3dea6e53fd01783b5fbd7f3e1",
+    "src/ui/battleAccess.ts": "564f517a306d9fbcf62839cf4b0e1c6685a67a452be4e987aaa487c4879b974f",
+    "index.html": "dec80224d5021092cb6bae83f992913efefc070317250e82885a3f6a1ca8842a",
+    "e2e/scout-accessibility.spec.ts": "5a7590b406b8b29a4b38ad2ef5092344add73f8c7faa321d5ef2785153ce4e12",
+    "e2e/turret-pointer-alignment.spec.ts": "760ef593a7a589c2df14dc0ed238ad0d8a5b52daa069eb04213dc2d1e1a41711"
+  },
+  "supersedes": "art/qa/accessibility-v1 describes the preceding UI revision; its evidence remains unchanged.",
+  "rootFullSuite": "Pending independent root run after all agents finish."
+}

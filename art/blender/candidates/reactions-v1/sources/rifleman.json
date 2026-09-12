@@ -1,0 +1,41 @@
+{
+  "unit": "rifleman",
+  "team": "player",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-rifleman.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-rifleman.blend",
+  "sourceSha256": "bf83c0ff1dfaa3d6159c04eab49e6ef6ffab346812d27c1649fc65fbf1536b5b",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-rifleman.blend",
+  "sha256": "bf7b309290e5e1b16531abc61289e2d2750e286a975d971a3955b125ff837294",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "rifleman animation rig": "Study rifleman / walk / rifleman animation rig",
+      "Weapon muzzle / runtime socket": "Study rifleman / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "rifleman animation rig": "Study rifleman / attack / rifleman animation rig",
+      "Weapon muzzle / runtime socket": "Study rifleman / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "rifleman animation rig": "Reaction rifleman / hit / rifleman animation rig"
+    },
+    "death": {
+      "rifleman animation rig": "Reaction rifleman / death / rifleman animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}
