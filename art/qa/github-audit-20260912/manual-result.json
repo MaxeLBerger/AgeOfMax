@@ -1,0 +1,163 @@
+{
+  "commit": "3db6b8bbbf93d19d32aa00d8792668dc8b9a893c",
+  "testedAt": "2026-09-12T12:44:27.417Z",
+  "difficulty": "medium",
+  "winner": "enemy",
+  "elapsedMs": 1024713,
+  "kills": 271,
+  "earnedEpochs": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "realMouseKeyboardOnly": true,
+  "readOnlyGameInspection": true,
+  "simulationSpeedViaUI": [
+    1,
+    4
+  ],
+  "internalClockSkipping": false,
+  "errors": [],
+  "resultState": {
+    "scenes": [
+      "BattleScene",
+      "UIScene"
+    ],
+    "time": 1024713,
+    "gold": 11100,
+    "xp": 2222,
+    "epoch": 4,
+    "enemyEpoch": 4,
+    "wave": 24,
+    "phase": "assault",
+    "hp": 0,
+    "enemyHp": 7344,
+    "paused": false,
+    "over": true,
+    "kills": 271,
+    "speed": 4,
+    "player": [],
+    "enemy": [
+      {
+        "id": "mech",
+        "hp": 2904,
+        "x": 1124
+      },
+      {
+        "id": "super-heavy",
+        "hp": 2956,
+        "x": 199
+      },
+      {
+        "id": "mech",
+        "hp": 1774,
+        "x": 231
+      },
+      {
+        "id": "super-heavy",
+        "hp": 4576,
+        "x": 415
+      },
+      {
+        "id": "laser-soldier",
+        "hp": 450,
+        "x": 331
+      }
+    ],
+    "towers": [
+      {
+        "id": "ion-cannon",
+        "level": 3,
+        "x": 55,
+        "y": 521
+      },
+      {
+        "id": "ion-cannon",
+        "level": 3,
+        "x": 145,
+        "y": 521
+      },
+      {
+        "id": "ion-cannon",
+        "level": 3,
+        "x": 235,
+        "y": 521
+      }
+    ],
+    "canEvolve": false,
+    "abilities": [
+      "BEREIT",
+      "BEREIT"
+    ],
+    "feedback": "Ausgang belegt – kurz warten",
+    "result": [
+      "NIEDERLAGE",
+      "Ein Reich fällt. Ein neues wartet.",
+      "17:04 gespielt  ·  271 Gegner besiegt  ·  Zukunft",
+      "↑ / ↓ oder Tab: wählen  ·  Enter: bestätigen",
+      "Noch eine Schlacht",
+      "Zum Hauptmenü",
+      "Tipp: Sammle Gold und stürme die Festung mit einer geschlossenen Gruppe."
+    ],
+    "fps": 351
+  },
+  "restartState": {
+    "scenes": [
+      "BattleScene",
+      "UIScene"
+    ],
+    "time": 1347,
+    "gold": 198,
+    "xp": 0,
+    "epoch": 0,
+    "enemyEpoch": 0,
+    "wave": 0,
+    "phase": "prepare",
+    "hp": 4200,
+    "enemyHp": 6300,
+    "paused": true,
+    "over": false,
+    "kills": 0,
+    "speed": 1,
+    "player": [
+      {
+        "id": "clubman",
+        "hp": 96,
+        "x": 169
+      }
+    ],
+    "enemy": [],
+    "towers": [
+      {
+        "x": 55,
+        "y": 521
+      },
+      {
+        "x": 145,
+        "y": 521
+      },
+      {
+        "x": 235,
+        "y": 521
+      }
+    ],
+    "canEvolve": false,
+    "abilities": [
+      "BEREIT",
+      "AB RENAISSANCE"
+    ],
+    "feedback": "",
+    "result": [
+      "PAUSIERT",
+      "Eine Pause für deinen Plan.",
+      "Die Schlacht wartet auf dich.",
+      "↑ / ↓ oder Tab: wählen  ·  Enter: bestätigen",
+      "Weiterspielen",
+      "Zum Hauptmenü",
+      "Leertaste oder Escape zum Fortsetzen"
+    ],
+    "fps": 359
+  }
+}

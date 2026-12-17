@@ -1,0 +1,1416 @@
+{
+  "passed": true,
+  "at": "2026-09-12T15:09:04.817Z",
+  "scope": "All original RGBA bytes are exact in the lossless export; actual Chrome requires at most one composited RGB level at partially transparent edges. Opaque pixels and alpha are exact.",
+  "thresholds": {
+    "maxAlpha": 0,
+    "maxOpaqueRGB": 0,
+    "maxCompositedChannelDelta": 1
+  },
+  "count": 70,
+  "sourceBytes": 24980222,
+  "encodedBytes": 15692992,
+  "savedBytes": 9287230,
+  "checks": [
+    {
+      "png": "units/clubman.png",
+      "webp": "units/clubman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 24395,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/clubman.png",
+      "webp": "units-enemy/clubman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 24305,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/spearman.png",
+      "webp": "units/spearman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 27672,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/spearman.png",
+      "webp": "units-enemy/spearman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 27504,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/slinger.png",
+      "webp": "units/slinger.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 24705,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/slinger.png",
+      "webp": "units-enemy/slinger.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 24647,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/dino-rider.png",
+      "webp": "units/dino-rider.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 44224,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/dino-rider.png",
+      "webp": "units-enemy/dino-rider.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 44186,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/swordsman.png",
+      "webp": "units/swordsman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 28016,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/swordsman.png",
+      "webp": "units-enemy/swordsman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 28157,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/archer.png",
+      "webp": "units/archer.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 29978,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/archer.png",
+      "webp": "units-enemy/archer.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 30461,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/knight.png",
+      "webp": "units/knight.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 42977,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/knight.png",
+      "webp": "units-enemy/knight.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 42894,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/ballista.png",
+      "webp": "units/ballista.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 45880,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/ballista.png",
+      "webp": "units-enemy/ballista.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 45758,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/musketeer.png",
+      "webp": "units/musketeer.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 32931,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/musketeer.png",
+      "webp": "units-enemy/musketeer.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 32890,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/cavalry.png",
+      "webp": "units/cavalry.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 47286,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/cavalry.png",
+      "webp": "units-enemy/cavalry.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 47026,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/cannon.png",
+      "webp": "units/cannon.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 23790,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/cannon.png",
+      "webp": "units-enemy/cannon.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 23673,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/duelist.png",
+      "webp": "units/duelist.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 33595,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/duelist.png",
+      "webp": "units-enemy/duelist.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 33445,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/rifleman.png",
+      "webp": "units/rifleman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 28051,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/rifleman.png",
+      "webp": "units-enemy/rifleman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 27761,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/grenadier.png",
+      "webp": "units/grenadier.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 21770,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/grenadier.png",
+      "webp": "units-enemy/grenadier.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 21703,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/tank.png",
+      "webp": "units/tank.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 29139,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/tank.png",
+      "webp": "units-enemy/tank.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 29748,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/sniper.png",
+      "webp": "units/sniper.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 34689,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/sniper.png",
+      "webp": "units-enemy/sniper.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 34760,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/laser-soldier.png",
+      "webp": "units/laser-soldier.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 24278,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/laser-soldier.png",
+      "webp": "units-enemy/laser-soldier.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 24004,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/mech.png",
+      "webp": "units/mech.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 25704,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/mech.png",
+      "webp": "units-enemy/mech.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 25711,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/plasma-trooper.png",
+      "webp": "units/plasma-trooper.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 24573,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/plasma-trooper.png",
+      "webp": "units-enemy/plasma-trooper.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 24576,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units/super-heavy.png",
+      "webp": "units/super-heavy.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 30579,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "units-enemy/super-heavy.png",
+      "webp": "units-enemy/super-heavy.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 30594,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "backgrounds/stone.png",
+      "webp": "backgrounds/stone.webp",
+      "width": 1600,
+      "height": 900,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 0,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 0
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 0
+        }
+      ]
+    },
+    {
+      "png": "bases/stone.png",
+      "webp": "bases/stone.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 5742,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "bases-enemy/stone.png",
+      "webp": "bases-enemy/stone.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 5781,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/stone-1.png",
+      "webp": "towers/stone-1.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 2338,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/stone-2.png",
+      "webp": "towers/stone-2.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 2233,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/stone-3.png",
+      "webp": "towers/stone-3.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 3932,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "backgrounds/castle.png",
+      "webp": "backgrounds/castle.webp",
+      "width": 1600,
+      "height": 900,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 0,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 0
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 0
+        }
+      ]
+    },
+    {
+      "png": "bases/castle.png",
+      "webp": "bases/castle.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 4172,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "bases-enemy/castle.png",
+      "webp": "bases-enemy/castle.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 4219,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/castle-1.png",
+      "webp": "towers/castle-1.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 2223,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/castle-2.png",
+      "webp": "towers/castle-2.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 2076,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/castle-3.png",
+      "webp": "towers/castle-3.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 3121,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "backgrounds/renaissance.png",
+      "webp": "backgrounds/renaissance.webp",
+      "width": 1600,
+      "height": 900,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 0,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 0
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 0
+        }
+      ]
+    },
+    {
+      "png": "bases/renaissance.png",
+      "webp": "bases/renaissance.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 4124,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "bases-enemy/renaissance.png",
+      "webp": "bases-enemy/renaissance.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 4057,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/renaissance-1.png",
+      "webp": "towers/renaissance-1.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 1351,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/renaissance-2.png",
+      "webp": "towers/renaissance-2.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 2044,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/renaissance-3.png",
+      "webp": "towers/renaissance-3.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 1726,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "backgrounds/modern.png",
+      "webp": "backgrounds/modern.webp",
+      "width": 1600,
+      "height": 900,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 0,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 0
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 0
+        }
+      ]
+    },
+    {
+      "png": "bases/modern.png",
+      "webp": "bases/modern.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 5265,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "bases-enemy/modern.png",
+      "webp": "bases-enemy/modern.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 5364,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/modern-1.png",
+      "webp": "towers/modern-1.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 1479,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/modern-2.png",
+      "webp": "towers/modern-2.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 1493,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/modern-3.png",
+      "webp": "towers/modern-3.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 1517,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "backgrounds/future.png",
+      "webp": "backgrounds/future.webp",
+      "width": 1600,
+      "height": 900,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 0,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 0
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 0
+        }
+      ]
+    },
+    {
+      "png": "bases/future.png",
+      "webp": "bases/future.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 4509,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "bases-enemy/future.png",
+      "webp": "bases-enemy/future.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 4438,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/future-1.png",
+      "webp": "towers/future-1.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 1448,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/future-2.png",
+      "webp": "towers/future-2.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 1600,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    },
+    {
+      "png": "towers/future-3.png",
+      "webp": "towers/future-3.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "maxAlpha": 0,
+      "maxOpaqueRGB": 0,
+      "rawDifferingChannels": 1594,
+      "composites": [
+        {
+          "background": "#09141d",
+          "maxDelta": 1
+        },
+        {
+          "background": "#eee7d6",
+          "maxDelta": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "version": 1,
+  "animationLayoutVersion": 3,
+  "status": "complete isolated candidate; awaiting root visual acceptance and global animation migration",
+  "date": "2026-09-12T12:58:41.972027+00:00",
+  "frameSize": [
+    256,
+    256
+  ],
+  "sheetSize": [
+    4096,
+    256
+  ],
+  "frameCount": 16,
+  "walkFrames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "attackFrames": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "attackFrameDurationMs": 40,
+  "attackDurationMs": 320,
+  "contactFrame": 12,
+  "contactDelayMs": 160,
+  "sourceCount": 4,
+  "sheetCount": 4,
+  "mainRenderedFrames": 64,
+  "separateClosureRenders": 8,
+  "totalSourceAndSheetBytes": 2777303,
+  "units": {
+    "ballista": {
+      "source": "ballista/unit-ballista.blend",
+      "source_sha256": "6127514a5a29ee3685ac9d5d9422e5ac65a8cd88acb27181f5cf12ce676ebf92",
+      "source_bytes": 218647,
+      "sheet": "ballista/ballista-16.png",
+      "sheet_sha256": "00533de5d945daa90d6f1b94bd531eadefb9c71dc8cfa88ef10e485a7b2ca41f",
+      "sheet_bytes": 282740,
+      "actions": {
+        "walk": {
+          "Ballista bowstring": "Machine family2 / ballista / walk / Ballista bowstring",
+          "Ballista quarrel": "Machine family2 / ballista / walk / Ballista quarrel",
+          "Ballista sliding stock": "Machine family2 / ballista / walk / Ballista sliding stock",
+          "Ballista support": "Machine family2 / ballista / walk / Ballista support",
+          "Ballista support.001": "Machine family2 / ballista / walk / Ballista support.001",
+          "Ballista wagon bed": "Machine family2 / ballista / walk / Ballista wagon bed",
+          "Ballista wheel": "Machine family2 / ballista / walk / Ballista wheel",
+          "Ballista wheel.001": "Machine family2 / ballista / walk / Ballista wheel.001",
+          "Ballista wheel.002": "Machine family2 / ballista / walk / Ballista wheel.002",
+          "Ballista wheel.003": "Machine family2 / ballista / walk / Ballista wheel.003",
+          "Composite ballista bow": "Machine family2 / ballista / walk / Composite ballista bow",
+          "Iron quarrel head": "Machine family2 / ballista / walk / Iron quarrel head",
+          "Mechanical motion rig": "Machine family2 / ballista / walk / Mechanical motion rig",
+          "Siege faction pennant": "Machine family2 / ballista / walk / Siege faction pennant",
+          "Siege pennant brass mast": "Machine family2 / ballista / walk / Siege pennant brass mast",
+          "Weapon muzzle / runtime socket": "Machine family2 / ballista / walk / Weapon muzzle / runtime soc",
+          "Wheel iron tyre": "Machine family2 / ballista / walk / Wheel iron tyre",
+          "Wheel iron tyre.001": "Machine family2 / ballista / walk / Wheel iron tyre.001",
+          "Wheel iron tyre.002": "Machine family2 / ballista / walk / Wheel iron tyre.002",
+          "Wheel iron tyre.003": "Machine family2 / ballista / walk / Wheel iron tyre.003"
+        },
+        "attack": {
+          "Ballista bowstring": "Machine family2 / ballista / attack / Ballista bowstring",
+          "Ballista quarrel": "Machine family2 / ballista / attack / Ballista quarrel",
+          "Ballista sliding stock": "Machine family2 / ballista / attack / Ballista sliding stock",
+          "Ballista support": "Machine family2 / ballista / attack / Ballista support",
+          "Ballista support.001": "Machine family2 / ballista / attack / Ballista support.001",
+          "Ballista wagon bed": "Machine family2 / ballista / attack / Ballista wagon bed",
+          "Ballista wheel": "Machine family2 / ballista / attack / Ballista wheel",
+          "Ballista wheel.001": "Machine family2 / ballista / attack / Ballista wheel.001",
+          "Ballista wheel.002": "Machine family2 / ballista / attack / Ballista wheel.002",
+          "Ballista wheel.003": "Machine family2 / ballista / attack / Ballista wheel.003",
+          "Composite ballista bow": "Machine family2 / ballista / attack / Composite ballista bow",
+          "Iron quarrel head": "Machine family2 / ballista / attack / Iron quarrel head",
+          "Mechanical motion rig": "Machine family2 / ballista / attack / Mechanical motion rig",
+          "Siege faction pennant": "Machine family2 / ballista / attack / Siege faction pennant",
+          "Siege pennant brass mast": "Machine family2 / ballista / attack / Siege pennant brass mast",
+          "Weapon muzzle / runtime socket": "Machine family2 / ballista / attack / Weapon muzzle / runtime s",
+          "Wheel iron tyre": "Machine family2 / ballista / attack / Wheel iron tyre",
+          "Wheel iron tyre.001": "Machine family2 / ballista / attack / Wheel iron tyre.001",
+          "Wheel iron tyre.002": "Machine family2 / ballista / attack / Wheel iron tyre.002",
+          "Wheel iron tyre.003": "Machine family2 / ballista / attack / Wheel iron tyre.003"
+        }
+      },
+      "gait": {
+        "nominalSpeedPxPerSecond": 27,
+        "referenceDisplayScale": 0.51,
+        "cycleDistancePixels": 3.5511541572134764,
+        "nominalCycleDurationMs": 131.52422804494358,
+        "motionKind": "wheel-or-track",
+        "stanceFraction": 0,
+        "doubleSupportFrames": []
+      },
+      "sockets": [
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          209.104,
+          168.553
+        ],
+        [
+          205.821,
+          168.194
+        ],
+        [
+          204.836,
+          168.087
+        ],
+        [
+          230.447,
+          170.883
+        ],
+        [
+          237.671,
+          171.671
+        ],
+        [
+          222.567,
+          170.022
+        ],
+        [
+          211.403,
+          168.804
+        ]
+      ],
+      "preserved_original_hashes": {
+        "art/blender/unit-ballista.blend": "55e5b748754e60def32eac19046993fe28093dd5259e182eeb890b1896c8d44e",
+        "public/assets/reborn/units/ballista.png": "7d3e19eb249665b7cbc9a7a1430837498822e5c5d514536c4b5a4226af3c58bc",
+        "public/assets/reborn/weapon-sockets.json": "40f9fe76b2dd2d54b9a4161df792571ce9d83a900e5c6ee36a699743a29444a4",
+        "data/units.json": "d0a35b91c5e2838785c7fe4dabae50f71a7686cd72b387cc1272fc07638b50c3"
+      }
+    },
+    "ballista-enemy": {
+      "source": "ballista-enemy/unit-ballista-enemy.blend",
+      "source_sha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+      "source_bytes": 220309,
+      "sheet": "ballista-enemy/ballista-enemy-16.png",
+      "sheet_sha256": "e4bfac718b897fa13547183eb65fd9c74beafb6cd7630fc25fa0b90315d6c685",
+      "sheet_bytes": 282112,
+      "actions": {
+        "walk": {
+          "Ballista bowstring": "Machine family2 / ballista-enemy / walk / Ballista bowstring",
+          "Ballista quarrel": "Machine family2 / ballista-enemy / walk / Ballista quarrel",
+          "Ballista sliding stock": "Machine family2 / ballista-enemy / walk / Ballista sliding stoc",
+          "Ballista support": "Machine family2 / ballista-enemy / walk / Ballista support",
+          "Ballista support.001": "Machine family2 / ballista-enemy / walk / Ballista support.001",
+          "Ballista wagon bed": "Machine family2 / ballista-enemy / walk / Ballista wagon bed",
+          "Ballista wheel": "Machine family2 / ballista-enemy / walk / Ballista wheel",
+          "Ballista wheel.001": "Machine family2 / ballista-enemy / walk / Ballista wheel.001",
+          "Ballista wheel.002": "Machine family2 / ballista-enemy / walk / Ballista wheel.002",
+          "Ballista wheel.003": "Machine family2 / ballista-enemy / walk / Ballista wheel.003",
+          "Composite ballista bow": "Machine family2 / ballista-enemy / walk / Composite ballista bo",
+          "Iron quarrel head": "Machine family2 / ballista-enemy / walk / Iron quarrel head",
+          "Mechanical motion rig": "Machine family2 / ballista-enemy / walk / Mechanical motion rig",
+          "Siege faction pennant": "Machine family2 / ballista-enemy / walk / Siege faction pennant",
+          "Siege pennant brass mast": "Machine family2 / ballista-enemy / walk / Siege pennant brass m",
+          "Weapon muzzle / runtime socket": "Machine family2 / ballista-enemy / walk / Weapon muzzle / runti",
+          "Wheel iron tyre": "Machine family2 / ballista-enemy / walk / Wheel iron tyre",
+          "Wheel iron tyre.001": "Machine family2 / ballista-enemy / walk / Wheel iron tyre.001",
+          "Wheel iron tyre.002": "Machine family2 / ballista-enemy / walk / Wheel iron tyre.002",
+          "Wheel iron tyre.003": "Machine family2 / ballista-enemy / walk / Wheel iron tyre.003"
+        },
+        "attack": {
+          "Ballista bowstring": "Machine family2 / ballista-enemy / attack / Ballista bowstring",
+          "Ballista quarrel": "Machine family2 / ballista-enemy / attack / Ballista quarrel",
+          "Ballista sliding stock": "Machine family2 / ballista-enemy / attack / Ballista sliding st",
+          "Ballista support": "Machine family2 / ballista-enemy / attack / Ballista support",
+          "Ballista support.001": "Machine family2 / ballista-enemy / attack / Ballista support.00",
+          "Ballista wagon bed": "Machine family2 / ballista-enemy / attack / Ballista wagon bed",
+          "Ballista wheel": "Machine family2 / ballista-enemy / attack / Ballista wheel",
+          "Ballista wheel.001": "Machine family2 / ballista-enemy / attack / Ballista wheel.001",
+          "Ballista wheel.002": "Machine family2 / ballista-enemy / attack / Ballista wheel.002",
+          "Ballista wheel.003": "Machine family2 / ballista-enemy / attack / Ballista wheel.003",
+          "Composite ballista bow": "Machine family2 / ballista-enemy / attack / Composite ballista ",
+          "Iron quarrel head": "Machine family2 / ballista-enemy / attack / Iron quarrel head",
+          "Mechanical motion rig": "Machine family2 / ballista-enemy / attack / Mechanical motion r",
+          "Siege faction pennant": "Machine family2 / ballista-enemy / attack / Siege faction penna",
+          "Siege pennant brass mast": "Machine family2 / ballista-enemy / attack / Siege pennant brass",
+          "Weapon muzzle / runtime socket": "Machine family2 / ballista-enemy / attack / Weapon muzzle / run",
+          "Wheel iron tyre": "Machine family2 / ballista-enemy / attack / Wheel iron tyre",
+          "Wheel iron tyre.001": "Machine family2 / ballista-enemy / attack / Wheel iron tyre.001",
+          "Wheel iron tyre.002": "Machine family2 / ballista-enemy / attack / Wheel iron tyre.002",
+          "Wheel iron tyre.003": "Machine family2 / ballista-enemy / attack / Wheel iron tyre.003"
+        }
+      },
+      "gait": {
+        "nominalSpeedPxPerSecond": 27,
+        "referenceDisplayScale": 0.51,
+        "cycleDistancePixels": 3.5511541572134764,
+        "nominalCycleDurationMs": 131.52422804494358,
+        "motionKind": "wheel-or-track",
+        "stanceFraction": 0,
+        "doubleSupportFrames": []
+      },
+      "sockets": [
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          212.716,
+          168.947
+        ],
+        [
+          209.104,
+          168.553
+        ],
+        [
+          205.821,
+          168.194
+        ],
+        [
+          204.836,
+          168.087
+        ],
+        [
+          230.447,
+          170.883
+        ],
+        [
+          237.671,
+          171.671
+        ],
+        [
+          222.567,
+          170.022
+        ],
+        [
+          211.403,
+          168.804
+        ]
+      ],
+      "preserved_original_hashes": {
+        "art/blender/unit-ballista-enemy.blend": "21ab7cd915176f4965b6583aa48d9c2589be342c2ea9a6620fc21237c288a0f3",
+        "public/assets/reborn/units-enemy/ballista.png": "3d4ad53e2f4e3d291f462309dca68917fc1747c50129378fdf975a34d5263ac4",
+        "public/assets/reborn/weapon-sockets.json": "40f9fe76b2dd2d54b9a4161df792571ce9d83a900e5c6ee36a699743a29444a4",
+        "data/units.json": "d0a35b91c5e2838785c7fe4dabae50f71a7686cd72b387cc1272fc07638b50c3"
+      }
+    },
+    "mech": {
+      "source": "mech/unit-mech.blend",
+      "source_sha256": "619fe46a9cf5fa1518d33489c67946c27639bcce6eded4c452c7b93d85dbbff9",
+      "source_bytes": 560015,
+      "sheet": "mech/mech-16.png",
+      "sheet_sha256": "dc993fe97a5dddd77b5249e3b447936c665416e9d06b99d10b3a1981b125b479",
+      "sheet_bytes": 325422,
+      "actions": {
+        "walk": {
+          "Arm emitter": "Machine family2 / mech / walk / Arm emitter",
+          "Arm emitter.001": "Machine family2 / mech / walk / Arm emitter.001",
+          "Arm emitter.002": "Machine family2 / mech / walk / Arm emitter.002",
+          "Arm emitter.003": "Machine family2 / mech / walk / Arm emitter.003",
+          "Arm emitter.004": "Machine family2 / mech / walk / Arm emitter.004",
+          "Arm emitter.005": "Machine family2 / mech / walk / Arm emitter.005",
+          "Arm mounted plasma barrel": "Machine family2 / mech / walk / Arm mounted plasma barrel",
+          "Arm mounted plasma barrel.001": "Machine family2 / mech / walk / Arm mounted plasma barrel.001",
+          "Arm mounted plasma barrel.002": "Machine family2 / mech / walk / Arm mounted plasma barrel.002",
+          "Arm mounted plasma barrel.003": "Machine family2 / mech / walk / Arm mounted plasma barrel.003",
+          "Arm mounted plasma barrel.004": "Machine family2 / mech / walk / Arm mounted plasma barrel.004",
+          "Arm mounted plasma barrel.005": "Machine family2 / mech / walk / Arm mounted plasma barrel.005",
+          "Armoured gauntlet": "Machine family2 / mech / walk / Armoured gauntlet",
+          "Armoured gauntlet.001": "Machine family2 / mech / walk / Armoured gauntlet.001",
+          "Armoured stabilizer foot": "Machine family2 / mech / walk / Armoured stabilizer foot",
+          "Armoured stabilizer foot.001": "Machine family2 / mech / walk / Armoured stabilizer foot.001",
+          "Articulated mechanical leg -1": "Machine family2 / mech / walk / Articulated mechanical leg -1",
+          "Articulated mechanical leg 1": "Machine family2 / mech / walk / Articulated mechanical leg 1",
+          "Back heat exchanger": "Machine family2 / mech / walk / Back heat exchanger",
+          "Back heat exchanger.001": "Machine family2 / mech / walk / Back heat exchanger.001",
+          "Bevelled mech torso": "Machine family2 / mech / walk / Bevelled mech torso",
+          "Chest reactor": "Machine family2 / mech / walk / Chest reactor",
+          "Exposed knee bearing": "Machine family2 / mech / walk / Exposed knee bearing",
+          "Exposed knee bearing.001": "Machine family2 / mech / walk / Exposed knee bearing.001",
+          "Foot toe edge": "Machine family2 / mech / walk / Foot toe edge",
+          "Foot toe edge.001": "Machine family2 / mech / walk / Foot toe edge.001",
+          "Heat exchanger collar": "Machine family2 / mech / walk / Heat exchanger collar",
+          "Heat exchanger collar.001": "Machine family2 / mech / walk / Heat exchanger collar.001",
+          "Hip joint": "Machine family2 / mech / walk / Hip joint",
+          "Hip joint.001": "Machine family2 / mech / walk / Hip joint.001",
+          "Leg piston": "Machine family2 / mech / walk / Leg piston",
+          "Leg piston.001": "Machine family2 / mech / walk / Leg piston.001",
+          "Mech armoured pelvis": "Machine family2 / mech / walk / Mech armoured pelvis",
+          "Mech chest insert": "Machine family2 / mech / walk / Mech chest insert",
+          "Mech command head": "Machine family2 / mech / walk / Mech command head",
+          "Mech upper arm": "Machine family2 / mech / walk / Mech upper arm",
+          "Mech upper arm.001": "Machine family2 / mech / walk / Mech upper arm.001",
+          "Mech visor": "Machine family2 / mech / walk / Mech visor",
+          "Mechanical motion rig": "Machine family2 / mech / walk / Mechanical motion rig",
+          "Shin armour": "Machine family2 / mech / walk / Shin armour",
+          "Shin armour.001": "Machine family2 / mech / walk / Shin armour.001",
+          "Shoulder armour": "Machine family2 / mech / walk / Shoulder armour",
+          "Shoulder armour.001": "Machine family2 / mech / walk / Shoulder armour.001",
+          "Shoulder bearing": "Machine family2 / mech / walk / Shoulder bearing",
+          "Shoulder bearing.001": "Machine family2 / mech / walk / Shoulder bearing.001",
+          "Upper mechanical leg": "Machine family2 / mech / walk / Upper mechanical leg",
+          "Upper mechanical leg.001": "Machine family2 / mech / walk / Upper mechanical leg.001",
+          "Weapon muzzle / runtime socket": "Machine family2 / mech / walk / Weapon muzzle / runtime socket"
+        },
+        "attack": {
+          "Arm emitter": "Machine family2 / mech / attack / Arm emitter",
+          "Arm emitter.001": "Machine family2 / mech / attack / Arm emitter.001",
+          "Arm emitter.002": "Machine family2 / mech / attack / Arm emitter.002",
+          "Arm emitter.003": "Machine family2 / mech / attack / Arm emitter.003",
+          "Arm emitter.004": "Machine family2 / mech / attack / Arm emitter.004",
+          "Arm emitter.005": "Machine family2 / mech / attack / Arm emitter.005",
+          "Arm mounted plasma barrel": "Machine family2 / mech / attack / Arm mounted plasma barrel",
+          "Arm mounted plasma barrel.001": "Machine family2 / mech / attack / Arm mounted plasma barrel.001",
+          "Arm mounted plasma barrel.002": "Machine family2 / mech / attack / Arm mounted plasma barrel.002",
+          "Arm mounted plasma barrel.003": "Machine family2 / mech / attack / Arm mounted plasma barrel.003",
+          "Arm mounted plasma barrel.004": "Machine family2 / mech / attack / Arm mounted plasma barrel.004",
+          "Arm mounted plasma barrel.005": "Machine family2 / mech / attack / Arm mounted plasma barrel.005",
+          "Armoured gauntlet": "Machine family2 / mech / attack / Armoured gauntlet",
+          "Armoured gauntlet.001": "Machine family2 / mech / attack / Armoured gauntlet.001",
+          "Armoured stabilizer foot": "Machine family2 / mech / attack / Armoured stabilizer foot",
+          "Armoured stabilizer foot.001": "Machine family2 / mech / attack / Armoured stabilizer foot.001",
+          "Articulated mechanical leg -1": "Machine family2 / mech / attack / Articulated mechanical leg -1",
+          "Articulated mechanical leg 1": "Machine family2 / mech / attack / Articulated mechanical leg 1",
+          "Back heat exchanger": "Machine family2 / mech / attack / Back heat exchanger",
+          "Back heat exchanger.001": "Machine family2 / mech / attack / Back heat exchanger.001",
+          "Bevelled mech torso": "Machine family2 / mech / attack / Bevelled mech torso",
+          "Chest reactor": "Machine family2 / mech / attack / Chest reactor",
+          "Exposed knee bearing": "Machine family2 / mech / attack / Exposed knee bearing",
+          "Exposed knee bearing.001": "Machine family2 / mech / attack / Exposed knee bearing.001",
+          "Foot toe edge": "Machine family2 / mech / attack / Foot toe edge",
+          "Foot toe edge.001": "Machine family2 / mech / attack / Foot toe edge.001",
+          "Heat exchanger collar": "Machine family2 / mech / attack / Heat exchanger collar",
+          "Heat exchanger collar.001": "Machine family2 / mech / attack / Heat exchanger collar.001",
+          "Hip joint": "Machine family2 / mech / attack / Hip joint",
+          "Hip joint.001": "Machine family2 / mech / attack / Hip joint.001",
+          "Leg piston": "Machine family2 / mech / attack / Leg piston",
+          "Leg piston.001": "Machine family2 / mech / attack / Leg piston.001",
+          "Mech armoured pelvis": "Machine family2 / mech / attack / Mech armoured pelvis",
+          "Mech chest insert": "Machine family2 / mech / attack / Mech chest insert",
+          "Mech command head": "Machine family2 / mech / attack / Mech command head",
+          "Mech upper arm": "Machine family2 / mech / attack / Mech upper arm",
+          "Mech upper arm.001": "Machine family2 / mech / attack / Mech upper arm.001",
+          "Mech visor": "Machine family2 / mech / attack / Mech visor",
+          "Mechanical motion rig": "Machine family2 / mech / attack / Mechanical motion rig",
+          "Shin armour": "Machine family2 / mech / attack / Shin armour",
+          "Shin armour.001": "Machine family2 / mech / attack / Shin armour.001",
+          "Shoulder armour": "Machine family2 / mech / attack / Shoulder armour",
+          "Shoulder armour.001": "Machine family2 / mech / attack / Shoulder armour.001",
+          "Shoulder bearing": "Machine family2 / mech / attack / Shoulder bearing",
+          "Shoulder bearing.001": "Machine family2 / mech / attack / Shoulder bearing.001",
+          "Upper mechanical leg": "Machine family2 / mech / attack / Upper mechanical leg",
+          "Upper mechanical leg.001": "Machine family2 / mech / attack / Upper mechanical leg.001",
+          "Weapon muzzle / runtime socket": "Machine family2 / mech / attack / Weapon muzzle / runtime socke"
+        }
+      },
+      "gait": {
+        "nominalSpeedPxPerSecond": 34,
+        "referenceDisplayScale": 0.57,
+        "cycleDistancePixels": 17.68,
+        "nominalCycleDurationMs": 520,
+        "motionKind": "mechanical-biped",
+        "stanceFraction": 0.6,
+        "doubleSupportFrames": [
+          0,
+          4
+        ]
+      },
+      "sockets": [
+        [
+          165.113,
+          173.034
+        ],
+        [
+          164.798,
+          174.11
+        ],
+        [
+          165.043,
+          175.207
+        ],
+        [
+          165.703,
+          174.702
+        ],
+        [
+          166.393,
+          173.847
+        ],
+        [
+          166.709,
+          174.122
+        ],
+        [
+          166.466,
+          174.411
+        ],
+        [
+          165.805,
+          173.565
+        ],
+        [
+          165.113,
+          173.034
+        ],
+        [
+          165.261,
+          171.322
+        ],
+        [
+          165.334,
+          169.993
+        ],
+        [
+          165.349,
+          169.599
+        ],
+        [
+          163.955,
+          169.446
+        ],
+        [
+          160.583,
+          169.704
+        ],
+        [
+          163.063,
+          170.53
+        ],
+        [
+          164.695,
+          172.074
+        ]
+      ],
+      "preserved_original_hashes": {
+        "art/blender/unit-mech.blend": "ec4a11c28e58d2c028374c4794e9248b739d06ed2ce1bc7a5422152aa27cc534",
+        "public/assets/reborn/units/mech.png": "d0c2bbbe8036934fb50ef1896a0c2666a8e92f8ab7f0c2f1232dbfa722d03690",
+        "public/assets/reborn/weapon-sockets.json": "40f9fe76b2dd2d54b9a4161df792571ce9d83a900e5c6ee36a699743a29444a4",
+        "data/units.json": "d0a35b91c5e2838785c7fe4dabae50f71a7686cd72b387cc1272fc07638b50c3"
+      }
+    },
+    "mech-enemy": {
+      "source": "mech-enemy/unit-mech-enemy.blend",
+      "source_sha256": "a0f0b1791ae6e5f0d155f1851420eee41013f67a0727ea4461e080e5e59d4668",
+      "source_bytes": 562235,
+      "sheet": "mech-enemy/mech-enemy-16.png",
+      "sheet_sha256": "09ce87b5a396f87a50f71152dd40b1331eb17379d9f41ad4ebda5d00a963ef3b",
+      "sheet_bytes": 325823,
+      "actions": {
+        "walk": {
+          "Arm emitter": "Machine family2 / mech-enemy / walk / Arm emitter",
+          "Arm emitter.001": "Machine family2 / mech-enemy / walk / Arm emitter.001",
+          "Arm emitter.002": "Machine family2 / mech-enemy / walk / Arm emitter.002",
+          "Arm emitter.003": "Machine family2 / mech-enemy / walk / Arm emitter.003",
+          "Arm emitter.004": "Machine family2 / mech-enemy / walk / Arm emitter.004",
+          "Arm emitter.005": "Machine family2 / mech-enemy / walk / Arm emitter.005",
+          "Arm mounted plasma barrel": "Machine family2 / mech-enemy / walk / Arm mounted plasma barrel",
+          "Arm mounted plasma barrel.001": "Machine family2 / mech-enemy / walk / Arm mounted plasma barre",
+          "Arm mounted plasma barrel.002": "Machine family2 / mech-enemy / walk / Arm mounted plasma barr",
+          "Arm mounted plasma barrel.003": "Machine family2 / mech-enemy / walk / Arm mounted plasma bar",
+          "Arm mounted plasma barrel.004": "Machine family2 / mech-enemy / walk / Arm mounted plasma ba",
+          "Arm mounted plasma barrel.005": "Machine family2 / mech-enemy / walk / Arm mounted plasma ba.001",
+          "Armoured gauntlet": "Machine family2 / mech-enemy / walk / Armoured gauntlet",
+          "Armoured gauntlet.001": "Machine family2 / mech-enemy / walk / Armoured gauntlet.001",
+          "Armoured stabilizer foot": "Machine family2 / mech-enemy / walk / Armoured stabilizer foot",
+          "Armoured stabilizer foot.001": "Machine family2 / mech-enemy / walk / Armoured stabilizer foot.",
+          "Articulated mechanical leg -1": "Machine family2 / mech-enemy / walk / Articulated mechanical le",
+          "Articulated mechanical leg 1": "Machine family2 / mech-enemy / walk / Articulated mechanical l",
+          "Back heat exchanger": "Machine family2 / mech-enemy / walk / Back heat exchanger",
+          "Back heat exchanger.001": "Machine family2 / mech-enemy / walk / Back heat exchanger.001",
+          "Bevelled mech torso": "Machine family2 / mech-enemy / walk / Bevelled mech torso",
+          "Chest reactor": "Machine family2 / mech-enemy / walk / Chest reactor",
+          "Exposed knee bearing": "Machine family2 / mech-enemy / walk / Exposed knee bearing",
+          "Exposed knee bearing.001": "Machine family2 / mech-enemy / walk / Exposed knee bearing.001",
+          "Foot toe edge": "Machine family2 / mech-enemy / walk / Foot toe edge",
+          "Foot toe edge.001": "Machine family2 / mech-enemy / walk / Foot toe edge.001",
+          "Heat exchanger collar": "Machine family2 / mech-enemy / walk / Heat exchanger collar",
+          "Heat exchanger collar.001": "Machine family2 / mech-enemy / walk / Heat exchanger collar.001",
+          "Hip joint": "Machine family2 / mech-enemy / walk / Hip joint",
+          "Hip joint.001": "Machine family2 / mech-enemy / walk / Hip joint.001",
+          "Leg piston": "Machine family2 / mech-enemy / walk / Leg piston",
+          "Leg piston.001": "Machine family2 / mech-enemy / walk / Leg piston.001",
+          "Mech armoured pelvis": "Machine family2 / mech-enemy / walk / Mech armoured pelvis",
+          "Mech chest insert": "Machine family2 / mech-enemy / walk / Mech chest insert",
+          "Mech command head": "Machine family2 / mech-enemy / walk / Mech command head",
+          "Mech upper arm": "Machine family2 / mech-enemy / walk / Mech upper arm",
+          "Mech upper arm.001": "Machine family2 / mech-enemy / walk / Mech upper arm.001",
+          "Mech visor": "Machine family2 / mech-enemy / walk / Mech visor",
+          "Mechanical motion rig": "Machine family2 / mech-enemy / walk / Mechanical motion rig",
+          "Shin armour": "Machine family2 / mech-enemy / walk / Shin armour",
+          "Shin armour.001": "Machine family2 / mech-enemy / walk / Shin armour.001",
+          "Shoulder armour": "Machine family2 / mech-enemy / walk / Shoulder armour",
+          "Shoulder armour.001": "Machine family2 / mech-enemy / walk / Shoulder armour.001",
+          "Shoulder bearing": "Machine family2 / mech-enemy / walk / Shoulder bearing",
+          "Shoulder bearing.001": "Machine family2 / mech-enemy / walk / Shoulder bearing.001",
+          "Upper mechanical leg": "Machine family2 / mech-enemy / walk / Upper mechanical leg",
+          "Upper mechanical leg.001": "Machine family2 / mech-enemy / walk / Upper mechanical leg.001",
+          "Weapon muzzle / runtime socket": "Machine family2 / mech-enemy / walk / Weapon muzzle / runtime s"
+        },
+        "attack": {
+          "Arm emitter": "Machine family2 / mech-enemy / attack / Arm emitter",
+          "Arm emitter.001": "Machine family2 / mech-enemy / attack / Arm emitter.001",
+          "Arm emitter.002": "Machine family2 / mech-enemy / attack / Arm emitter.002",
+          "Arm emitter.003": "Machine family2 / mech-enemy / attack / Arm emitter.003",
+          "Arm emitter.004": "Machine family2 / mech-enemy / attack / Arm emitter.004",
+          "Arm emitter.005": "Machine family2 / mech-enemy / attack / Arm emitter.005",
+          "Arm mounted plasma barrel": "Machine family2 / mech-enemy / attack / Arm mounted plasma barr",
+          "Arm mounted plasma barrel.001": "Machine family2 / mech-enemy / attack / Arm mounted plasma bar",
+          "Arm mounted plasma barrel.002": "Machine family2 / mech-enemy / attack / Arm mounted plasma ba",
+          "Arm mounted plasma barrel.003": "Machine family2 / mech-enemy / attack / Arm mounted plasma b",
+          "Arm mounted plasma barrel.004": "Machine family2 / mech-enemy / attack / Arm mounted plasma ",
+          "Arm mounted plasma barrel.005": "Machine family2 / mech-enemy / attack / Arm mounted plasma .001",
+          "Armoured gauntlet": "Machine family2 / mech-enemy / attack / Armoured gauntlet",
+          "Armoured gauntlet.001": "Machine family2 / mech-enemy / attack / Armoured gauntlet.001",
+          "Armoured stabilizer foot": "Machine family2 / mech-enemy / attack / Armoured stabilizer foo",
+          "Armoured stabilizer foot.001": "Machine family2 / mech-enemy / attack / Armoured stabilizer fo",
+          "Articulated mechanical leg -1": "Machine family2 / mech-enemy / attack / Articulated mechanical ",
+          "Articulated mechanical leg 1": "Machine family2 / mech-enemy / attack / Articulated mechanical",
+          "Back heat exchanger": "Machine family2 / mech-enemy / attack / Back heat exchanger",
+          "Back heat exchanger.001": "Machine family2 / mech-enemy / attack / Back heat exchanger.001",
+          "Bevelled mech torso": "Machine family2 / mech-enemy / attack / Bevelled mech torso",
+          "Chest reactor": "Machine family2 / mech-enemy / attack / Chest reactor",
+          "Exposed knee bearing": "Machine family2 / mech-enemy / attack / Exposed knee bearing",
+          "Exposed knee bearing.001": "Machine family2 / mech-enemy / attack / Exposed knee bearing.00",
+          "Foot toe edge": "Machine family2 / mech-enemy / attack / Foot toe edge",
+          "Foot toe edge.001": "Machine family2 / mech-enemy / attack / Foot toe edge.001",
+          "Heat exchanger collar": "Machine family2 / mech-enemy / attack / Heat exchanger collar",
+          "Heat exchanger collar.001": "Machine family2 / mech-enemy / attack / Heat exchanger collar.0",
+          "Hip joint": "Machine family2 / mech-enemy / attack / Hip joint",
+          "Hip joint.001": "Machine family2 / mech-enemy / attack / Hip joint.001",
+          "Leg piston": "Machine family2 / mech-enemy / attack / Leg piston",
+          "Leg piston.001": "Machine family2 / mech-enemy / attack / Leg piston.001",
+          "Mech armoured pelvis": "Machine family2 / mech-enemy / attack / Mech armoured pelvis",
+          "Mech chest insert": "Machine family2 / mech-enemy / attack / Mech chest insert",
+          "Mech command head": "Machine family2 / mech-enemy / attack / Mech command head",
+          "Mech upper arm": "Machine family2 / mech-enemy / attack / Mech upper arm",
+          "Mech upper arm.001": "Machine family2 / mech-enemy / attack / Mech upper arm.001",
+          "Mech visor": "Machine family2 / mech-enemy / attack / Mech visor",
+          "Mechanical motion rig": "Machine family2 / mech-enemy / attack / Mechanical motion rig",
+          "Shin armour": "Machine family2 / mech-enemy / attack / Shin armour",
+          "Shin armour.001": "Machine family2 / mech-enemy / attack / Shin armour.001",
+          "Shoulder armour": "Machine family2 / mech-enemy / attack / Shoulder armour",
+          "Shoulder armour.001": "Machine family2 / mech-enemy / attack / Shoulder armour.001",
+          "Shoulder bearing": "Machine family2 / mech-enemy / attack / Shoulder bearing",
+          "Shoulder bearing.001": "Machine family2 / mech-enemy / attack / Shoulder bearing.001",
+          "Upper mechanical leg": "Machine family2 / mech-enemy / attack / Upper mechanical leg",
+          "Upper mechanical leg.001": "Machine family2 / mech-enemy / attack / Upper mechanical leg.00",
+          "Weapon muzzle / runtime socket": "Machine family2 / mech-enemy / attack / Weapon muzzle / runtime"
+        }
+      },
+      "gait": {
+        "nominalSpeedPxPerSecond": 34,
+        "referenceDisplayScale": 0.57,
+        "cycleDistancePixels": 17.68,
+        "nominalCycleDurationMs": 520,
+        "motionKind": "mechanical-biped",
+        "stanceFraction": 0.6,
+        "doubleSupportFrames": [
+          0,
+          4
+        ]
+      },
+      "sockets": [
+        [
+          165.113,
+          173.034
+        ],
+        [
+          164.798,
+          174.11
+        ],
+        [
+          165.043,
+          175.207
+        ],
+        [
+          165.703,
+          174.702
+        ],
+        [
+          166.393,
+          173.847
+        ],
+        [
+          166.709,
+          174.122
+        ],
+        [
+          166.466,
+          174.411
+        ],
+        [
+          165.805,
+          173.565
+        ],
+        [
+          165.113,
+          173.034
+        ],
+        [
+          165.261,
+          171.322
+        ],
+        [
+          165.334,
+          169.993
+        ],
+        [
+          165.349,
+          169.599
+        ],
+        [
+          163.955,
+          169.446
+        ],
+        [
+          160.583,
+          169.704
+        ],
+        [
+          163.063,
+          170.53
+        ],
+        [
+          164.695,
+          172.074
+        ]
+      ],
+      "preserved_original_hashes": {
+        "art/blender/unit-mech-enemy.blend": "92aad9fca83846ba0bf830b24e337949fb4e0693b52c8b6f65b686463d854447",
+        "public/assets/reborn/units-enemy/mech.png": "fb15cdad6ac670a59e85b116a6c2068016d99508cc99933718cb28e3864b9719",
+        "public/assets/reborn/weapon-sockets.json": "40f9fe76b2dd2d54b9a4161df792571ce9d83a900e5c6ee36a699743a29444a4",
+        "data/units.json": "d0a35b91c5e2838785c7fe4dabae50f71a7686cd72b387cc1272fc07638b50c3"
+      }
+    }
+  },
+  "checks": {
+    "source": "source-audit.json",
+    "render": "render-check.json",
+    "playback": "playback-check.json",
+    "source_preservation": "source-preservation.json",
+    "render_provenance": "render-provenance.json",
+    "video_probe": "video-check.json",
+    "video_browser": "video-playback-check.json",
+    "regular_exporter": "../exporter-audits/machine-family-2/validation.json",
+    "castle_hud": "hud-castle-animations.jpg",
+    "future_hud": "hud-future-animations.jpg"
+  },
+  "productionChanged": false
+}

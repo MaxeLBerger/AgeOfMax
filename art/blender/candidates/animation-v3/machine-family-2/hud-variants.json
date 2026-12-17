@@ -1,0 +1,18 @@
+[
+  {
+    "texture": "ballista",
+    "file": "art/blender/candidates/animation-v3/machine-family-2/ballista/ballista-16.png"
+  },
+  {
+    "texture": "ballista-enemy",
+    "file": "art/blender/candidates/animation-v3/machine-family-2/ballista-enemy/ballista-enemy-16.png"
+  },
+  {
+    "texture": "mech",
+    "file": "art/blender/candidates/animation-v3/machine-family-2/mech/mech-16.png"
+  },
+  {
+    "texture": "mech-enemy",
+    "file": "art/blender/candidates/animation-v3/machine-family-2/mech-enemy/mech-enemy-16.png"
+  }
+]

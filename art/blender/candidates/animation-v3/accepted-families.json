@@ -1,6 +1,6 @@
 {
-  "status": "partial_acceptance_not_promoted",
-  "approvedUnits": 7,
+  "status": "all_families_accepted_not_promoted",
+  "approvedUnits": 20,
   "requiredUnits": 20,
   "requiredSheets": 40,
   "families": [
@@ -64,6 +64,103 @@
         "art/blender/candidates/animation-v3/machine-family/cannon-enemy/unit-cannon-enemy.blend": "eafb27323803e63efdfca0778d29ea34ff04745ca4db135d5a3ad25fcefaac71",
         "art/blender/candidates/animation-v3/machine-family/tank/unit-tank.blend": "6fe658934ba6d7ffbb66a20fd699741f57d4043b2dca174919309facc5a0ad46",
         "art/blender/candidates/animation-v3/machine-family/tank-enemy/unit-tank-enemy.blend": "1c40ff8529fecf4057035a9455a1786381847b3cb731f6c06b5b8380f301d8e9"
+      }
+    },
+    {
+      "name": "melee-family",
+      "units": [
+        "clubman",
+        "spearman",
+        "swordsman",
+        "duelist",
+        "super-heavy"
+      ],
+      "images": [
+        "art/blender/candidates/animation-v3/melee-family/hud-stone.jpg",
+        "art/blender/candidates/animation-v3/melee-family/hud-future.jpg"
+      ],
+      "notes": "Distinct club, spear, sword, duelist and preserved Titan-v2 two-hand attacks; real 8+8 poses, dense stance/grip audit, actual HUD review and independent regular exporter.",
+      "approvedAt": "2026-09-09T17:36:47.202Z",
+      "evidence": "art/blender/candidates/animation-v3/exporter-audits/melee-family/validation.json",
+      "sources": {
+        "art/blender/candidates/animation-v3/melee-family/clubman/unit-clubman.blend": "1906439f7ecdcf6fa3034927622ddf7a1827e7d4c2949c5115444754334240bf",
+        "art/blender/candidates/animation-v3/melee-family/clubman-enemy/unit-clubman-enemy.blend": "df6c0b9eb105bbf5d448e215737eb9ffe7b1724032bca24e4aed1c69f392b23a",
+        "art/blender/candidates/animation-v3/melee-family/spearman/unit-spearman.blend": "e20fabc76c96db785d64f9a6909c6a5e031830168a046bf6f02ff55bba59b70e",
+        "art/blender/candidates/animation-v3/melee-family/spearman-enemy/unit-spearman-enemy.blend": "33727abec33091bddd95cd782a7d505af14475581e6d302a8751a8d065d2e540",
+        "art/blender/candidates/animation-v3/melee-family/swordsman/unit-swordsman.blend": "63704929c0267eee4ab770a794bdc1afc22b67ff83e6eaab873b9f11f055f097",
+        "art/blender/candidates/animation-v3/melee-family/swordsman-enemy/unit-swordsman-enemy.blend": "f4df3cf70b0d47a8a73abba77c9c76a604b8281ce74a630499ebc275c1bb8d45",
+        "art/blender/candidates/animation-v3/melee-family/duelist/unit-duelist.blend": "348bead5859aa2ebfa92bd228954f9f4e1ec3ce563fdbd792e0589f3b6a6311e",
+        "art/blender/candidates/animation-v3/melee-family/duelist-enemy/unit-duelist-enemy.blend": "78cacfa8ee48a8b8cc907a6021419cb783ea2ab0991fe62ab8fce1a9755bfc76",
+        "art/blender/candidates/animation-v3/melee-family/super-heavy/unit-super-heavy.blend": "68811d164121adf2a692371ea085f7d2430fce03a43d1a54fcbf33d3c4969625",
+        "art/blender/candidates/animation-v3/melee-family/super-heavy-enemy/unit-super-heavy-enemy.blend": "41110e4e0bd8c71686b7d276e843cc1ecbdbfc6b18ae728c210d49299768ce10"
+      }
+    },
+    {
+      "name": "bow-throw-family",
+      "units": [
+        "archer",
+        "slinger",
+        "grenadier"
+      ],
+      "images": [
+        "art/blender/candidates/animation-v3/bow-throw-family/hud-stone.jpg",
+        "art/blender/candidates/animation-v3/bow-throw-family/hud-castle.jpg",
+        "art/blender/candidates/animation-v3/bow-throw-family/hud-modern.jpg"
+      ],
+      "notes": "True bow/string release, opening sling and overhead grenade throw, 8+8 distinct rendered samples. All six contact poses and actual epoch HUD sizes reviewed. Regular exporter exactly matches all sixteen sockets and saved gaits for both teams. Browser playback evidence decoded all six videos; this is not a completed integrated runtime playthrough.",
+      "approvedAt": "2026-09-12T12:52:51.404Z",
+      "evidence": "art/blender/candidates/animation-v3/exporter-audits/bow-throw-family/validation.json",
+      "sources": {
+        "art/blender/candidates/animation-v3/bow-throw-family/archer/unit-archer.blend": "0a9138ea79f48fbe3d4bb513307eae2016f8d885aa73ab1646ddf1062b45f29c",
+        "art/blender/candidates/animation-v3/bow-throw-family/archer-enemy/unit-archer-enemy.blend": "c37e6cfb5724be06b96b526c22288dc5c7d0c66a9daac1392ae77593c26cfe76",
+        "art/blender/candidates/animation-v3/bow-throw-family/slinger/unit-slinger.blend": "124fe8506bcfb1380f24de0bbd914e1658b2a95c8fd8f1983704ccd462fdf6ed",
+        "art/blender/candidates/animation-v3/bow-throw-family/slinger-enemy/unit-slinger-enemy.blend": "12208fda827e00a2e05519443251ae8ee4eabf55455eb21a2515de78270464b0",
+        "art/blender/candidates/animation-v3/bow-throw-family/grenadier/unit-grenadier.blend": "bcd8352069b2b209dd7c7dde7ab7f8697f78bb66f81fe6cce09bd410fa214365",
+        "art/blender/candidates/animation-v3/bow-throw-family/grenadier-enemy/unit-grenadier-enemy.blend": "fa418ed28e10c3cc102971e3db2a3ba1eef2af219dc07089b685b031a16c743a"
+      }
+    },
+    {
+      "name": "machine-family-2",
+      "units": [
+        "ballista",
+        "mech"
+      ],
+      "images": [
+        "art/blender/candidates/animation-v3/machine-family-2/hud-castle-animations.jpg",
+        "art/blender/candidates/animation-v3/machine-family-2/hud-future-animations.jpg"
+      ],
+      "approvedAt": "2026-09-12T12:58:48.727Z",
+      "notes": "All four HUD units and portraits personally reviewed; 16 true samples, source-preserving mechanisms, fixed physical muzzle indices, measured 131.524ms Ballista wheel period and 520ms Mech gait. All 64 sheet fields match 48-sample source-provenance frames, 8 closures verified, four videos decode and loop; regular exporter matches all sockets exactly. Symmetric-wheel texture variation 0.824/255 is documented.",
+      "evidence": "art/blender/candidates/animation-v3/exporter-audits/machine-family-2/validation.json",
+      "sources": {
+        "art/blender/candidates/animation-v3/machine-family-2/ballista/unit-ballista.blend": "6127514a5a29ee3685ac9d5d9422e5ac65a8cd88acb27181f5cf12ce676ebf92",
+        "art/blender/candidates/animation-v3/machine-family-2/ballista-enemy/unit-ballista-enemy.blend": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+        "art/blender/candidates/animation-v3/machine-family-2/mech/unit-mech.blend": "619fe46a9cf5fa1518d33489c67946c27639bcce6eded4c452c7b93d85dbbff9",
+        "art/blender/candidates/animation-v3/machine-family-2/mech-enemy/unit-mech-enemy.blend": "a0f0b1791ae6e5f0d155f1851420eee41013f67a0727ea4461e080e5e59d4668"
+      }
+    },
+    {
+      "name": "mounted-family",
+      "units": [
+        "dino-rider",
+        "knight",
+        "cavalry"
+      ],
+      "images": [
+        "art/blender/candidates/animation-v3/mounted-family/hud-stone-animations.jpg",
+        "art/blender/candidates/animation-v3/mounted-family/hud-castle-animations.jpg",
+        "art/blender/candidates/animation-v3/mounted-family/hud-renaissance-animations.jpg"
+      ],
+      "approvedAt": "2026-09-12T13:05:01.105Z",
+      "notes": "All three epoch HUDs and the actual rider contact poses personally reviewed. Six source-bound 16-frame sheets and twelve loop closures verified. 513-time stance/grip/marker checks; true fixed physical front-tip export. Longer lances/stone club and explicitly approved bipedal Dino proportion correction retain original mesh/material topology. Regular exporter matches every marker exactly. Full integrated runtime evaluation remains required.",
+      "evidence": "art/blender/candidates/animation-v3/exporter-audits/mounted-family/validation.json",
+      "sources": {
+        "art/blender/candidates/animation-v3/mounted-family/dino-rider/unit-dino-rider.blend": "59df9e21951112dae3db874aae655b0a75691685d4c7bc9c672d854a994c5ea0",
+        "art/blender/candidates/animation-v3/mounted-family/dino-rider-enemy/unit-dino-rider-enemy.blend": "1388b8dbf12a4ad99e1729115ffd74ba4e8a08f11c467bb259b91322573f10aa",
+        "art/blender/candidates/animation-v3/mounted-family/knight/unit-knight.blend": "274513d89ec13a9dd64639e2068f5c58aa3d3d11ec02602428135199503aae73",
+        "art/blender/candidates/animation-v3/mounted-family/knight-enemy/unit-knight-enemy.blend": "c487bffe4de01f350489922c83e1044d085cc94bcdea1d13bdfa3750dd5fa3d4",
+        "art/blender/candidates/animation-v3/mounted-family/cavalry/unit-cavalry.blend": "0a22ce6fe6de816b72127f8c74b3b83ab3e8bd39794b838b2b0b906dc20c87cb",
+        "art/blender/candidates/animation-v3/mounted-family/cavalry-enemy/unit-cavalry-enemy.blend": "0de6e55e7579be5614b7f2400b6096f4676059848a778630fc485bf43ffd4d59"
       }
     }
   ]

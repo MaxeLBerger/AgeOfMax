@@ -1,0 +1,41 @@
+{
+  "unit": "swordsman",
+  "team": "enemy",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-swordsman-enemy.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-swordsman-enemy.blend",
+  "sourceSha256": "f4df3cf70b0d47a8a73abba77c9c76a604b8281ce74a630499ebc275c1bb8d45",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-swordsman-enemy.blend",
+  "sha256": "8a68f6217cd3f2c1584591cd8d9eb27129cf9a1e12338254d010378c76d69c8d",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "swordsman animation rig": "Melee swordsman-enemy / walk / swordsman animation rig",
+      "Weapon muzzle / runtime socket": "Melee swordsman-enemy / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "swordsman animation rig": "Melee swordsman-enemy / attack / swordsman animation rig",
+      "Weapon muzzle / runtime socket": "Melee swordsman-enemy / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "swordsman animation rig": "Reaction swordsman-enemy / hit / swordsman animation rig"
+    },
+    "death": {
+      "swordsman animation rig": "Reaction swordsman-enemy / death / swordsman animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

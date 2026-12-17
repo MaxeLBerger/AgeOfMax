@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "errors": [],
+  "videos": [
+    {
+      "file": "archer/motion-comparison.webm",
+      "presented": 347,
+      "wraps": 1,
+      "previous": 0.000075,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.086272,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "archer-enemy/motion-comparison.webm",
+      "presented": 348,
+      "wraps": 1,
+      "previous": 0.000309,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.043451,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "slinger/motion-comparison.webm",
+      "presented": 338,
+      "wraps": 1,
+      "previous": 0.000455,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.017265,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "slinger-enemy/motion-comparison.webm",
+      "presented": 334,
+      "wraps": 1,
+      "previous": 0.000587,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.051644,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "grenadier/motion-comparison.webm",
+      "presented": 340,
+      "wraps": 1,
+      "previous": 0.000606,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.053155,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "grenadier-enemy/motion-comparison.webm",
+      "presented": 340,
+      "wraps": 1,
+      "previous": 0.000807,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.04312,
+      "paused": false,
+      "error": null
+    }
+  ],
+  "inspectedContactTimeSeconds": 1.72,
+  "productionChanged": false
+}

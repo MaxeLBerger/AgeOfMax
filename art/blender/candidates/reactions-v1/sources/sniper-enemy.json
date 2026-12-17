@@ -1,0 +1,41 @@
+{
+  "unit": "sniper",
+  "team": "enemy",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-sniper-enemy.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-sniper-enemy.blend",
+  "sourceSha256": "cba30ed5045cae1ed70547951f9626f3daf37e44d1b8eb74ce2e803df5e20ae2",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-sniper-enemy.blend",
+  "sha256": "7c16e2d88a71b40fb01e9e4b55d8394ece4f3ce4b6a36fe06f9d73a1c30d1cb5",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "sniper animation rig": "Study sniper-enemy / walk / sniper animation rig",
+      "Weapon muzzle / runtime socket": "Study sniper-enemy / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "sniper animation rig": "Study sniper-enemy / attack / sniper animation rig",
+      "Weapon muzzle / runtime socket": "Study sniper-enemy / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "sniper animation rig": "Reaction sniper-enemy / hit / sniper animation rig"
+    },
+    "death": {
+      "sniper animation rig": "Reaction sniper-enemy / death / sniper animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

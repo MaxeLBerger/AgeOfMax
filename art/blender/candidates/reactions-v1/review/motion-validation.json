@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "passed": true,
+  "kind": "isolated genuine-sheet playback, not a game playthrough",
+  "sheets": [
+    {
+      "id": "clubman",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\exports\\reactions\\clubman.png",
+      "sha256": "c1770f8d0947d9c14fe3280d741c81690bfa8807ab862e40c4dddc879f44e495",
+      "scale": 0.43
+    },
+    {
+      "id": "knight",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\exports\\reactions\\knight.png",
+      "sha256": "a6bec8b9e943ad8497cc9e9c38f468e78500b8dd4512355a8b4d994ad06327b4",
+      "scale": 0.51
+    },
+    {
+      "id": "mech",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\exports\\reactions\\mech.png",
+      "sha256": "5aeb9650563253f7b31614b0d662c17d6dfea40a41c8282b932bd72cee693f9a",
+      "scale": 0.57
+    },
+    {
+      "id": "tank",
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\exports\\reactions\\tank.png",
+      "sha256": "73b9dd6b665beb57c8578052216fd14403360b8789d0341b097c5deffcc398ef",
+      "scale": 0.51
+    }
+  ],
+  "observed": {
+    "seen": {
+      "clubman": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "knight": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "mech": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tank": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "phase": "hit / 40 ms",
+    "elapsed": 7101.700000005961,
+    "cycles": 3
+  },
+  "errors": []
+}

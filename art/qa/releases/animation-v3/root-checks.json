@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "status": "complete",
+  "passed": true,
+  "startedAt": "2026-09-12T14:27:23.806601+00:00",
+  "root": "G:\\Repositories\\AgeOfMax",
+  "scope": "Independent post-promotion Root Jest, TypeScript, QA TypeScript, ESLint and code provenance; no browser rerun or product writes.",
+  "promotion": {
+    "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\promotion.json",
+    "sha256": "0515f6dfca482194b35ba7862ccefe4e6b74e56c276a6e180315b8f7e4482630",
+    "status": "promoted"
+  },
+  "stageManifest": {
+    "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\manifest.json",
+    "sha256": "56541ff28152a77fcc2b4f166425c166b89f1b946ff746f8b7dc3b78deb5540a"
+  },
+  "commands": [
+    {
+      "name": "jest",
+      "command": "\"C:/Program Files/nodejs/node.exe\" node_modules/jest/bin/jest.js --runInBand --json --outputFile=art/qa/releases/animation-v3/jest-result.json",
+      "argv": [
+        "C:/Program Files/nodejs/node.exe",
+        "node_modules/jest/bin/jest.js",
+        "--runInBand",
+        "--json",
+        "--outputFile=art/qa/releases/animation-v3/jest-result.json"
+      ],
+      "basis": "package.json test:unit = jest",
+      "cwd": "G:\\Repositories\\AgeOfMax",
+      "startedAt": "2026-09-12T14:27:24.208733+00:00",
+      "finishedAt": "2026-09-12T14:27:46.792704+00:00",
+      "durationSeconds": 22.594,
+      "exitCode": 0,
+      "passed": true,
+      "log": "G:\\Repositories\\AgeOfMax\\art\\qa\\releases\\animation-v3\\jest.log",
+      "logSha256": "8ba8d2b3df5ace8d2764bee3614839b5650c53ec58a0b9021323e1a7867400f8"
+    },
+    {
+      "name": "typescript",
+      "command": "\"C:/Program Files/nodejs/node.exe\" node_modules/typescript/bin/tsc --noEmit --project tsconfig.json",
+      "argv": [
+        "C:/Program Files/nodejs/node.exe",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "--project",
+        "tsconfig.json"
+      ],
+      "basis": "Root tsconfig.json",
+      "cwd": "G:\\Repositories\\AgeOfMax",
+      "startedAt": "2026-09-12T14:27:24.208733+00:00",
+      "finishedAt": "2026-09-12T14:27:29.880684+00:00",
+      "durationSeconds": 5.672,
+      "exitCode": 0,
+      "passed": true,
+      "log": "G:\\Repositories\\AgeOfMax\\art\\qa\\releases\\animation-v3\\typescript.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "typescript-qa",
+      "command": "\"C:/Program Files/nodejs/node.exe\" node_modules/typescript/bin/tsc --noEmit --project art/qa/releases/animation-v3/tsconfig.root-qa.json",
+      "argv": [
+        "C:/Program Files/nodejs/node.exe",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "--project",
+        "art/qa/releases/animation-v3/tsconfig.root-qa.json"
+      ],
+      "basis": "Stage QA source/e2e scope mapped to Root paths and actual Root configs",
+      "cwd": "G:\\Repositories\\AgeOfMax",
+      "startedAt": "2026-09-12T14:27:24.208733+00:00",
+      "finishedAt": "2026-09-12T14:27:30.172940+00:00",
+      "durationSeconds": 5.969,
+      "exitCode": 0,
+      "passed": true,
+      "log": "G:\\Repositories\\AgeOfMax\\art\\qa\\releases\\animation-v3\\typescript-qa.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "eslint",
+      "command": "\"C:/Program Files/nodejs/node.exe\" node_modules/eslint/bin/eslint.js src --ext .ts",
+      "argv": [
+        "C:/Program Files/nodejs/node.exe",
+        "node_modules/eslint/bin/eslint.js",
+        "src",
+        "--ext",
+        ".ts"
+      ],
+      "basis": "package.json lint = eslint src --ext .ts",
+      "cwd": "G:\\Repositories\\AgeOfMax",
+      "startedAt": "2026-09-12T14:27:24.209733+00:00",
+      "finishedAt": "2026-09-12T14:27:48.117967+00:00",
+      "durationSeconds": 23.906,
+      "exitCode": 0,
+      "passed": true,
+      "log": "G:\\Repositories\\AgeOfMax\\art\\qa\\releases\\animation-v3\\eslint.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "codeComparison": {
+    "passed": true,
+    "changedCodeCount": 14,
+    "newE2ECount": 1,
+    "files": [
+      {
+        "file": "src/scenes/BootScene.ts",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\src\\scenes\\BootScene.ts",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\scenes\\BootScene.ts",
+        "rootSha256": "63b5c0dc166dbc7c776bd367c7e595f1c3af3728761e094aa4764602658ca5c0",
+        "stageSha256": "63b5c0dc166dbc7c776bd367c7e595f1c3af3728761e094aa4764602658ca5c0",
+        "expectedStageSha256": "63b5c0dc166dbc7c776bd367c7e595f1c3af3728761e094aa4764602658ca5c0",
+        "promotionSha256": "63b5c0dc166dbc7c776bd367c7e595f1c3af3728761e094aa4764602658ca5c0",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "src/scenes/BattleScene.ts",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\src\\scenes\\BattleScene.ts",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\scenes\\BattleScene.ts",
+        "rootSha256": "398ed7c0d1b34ea79fbdf0784117d550f8265c7af64ab5052b0dc8216b4cd784",
+        "stageSha256": "398ed7c0d1b34ea79fbdf0784117d550f8265c7af64ab5052b0dc8216b4cd784",
+        "expectedStageSha256": "398ed7c0d1b34ea79fbdf0784117d550f8265c7af64ab5052b0dc8216b4cd784",
+        "promotionSha256": "398ed7c0d1b34ea79fbdf0784117d550f8265c7af64ab5052b0dc8216b4cd784",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "vite.config.ts",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\vite.config.ts",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\vite.config.ts",
+        "rootSha256": "abd255e5b0a433849130f345be950f6c99015f76c3639bacbcf9aa6c97fa92ca",
+        "stageSha256": "abd255e5b0a433849130f345be950f6c99015f76c3639bacbcf9aa6c97fa92ca",
+        "expectedStageSha256": "abd255e5b0a433849130f345be950f6c99015f76c3639bacbcf9aa6c97fa92ca",
+        "promotionSha256": "abd255e5b0a433849130f345be950f6c99015f76c3639bacbcf9aa6c97fa92ca",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "e2e/check-assets.ts",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\e2e\\check-assets.ts",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\e2e\\check-assets.ts",
+        "rootSha256": "729dd7a14ef7900ebdbbd93cb2d9a66e36e53f402456cbf7a8b02f44840bd0ee",
+        "stageSha256": "729dd7a14ef7900ebdbbd93cb2d9a66e36e53f402456cbf7a8b02f44840bd0ee",
+        "expectedStageSha256": "729dd7a14ef7900ebdbbd93cb2d9a66e36e53f402456cbf7a8b02f44840bd0ee",
+        "promotionSha256": "729dd7a14ef7900ebdbbd93cb2d9a66e36e53f402456cbf7a8b02f44840bd0ee",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "e2e/menus-assets.spec.ts",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\e2e\\menus-assets.spec.ts",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\e2e\\menus-assets.spec.ts",
+        "rootSha256": "d6a468877260d0fd2d2bb3074861e9ed64debc1cb9334b2364e52f285798e75b",
+        "stageSha256": "d6a468877260d0fd2d2bb3074861e9ed64debc1cb9334b2364e52f285798e75b",
+        "expectedStageSha256": "d6a468877260d0fd2d2bb3074861e9ed64debc1cb9334b2364e52f285798e75b",
+        "promotionSha256": "d6a468877260d0fd2d2bb3074861e9ed64debc1cb9334b2364e52f285798e75b",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "src/__tests__/battleGameplay.test.ts",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\src\\__tests__\\battleGameplay.test.ts",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\__tests__\\battleGameplay.test.ts",
+        "rootSha256": "5a05fa413cd617cff8116853159b085859582a53db29b59bdcd7d43993ba8508",
+        "stageSha256": "5a05fa413cd617cff8116853159b085859582a53db29b59bdcd7d43993ba8508",
+        "expectedStageSha256": "5a05fa413cd617cff8116853159b085859582a53db29b59bdcd7d43993ba8508",
+        "promotionSha256": "5a05fa413cd617cff8116853159b085859582a53db29b59bdcd7d43993ba8508",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "src/__tests__/projectilePresentation.test.ts",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\src\\__tests__\\projectilePresentation.test.ts",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\src\\__tests__\\projectilePresentation.test.ts",
+        "rootSha256": "3a1a2c4bf73c1fddbd66cee6a6e3896656da5c622614806355ba84d0b7186e20",
+        "stageSha256": "3a1a2c4bf73c1fddbd66cee6a6e3896656da5c622614806355ba84d0b7186e20",
+        "expectedStageSha256": "3a1a2c4bf73c1fddbd66cee6a6e3896656da5c622614806355ba84d0b7186e20",
+        "promotionSha256": "3a1a2c4bf73c1fddbd66cee6a6e3896656da5c622614806355ba84d0b7186e20",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "tools/production-smoke.mjs",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\tools\\production-smoke.mjs",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\tools\\production-smoke.mjs",
+        "rootSha256": "7276ff7f48f6e228649def3025fcb18e1defc56cd9ccb6c3425592950704d515",
+        "stageSha256": "7276ff7f48f6e228649def3025fcb18e1defc56cd9ccb6c3425592950704d515",
+        "expectedStageSha256": "7276ff7f48f6e228649def3025fcb18e1defc56cd9ccb6c3425592950704d515",
+        "promotionSha256": "7276ff7f48f6e228649def3025fcb18e1defc56cd9ccb6c3425592950704d515",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "tools/visual-epoch.mjs",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\tools\\visual-epoch.mjs",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\tools\\visual-epoch.mjs",
+        "rootSha256": "7cedff57bfb59d6acd01a82f6243d4b88785f447a9bc36ada9efc722bb9ab561",
+        "stageSha256": "7cedff57bfb59d6acd01a82f6243d4b88785f447a9bc36ada9efc722bb9ab561",
+        "expectedStageSha256": "7cedff57bfb59d6acd01a82f6243d4b88785f447a9bc36ada9efc722bb9ab561",
+        "promotionSha256": "7cedff57bfb59d6acd01a82f6243d4b88785f447a9bc36ada9efc722bb9ab561",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "tools/combat-playthrough.mjs",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\tools\\combat-playthrough.mjs",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\tools\\combat-playthrough.mjs",
+        "rootSha256": "dd8133497119e8d865bc05dc26b6a7a87b8412bf6a381004c7c3873d7decdcab",
+        "stageSha256": "dd8133497119e8d865bc05dc26b6a7a87b8412bf6a381004c7c3873d7decdcab",
+        "expectedStageSha256": "dd8133497119e8d865bc05dc26b6a7a87b8412bf6a381004c7c3873d7decdcab",
+        "promotionSha256": "dd8133497119e8d865bc05dc26b6a7a87b8412bf6a381004c7c3873d7decdcab",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "tools/blender/render.ps1",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\tools\\blender\\render.ps1",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\tools\\blender\\render.ps1",
+        "rootSha256": "f48f7a158e512567d053e05f378cc2ccf6c9634e4702133936c22df6e07ad0ba",
+        "stageSha256": "f48f7a158e512567d053e05f378cc2ccf6c9634e4702133936c22df6e07ad0ba",
+        "expectedStageSha256": "f48f7a158e512567d053e05f378cc2ccf6c9634e4702133936c22df6e07ad0ba",
+        "promotionSha256": "f48f7a158e512567d053e05f378cc2ccf6c9634e4702133936c22df6e07ad0ba",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "tools/blender/export_scenes.py",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\tools\\blender\\export_scenes.py",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\tools\\blender\\export_scenes.py",
+        "rootSha256": "7d7ffaa23d547bdb239bc40d1eeecf79f67b7712501b89250d4a03b2d8c78bad",
+        "stageSha256": "7d7ffaa23d547bdb239bc40d1eeecf79f67b7712501b89250d4a03b2d8c78bad",
+        "expectedStageSha256": "7d7ffaa23d547bdb239bc40d1eeecf79f67b7712501b89250d4a03b2d8c78bad",
+        "promotionSha256": "7d7ffaa23d547bdb239bc40d1eeecf79f67b7712501b89250d4a03b2d8c78bad",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "tools/blender/pack_sheets.py",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\tools\\blender\\pack_sheets.py",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\tools\\blender\\pack_sheets.py",
+        "rootSha256": "921a2f8ce48d128e16335995fea1fb81cc970fe3ea40e8912f707c93e6c873c3",
+        "stageSha256": "921a2f8ce48d128e16335995fea1fb81cc970fe3ea40e8912f707c93e6c873c3",
+        "expectedStageSha256": "921a2f8ce48d128e16335995fea1fb81cc970fe3ea40e8912f707c93e6c873c3",
+        "promotionSha256": "921a2f8ce48d128e16335995fea1fb81cc970fe3ea40e8912f707c93e6c873c3",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "tools/blender/verify_art.py",
+        "kind": "changed-code-guard",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\tools\\blender\\verify_art.py",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\tools\\blender\\verify_art.py",
+        "rootSha256": "e49e73b4351faaa91c33c7ba3e8abb538c052a2a61cb709b573af28d01fb6e78",
+        "stageSha256": "e49e73b4351faaa91c33c7ba3e8abb538c052a2a61cb709b573af28d01fb6e78",
+        "expectedStageSha256": "e49e73b4351faaa91c33c7ba3e8abb538c052a2a61cb709b573af28d01fb6e78",
+        "promotionSha256": "e49e73b4351faaa91c33c7ba3e8abb538c052a2a61cb709b573af28d01fb6e78",
+        "byteIdentical": true,
+        "passed": true
+      },
+      {
+        "file": "e2e/unit-animation.spec.ts",
+        "kind": "new-e2e",
+        "rootFile": "G:\\Repositories\\AgeOfMax\\e2e\\unit-animation.spec.ts",
+        "stageFile": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage\\e2e\\unit-animation.spec.ts",
+        "rootSha256": "8a64a8264286e7c6a0aadfb5e6ac1bfde59a0efb9c9b5e5ab68409644a9c8146",
+        "stageSha256": "8a64a8264286e7c6a0aadfb5e6ac1bfde59a0efb9c9b5e5ab68409644a9c8146",
+        "expectedStageSha256": "8a64a8264286e7c6a0aadfb5e6ac1bfde59a0efb9c9b5e5ab68409644a9c8146",
+        "promotionSha256": "8a64a8264286e7c6a0aadfb5e6ac1bfde59a0efb9c9b5e5ab68409644a9c8146",
+        "byteIdentical": true,
+        "passed": true
+      }
+    ],
+    "unchangedAfterChecks": true
+  },
+  "configurationFiles": [
+    {
+      "file": "package.json",
+      "sha256": "c1b05eead7dd55ebe4320cebc9671dc2e488361b46e8166d361756f72d358ee2"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "f088020c7c5bd4690cbf2afd30e963e139fbdeb08d33262f89aadf7816597ca6"
+    },
+    {
+      "file": "jest.config.js",
+      "sha256": "3bc37e16d8b8dc4daf348d63961401b95505fd268fa98558106e88af77931b2b"
+    },
+    {
+      "file": ".eslintrc.cjs",
+      "sha256": "fc0ea3f844f39850bb8e56dc0217c846137d0a116290d3ba256da0e2d79d7640"
+    },
+    {
+      "file": "tsconfig.json",
+      "sha256": "4fb5cdb66ee0293d82e8b2d35eaf8c561e8cd1f1f8e3e2bb3e92d9e5a41bdf77"
+    },
+    {
+      "file": "playwright.config.ts",
+      "sha256": "24c6c07c2e08d55a538afd685530426c17d48ddb49bbc6e762d51f1f1a780708"
+    },
+    {
+      "file": "vite.config.ts",
+      "sha256": "abd255e5b0a433849130f345be950f6c99015f76c3639bacbcf9aa6c97fa92ca"
+    },
+    {
+      "file": "art/qa/releases/animation-v3/tsconfig.root-qa.json",
+      "sha256": "7490504900652f40cda2edab202fa40857d208c504022079e63f3f954a158c9a"
+    }
+  ],
+  "nodeVersion": "v22.17.0",
+  "jest": {
+    "success": true,
+    "numPassedTests": 172,
+    "numFailedTests": 0,
+    "numPendingTests": 0,
+    "numTotalTests": 172,
+    "numPassedTestSuites": 9,
+    "numFailedTestSuites": 0,
+    "numTotalTestSuites": 9,
+    "file": "G:\\Repositories\\AgeOfMax\\art\\qa\\releases\\animation-v3\\jest-result.json",
+    "sha256": "3fc38d3c6d73eeb9e9a4769b401c470de9c53e397abe3e93c43edfde2d4aaec1"
+  },
+  "configurationUnchanged": true,
+  "promotionUnchanged": true,
+  "finishedAt": "2026-09-12T14:27:48.143178+00:00"
+}

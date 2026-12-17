@@ -4,6 +4,8 @@ Ein Strategiespiel über fünf Zeitalter: Rekrutiere Truppen, halte die Front, b
 
 Die Neufassung verbindet eine eigenständig gebaute Blender-Produktion mit einer überarbeiteten Phaser-Simulation. Der Maßstab ist ein deutlich hochwertigeres Erscheinungsbild und ein verlässlicher, taktischer Spielablauf. **AAA-Qualität ist ein offenes Qualitätsziel; ein erfolgreicher Build oder grüne Tests belegen sie nicht.**
 
+**Stand 12. September 2026:** Der aktuelle Quellenstand ergänzt die 16-Frame-Animationen um eigene Treffer-/Todesposen, passende Körperabstände, Rekrutierung bei belagerten Ausgängen, native Tastatur-/Touchbedienung und korrigiertes Audio. **187/187 Jest-Tests und 76/76 Browserprüfungen**, beide TypeScript-Prüfungen und Lint sind grün. Die eigene Normal-Partie endete mit einem **Sieg bei angezeigten 09:31 Minuten, 143 Kills und fünf verdienten Epochen**; Neustart und Produktionsübernahme sind geprüft. Die neue Fassung läuft lokal auf Port 5191. Der [aktuelle Korrekturbericht](docs/FIXES_2026-09-12.md) führt den Abschlussstand der vollständigen Browserprüfung, alle Belege und deren Grenzen.
+
 ## Lokal spielen
 
 Benötigt werden Node.js ab Version 18 und npm. Die Laufzeit benötigt weder Blender noch einen externen Dienst.
@@ -21,13 +23,15 @@ npm run build
 npm run preview
 ```
 
-Das fertige Paket liegt in `dist/` und verwendet den bestehenden Auslieferungspfad `/AgeOfMax/`. Es enthält ausschließlich die 70 benötigten Laufzeitbilder und die Waffenmarker-Datei neben dem Spielcode. Blender-Zwischenbilder und alte Grafiken werden nicht mitkopiert. Die Grafikproduktion unter `public/assets/reborn/` muss vor dem Build vollständig sein.
+Das fertige Paket liegt in `dist/` und verwendet den bestehenden Auslieferungspfad `/AgeOfMax/`. Blender-Zwischenbilder und alte Grafiken werden nicht mitkopiert. Die Grafikproduktion unter `public/assets/reborn/` muss vor dem Build vollständig sein. Die Befehle oben bauen den übernommenen Hauptquellenstand. Den erhaltenen isolierten 16-Frame-Prüfstand beschreiben die [separaten Integrationsbefehle](docs/ANIMATION_INTEGRATION_2026-09-12.md#isoliert-reproduzieren).
 
-Geprüfter Produktionsstand vom **9. September 2026 um 05:21 (Europe/Berlin)**: **73 Dateien / 20.987.732 Bytes**, mit angekündigten Taktikwellen, Aufklärung, der neuen Blender-Burg und dem überarbeiteten Steinzeitlager. Alle 71 Runtime-Dateien wurden im Produktionsstart erfolgreich geladen und bytegenau mit den Exporten verglichen. Die Funktionsprüfung besteht mit **23 Browser- und 120 Jest-Tests** sowie TypeScript und Lint. Die aktuelle lokale Spielvorschau läuft unter [127.0.0.1:5191/AgeOfMax/](http://127.0.0.1:5191/AgeOfMax/); dieser Prozess ist an die laufende Sitzung gebunden.
+Die lokale Adresse [127.0.0.1:5191/AgeOfMax/](http://127.0.0.1:5191/AgeOfMax/) liefert die **neue Fassung mit Treffer-/Todesanimationen und den aktuellen Korrekturen**. Das geprüfte Paket unter `.cache/fix-all-20260912/package-final` enthält **116 Dateien / 24.687.255 Bytes**. Es lädt 110 verlustfreie WebP und drei JSON-Metadaten, insgesamt 113 Runtime-Assets, ohne Entwicklungsbrücke. [Produktionsstart](art/qa/fix-all-20260912/production/production-smoke.json) und [bytegenauer HTTP-Abgleich aller 116 Dateien](art/qa/fix-all-20260912/production/http-5191.json) sind bestanden. Ein bereits geöffnetes Spiel bitte neu laden. Die lokale Vorschau ist an die laufende Sitzung gebunden.
 
-Echte Rekrutierung, Aufklärung, Handbuch, Pause sowie reguläre Niederlage und Ergebnis-Neustart wurden auch im Produktionspaket ohne Entwicklungszugriff geprüft. Der vollständige selbst gespielte Sieg der aktuellen Kampfregeln dauerte **8:26 Minuten** mit **122 Kills** und allen fünf verdienten Epochen. Der unmittelbare Vorgänger bleibt unter `art/qa/releases/stone-v2/previous-dist/` byteidentisch erhalten; das separat geprüfte aktuelle Paket liegt in `art/qa/releases/stone-v2/package/`. Die frühere Fassung vor den Taktikwellen ist zusätzlich unter `art/qa/releases/wave-tactics-v1/previous-dist/` erhalten.
+**Historischer Animation-v3-Stand vom 12. September, kein Nachweis der neuen Korrekturen:** 74 Dateien / 26.623.369 Bytes, 72 Runtime-Assets, 172 Jest-Tests und 47 Browserfälle; Hauptquellen-, Stage- und HTTP-Dateien wurden bytegenau verglichen. Die damalige eigene Normal-Partie endete nach 19:21,837 Minuten mit einer Niederlage, 316 Kills, fünf verdienten Zeitaltern und bestandenem Neustart. [Release-Gesamtbeleg](art/qa/releases/animation-v3/release-validation.json) und [historische Einordnung](docs/ANIMATION_INTEGRATION_2026-09-12.md#eigene-partie-und-releasezustand).
 
-Die zusätzliche Neun-Fälle-Matrix und die Versionen der tatsächlichen Spieltests sind mit ihren Zufalls- und Stichprobengrenzen in [QA_REBUILD.md](docs/QA_REBUILD.md) dokumentiert. Die laufende Arbeit an vollständig überarbeiteten 16-Frame-Animationen bleibt bis zur vollständigen Abnahme im Blender-Kandidatenbereich.
+**Historischer Stand vom 9. September, kein Nachweis der neuen Integration:** Das damalige Paket um 05:21 (Europe/Berlin) enthielt 73 Dateien / 20.987.732 Bytes und bestand 23 Browser- sowie 120 Jest-Tests. Der damalige selbst gespielte Sieg dauerte 8:26 Minuten mit 122 Kills und fünf verdienten Epochen. Diese Partie gehört zu den damaligen Kampfregeln; inzwischen wurden auch Balance und Oberfläche weiterentwickelt. Paket und Vorgänger bleiben unter `art/qa/releases/stone-v2/` und `art/qa/releases/wave-tactics-v1/` archiviert.
+
+Frühere Spieltests und Balance-Matrizen stehen mit ihren jeweiligen Versions- und Stichprobengrenzen in [QA_REBUILD.md](docs/QA_REBUILD.md). Die [GitHub-Bestandsaufnahme vom 12. September](docs/STATUS_2026-09-12.md) beschreibt den Ausgangspunkt vor dieser Fortsetzung. Der [aktuelle Korrekturbericht](docs/FIXES_2026-09-12.md) beschreibt die anschließende Fortsetzung; der [Animation-v3-Bericht](docs/ANIMATION_INTEGRATION_2026-09-12.md) bleibt ihr historischer Ausgangspunkt.
 
 ## Steuerung
 
@@ -36,16 +40,22 @@ Alle Hauptbefehle sind über die Oberfläche erreichbar. Tastaturbefehle gelten 
 | Taste | Aktion |
 |---|---|
 | Q / W / E / R | Eine der vier Einheiten des aktuellen Zeitalters rekrutieren |
-| A / S / D | Eine der drei Verteidigungen auswählen; danach einen freien Bauplatz anklicken |
+| A / S / D | Eine der drei Verteidigungen auswählen |
+| 4 / 5 / 6 | Den zugehörigen Bauplatz aktivieren oder dessen Turmmenü öffnen |
+| B | Native Befehlsleiste am Desktop ein- oder ausblenden |
+| Pfeil links / rechts | Lebende Einheiten zur Inspektion durchgehen |
+| Tab / Shift+Tab | Nächste / vorherige native Aktion; Enter bestätigt |
 | U | Ins nächste Zeitalter aufsteigen, sobald genügend Erfahrung vorhanden ist |
 | F | Meteorschauer einsetzen |
 | G | Artillerieschlag einsetzen, ab Renaissance |
 | I | Aufklärung der angekündigten Welle ein- oder ausblenden |
 | 1 / 2 / 3 | Spieltempo 1× / 2× / 4× |
-| Leertaste | Pause ein- oder ausschalten |
-| Escape | Zuerst Bauauswahl abbrechen, dann offene Aufklärung schließen; sonst Pause öffnen/schließen |
+| Leertaste | Pause ein- oder ausschalten; auf einer fokussierten nativen Schaltfläche stattdessen diese einmal aktivieren |
+| Escape | Zuerst Bauauswahl abbrechen, dann Turmmenü, Aufklärung oder Inspektion schließen; sonst Pause öffnen/schließen |
 
-Klicke einen gebauten Turm an, um ihn aufzuwerten oder zu verkaufen. Türme besitzen drei Ausbaustufen. Klicke eine Einheit an, um ihre Werte zu sehen. In Menüs navigieren Tab und Pfeiltasten; Enter bestätigt die Auswahl. Das gilt auch für Pause und Ergebnisansicht. Shift+Tab wählt die vorherige Aktion; der hervorgehobene Fokus folgt auch der Maus.
+Klicke einen gebauten Turm an oder öffne ihn mit 4/5/6, um ihn aufzuwerten oder zu verkaufen. Türme besitzen drei Ausbaustufen. Ein Klick daneben, Escape oder das ✕ schließen das Turmmenü. Klicke eine Einheit an oder nutze die Pfeiltasten beziehungsweise die native Einheitenliste, um ihre Werte zu sehen. In Menüs navigieren Tab und Pfeiltasten; Enter bestätigt die Auswahl. Das gilt auch für Pause und Ergebnisansicht. Die Einstellungen bieten beschriftete Regler für Musik und Effekte.
+
+Auf kleinen Querformatansichten steht eine native Leiste mit mindestens 44 Pixel hohen Aktionen unter dem Schlachtfeldausschnitt bereit. „Menü bedienen“ öffnet die größeren Menüaktionen. Hochformat pausiert die Schlacht; nach dem Zurückdrehen wird sie bewusst fortgesetzt. Die Aufklärung bleibt eine nichtmodale Anzeige: Käufe und Aufstieg funktionieren bei geöffneter Karte weiter.
 
 ## Spielablauf
 
@@ -63,17 +73,20 @@ Musik, Effekte und reduzierte Bewegung lassen sich unter **Einstellungen** ände
 
 ## Blender-Produktion
 
-Die Blender-Modelle, Materialien, Kameras und Animationen wurden eigenständig in Blender gebaut. Die gespeicherten .blend-Szenen sind die erhaltenen editierbaren Quellen. Das Spiel verwendet orthografisch gerenderte PNGs; es ist keine dreidimensionale Blender-Laufzeit.
+Die Blender-Modelle, Materialien, Kameras und Animationen wurden eigenständig in Blender gebaut. Die gespeicherten .blend-Szenen sind die erhaltenen editierbaren Quellen. Blender rendert orthografische PNG-Master; Entwicklung und Produktion laden daraus verlustfreie WebP. Es ist keine dreidimensionale Blender-Laufzeit.
 
-| Inhalt | Laufzeitvertrag |
+| Inhalt | Aktueller Laufzeitvertrag |
 |---|---|
-| 20 Einheitentypen pro Fraktion | 8 Frames à 256 × 256 in einem horizontalen Sprite-Sheet |
+| 20 Einheitentypen pro Fraktion | 16 Frames à 256 × 256; 4096 × 256 pro Sheet, 40 Sheets insgesamt |
+| Gang und Angriff | Gang 0–7 nach tatsächlich zurückgelegtem Weg; Angriff 8–15 mit 40 ms je Frame |
+| Sichtbarer Kontakt | Frame 12 nach 160 ms Spielzeit; Angriff insgesamt 320 ms |
+| Treffer und Tod, alle 20 Typen / beide Fraktionen | 40 zusätzliche Sheets à 3072 × 256; vier Treffer- und acht Todesframes |
 | 5 Schlachtfelder | 1600 × 900 |
 | 5 Basen pro Fraktion | 512 × 512 |
 | 15 Verteidigungsanlagen | 256 × 256 |
-| Waffenmarker | 8 projizierte Positionen pro Einheit, passend zur Animation |
+| Waffenmarker und Gangdaten | 20 × 16 projizierte Positionen und 20 vollständige Gangdatensätze |
 
-Die editierbaren Szenen liegen in `art/blender/`, Laufzeitbilder in `public/assets/reborn/`. Spieler und Gegner erhalten getrennte Materialvarianten. Die Fußanker und die Projektionsdaten für Waffen werden gemeinsam mit der Animation exportiert.
+Die kanonischen editierbaren Szenen liegen in `art/blender/`, Haupt-Laufzeitbilder in `public/assets/reborn/`. Der geprüfte Integrationsstand bleibt unter `art/blender/candidates/animation-v3/runtime-stage/` erhalten; seine 40 Exportquellen liegen unter `complete-reexport/sources/`. Die lokale Übernahme ersetzte die 40 zugehörigen Einheitenszenen innerhalb des weiterhin 85 Szenen umfassenden kanonischen Bestands. Spieler und Gegner erhalten getrennte Materialvarianten. Fußanker, Gangdaten und Projektionsdaten für Waffen werden gemeinsam geprüft. Die 40 zusätzlichen Reaktionsquellen liegen separat unter `art/blender/candidates/reactions-v1/sources/`; sie ergeben 480 weitere Frames. Der [Reaktionsbericht](art/blender/candidates/reactions-v1/README.md) enthält Werkzeuge und Herkunft.
 
 Der ursprüngliche prozedurale Modellgenerator wurde bei einer unterbrochenen Dateischreiboperation beschädigt. Alle 85 gespeicherten .blend-Szenen sind erhalten und wurden in Blender überprüft. Der neue Exporter export_scenes.py rendert diese editierbaren Quellen einschließlich Fraktionsmaterialien, Animation und Waffenmarkern erneut. Eine vollständige Neuerzeugung sämtlicher Geometrie aus einer leeren Szene allein aus dem aktuellen Python-Quelltext wird nicht versprochen.
 
@@ -88,6 +101,9 @@ Produziert wurde mit Blender 4.5.13 LTS. Für die erneute Produktion werden eine
 
 # Exportierte Bilder prüfen.
 ./.conda/python.exe tools/blender/verify_art.py
+
+# Nach fertigem PNG-Export die verlustfreien Laufzeitbilder aktualisieren.
+./.conda/python.exe tools/blender/encode_runtime_images.py
 ```
 
 Ein vollständiger Neurender ist eine GPU-Produktion und dauert deutlich länger als ein Spielbuild. Das heruntergeladene Blender-Programm gehört nicht in Git.
@@ -106,7 +122,7 @@ npm test
 npm run build
 ```
 
-Die Playwright-Prüfung benötigt alle fertigen Laufzeitbilder und Waffenmarker. Der Vorabtest prüft Vollständigkeit, Bildabmessungen, PNG-Abschluss und getrennte Fraktionsbilder. Danach folgen echte Canvas-Eingaben für Menüs, Einstellungen, Rekrutierung, Pause, Tempo, Bauplätze, Fähigkeiten, Epochen und Ergebnisfluss.
+Die Playwright-Prüfung benötigt alle fertigen Laufzeitbilder und Metadaten. Der Vorabtest prüft Vollständigkeit, Bildabmessungen, getrennte Fraktionsbilder und Quell-/WebP-Hashes sowie vollständige Gang-, Waffen- und Reaktionsmetadaten mit den tatsächlichen Laufzeitvalidatoren. Danach folgen echte Canvas-Eingaben für Menüs, Einstellungen, Rekrutierung, Pause, Tempo, Bauplätze, Fähigkeiten, Epochen und Ergebnisfluss. Technisch eingerichtete Animationsfälle prüfen zusätzlich Wegbezug, Kontaktzeit, Projektilursprung und Objektwiederverwendung. Sie ersetzen keine reguläre Partie.
 
 Playwright nutzt lokal installiertes Chrome unter Windows, sonst sein Chromium. Über `QA_BROWSER_PATH` kann eine andere lokale Browserdatei gewählt werden. Falls kein Browser installiert ist, stellt `npx playwright install chromium` den Testbrowser bereit. Die Suite betreibt einen eigenen lokalen Vite-Server auf **127.0.0.1:5190**, ohne HMR und ohne automatisch geöffnete Fenster.
 

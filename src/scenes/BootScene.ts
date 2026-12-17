@@ -1,5 +1,10 @@
 import Phaser from 'phaser';
 import unitsData from '../../data/units.json';
+import { menuButton, menuKeyboard } from '../ui/theme';
+import { REACTION_LAYOUT, parseReactionMetadata, reactionTexture } from '../game/unitReactionLayout';
+import { UNIT_ANIMATION_LAYOUT, parseGaitMetadata } from '../game/unitAnimation';
+
+const runtimeImage = (path: string) => `assets/reborn/${path}.webp`;
 
 const EPOCHS = ['stone', 'castle', 'renaissance', 'modern', 'future'];
 const BACKGROUNDS = ['stone-age-bg', 'castle-age-bg', 'renaissance-bg', 'modern-bg', 'future-bg'];
@@ -21,15 +26,21 @@ export class BootScene extends Phaser.Scene {
     this.load.on('loaderror', (file: Phaser.Loader.File) => this.failed.add(file.key));
 
     for (const unit of unitsData) {
-      this.load.spritesheet(unit.id, `assets/reborn/units/${unit.id}.png`, { frameWidth: 256, frameHeight: 256 });
-      this.load.spritesheet(`${unit.id}-enemy`, `assets/reborn/units-enemy/${unit.id}.png`, { frameWidth: 256, frameHeight: 256 });
+      this.load.spritesheet(unit.id, runtimeImage(`units/${unit.id}`), { frameWidth: 256, frameHeight: 256 });
+      this.load.spritesheet(`${unit.id}-enemy`, runtimeImage(`units-enemy/${unit.id}`), { frameWidth: 256, frameHeight: 256 });
     }
+    for (const unit of unitsData) for (const side of ['player', 'enemy'] as const) {
+      this.load.spritesheet(reactionTexture(unit.id, side), runtimeImage('reactions' + (side === 'enemy' ? '-enemy' : '') + '/' + unit.id),
+        { frameWidth: REACTION_LAYOUT.frameWidth, frameHeight: REACTION_LAYOUT.frameHeight });
+    }
+    this.load.json('reaction-metadata', 'assets/reborn/reaction-metadata.json');
     this.load.json('weapon-sockets', 'assets/reborn/weapon-sockets.json');
+    this.load.json('gait-metadata', 'assets/reborn/gait-metadata.json');
     EPOCHS.forEach((epoch, index) => {
-      this.load.image(BACKGROUNDS[index], `assets/reborn/backgrounds/${epoch}.png`);
-      this.load.image(`base-${epoch}`, `assets/reborn/bases/${epoch}.png`);
-      this.load.image(`base-${epoch}-enemy`, `assets/reborn/bases-enemy/${epoch}.png`);
-      for (let tower = 1; tower <= 3; tower++) this.load.image(`${epoch}-tower-${tower}`, `assets/reborn/towers/${epoch}-${tower}.png`);
+      this.load.image(BACKGROUNDS[index], runtimeImage(`backgrounds/${epoch}`));
+      this.load.image(`base-${epoch}`, runtimeImage(`bases/${epoch}`));
+      this.load.image(`base-${epoch}-enemy`, runtimeImage(`bases-enemy/${epoch}`));
+      for (let tower = 1; tower <= 3; tower++) this.load.image(`${epoch}-tower-${tower}`, runtimeImage(`towers/${epoch}-${tower}`));
     });
   }
 
@@ -42,9 +53,9 @@ export class BootScene extends Phaser.Scene {
       this.add.text(640, 354, `Fehlende oder beschädigte Spieldaten: ${[...this.failed].slice(0, 6).join(', ')}${this.failed.size > 6 ? ' …' : ''}`, {
         fontSize: '13px', color: '#d8b574', wordWrap: { width: 900 }, align: 'center'
       }).setOrigin(0.5);
-      this.add.rectangle(640, 436, 260, 48, 0x20343d).setStrokeStyle(1, 0xd8b574).setInteractive({ useHandCursor: true })
-        .on('pointerdown', () => window.location.reload());
-      this.add.text(640, 436, 'Erneut laden', { fontSize: '17px', color: '#eee7d6' }).setOrigin(0.5);
+      this.data.set('menuAccessTitle', 'Schlachtfeld konnte nicht geladen werden');
+      const retry = menuButton(this, 510, 412, 260, 48, 'Erneut laden', () => window.location.reload());
+      menuKeyboard(this, () => [retry]);
       return;
     }
     this.createRuntimeTextures();
@@ -58,14 +69,25 @@ export class BootScene extends Phaser.Scene {
       const source = this.textures.get(key).getSourceImage() as HTMLImageElement;
       if (source.width !== width || source.height !== height) this.failed.add(key);
     };
+    try {
+      this.registry.set('unit-gaits', parseGaitMetadata(this.cache.json.get('gait-metadata')));
+    } catch { this.failed.add('gait-metadata'); }
+    try {
+      this.registry.set('unit-reactions', parseReactionMetadata(this.cache.json.get('reaction-metadata')));
+    } catch { this.failed.add('reaction-metadata'); }
+    for (const unit of unitsData) for (const side of ['player', 'enemy'] as const) {
+      const key = reactionTexture(unit.id, side);
+      imageSize(key, REACTION_LAYOUT.frameWidth * REACTION_LAYOUT.frameCount, REACTION_LAYOUT.frameHeight);
+      for (let frame = 0; frame < REACTION_LAYOUT.frameCount; frame++) if (!this.textures.get(key).has(String(frame))) this.failed.add(key);
+    }
     const sockets = this.cache.json.get('weapon-sockets') as Record<string, unknown> | undefined;
     for (const unit of unitsData) {
       for (const key of [unit.id, `${unit.id}-enemy`]) {
-        imageSize(key, 2048, 256);
-        for (let frame = 0; frame < 8; frame++) if (!this.textures.get(key).has(String(frame))) this.failed.add(key);
+        imageSize(key, 256 * UNIT_ANIMATION_LAYOUT.frameCount, 256);
+        for (let frame = 0; frame < UNIT_ANIMATION_LAYOUT.frameCount; frame++) if (!this.textures.get(key).has(String(frame))) this.failed.add(key);
       }
       const points = sockets?.[unit.id];
-      if (!Array.isArray(points) || points.length !== 8 || !points.every(point =>
+      if (!Array.isArray(points) || points.length !== UNIT_ANIMATION_LAYOUT.frameCount || !points.every(point =>
         Array.isArray(point) && point.length === 2 && point.every(value => typeof value === 'number' && Number.isFinite(value)))) {
         this.failed.add(`weapon-sockets:${unit.id}`);
       }

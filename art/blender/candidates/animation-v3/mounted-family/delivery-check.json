@@ -1,0 +1,335 @@
+{
+  "passed": true,
+  "scope": "Complete isolated mounted candidate family; no runtime promotion or gameplay victory is claimed.",
+  "units": {
+    "knight": {
+      "source": "art/blender/candidates/animation-v3/mounted-family/knight/unit-knight.blend",
+      "source_sha256": "274513d89ec13a9dd64639e2068f5c58aa3d3d11ec02602428135199503aae73",
+      "sheet": "art/blender/candidates/animation-v3/mounted-family/knight/knight-16.png",
+      "sheet_sha256": "bab6ec2bde4edffd7aab1ed8e126da9a3f2cc62f4eff18634812e174af13ccfa",
+      "frame_count": 16,
+      "closure_images": 2,
+      "gait": {
+        "nominalSpeedPxPerSecond": 55,
+        "referenceDisplayScale": 0.51,
+        "cycleDistancePixels": 28.6,
+        "nominalCycleDurationMs": 520,
+        "motionKind": "mounted",
+        "stanceFraction": 0.6,
+        "doubleSupportFrames": [
+          0,
+          4
+        ]
+      },
+      "source_samples_per_clip": 513,
+      "canonical_inputs_unchanged": true
+    },
+    "knight-enemy": {
+      "source": "art/blender/candidates/animation-v3/mounted-family/knight-enemy/unit-knight-enemy.blend",
+      "source_sha256": "c487bffe4de01f350489922c83e1044d085cc94bcdea1d13bdfa3750dd5fa3d4",
+      "sheet": "art/blender/candidates/animation-v3/mounted-family/knight-enemy/knight-enemy-16.png",
+      "sheet_sha256": "ce5ccfa5a48acdc0083eb3fc49c5bbf09f26975e46a2203f6b2cc10d22446cc5",
+      "frame_count": 16,
+      "closure_images": 2,
+      "gait": {
+        "nominalSpeedPxPerSecond": 55,
+        "referenceDisplayScale": 0.51,
+        "cycleDistancePixels": 28.6,
+        "nominalCycleDurationMs": 520,
+        "motionKind": "mounted",
+        "stanceFraction": 0.6,
+        "doubleSupportFrames": [
+          0,
+          4
+        ]
+      },
+      "source_samples_per_clip": 513,
+      "canonical_inputs_unchanged": true
+    },
+    "cavalry": {
+      "source": "art/blender/candidates/animation-v3/mounted-family/cavalry/unit-cavalry.blend",
+      "source_sha256": "0a22ce6fe6de816b72127f8c74b3b83ab3e8bd39794b838b2b0b906dc20c87cb",
+      "sheet": "art/blender/candidates/animation-v3/mounted-family/cavalry/cavalry-16.png",
+      "sheet_sha256": "1e81890bf88250f923e1d61f2aa5c6ee59d9ee693dfff6d9f34e022189b0b602",
+      "frame_count": 16,
+      "closure_images": 2,
+      "gait": {
+        "nominalSpeedPxPerSecond": 67,
+        "referenceDisplayScale": 0.51,
+        "cycleDistancePixels": 34.84,
+        "nominalCycleDurationMs": 520,
+        "motionKind": "mounted",
+        "stanceFraction": 0.6,
+        "doubleSupportFrames": [
+          0,
+          4
+        ]
+      },
+      "source_samples_per_clip": 513,
+      "canonical_inputs_unchanged": true
+    },
+    "cavalry-enemy": {
+      "source": "art/blender/candidates/animation-v3/mounted-family/cavalry-enemy/unit-cavalry-enemy.blend",
+      "source_sha256": "0de6e55e7579be5614b7f2400b6096f4676059848a778630fc485bf43ffd4d59",
+      "sheet": "art/blender/candidates/animation-v3/mounted-family/cavalry-enemy/cavalry-enemy-16.png",
+      "sheet_sha256": "69c21532bed5ed261343855247d6b3574db6c2629d30d41ffba237ff61bea1d1",
+      "frame_count": 16,
+      "closure_images": 2,
+      "gait": {
+        "nominalSpeedPxPerSecond": 67,
+        "referenceDisplayScale": 0.51,
+        "cycleDistancePixels": 34.84,
+        "nominalCycleDurationMs": 520,
+        "motionKind": "mounted",
+        "stanceFraction": 0.6,
+        "doubleSupportFrames": [
+          0,
+          4
+        ]
+      },
+      "source_samples_per_clip": 513,
+      "canonical_inputs_unchanged": true
+    },
+    "dino-rider": {
+      "source": "art/blender/candidates/animation-v3/mounted-family/dino-rider/unit-dino-rider.blend",
+      "source_sha256": "59df9e21951112dae3db874aae655b0a75691685d4c7bc9c672d854a994c5ea0",
+      "sheet": "art/blender/candidates/animation-v3/mounted-family/dino-rider/dino-rider-16.png",
+      "sheet_sha256": "090ae756bd4b5f13ea6648712b506866813388d8047fbfffe56837f756488a9a",
+      "frame_count": 16,
+      "closure_images": 2,
+      "gait": {
+        "nominalSpeedPxPerSecond": 58,
+        "referenceDisplayScale": 0.51,
+        "cycleDistancePixels": 30.16,
+        "nominalCycleDurationMs": 520,
+        "motionKind": "mounted",
+        "stanceFraction": 0.6,
+        "doubleSupportFrames": [
+          0,
+          4
+        ]
+      },
+      "source_samples_per_clip": 513,
+      "canonical_inputs_unchanged": true
+    },
+    "dino-rider-enemy": {
+      "source": "art/blender/candidates/animation-v3/mounted-family/dino-rider-enemy/unit-dino-rider-enemy.blend",
+      "source_sha256": "1388b8dbf12a4ad99e1729115ffd74ba4e8a08f11c467bb259b91322573f10aa",
+      "sheet": "art/blender/candidates/animation-v3/mounted-family/dino-rider-enemy/dino-rider-enemy-16.png",
+      "sheet_sha256": "3cddffb97063aa59f9d07fff3ca44f39766689a1029a01a3fec3a0fb0039d420",
+      "frame_count": 16,
+      "closure_images": 2,
+      "gait": {
+        "nominalSpeedPxPerSecond": 58,
+        "referenceDisplayScale": 0.51,
+        "cycleDistancePixels": 30.16,
+        "nominalCycleDurationMs": 520,
+        "motionKind": "mounted",
+        "stanceFraction": 0.6,
+        "doubleSupportFrames": [
+          0,
+          4
+        ]
+      },
+      "source_samples_per_clip": 513,
+      "canonical_inputs_unchanged": true
+    }
+  },
+  "regular_export_audit": {
+    "path": "art/blender/candidates/animation-v3/exporter-audits/mounted-family/validation.json",
+    "sha256": "65fdf499a4f2609cf6c214fae24c25a33a64595d322b552c73fd4beaa923168e",
+    "rendered": false,
+    "units": {
+      "dino-rider": {
+        "sockets": 16,
+        "markerMaxErrorPixels": 0.0,
+        "teamGaitsMatch": true,
+        "savedGaitMatchesFamily": true,
+        "wrongFrameCountRejected": true,
+        "missingGaitRejected": true,
+        "staleSpeedRejected": true,
+        "changedMuzzleTopologyRejected": null
+      },
+      "knight": {
+        "sockets": 16,
+        "markerMaxErrorPixels": 0.0,
+        "teamGaitsMatch": true,
+        "savedGaitMatchesFamily": true,
+        "wrongFrameCountRejected": true,
+        "missingGaitRejected": true,
+        "staleSpeedRejected": true,
+        "changedMuzzleTopologyRejected": true
+      },
+      "cavalry": {
+        "sockets": 16,
+        "markerMaxErrorPixels": 0.0,
+        "teamGaitsMatch": true,
+        "savedGaitMatchesFamily": true,
+        "wrongFrameCountRejected": true,
+        "missingGaitRejected": true,
+        "staleSpeedRejected": true,
+        "changedMuzzleTopologyRejected": true
+      }
+    }
+  },
+  "hud": {
+    "stone": {
+      "file": "art/blender/candidates/animation-v3/mounted-family/hud-stone-animations.jpg",
+      "sha256": "8b48658b732777f8b651f79498066dfece127a406f5bdec34d9835131c3814e1",
+      "proof": {
+        "epoch": "stone",
+        "errors": [],
+        "shown": [
+          {
+            "texture": "dino-rider-animation-review",
+            "frame": 12,
+            "x": 557,
+            "y": 493,
+            "scale": [
+              0.51,
+              0.51
+            ],
+            "origin": [
+              0.5,
+              0.92
+            ]
+          },
+          {
+            "texture": "dino-rider-enemy-animation-review",
+            "frame": 12,
+            "x": 723,
+            "y": 493,
+            "scale": [
+              0.51,
+              0.51
+            ],
+            "origin": [
+              0.5,
+              0.92
+            ]
+          }
+        ],
+        "sheetSha256": {
+          "knight": "bab6ec2bde4edffd7aab1ed8e126da9a3f2cc62f4eff18634812e174af13ccfa",
+          "knight-enemy": "ce5ccfa5a48acdc0083eb3fc49c5bbf09f26975e46a2203f6b2cc10d22446cc5",
+          "cavalry": "1e81890bf88250f923e1d61f2aa5c6ee59d9ee693dfff6d9f34e022189b0b602",
+          "cavalry-enemy": "69c21532bed5ed261343855247d6b3574db6c2629d30d41ffba237ff61bea1d1",
+          "dino-rider": "090ae756bd4b5f13ea6648712b506866813388d8047fbfffe56837f756488a9a",
+          "dino-rider-enemy": "3cddffb97063aa59f9d07fff3ca44f39766689a1029a01a3fec3a0fb0039d420"
+        },
+        "capturedAt": "2026-09-12T13:02:09.570Z",
+        "setup": "Deliberate technical scene, four units per faction in attack pose, no claim of earned progress."
+      }
+    },
+    "castle": {
+      "file": "art/blender/candidates/animation-v3/mounted-family/hud-castle-animations.jpg",
+      "sha256": "18f37b8bc63f9b05c9667056c584b8d6b2638d8a4ced77fb6b6d31287bc81f04",
+      "proof": {
+        "epoch": "castle",
+        "errors": [],
+        "shown": [
+          {
+            "texture": "knight-animation-review",
+            "frame": 12,
+            "x": 468,
+            "y": 507,
+            "scale": [
+              0.51,
+              0.51
+            ],
+            "origin": [
+              0.5,
+              0.92
+            ]
+          },
+          {
+            "texture": "knight-enemy-animation-review",
+            "frame": 12,
+            "x": 812,
+            "y": 507,
+            "scale": [
+              0.51,
+              0.51
+            ],
+            "origin": [
+              0.5,
+              0.92
+            ]
+          }
+        ],
+        "sheetSha256": {
+          "knight": "bab6ec2bde4edffd7aab1ed8e126da9a3f2cc62f4eff18634812e174af13ccfa",
+          "knight-enemy": "ce5ccfa5a48acdc0083eb3fc49c5bbf09f26975e46a2203f6b2cc10d22446cc5",
+          "cavalry": "1e81890bf88250f923e1d61f2aa5c6ee59d9ee693dfff6d9f34e022189b0b602",
+          "cavalry-enemy": "69c21532bed5ed261343855247d6b3574db6c2629d30d41ffba237ff61bea1d1",
+          "dino-rider": "090ae756bd4b5f13ea6648712b506866813388d8047fbfffe56837f756488a9a",
+          "dino-rider-enemy": "3cddffb97063aa59f9d07fff3ca44f39766689a1029a01a3fec3a0fb0039d420"
+        },
+        "capturedAt": "2026-09-12T13:01:31.146Z",
+        "setup": "Deliberate technical scene, four units per faction in attack pose, no claim of earned progress."
+      }
+    },
+    "renaissance": {
+      "file": "art/blender/candidates/animation-v3/mounted-family/hud-renaissance-animations.jpg",
+      "sha256": "36716cfecc1d99d21cdeb0f26499cec9570ea0ae06d17d04c4761cb7fd2ddd63",
+      "proof": {
+        "epoch": "renaissance",
+        "errors": [],
+        "shown": [
+          {
+            "texture": "cavalry-animation-review",
+            "frame": 12,
+            "x": 379,
+            "y": 500,
+            "scale": [
+              0.51,
+              0.51
+            ],
+            "origin": [
+              0.5,
+              0.92
+            ]
+          },
+          {
+            "texture": "cavalry-enemy-animation-review",
+            "frame": 12,
+            "x": 901,
+            "y": 500,
+            "scale": [
+              0.51,
+              0.51
+            ],
+            "origin": [
+              0.5,
+              0.92
+            ]
+          }
+        ],
+        "sheetSha256": {
+          "knight": "bab6ec2bde4edffd7aab1ed8e126da9a3f2cc62f4eff18634812e174af13ccfa",
+          "knight-enemy": "ce5ccfa5a48acdc0083eb3fc49c5bbf09f26975e46a2203f6b2cc10d22446cc5",
+          "cavalry": "1e81890bf88250f923e1d61f2aa5c6ee59d9ee693dfff6d9f34e022189b0b602",
+          "cavalry-enemy": "69c21532bed5ed261343855247d6b3574db6c2629d30d41ffba237ff61bea1d1",
+          "dino-rider": "090ae756bd4b5f13ea6648712b506866813388d8047fbfffe56837f756488a9a",
+          "dino-rider-enemy": "3cddffb97063aa59f9d07fff3ca44f39766689a1029a01a3fec3a0fb0039d420"
+        },
+        "capturedAt": "2026-09-12T13:02:11.147Z",
+        "setup": "Deliberate technical scene, four units per faction in attack pose, no claim of earned progress."
+      }
+    }
+  },
+  "report_sha256": {
+    "source-audit.json": "4cae77bcd9da72794c53946b5f5741f090ccb655ea2cfe26b6adc3d2a493d2d3",
+    "render-check.json": "c2821e05f6639f191d82134ad7a284f94e49d2cd5028707afe71c8f376e9e856",
+    "preservation-check.json": "d0d668c381c5a7de668c42d60746be54523d44051c4b92b2e77be22285a72a09",
+    "playback-check.json": "adc72a7481e961270e7b617630d588ff6fa49ad2dd6ecdb779fe1beac609281e",
+    "gait-metadata.partial.json": "b2675358c2108b55d95a5cc8be9f559eda17495f9b24ef57e6db4478b4c53612",
+    "weapon-sockets.json": "9667ad2fec98383ab90c466385c8926ab2c1161ba437728c351b7bc4f84fbffa"
+  },
+  "limits": [
+    "Eight discrete walk poses retain sampling holds; continuous planted-foot audit does not claim continuously skinned runtime motion.",
+    "HUD scenes deliberately set units/resources/epochs and pause; they are visual technical tests, not earned matches.",
+    "All six videos were decoded and looped by a separate Chrome; human visual inspection covers pose sheets and HUD stills.",
+    "Canonical model geometry and public sheets were not promoted; root acceptance and integration are separate."
+  ]
+}

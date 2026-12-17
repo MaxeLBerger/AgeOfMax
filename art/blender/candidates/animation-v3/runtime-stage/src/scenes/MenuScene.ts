@@ -53,9 +53,9 @@ export class MenuScene extends Phaser.Scene {
     displayText(this, 106, 124, 'Dein Weg zum Sieg', 40);
     uiText(this, 108, 185, 'Zerstöre die gegnerische Basis rechts. Beschütze deine Basis links.', 20, UI.text);
     const columns = [
-      { x: 108, title: '01   ARMEE AUFBAUEN', text: 'Rekrutiere mit Gold. Nahkämpfer halten die Front; Fernkämpfer wirken aus der zweiten Reihe. Schwere Einheiten brechen die Linie.' },
-      { x: 484, title: '02   STELLUNG HALTEN', text: 'Baue Türme an deiner Basis. Prüfe mit I die nächste Welle und passe deine Truppen an. Fähigkeiten helfen gegen dichte Gruppen.' },
-      { x: 860, title: '03   WEITERENTWICKELN', text: 'Im Kampf gewinnst du Erfahrung. Investiere sie in das nächste Zeitalter und schalte stärkere Truppen sowie neue Technik frei.' }
+      { x: 108, title: '01   ARMEE AUFBAUEN', text: 'Rekrutiere mit Gold. Nahkämpfer halten die Front; Fernkämpfer wirken aus der zweiten Reihe. Schwere Einheiten brechen die Linie. Fähigkeiten helfen gegen dichte Gruppen.' },
+      { x: 484, title: '02   STELLUNG HALTEN', text: 'Baue Türme an deiner Basis und prüfe mit I die nächste Welle. Die feindliche Festung schießt zurück: Sammle Gold und greife mit einer geschlossenen Gruppe an.' },
+      { x: 860, title: '03   WEITERENTWICKELN', text: 'Im Kampf gewinnst du Erfahrung. Investiere sie in das nächste Zeitalter und schalte stärkere Truppen frei. Zögere nicht: In der Zukunft wird jede Welle stärker.' }
     ];
     columns.forEach(column => {
       uiText(this, column.x, 242, column.title, 13, UI.goldText).setLetterSpacing(0.8);
@@ -63,9 +63,16 @@ export class MenuScene extends Phaser.Scene {
     });
     this.add.graphics().lineStyle(1, UI.line).lineBetween(108, 418, 1172, 418);
     uiText(this, 108, 443, 'BEFEHLE', 12, UI.goldText).setLetterSpacing(2);
-    uiText(this, 108, 474, 'Q W E R   Truppen\nA S D       Verteidigung', 16, UI.text);
-    uiText(this, 450, 474, 'F / G   Fähigkeiten\nU         Zeitalter entwickeln', 16, UI.text);
-    uiText(this, 828, 474, '1 / 2 / 3   Tempo\nLeertaste   Pause\nI                 Aufklärung', 16, UI.text);
+    // Two real columns: spaces never align a proportional font.
+    const legend: Array<[number, Array<[string, string]>]> = [
+      [108, [['Q W E R', 'Truppen'], ['A S D', 'Verteidigung']]],
+      [450, [['F / G', 'Fähigkeiten'], ['U', 'Zeitalter entwickeln']]],
+      [828, [['1 / 2 / 3', 'Tempo'], ['Leertaste', 'Pause'], ['I', 'Aufklärung']]]
+    ];
+    legend.forEach(([x, rows]) => rows.forEach(([keys, label], row) => {
+      uiText(this, x, 474 + row * 27, keys, 16, UI.goldText);
+      uiText(this, x + 106, 474 + row * 27, label, 16, UI.text);
+    }));
     uiText(this, 108, 579, 'ESC schließt dieses Handbuch. Im Spiel: Auswahl / Aufklärung / Pause.', 14, UI.muted);
     this.helpClose = menuButton(this, 942, 564, 230, 48, 'Verstanden', () => this.closeHelp(), true);
     const content = this.children.list.filter(child => !before.has(child));

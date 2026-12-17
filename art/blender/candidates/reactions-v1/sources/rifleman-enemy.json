@@ -1,0 +1,41 @@
+{
+  "unit": "rifleman",
+  "team": "enemy",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-rifleman-enemy.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-rifleman-enemy.blend",
+  "sourceSha256": "0a45b7fee29450efe8cbca105d73555e9a27b37bab92a5a5e4119f4c8cc2b14f",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-rifleman-enemy.blend",
+  "sha256": "fab540340f93d6ce3d3e871644db9590023e13c08a5ab0a20a65358334785021",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "rifleman animation rig": "Study rifleman-enemy / walk / rifleman animation rig",
+      "Weapon muzzle / runtime socket": "Study rifleman-enemy / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "rifleman animation rig": "Study rifleman-enemy / attack / rifleman animation rig",
+      "Weapon muzzle / runtime socket": "Study rifleman-enemy / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "rifleman animation rig": "Reaction rifleman-enemy / hit / rifleman animation rig"
+    },
+    "death": {
+      "rifleman animation rig": "Reaction rifleman-enemy / death / rifleman animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

@@ -5,6 +5,7 @@ export class SoundEffectsManager {
   private engine = SoundEngine.get();
   private bus?: GainNode;
   private volume = 0.7;
+  private paused = false;
   private lastPlayed = new Map<string, number>();
   private settingsListener: (settings: { sfxVolume?: number }) => void;
 
@@ -17,7 +18,7 @@ export class SoundEffectsManager {
   }
 
   play(key: string, intensity = 0.5): void {
-    if (!this.bus || this.volume <= 0) return;
+    if (!this.bus || this.volume <= 0 || this.paused) return;
     const now = this.engine.getContext()?.currentTime || 0;
     const limit = key === 'gold_collect' || key === 'xp_gain' ? 0.3 : 0.065;
     if (now - (this.lastPlayed.get(key) ?? -10) < limit) return;
@@ -51,9 +52,17 @@ export class SoundEffectsManager {
   playGoldCollect(): void { this.play('gold_collect', 0.35); }
   playXPGain(): void { this.play('xp_gain', 0.25); }
   playEpochAdvance(): void { this.play('epoch_advance', 0.7); }
-  setVolume(value: number): void { this.volume = Phaser.Math.Clamp(value, 0, 1); if (this.bus) this.bus.gain.value = this.volume; }
+  setVolume(value: number): void {
+    this.volume = Phaser.Math.Clamp(Number.isFinite(value) ? value : 0, 0, 1);
+    if (this.bus) { this.engine.setVolume(this.bus, this.volume); if (this.volume === 0) this.engine.stopBus(this.bus); }
+  }
+  setPaused(paused: boolean): void {
+    this.paused = paused;
+    if (paused && this.bus) this.engine.stopBus(this.bus);
+  }
   stopAll(): void {
     this.scene.game.events.off('settingsChanged', this.settingsListener);
-    this.bus?.disconnect(); this.bus = undefined; this.lastPlayed.clear();
+    if (this.bus) this.engine.releaseBus(this.bus);
+    this.bus = undefined; this.lastPlayed.clear();
   }
 }

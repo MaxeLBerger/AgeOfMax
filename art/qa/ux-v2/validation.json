@@ -1,0 +1,39 @@
+{
+  "recordedAt": "2026-09-12T15:06:42.323954+02:00",
+  "baselineCommit": "a7b707cab1ec67b90a098f420556f766e153e3ef",
+  "runtimeAnimationFrames": 8,
+  "checks": {
+    "jest": {
+      "passed": 172,
+      "total": 172,
+      "suites": 9
+    },
+    "playwright": {
+      "passed": 31,
+      "total": 31,
+      "newUxCases": 8,
+      "durationReported": "2.1m",
+      "browser": "installed Chrome"
+    },
+    "sourceTypeScript": true,
+    "qaTypeScript": true,
+    "eslint": true,
+    "diffCheck": true,
+    "browserRuntimeErrors": []
+  },
+  "sourceSha256": {
+    "src/scenes/BattleScene.ts": "bdda71c235726ea55141e8d40fbb4ff5740c5c1e28cb07974d3456e2ea7b0537",
+    "src/scenes/UIScene.ts": "013f243a787a6cbd4840158e8a08490b92d325106108e05db8ae1b766da435ee",
+    "src/utils/KillStreakManager.ts": "736d17e013242fdfb1221b806c2fa2d631eebab081bf935414dd67d8efe48e06",
+    "src/ui/battleFeedback.ts": "1f5dff264da36181e3cb6c0756eb2d51a7a891f87a5fa6e7f326bf6fa88483d3",
+    "src/ui/viewportGuard.ts": "4781c368836f0b460a658aa627c012aad4e7dc0a3e591c842ba74eca480c140b",
+    "index.html": "fde003abff047ac0791cf01f0469040fe5700dad394e294920cdf4b6ea4b792e",
+    "src/__tests__/uxFeedback.test.ts": "5bd0ed1a2c17478bd89e653a5e99c6b5cf34bc54e96315bcb05a67911f113926",
+    "e2e/ux-feedback.spec.ts": "aed2d93dbcfb9c2c778c4fa8617bb66f1b1a5b77de95ebdf1467b905476f21ab"
+  },
+  "balanceContract": "Previous calibrated payouts preserved for all 20 unit types and 3 difficulties; HUD now displays exact paid extra gold.",
+  "evidenceMethod": {
+    "portrait-paused.png": "Real normal battle, actual browser resize and keyboard commands, state frozen until explicit landscape continuation.",
+    "defeat-congested-front.png": "Explicit technical counters and defeat trigger; not an earned playthrough."
+  }
+}

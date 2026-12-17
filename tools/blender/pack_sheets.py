@@ -77,8 +77,8 @@ def main():
     global OUT, FRAMES
     parser = argparse.ArgumentParser()
     parser.add_argument('--unit')
-    parser.add_argument('--frames',type=int,choices=[8,16],default=8,
-                        help='Explicit complete sheet contract; legacy production remains 8 until migration.')
+    parser.add_argument('--frames',type=int,choices=[8,16],default=16,
+                        help='Complete sheet contract; use 8 explicitly for an older source set.')
     parser.add_argument('--output-root',type=Path,default=OUT)
     parser.add_argument('--frames-root',type=Path,default=FRAMES)
     parser.add_argument('--faction',choices=['player','enemy'],default='player')
@@ -104,7 +104,8 @@ def main():
                 'animationLayoutVersion':3 if args.frames == 16 else 1,
                 'units':report,
                 'backgrounds':{epoch:f'backgrounds/{epoch}.png' for epoch in ['stone','castle','renaissance','modern','future']},
-                'baseSize':[512,512], 'towerSize':[256,256], 'weaponSockets':'weapon-sockets.json'}
+                'baseSize':[512,512], 'towerSize':[256,256], 'weaponSockets':'weapon-sockets.json',
+                **({'gaitMetadata':'gait-metadata.json'} if args.frames == 16 else {})}
     path = OUT/f'manifest{suffix}.json'
     temporary = path.with_suffix('.writing.json')
     with temporary.open('w',encoding='utf-8') as handle:

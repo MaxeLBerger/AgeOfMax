@@ -1,0 +1,26 @@
+[
+  {
+    "texture": "knight",
+    "file": "art/blender/candidates/animation-v3/mounted-family/knight/knight-16.png"
+  },
+  {
+    "texture": "knight-enemy",
+    "file": "art/blender/candidates/animation-v3/mounted-family/knight-enemy/knight-enemy-16.png"
+  },
+  {
+    "texture": "cavalry",
+    "file": "art/blender/candidates/animation-v3/mounted-family/cavalry/cavalry-16.png"
+  },
+  {
+    "texture": "cavalry-enemy",
+    "file": "art/blender/candidates/animation-v3/mounted-family/cavalry-enemy/cavalry-enemy-16.png"
+  },
+  {
+    "texture": "dino-rider",
+    "file": "art/blender/candidates/animation-v3/mounted-family/dino-rider/dino-rider-16.png"
+  },
+  {
+    "texture": "dino-rider-enemy",
+    "file": "art/blender/candidates/animation-v3/mounted-family/dino-rider-enemy/dino-rider-enemy-16.png"
+  }
+]

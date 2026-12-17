@@ -1,0 +1,128 @@
+{
+  "archer": {
+    "passed": true,
+    "nominal_speed_pixels_per_second": 39,
+    "cycle_distance_pixels": 20.28,
+    "reference_display_scale": 0.43,
+    "samples_per_scenario": 257,
+    "measurements": [
+      {
+        "phase_model": "distance-driven",
+        "actual_speed_fraction": 1,
+        "max_stance_world_screen_drift_pixels": 0.00021057128906676326
+      },
+      {
+        "phase_model": "distance-driven",
+        "actual_speed_fraction": 0.5,
+        "max_stance_world_screen_drift_pixels": 0.00021057128906676326
+      },
+      {
+        "phase_model": "distance-driven",
+        "actual_speed_fraction": 0,
+        "max_stance_world_screen_drift_pixels": 0
+      },
+      {
+        "phase_model": "fixed-clock-counterexample",
+        "actual_speed_fraction": 1,
+        "max_stance_world_screen_drift_pixels": 0.00021057128906676326
+      },
+      {
+        "phase_model": "fixed-clock-counterexample",
+        "actual_speed_fraction": 0.5,
+        "max_stance_world_screen_drift_pixels": 6.060252838134765
+      },
+      {
+        "phase_model": "fixed-clock-counterexample",
+        "actual_speed_fraction": 0,
+        "max_stance_world_screen_drift_pixels": 12.120487213134766
+      }
+    ],
+    "nominal_frame_hold_quantization_bound_pixels": 2.535,
+    "limits": "Continuous Blender samples prove stance geometry. Eight discrete images still quantize motion. Abrupt stop/idle transition requires runtime review.",
+    "source_sha256": "0a9138ea79f48fbe3d4bb513307eae2016f8d885aa73ab1646ddf1062b45f29c"
+  },
+  "slinger": {
+    "passed": true,
+    "nominal_speed_pixels_per_second": 36,
+    "cycle_distance_pixels": 18.72,
+    "reference_display_scale": 0.43,
+    "samples_per_scenario": 257,
+    "measurements": [
+      {
+        "phase_model": "distance-driven",
+        "actual_speed_fraction": 1,
+        "max_stance_world_screen_drift_pixels": 0.0001946258544904822
+      },
+      {
+        "phase_model": "distance-driven",
+        "actual_speed_fraction": 0.5,
+        "max_stance_world_screen_drift_pixels": 0.0001946258544904822
+      },
+      {
+        "phase_model": "distance-driven",
+        "actual_speed_fraction": 0,
+        "max_stance_world_screen_drift_pixels": 0
+      },
+      {
+        "phase_model": "fixed-clock-counterexample",
+        "actual_speed_fraction": 1,
+        "max_stance_world_screen_drift_pixels": 0.0001946258544904822
+      },
+      {
+        "phase_model": "fixed-clock-counterexample",
+        "actual_speed_fraction": 0.5,
+        "max_stance_world_screen_drift_pixels": 5.59408004760742
+      },
+      {
+        "phase_model": "fixed-clock-counterexample",
+        "actual_speed_fraction": 0,
+        "max_stance_world_screen_drift_pixels": 11.18814254760742
+      }
+    ],
+    "nominal_frame_hold_quantization_bound_pixels": 2.34,
+    "limits": "Continuous Blender samples prove stance geometry. Eight discrete images still quantize motion. Abrupt stop/idle transition requires runtime review.",
+    "source_sha256": "124fe8506bcfb1380f24de0bbd914e1658b2a95c8fd8f1983704ccd462fdf6ed"
+  },
+  "grenadier": {
+    "passed": true,
+    "nominal_speed_pixels_per_second": 39,
+    "cycle_distance_pixels": 20.28,
+    "reference_display_scale": 0.43,
+    "samples_per_scenario": 257,
+    "measurements": [
+      {
+        "phase_model": "distance-driven",
+        "actual_speed_fraction": 1,
+        "max_stance_world_screen_drift_pixels": 0.00021057128906676326
+      },
+      {
+        "phase_model": "distance-driven",
+        "actual_speed_fraction": 0.5,
+        "max_stance_world_screen_drift_pixels": 0.00021057128906676326
+      },
+      {
+        "phase_model": "distance-driven",
+        "actual_speed_fraction": 0,
+        "max_stance_world_screen_drift_pixels": 0
+      },
+      {
+        "phase_model": "fixed-clock-counterexample",
+        "actual_speed_fraction": 1,
+        "max_stance_world_screen_drift_pixels": 0.00021057128906676326
+      },
+      {
+        "phase_model": "fixed-clock-counterexample",
+        "actual_speed_fraction": 0.5,
+        "max_stance_world_screen_drift_pixels": 6.060252838134765
+      },
+      {
+        "phase_model": "fixed-clock-counterexample",
+        "actual_speed_fraction": 0,
+        "max_stance_world_screen_drift_pixels": 12.120487213134766
+      }
+    ],
+    "nominal_frame_hold_quantization_bound_pixels": 2.535,
+    "limits": "Continuous Blender samples prove stance geometry. Eight discrete images still quantize motion. Abrupt stop/idle transition requires runtime review.",
+    "source_sha256": "bcd8352069b2b209dd7c7dde7ab7f8697f78bb66f81fe6cce09bd410fa214365"
+  }
+}

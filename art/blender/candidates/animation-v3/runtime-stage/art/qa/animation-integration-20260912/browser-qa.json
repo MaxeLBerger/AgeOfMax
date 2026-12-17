@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "passed": true,
+  "completedAt": "2026-09-12T13:42:41.625Z",
+  "command": "node node_modules/@playwright/test/cli.js test --config art/blender/candidates/animation-v3/runtime-stage/playwright.animation.config.ts",
+  "exitCode": 0,
+  "tests": 47,
+  "animationCases": 16,
+  "otherCases": 31,
+  "log": "browser-tests-attempt-02.log",
+  "logSha256": "17b89fddf04dcd9701c6798c0a6d1e01eef338ebac49e955c24d3aaa1bb63669",
+  "runtimeAssetsManifestSha256": "723a98c116c37043627c82f91b550d74ec295e2c5084580b5abc85ff10623226",
+  "boundStageFilesUnchanged": true,
+  "changedFiles": [],
+  "limits": "Deterministic technical cases include injected arrangements; separate actual-playthrough evidence is required."
+}

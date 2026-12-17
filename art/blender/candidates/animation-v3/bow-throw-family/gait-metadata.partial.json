@@ -1,4 +1,28 @@
 {
+  "archer": {
+    "nominalSpeedPxPerSecond": 39,
+    "referenceDisplayScale": 0.43,
+    "cycleDistancePixels": 20.28,
+    "nominalCycleDurationMs": 520,
+    "motionKind": "biped",
+    "stanceFraction": 0.6,
+    "doubleSupportFrames": [
+      0,
+      4
+    ]
+  },
+  "slinger": {
+    "nominalSpeedPxPerSecond": 36,
+    "referenceDisplayScale": 0.43,
+    "cycleDistancePixels": 18.72,
+    "nominalCycleDurationMs": 520,
+    "motionKind": "biped",
+    "stanceFraction": 0.6,
+    "doubleSupportFrames": [
+      0,
+      4
+    ]
+  },
   "grenadier": {
     "nominalSpeedPxPerSecond": 39,
     "referenceDisplayScale": 0.43,

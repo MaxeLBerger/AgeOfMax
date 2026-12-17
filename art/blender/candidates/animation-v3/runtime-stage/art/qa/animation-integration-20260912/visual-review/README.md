@@ -1,0 +1,25 @@
+# Technische Sichtprüfung der 16-Frame-Integration — 12. September 2026
+
+Geprüft wurde der tatsächlich geladene unveränderliche Client unter `http://127.0.0.1:5195/` in einem eigenen frischen Chrome-Kontext. Root-CDP und Root-Tabs wurden nicht verwendet. Dies ist **keine erspielte Partie**: Epoche, Startgold, beide Festungsstufen, ein anfängliches 60-Sekunden-Wellenfenster und Startaufstellungen wurden technisch gesetzt. Danach liefen Bewegung, Angriff, Schaden und Präsentation mit den normalen Spielregeln bei 1×. Frames, Geschwindigkeit, Trefferpunkte der Einheiten und Angriffszeitpunkte wurden nicht erzwungen. Die Positions-Phaseninitialisierung erfolgte ausschließlich direkt beim Spawn/Setzen der Anfangsposition.
+
+**Ergebnis:** 5 Epochen, 20 Typen, 40 Teamvarianten. Alle 40 regulär geladenen Texturen besitzen 16 numerische Frames und 4096×256 Pixel. Jede beobachtete Figur durchlief die Lauf-Frames 0–7 und Angriffs-Frames 8–15 bei rund 60 Pixeln realer Annäherung. 28 Projektilabgaben wurden beobachtet; deren Kontaktpose war im folgenden POST_UPDATE jeweils Frame 12. Hinzu kommen 46 tatsächliche Schadensereignisse. Keine Page-, Konsolen- oder HTTP-Fehler.
+
+Die Bilder aller Typen beider Teams und die fünf kompletten HUDs wurden visuell betrachtet. Keine fehlenden Texturen, falschen Teamfarben, benachbarten Spritesheet-Streifen oder fehlenden Porträts wurden gesehen. Die WebMs enthalten echte Canvas-Aufnahmen der vollständigen technischen Sequenzen; sie wurden weder aus Renderframes zusammengesetzt noch nachträglich auf Spielzustände retuschiert. Die visuelle Beurteilung hier beruht auf den echten Screenshots und der gemessenen Laufzeitsequenz; die Videos stehen zusätzlich zur kontinuierlichen persönlichen Abnahme bereit.
+
+| Epoche | Kompaktes volles HUD | Unverändertes Original | Echter Bewegungsclip |
+|---|---|---|---|
+| Steinzeit | [JPEG80](stone-hud-review.jpg) | [PNG](stone-hud-review.png) | [WebM](stone-motion.webm) |
+| Mittelalter | [JPEG80](castle-hud-review.jpg) | [PNG](castle-hud-review.png) | [WebM](castle-motion.webm) |
+| Renaissance | [JPEG80](renaissance-hud-review.jpg) | [PNG](renaissance-hud-review.png) | [WebM](renaissance-motion.webm) |
+| Moderne | [JPEG80](modern-hud-review.jpg) | [PNG](modern-hud-review.png) | [WebM](modern-motion.webm) |
+| Zukunft | [JPEG80](future-hud-review.jpg) | [PNG](future-hud-review.png) | [WebM](future-motion.webm) |
+
+`*-walk.png` und `*-combat.png` sind volle native 1280×720-HUD-Screenshots jedes Typs; `*-actors-review.jpg` sind nur zusätzliche Ausschnitte derselben Bilder in Originalpixeln zur Sichtprüfung. `*-overview.png` wurde unmittelbar nach dem technischen Spawn aufgenommen und kann noch die vorherige Armeezahl zeigen, bevor die normale HUD-Aktualisierung läuft. Die gesonderten `*-hud-review.*` warten diese Aktualisierung ab. Die Originale bleiben erhalten.
+
+Ein sichtbarer Punkt bleibt für weiteren Feinschliff: **Große gegnerische Nahkämpfer überlagern sich im echten Angriff deutlich.** Die Ankerabstände betrugen beim Dinosaurierreiter 32,2 px, beim Ritter 35 px, bei der Kavallerie 37,4 px und beim Titan 43,1 px. Besonders Pferde-/Dinosaurierkörper verschmelzen dadurch im direkten Kontakt. Belege sind die jeweiligen `*-combat.png`. Das ist eine Beobachtung der endgültigen Darstellung; sie wird nicht als neu durch diese Animationmigration eingeführter Fehler behauptet. Es wurde keine Kampf- oder Spawnregel geändert. Die drei Reitertypen verwenden regulär Skala 0,51 (angezeigte Framefläche 130,56×130,56 px), der Titan Skala 0,57 (145,92×145,92 px); diese Frameflächen enthalten auch transparente Bereiche. Beide Seiten durchliefen bei allen vier Typen sämtliche Lauf- und Angriffsframes. Kompakte volle Kontaktbilder: [Dinosaurierreiter JPEG80](stone-dino-rider-combat-review.jpg), [Titan JPEG80](future-super-heavy-combat-review.jpg). Die beschriebenen Überlagerungen bleiben eine Qualitätslücke; dieser Bericht vergibt kein AAA-Qualitätsurteil.
+
+[summary.json](summary.json) enthält kompakte Ergebnisse, Texturverträge, Porträtkarten, beobachtete Frames und Positionsgrenzen für alle 40 Varianten. [observations.json](observations.json) enthält zusätzlich die tatsächlichen Zeit-/Positionsproben und einzelne Release-/Schadensereignisse. [hud-observations.json](hud-observations.json) dokumentiert die gesonderten repräsentativen HUD-Aufnahmen. `capture-review.cjs` und `capture-hud.cjs` reproduzieren die isolierte Prüfung; sie gehören ausschließlich zu diesem QA-Verzeichnis.
+
+Es wurden ausschließlich Dateien in diesem `visual-review`-Verzeichnis erstellt oder aktualisiert. Spielcode, Assets, Stage-Konfiguration, Root-Spielstand und Server blieben unberührt.
+
+Messhinweis: `releases[].elapsed` wurde innerhalb des echten Timer-Callbacks vor `BattleScene.update` gelesen; Phaser verarbeitet `Clock.update` vor dem Scene-Update. Dieser Wert ist daher keine POST_UPDATE-Laufzeitprüfung der 160-ms-Verzögerung. `frameAfterPostUpdate` wurde separat nach Physik und Präsentation beobachtet.

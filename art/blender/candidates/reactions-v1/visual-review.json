@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "passed": true,
+  "scope": "offline source-size and runtime-scale reaction pose review; no game acceptance or playthrough claim",
+  "reviewer": "Codex art agent",
+  "reviewedTeamVariants": 40,
+  "overviewFiles": [
+    {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\review\\overview-stone.jpg",
+      "sha256": "9eba3ac41901af04c626e1b748fe1570373639c4f2713723e8851e87c24f7869",
+      "bytes": 209276
+    },
+    {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\review\\overview-castle.jpg",
+      "sha256": "903610a70c90c5cea34a53c2f328cef259af10eb106cdbfd17e2c63f2f8eca76",
+      "bytes": 219028
+    },
+    {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\review\\overview-renaissance.jpg",
+      "sha256": "4572f54b76e4be7ea130b5426e9e4d4a6a54f3fafc865728d6b330a072fc1359",
+      "bytes": 211569
+    },
+    {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\review\\overview-modern.jpg",
+      "sha256": "8bd1fd186a2c831828d78411f9330853404b74ca838f25ae06f81334f7d898ac",
+      "bytes": 215606
+    },
+    {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\review\\overview-future.jpg",
+      "sha256": "dbe27d94dc51885314bc6182e48f30490ed47348691fcd4bf5543ea244c69921",
+      "bytes": 229545
+    }
+  ],
+  "personallyViewed": "All five overview JPGs (all 20 types and both factions, five displayed keyposes each), plus full twelve-frame strips for Clubman, Knight, Mech, Tank, Spearman, Slinger, Dino, Ballista and Cannon.",
+  "observations": [
+    "Humanoid collapse changes spine, knees, arms and head; long implements are articulated separately and remain in frame.",
+    "Mounted bodies and riders sink separately; the dinosaur retains its correct four groups of three toes and two bearing legs.",
+    "Mech legs, telescoping shin armour, arms and head change independently; tank turret/barrel/suspension and artillery controls differ from their fixed wheels.",
+    "Faction colors remain legible, and no visible frame-edge cutoffs were found in the reviewed overviews.",
+    "Hit motion is deliberately compact to remain inside unchanged combat body profiles."
+  ],
+  "limitations": [
+    "Ballista collapse is restrained; no detached wreck fragments or destruction simulation.",
+    "The retained meshes, rigid capes and common humanoid collapse do not establish AAA visual quality.",
+    "Full in-game layering, contact priority, corpse pooling, cleanup and restart require the main integration tests."
+  ],
+  "prototypeRootApproval": "Root explicitly accepted Clubman/Knight/Mech/Tank contact strips in the task conversation before series production.",
+  "finalSeriesRootApproval": {
+    "file": "G:\\Repositories\\AgeOfMax\\art\\qa\\fix-all-20260912\\reaction-integration.json",
+    "sha256": "a2fbe38948428a12bac4ba56e5722e8518d218fc9901e3d6be3e4aa2bf9d7f75",
+    "passed": true,
+    "scope": "Root individually inspected all five epoch overview JPGs, all 20 types and both factions. Authored falls are readable and faction materials stay coherent; this is no AAA acceptance or final in-game acceptance."
+  },
+  "exportValidation": {
+    "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\export-validation.json",
+    "sha256": "6119f12e137b3e17dfe28df79ac9accafd89807a9a869eae7673e5d4aa0e452f",
+    "bytes": 210296
+  },
+  "finalMotion": {
+    "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\review\\final-series-motion-validation.json",
+    "sha256": "27ac13cd8ec2a3e3ed92531d747a31f817a2b461a4c8561d5a5e4a6805d98d3f",
+    "bytes": 1961
+  },
+  "finalMotionVideo": {
+    "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\review\\final-series-motion.webm",
+    "sha256": "a5c26b53674b96011fe35b3dc3f71ade508b9d0ad21a953a04f4457291a56390",
+    "bytes": 611946
+  },
+  "errors": []
+}

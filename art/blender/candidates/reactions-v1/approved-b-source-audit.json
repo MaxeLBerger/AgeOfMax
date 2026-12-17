@@ -1,0 +1,3639 @@
+{
+  "version": 1,
+  "bodySelectionReport": {
+    "file": "G:\\Repositories\\AgeOfMax\\art\\qa\\melee-body-fix-20260912\\body-projection.json",
+    "sha256": "f302e7cbf09be73c0025217ac6896d9ed5b83faf16931d8a61380c6ad2467ad0"
+  },
+  "groundTolerance": 0.01,
+  "status": "source_audit_not_visual_acceptance",
+  "passed": true,
+  "sources": {
+    "swordsman": {
+      "sourceSha256": "17f70991daf8a553c3bb8339657a79428743b264268ac3ef5bce4696c3f644ec",
+      "canonicalSha256": "63704929c0267eee4ab770a794bdc1afc22b67ff83e6eaab873b9f11f055f097",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                88.44938047683945,
+                69.37149052997182,
+                177.0236922534524,
+                239.7392558197704
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 109.22127839032464,
+                "maxX": 159.7511707216686,
+                "rear": 8.074850292160404,
+                "front": 13.653003410317492
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                87.96293287839808,
+                70.70934770552492,
+                173.23952820065387,
+                239.7392541426204
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 108.04835795947736,
+                "maxX": 159.7511671743207,
+                "rear": 8.579206077424736,
+                "front": 13.6530018849579
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                88.28540981605192,
+                69.7578185087319,
+                175.88063006577914,
+                239.7392543898435
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 108.89054029058934,
+                "maxX": 159.75117035470134,
+                "rear": 8.217067675046582,
+                "front": 13.653003252521577
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                88.65368228356692,
+                68.95500247862148,
+                178.31435151667245,
+                239.739254677473
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 109.60974285243674,
+                "maxX": 159.7511699877341,
+                "rear": 7.907810573452203,
+                "front": 13.653003094725664
+              }
+            }
+          ],
+          "changedTransformCount": 15,
+          "changedTransforms": [
+            "swordsman animation rig/root",
+            "swordsman animation rig/spine",
+            "swordsman animation rig/head",
+            "swordsman animation rig/arm.near",
+            "swordsman animation rig/forearm.near",
+            "swordsman animation rig/hand.near",
+            "swordsman animation rig/arm.far",
+            "swordsman animation rig/forearm.far",
+            "swordsman animation rig/hand.far",
+            "swordsman animation rig/thigh.near",
+            "swordsman animation rig/shin.near",
+            "swordsman animation rig/thigh.far",
+            "swordsman animation rig/shin.far",
+            "swordsman animation rig/weapon.wrist",
+            "swordsman animation rig/shield.grip"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                88.76695669195078,
+                68.74948375608258,
+                178.9774951954825,
+                239.73925435765744
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 109.81583839407244,
+                "maxX": 159.7511707216686,
+                "rear": 7.819189490548849,
+                "front": 13.653003410317492
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                88.69916858253282,
+                69.67509946296758,
+                174.48391246561522,
+                239.75377172801763
+              ],
+              "worldMinimumZ": 0.04499137252596164,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 106.5073241869636,
+                "maxX": 159.8789142736116,
+                "rear": 9.241850599605652,
+                "front": 13.707933137652988
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                87.64216453929839,
+                73.0974812727805,
+                174.59842027956432,
+                239.7903102767006
+              ],
+              "worldMinimumZ": 0.04498203486260266,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 107.73981989800075,
+                "maxX": 160.20791820942304,
+                "rear": 8.711877443859679,
+                "front": 13.849404830051908
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                86.38932926727739,
+                80.97740548502904,
+                183.33372250017965,
+                239.83925022579862
+              ],
+              "worldMinimumZ": 0.044984037578604585,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 108.24741048613214,
+                "maxX": 160.65729247300465,
+                "rear": 8.49361349096318,
+                "front": 14.042635763391997
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                89.36515798734808,
+                106.64040431438056,
+                209.65352581295656,
+                239.89221084379255
+              ],
+              "worldMinimumZ": 0.04499073416023602,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 110.43969246499663,
+                "maxX": 187.88112162949602,
+                "rear": 7.550932240051451,
+                "front": 25.748882300683288
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                100.63641078920318,
+                152.60566901951177,
+                218.5601584593146,
+                239.94077564480384
+              ],
+              "worldMinimumZ": 0.044996529519666595,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 110.21396047798885,
+                "maxX": 210.58423763176984,
+                "rear": 7.647996994464795,
+                "front": 35.51122218166103
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                103.24623734453417,
+                156.6304969551519,
+                219.74375382228257,
+                239.9763469353232
+              ],
+              "worldMinimumZ": 0.04499932080509428,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 106.63647240992782,
+                "maxX": 212.64770851053817,
+                "rear": 9.186316863731038,
+                "front": 36.39851465953141
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                102.3007227819844,
+                158.1446391111515,
+                219.05583643948628,
+                239.99018423117985
+              ],
+              "worldMinimumZ": 0.04500002175569495,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 106.69312037848636,
+                "maxX": 211.93205680286133,
+                "rear": 9.161958237250866,
+                "front": 36.09078442523037
+              }
+            }
+          ],
+          "changedTransformCount": 17,
+          "changedTransforms": [
+            "swordsman animation rig/root",
+            "swordsman animation rig/spine",
+            "swordsman animation rig/head",
+            "swordsman animation rig/arm.near",
+            "swordsman animation rig/forearm.near",
+            "swordsman animation rig/hand.near",
+            "swordsman animation rig/arm.far",
+            "swordsman animation rig/forearm.far",
+            "swordsman animation rig/hand.far",
+            "swordsman animation rig/thigh.near",
+            "swordsman animation rig/shin.near",
+            "swordsman animation rig/foot.near",
+            "swordsman animation rig/thigh.far",
+            "swordsman animation rig/shin.far",
+            "swordsman animation rig/foot.far",
+            "swordsman animation rig/weapon.wrist",
+            "swordsman animation rig/shield.grip"
+          ]
+        }
+      }
+    },
+    "swordsman-enemy": {
+      "sourceSha256": "8a68f6217cd3f2c1584591cd8d9eb27129cf9a1e12338254d010378c76d69c8d",
+      "canonicalSha256": "f4df3cf70b0d47a8a73abba77c9c76a604b8281ce74a630499ebc275c1bb8d45",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                88.44938047683945,
+                69.37149052997182,
+                177.0236922534524,
+                239.7392558197704
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 109.22127839032464,
+                "maxX": 159.7511707216686,
+                "rear": 8.074850292160404,
+                "front": 13.653003410317492
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                87.96293287839808,
+                70.70934770552492,
+                173.23952820065387,
+                239.7392541426204
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 108.04835795947736,
+                "maxX": 159.7511671743207,
+                "rear": 8.579206077424736,
+                "front": 13.6530018849579
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                88.28540981605192,
+                69.7578185087319,
+                175.88063006577914,
+                239.7392543898435
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 108.89054029058934,
+                "maxX": 159.75117035470134,
+                "rear": 8.217067675046582,
+                "front": 13.653003252521577
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                88.65368228356692,
+                68.95500247862148,
+                178.31435151667245,
+                239.739254677473
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 109.60974285243674,
+                "maxX": 159.7511699877341,
+                "rear": 7.907810573452203,
+                "front": 13.653003094725664
+              }
+            }
+          ],
+          "changedTransformCount": 15,
+          "changedTransforms": [
+            "swordsman animation rig/root",
+            "swordsman animation rig/spine",
+            "swordsman animation rig/head",
+            "swordsman animation rig/arm.near",
+            "swordsman animation rig/forearm.near",
+            "swordsman animation rig/hand.near",
+            "swordsman animation rig/arm.far",
+            "swordsman animation rig/forearm.far",
+            "swordsman animation rig/hand.far",
+            "swordsman animation rig/thigh.near",
+            "swordsman animation rig/shin.near",
+            "swordsman animation rig/thigh.far",
+            "swordsman animation rig/shin.far",
+            "swordsman animation rig/weapon.wrist",
+            "swordsman animation rig/shield.grip"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                88.76695669195078,
+                68.74948375608258,
+                178.9774951954825,
+                239.73925435765744
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 109.81583839407244,
+                "maxX": 159.7511707216686,
+                "rear": 7.819189490548849,
+                "front": 13.653003410317492
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                88.69916858253282,
+                69.67509946296758,
+                174.48391246561522,
+                239.75377172801763
+              ],
+              "worldMinimumZ": 0.04499137252596164,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 106.5073241869636,
+                "maxX": 159.8789142736116,
+                "rear": 9.241850599605652,
+                "front": 13.707933137652988
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                87.64216453929839,
+                73.0974812727805,
+                174.59842027956432,
+                239.7903102767006
+              ],
+              "worldMinimumZ": 0.04498203486260266,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 107.73981989800075,
+                "maxX": 160.20791820942304,
+                "rear": 8.711877443859679,
+                "front": 13.849404830051908
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                86.38932926727739,
+                80.97740548502904,
+                183.33372250017965,
+                239.83925022579862
+              ],
+              "worldMinimumZ": 0.044984037578604585,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 108.24741048613214,
+                "maxX": 160.65729247300465,
+                "rear": 8.49361349096318,
+                "front": 14.042635763391997
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                89.36515798734808,
+                106.64040431438056,
+                209.65352581295656,
+                239.89221084379255
+              ],
+              "worldMinimumZ": 0.04499073416023602,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 110.43969246499663,
+                "maxX": 187.88112162949602,
+                "rear": 7.550932240051451,
+                "front": 25.748882300683288
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                100.63641078920318,
+                152.60566901951177,
+                218.5601584593146,
+                239.94077564480384
+              ],
+              "worldMinimumZ": 0.044996529519666595,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 110.21396047798885,
+                "maxX": 210.58423763176984,
+                "rear": 7.647996994464795,
+                "front": 35.51122218166103
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                103.24623734453417,
+                156.6304969551519,
+                219.74375382228257,
+                239.9763469353232
+              ],
+              "worldMinimumZ": 0.04499932080509428,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 106.63647240992782,
+                "maxX": 212.64770851053817,
+                "rear": 9.186316863731038,
+                "front": 36.39851465953141
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                102.3007227819844,
+                158.1446391111515,
+                219.05583643948628,
+                239.99018423117985
+              ],
+              "worldMinimumZ": 0.04500002175569495,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 106.69312037848636,
+                "maxX": 211.93205680286133,
+                "rear": 9.161958237250866,
+                "front": 36.09078442523037
+              }
+            }
+          ],
+          "changedTransformCount": 17,
+          "changedTransforms": [
+            "swordsman animation rig/root",
+            "swordsman animation rig/spine",
+            "swordsman animation rig/head",
+            "swordsman animation rig/arm.near",
+            "swordsman animation rig/forearm.near",
+            "swordsman animation rig/hand.near",
+            "swordsman animation rig/arm.far",
+            "swordsman animation rig/forearm.far",
+            "swordsman animation rig/hand.far",
+            "swordsman animation rig/thigh.near",
+            "swordsman animation rig/shin.near",
+            "swordsman animation rig/foot.near",
+            "swordsman animation rig/thigh.far",
+            "swordsman animation rig/shin.far",
+            "swordsman animation rig/foot.far",
+            "swordsman animation rig/weapon.wrist",
+            "swordsman animation rig/shield.grip"
+          ]
+        }
+      }
+    },
+    "archer": {
+      "sourceSha256": "46edffbe1172dbc04fcc79f0b67e320d92f8567ec2ece98c1d74eb84a0661e4a",
+      "canonicalSha256": "0a9138ea79f48fbe3d4bb513307eae2016f8d885aa73ab1646ddf1062b45f29c",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                87.13595356376663,
+                74.34386627905639,
+                188.42877580119904,
+                239.73925607825652
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 107.90785147725182,
+                "maxX": 158.30000067469336,
+                "rear": 8.639623864781715,
+                "front": 13.029000290118146
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                86.64950596532526,
+                75.69054454299709,
+                184.8944620927864,
+                239.7392556858485
+              ],
+              "worldMinimumZ": 0.044999971687794904,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 104.1735529218297,
+                "maxX": 158.30000568991022,
+                "rear": 10.24537224361323,
+                "front": 13.029002446661396
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                86.97198290297911,
+                74.73509279229489,
+                187.37302209023937,
+                239.7392544387726
+              ],
+              "worldMinimumZ": 0.04499999672174493,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 107.24927173760851,
+                "maxX": 158.3000017755951,
+                "rear": 8.92281315282834,
+                "front": 13.02900076350589
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                87.34025341333654,
+                73.92018719736501,
+                189.6076263115424,
+                239.7392556509223
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 108.29631593936392,
+                "maxX": 158.30000532294298,
+                "rear": 8.472584146073514,
+                "front": 13.029002288865481
+              }
+            }
+          ],
+          "changedTransformCount": 19,
+          "changedTransforms": [
+            "archer animation rig/root",
+            "archer animation rig/spine",
+            "archer animation rig/head",
+            "archer animation rig/arm.near",
+            "archer animation rig/forearm.near",
+            "archer animation rig/hand.near",
+            "archer animation rig/arm.far",
+            "archer animation rig/forearm.far",
+            "archer animation rig/hand.far",
+            "archer animation rig/thigh.near",
+            "archer animation rig/shin.near",
+            "archer animation rig/thigh.far",
+            "archer animation rig/shin.far",
+            "archer animation rig/weapon.bow",
+            "archer animation rig/bow.upper",
+            "archer animation rig/bow.lower",
+            "archer animation rig/bow.string.upper",
+            "archer animation rig/bow.string.lower",
+            "archer animation rig/weapon.arrow"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                87.45352977887796,
+                73.71089867196372,
+                190.20761253463888,
+                239.73925715070158
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 108.50241245957841,
+                "maxX": 158.30000728010054,
+                "rear": 8.383962642381285,
+                "front": 13.029003130443234
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                87.38574166946,
+                75.24054566236245,
+                187.37599376722528,
+                239.7542004761522
+              ],
+              "worldMinimumZ": 0.04498527675913078,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 100.65446291193935,
+                "maxX": 158.427965874733,
+                "rear": 11.758580947866081,
+                "front": 13.084025326135185
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                86.32873958338314,
+                80.21998799645783,
+                188.8741224481023,
+                239.7909728102345
+              ],
+              "worldMinimumZ": 0.04497290998781889,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 102.7795278409125,
+                "maxX": 158.75743854977964,
+                "rear": 10.844803028407627,
+                "front": 13.225698576405243
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                85.07590039704701,
+                89.72084214664446,
+                188.82732710441906,
+                239.8397357784605
+              ],
+              "worldMinimumZ": 0.04497391134581985,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 106.93398553021689,
+                "maxX": 159.20732069573182,
+                "rear": 9.058386222006739,
+                "front": 13.419147899164685
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                88.05173303143283,
+                113.50956582935507,
+                186.78620259179388,
+                239.89244084428861
+              ],
+              "worldMinimumZ": 0.04498463839340516,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 109.12626837734763,
+                "maxX": 182.88686466750266,
+                "rear": 8.11570459774052,
+                "front": 23.601351807026145
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                97.06254512405758,
+                158.03438503937028,
+                209.6769012329637,
+                242.91636357076504
+              ],
+              "worldMinimumZ": 0.04499500244871513,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 108.9005355220736,
+                "maxX": 209.6769012329637,
+                "rear": 8.212769725508354,
+                "front": 35.12106753017439
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                96.64905106832066,
+                166.8288653970111,
+                212.5417006596166,
+                246.2564251900052
+              ],
+              "worldMinimumZ": 0.04279381036758423,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 105.32304745401257,
+                "maxX": 212.5417006596166,
+                "rear": 9.751089594774596,
+                "front": 36.35293128363514
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                99.18916787326361,
+                168.93838791790404,
+                211.77562214768983,
+                245.1670736727266
+              ],
+              "worldMinimumZ": 0.023238778114318848,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 105.3796954225711,
+                "maxX": 211.77562214768983,
+                "rear": 9.726730968294426,
+                "front": 36.02351752350663
+              }
+            }
+          ],
+          "changedTransformCount": 21,
+          "changedTransforms": [
+            "archer animation rig/root",
+            "archer animation rig/spine",
+            "archer animation rig/head",
+            "archer animation rig/arm.near",
+            "archer animation rig/forearm.near",
+            "archer animation rig/hand.near",
+            "archer animation rig/arm.far",
+            "archer animation rig/forearm.far",
+            "archer animation rig/hand.far",
+            "archer animation rig/thigh.near",
+            "archer animation rig/shin.near",
+            "archer animation rig/foot.near",
+            "archer animation rig/thigh.far",
+            "archer animation rig/shin.far",
+            "archer animation rig/foot.far",
+            "archer animation rig/weapon.bow",
+            "archer animation rig/bow.upper",
+            "archer animation rig/bow.lower",
+            "archer animation rig/bow.string.upper",
+            "archer animation rig/bow.string.lower",
+            "archer animation rig/weapon.arrow"
+          ]
+        }
+      }
+    },
+    "archer-enemy": {
+      "sourceSha256": "ba7b6e572f6a04a8f0c5a18873d8df78af6d841f107291a6ba7ae708ed2f36c2",
+      "canonicalSha256": "c37e6cfb5724be06b96b526c22288dc5c7d0c66a9daac1392ae77593c26cfe76",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                87.13595356376663,
+                74.34386627905639,
+                188.42877580119904,
+                239.73925607825652
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 107.90785147725182,
+                "maxX": 158.30000067469336,
+                "rear": 8.639623864781715,
+                "front": 13.029000290118146
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                86.64950596532526,
+                75.69054454299709,
+                184.8944620927864,
+                239.7392556858485
+              ],
+              "worldMinimumZ": 0.044999971687794904,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 104.1735529218297,
+                "maxX": 158.30000568991022,
+                "rear": 10.24537224361323,
+                "front": 13.029002446661396
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                86.97198290297911,
+                74.73509279229489,
+                187.37302209023937,
+                239.7392544387726
+              ],
+              "worldMinimumZ": 0.04499999672174493,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 107.24927173760851,
+                "maxX": 158.3000017755951,
+                "rear": 8.92281315282834,
+                "front": 13.02900076350589
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                87.34025341333654,
+                73.92018719736501,
+                189.6076263115424,
+                239.7392556509223
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 108.29631593936392,
+                "maxX": 158.30000532294298,
+                "rear": 8.472584146073514,
+                "front": 13.029002288865481
+              }
+            }
+          ],
+          "changedTransformCount": 19,
+          "changedTransforms": [
+            "archer animation rig/root",
+            "archer animation rig/spine",
+            "archer animation rig/head",
+            "archer animation rig/arm.near",
+            "archer animation rig/forearm.near",
+            "archer animation rig/hand.near",
+            "archer animation rig/arm.far",
+            "archer animation rig/forearm.far",
+            "archer animation rig/hand.far",
+            "archer animation rig/thigh.near",
+            "archer animation rig/shin.near",
+            "archer animation rig/thigh.far",
+            "archer animation rig/shin.far",
+            "archer animation rig/weapon.bow",
+            "archer animation rig/bow.upper",
+            "archer animation rig/bow.lower",
+            "archer animation rig/bow.string.upper",
+            "archer animation rig/bow.string.lower",
+            "archer animation rig/weapon.arrow"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                87.45352977887796,
+                73.71089867196372,
+                190.20761253463888,
+                239.73925715070158
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 108.50241245957841,
+                "maxX": 158.30000728010054,
+                "rear": 8.383962642381285,
+                "front": 13.029003130443234
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                87.38574166946,
+                75.24054566236245,
+                187.37599376722528,
+                239.7542004761522
+              ],
+              "worldMinimumZ": 0.04498527675913078,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 100.65446291193935,
+                "maxX": 158.427965874733,
+                "rear": 11.758580947866081,
+                "front": 13.084025326135185
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                86.32873958338314,
+                80.21998799645783,
+                188.8741224481023,
+                239.7909728102345
+              ],
+              "worldMinimumZ": 0.04497290998781889,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 102.7795278409125,
+                "maxX": 158.75743854977964,
+                "rear": 10.844803028407627,
+                "front": 13.225698576405243
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                85.07590039704701,
+                89.72084214664446,
+                188.82732710441906,
+                239.8397357784605
+              ],
+              "worldMinimumZ": 0.04497391134581985,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 106.93398553021689,
+                "maxX": 159.20732069573182,
+                "rear": 9.058386222006739,
+                "front": 13.419147899164685
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                88.05173303143283,
+                113.50956582935507,
+                186.78620259179388,
+                239.89244084428861
+              ],
+              "worldMinimumZ": 0.04498463839340516,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 109.12626837734763,
+                "maxX": 182.88686466750266,
+                "rear": 8.11570459774052,
+                "front": 23.601351807026145
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                97.06254512405758,
+                158.03438503937028,
+                209.6769012329637,
+                242.91636357076504
+              ],
+              "worldMinimumZ": 0.04499500244871513,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 108.9005355220736,
+                "maxX": 209.6769012329637,
+                "rear": 8.212769725508354,
+                "front": 35.12106753017439
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                96.64905106832066,
+                166.8288653970111,
+                212.5417006596166,
+                246.2564251900052
+              ],
+              "worldMinimumZ": 0.04279381036758423,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 105.32304745401257,
+                "maxX": 212.5417006596166,
+                "rear": 9.751089594774596,
+                "front": 36.35293128363514
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                99.18916787326361,
+                168.93838791790404,
+                211.77562214768983,
+                245.1670736727266
+              ],
+              "worldMinimumZ": 0.023238778114318848,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 105.3796954225711,
+                "maxX": 211.77562214768983,
+                "rear": 9.726730968294426,
+                "front": 36.02351752350663
+              }
+            }
+          ],
+          "changedTransformCount": 21,
+          "changedTransforms": [
+            "archer animation rig/root",
+            "archer animation rig/spine",
+            "archer animation rig/head",
+            "archer animation rig/arm.near",
+            "archer animation rig/forearm.near",
+            "archer animation rig/hand.near",
+            "archer animation rig/arm.far",
+            "archer animation rig/forearm.far",
+            "archer animation rig/hand.far",
+            "archer animation rig/thigh.near",
+            "archer animation rig/shin.near",
+            "archer animation rig/foot.near",
+            "archer animation rig/thigh.far",
+            "archer animation rig/shin.far",
+            "archer animation rig/foot.far",
+            "archer animation rig/weapon.bow",
+            "archer animation rig/bow.upper",
+            "archer animation rig/bow.lower",
+            "archer animation rig/bow.string.upper",
+            "archer animation rig/bow.string.lower",
+            "archer animation rig/weapon.arrow"
+          ]
+        }
+      }
+    },
+    "musketeer": {
+      "sourceSha256": "1475d5d64da45c25f03847ed284d52451c8291851b82c18fbb7eedef472a6396",
+      "canonicalSha256": "325158c973967714e6361e52765f15118cd448d87ca939ad0d1a636d0063f7d6",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                86.78040066326594,
+                56.44498731321784,
+                214.75518145956997,
+                239.73925346229876
+              ],
+              "worldMinimumZ": 0.044999971687794904,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 105.79287665537628,
+                "maxX": 158.66279471546682,
+                "rear": 9.549063038188201,
+                "front": 13.18500172765073
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                86.22163609280142,
+                57.854854420530046,
+                209.89302708420934,
+                239.7392545347438
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 101.28783542867765,
+                "maxX": 158.6627954494013,
+                "rear": 11.486230765668608,
+                "front": 13.185002043242559
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                86.59415363507469,
+                56.853841504966,
+                213.30060636406446,
+                239.73925349996478
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 104.4069674933179,
+                "maxX": 158.6627954494013,
+                "rear": 10.145003977873305,
+                "front": 13.185002043242559
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                87.0103314483058,
+                56.002690403117526,
+                216.38124268956673,
+                239.73925235492726
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 107.38561322074568,
+                "maxX": 158.66279667262438,
+                "rear": 8.864186315079357,
+                "front": 13.185002569228484
+              }
+            }
+          ],
+          "changedTransformCount": 14,
+          "changedTransforms": [
+            "musketeer animation rig/root",
+            "musketeer animation rig/spine",
+            "musketeer animation rig/head",
+            "musketeer animation rig/arm.near",
+            "musketeer animation rig/forearm.near",
+            "musketeer animation rig/hand.near",
+            "musketeer animation rig/arm.far",
+            "musketeer animation rig/forearm.far",
+            "musketeer animation rig/hand.far",
+            "musketeer animation rig/thigh.near",
+            "musketeer animation rig/shin.near",
+            "musketeer animation rig/thigh.far",
+            "musketeer animation rig/shin.far",
+            "musketeer animation rig/weapon.rifle"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                87.13698302864577,
+                55.78373819886468,
+                217.20962916045252,
+                239.73925164270395
+              ],
+              "worldMinimumZ": 0.04499994665384488,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 108.21595987284468,
+                "maxX": 158.662792391342,
+                "rear": 8.507137254676788,
+                "front": 13.185000728277064
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                86.92482714861035,
+                58.830809947468396,
+                212.9662152815976,
+                239.75424406024064
+              ],
+              "worldMinimumZ": 0.04498466342735519,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 97.31004650575062,
+                "maxX": 158.7907810772724,
+                "rear": 13.196680002527232,
+                "front": 13.240035863227137
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                85.9020126908772,
+                63.00093367339457,
+                215.71791669903547,
+                239.79099721700834
+              ],
+              "worldMinimumZ": 0.04497287243689385,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 99.69129812688496,
+                "maxX": 159.12025888985727,
+                "rear": 12.172741805439466,
+                "front": 13.381711322638624
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                84.89408828789783,
+                69.16532063085498,
+                216.85927601588332,
+                239.83971922071447
+              ],
+              "worldMinimumZ": 0.044973948896744886,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 106.94112505753003,
+                "maxX": 164.33821226625702,
+                "rear": 9.055316225262088,
+                "front": 15.625431274490516
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                88.31590624522823,
+                91.51488601387561,
+                211.7630442151006,
+                239.89243258121658
+              ],
+              "worldMinimumZ": 0.044984650910380175,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 108.91107961372248,
+                "maxX": 192.0376755299784,
+                "rear": 8.208235766099333,
+                "front": 27.536200477890713
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                99.99198534643801,
+                144.77882337235414,
+                220.41865025194608,
+                239.9409756073892
+              ],
+              "worldMinimumZ": 0.04499495238081508,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 107.83054402606263,
+                "maxX": 216.25455541930455,
+                "rear": 8.672866068793072,
+                "front": 37.949458830300955
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                102.65495264397123,
+                164.00719539771666,
+                225.95160237738003,
+                239.97645692907503
+              ],
+              "worldMinimumZ": 0.044386863708496094,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 104.25083825365641,
+                "maxX": 218.5829385947086,
+                "rear": 10.212139550927743,
+                "front": 38.95066359572469
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                101.70196565383867,
+                164.41481158431174,
+                225.0491961673548,
+                239.99018390833982
+              ],
+              "worldMinimumZ": 0.024955153465270996,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 104.30096497320869,
+                "maxX": 217.88374796896233,
+                "rear": 10.190585061520261,
+                "front": 38.6500116266538
+              }
+            }
+          ],
+          "changedTransformCount": 16,
+          "changedTransforms": [
+            "musketeer animation rig/root",
+            "musketeer animation rig/spine",
+            "musketeer animation rig/head",
+            "musketeer animation rig/arm.near",
+            "musketeer animation rig/forearm.near",
+            "musketeer animation rig/hand.near",
+            "musketeer animation rig/arm.far",
+            "musketeer animation rig/forearm.far",
+            "musketeer animation rig/hand.far",
+            "musketeer animation rig/thigh.near",
+            "musketeer animation rig/shin.near",
+            "musketeer animation rig/foot.near",
+            "musketeer animation rig/thigh.far",
+            "musketeer animation rig/shin.far",
+            "musketeer animation rig/foot.far",
+            "musketeer animation rig/weapon.rifle"
+          ]
+        }
+      }
+    },
+    "musketeer-enemy": {
+      "sourceSha256": "c41498c074cd6eb36557bb0ab914e7bb7477c89acc242d1cde0518260923ee6a",
+      "canonicalSha256": "7a1dd4f2446f504ba705665dd9d504ca0fd4e8790da4731be2880a26731487b5",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                86.78040066326594,
+                56.44498731321784,
+                214.75518145956997,
+                239.73925346229876
+              ],
+              "worldMinimumZ": 0.044999971687794904,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 105.79287665537628,
+                "maxX": 158.66279471546682,
+                "rear": 9.549063038188201,
+                "front": 13.18500172765073
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                86.22163609280142,
+                57.854854420530046,
+                209.89302708420934,
+                239.7392545347438
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 101.28783542867765,
+                "maxX": 158.6627954494013,
+                "rear": 11.486230765668608,
+                "front": 13.185002043242559
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                86.59415363507469,
+                56.853841504966,
+                213.30060636406446,
+                239.73925349996478
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 104.4069674933179,
+                "maxX": 158.6627954494013,
+                "rear": 10.145003977873305,
+                "front": 13.185002043242559
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                87.0103314483058,
+                56.002690403117526,
+                216.38124268956673,
+                239.73925235492726
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 107.38561322074568,
+                "maxX": 158.66279667262438,
+                "rear": 8.864186315079357,
+                "front": 13.185002569228484
+              }
+            }
+          ],
+          "changedTransformCount": 14,
+          "changedTransforms": [
+            "musketeer animation rig/root",
+            "musketeer animation rig/spine",
+            "musketeer animation rig/head",
+            "musketeer animation rig/arm.near",
+            "musketeer animation rig/forearm.near",
+            "musketeer animation rig/hand.near",
+            "musketeer animation rig/arm.far",
+            "musketeer animation rig/forearm.far",
+            "musketeer animation rig/hand.far",
+            "musketeer animation rig/thigh.near",
+            "musketeer animation rig/shin.near",
+            "musketeer animation rig/thigh.far",
+            "musketeer animation rig/shin.far",
+            "musketeer animation rig/weapon.rifle"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                87.13698302864577,
+                55.78373819886468,
+                217.20962916045252,
+                239.73925164270395
+              ],
+              "worldMinimumZ": 0.04499994665384488,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 108.21595987284468,
+                "maxX": 158.662792391342,
+                "rear": 8.507137254676788,
+                "front": 13.185000728277064
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                86.92482714861035,
+                58.830809947468396,
+                212.9662152815976,
+                239.75424406024064
+              ],
+              "worldMinimumZ": 0.04498466342735519,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 97.31004650575062,
+                "maxX": 158.7907810772724,
+                "rear": 13.196680002527232,
+                "front": 13.240035863227137
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                85.9020126908772,
+                63.00093367339457,
+                215.71791669903547,
+                239.79099721700834
+              ],
+              "worldMinimumZ": 0.04497287243689385,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 99.69129812688496,
+                "maxX": 159.12025888985727,
+                "rear": 12.172741805439466,
+                "front": 13.381711322638624
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                84.89408828789783,
+                69.16532063085498,
+                216.85927601588332,
+                239.83971922071447
+              ],
+              "worldMinimumZ": 0.044973948896744886,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 106.94112505753003,
+                "maxX": 164.33821226625702,
+                "rear": 9.055316225262088,
+                "front": 15.625431274490516
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                88.31590624522823,
+                91.51488601387561,
+                211.7630442151006,
+                239.89243258121658
+              ],
+              "worldMinimumZ": 0.044984650910380175,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 108.91107961372248,
+                "maxX": 192.0376755299784,
+                "rear": 8.208235766099333,
+                "front": 27.536200477890713
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                99.99198534643801,
+                144.77882337235414,
+                220.41865025194608,
+                239.9409756073892
+              ],
+              "worldMinimumZ": 0.04499495238081508,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 107.83054402606263,
+                "maxX": 216.25455541930455,
+                "rear": 8.672866068793072,
+                "front": 37.949458830300955
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                102.65495264397123,
+                164.00719539771666,
+                225.95160237738003,
+                239.97645692907503
+              ],
+              "worldMinimumZ": 0.044386863708496094,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 104.25083825365641,
+                "maxX": 218.5829385947086,
+                "rear": 10.212139550927743,
+                "front": 38.95066359572469
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                101.70196565383867,
+                164.41481158431174,
+                225.0491961673548,
+                239.99018390833982
+              ],
+              "worldMinimumZ": 0.024955153465270996,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 104.30096497320869,
+                "maxX": 217.88374796896233,
+                "rear": 10.190585061520261,
+                "front": 38.6500116266538
+              }
+            }
+          ],
+          "changedTransformCount": 16,
+          "changedTransforms": [
+            "musketeer animation rig/root",
+            "musketeer animation rig/spine",
+            "musketeer animation rig/head",
+            "musketeer animation rig/arm.near",
+            "musketeer animation rig/forearm.near",
+            "musketeer animation rig/hand.near",
+            "musketeer animation rig/arm.far",
+            "musketeer animation rig/forearm.far",
+            "musketeer animation rig/hand.far",
+            "musketeer animation rig/thigh.near",
+            "musketeer animation rig/shin.near",
+            "musketeer animation rig/foot.near",
+            "musketeer animation rig/thigh.far",
+            "musketeer animation rig/shin.far",
+            "musketeer animation rig/foot.far",
+            "musketeer animation rig/weapon.rifle"
+          ]
+        }
+      }
+    },
+    "duelist": {
+      "sourceSha256": "e191b50fee4eb32be8cc66e57f0e524811b8212bea1a0897293b10cd485f5b57",
+      "canonicalSha256": "348bead5859aa2ebfa92bd228954f9f4e1ec3ce563fdbd792e0589f3b6a6311e",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                88.44938047683945,
+                56.36914492669848,
+                197.69015259467415,
+                239.73925370128353
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 105.10310061569638,
+                "maxX": 161.2023353864597,
+                "rear": 9.845666735250557,
+                "front": 14.277004216177675
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                87.96293287839808,
+                57.902692647381684,
+                191.9921317659332,
+                239.73925445117317
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 100.6016021573727,
+                "maxX": 161.20233501949247,
+                "rear": 11.781311072329741,
+                "front": 14.27700405838176
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                88.28540981605192,
+                56.815449507442565,
+                195.9721298375507,
+                239.7392503819095
+              ],
+              "worldMinimumZ": 0.04499999672174493,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 103.71743100972647,
+                "maxX": 161.2023353864597,
+                "rear": 10.441504665817618,
+                "front": 14.277004216177675
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                88.65368228356692,
+                55.88287994225186,
+                199.6263372591111,
+                239.739253381468
+              ],
+              "worldMinimumZ": 0.044999971687794904,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 106.69647865903602,
+                "maxX": 161.20233147214458,
+                "rear": 9.160514176614512,
+                "front": 14.277002533022168
+              }
+            }
+          ],
+          "changedTransformCount": 14,
+          "changedTransforms": [
+            "duelist animation rig/root",
+            "duelist animation rig/spine",
+            "duelist animation rig/head",
+            "duelist animation rig/arm.near",
+            "duelist animation rig/forearm.near",
+            "duelist animation rig/hand.near",
+            "duelist animation rig/arm.far",
+            "duelist animation rig/forearm.far",
+            "duelist animation rig/hand.far",
+            "duelist animation rig/thigh.near",
+            "duelist animation rig/shin.near",
+            "duelist animation rig/thigh.far",
+            "duelist animation rig/shin.far",
+            "duelist animation rig/weapon.wrist"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                88.76695669195078,
+                55.63911766372826,
+                200.61944035249735,
+                239.7392538813944
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 107.52755728807197,
+                "maxX": 161.20233147214458,
+                "rear": 8.803150366129051,
+                "front": 14.277002533022168
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                88.69916858253282,
+                58.85928599570792,
+                193.96580556804383,
+                239.75422888231947
+              ],
+              "worldMinimumZ": 0.04498486369895538,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 96.66064099044553,
+                "maxX": 161.3303161214385,
+                "rear": 13.475924374108422,
+                "front": 14.332035932218554
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                87.64216453929839,
+                62.55336761267387,
+                197.37431700321213,
+                239.79090726586014
+              ],
+              "worldMinimumZ": 0.04497404903254498,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 99.0194060598957,
+                "maxX": 161.65966549555856,
+                "rear": 12.461655394244849,
+                "front": 14.47365616309018
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                86.38932926727739,
+                67.64893071741568,
+                206.50139032505786,
+                239.8396409438993
+              ],
+              "worldMinimumZ": 0.044976214469222064,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 108.24741048613214,
+                "maxX": 163.77057168669182,
+                "rear": 8.49361349096318,
+                "front": 15.381345825277483
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                89.36515798734808,
+                88.2890838029376,
+                202.991556218225,
+                239.89241331559464
+              ],
+              "worldMinimumZ": 0.04498629063410675,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 110.43969246499663,
+                "maxX": 192.00717825890405,
+                "rear": 7.550932240051451,
+                "front": 27.52308665132874
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                100.63641078920318,
+                140.0302631129202,
+                220.83233311741145,
+                239.94090570126968
+              ],
+              "worldMinimumZ": 0.044995728433265825,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 110.21396047798885,
+                "maxX": 217.02678863324195,
+                "rear": 7.647996994464795,
+                "front": 38.281519112294035
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                103.24623734453417,
+                158.77264722796568,
+                226.67258228294224,
+                239.97640866014737
+              ],
+              "worldMinimumZ": 0.03654018044471741,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 106.63647240992782,
+                "maxX": 219.62240210255777,
+                "rear": 9.186316863731038,
+                "front": 39.397632904099844
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                102.3007227819844,
+                159.0426424922613,
+                225.72823605735698,
+                239.99018493214038
+              ],
+              "worldMinimumZ": 0.018049657344818115,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 106.69312037848636,
+                "maxX": 218.8819859098644,
+                "rear": 9.161958237250866,
+                "front": 39.07925394124169
+              }
+            }
+          ],
+          "changedTransformCount": 16,
+          "changedTransforms": [
+            "duelist animation rig/root",
+            "duelist animation rig/spine",
+            "duelist animation rig/head",
+            "duelist animation rig/arm.near",
+            "duelist animation rig/forearm.near",
+            "duelist animation rig/hand.near",
+            "duelist animation rig/arm.far",
+            "duelist animation rig/forearm.far",
+            "duelist animation rig/hand.far",
+            "duelist animation rig/thigh.near",
+            "duelist animation rig/shin.near",
+            "duelist animation rig/foot.near",
+            "duelist animation rig/thigh.far",
+            "duelist animation rig/shin.far",
+            "duelist animation rig/foot.far",
+            "duelist animation rig/weapon.wrist"
+          ]
+        }
+      }
+    },
+    "duelist-enemy": {
+      "sourceSha256": "407053a44a37d7a32b6315bdf60820bfce7a8ea7040566eaae0ba316d3a1feb7",
+      "canonicalSha256": "78cacfa8ee48a8b8cc907a6021419cb783ea2ab0991fe62ab8fce1a9755bfc76",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                88.44938047683945,
+                56.36914492669848,
+                197.69015259467415,
+                239.73925370128353
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 105.10310061569638,
+                "maxX": 161.2023353864597,
+                "rear": 9.845666735250557,
+                "front": 14.277004216177675
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                87.96293287839808,
+                57.902692647381684,
+                191.9921317659332,
+                239.73925445117317
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 100.6016021573727,
+                "maxX": 161.20233501949247,
+                "rear": 11.781311072329741,
+                "front": 14.27700405838176
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                88.28540981605192,
+                56.815449507442565,
+                195.9721298375507,
+                239.7392503819095
+              ],
+              "worldMinimumZ": 0.04499999672174493,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 103.71743100972647,
+                "maxX": 161.2023353864597,
+                "rear": 10.441504665817618,
+                "front": 14.277004216177675
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                88.65368228356692,
+                55.88287994225186,
+                199.6263372591111,
+                239.739253381468
+              ],
+              "worldMinimumZ": 0.044999971687794904,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 106.69647865903602,
+                "maxX": 161.20233147214458,
+                "rear": 9.160514176614512,
+                "front": 14.277002533022168
+              }
+            }
+          ],
+          "changedTransformCount": 14,
+          "changedTransforms": [
+            "duelist animation rig/root",
+            "duelist animation rig/spine",
+            "duelist animation rig/head",
+            "duelist animation rig/arm.near",
+            "duelist animation rig/forearm.near",
+            "duelist animation rig/hand.near",
+            "duelist animation rig/arm.far",
+            "duelist animation rig/forearm.far",
+            "duelist animation rig/hand.far",
+            "duelist animation rig/thigh.near",
+            "duelist animation rig/shin.near",
+            "duelist animation rig/thigh.far",
+            "duelist animation rig/shin.far",
+            "duelist animation rig/weapon.wrist"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                88.76695669195078,
+                55.63911766372826,
+                200.61944035249735,
+                239.7392538813944
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 107.52755728807197,
+                "maxX": 161.20233147214458,
+                "rear": 8.803150366129051,
+                "front": 14.277002533022168
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                88.69916858253282,
+                58.85928599570792,
+                193.96580556804383,
+                239.75422888231947
+              ],
+              "worldMinimumZ": 0.04498486369895538,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 96.66064099044553,
+                "maxX": 161.3303161214385,
+                "rear": 13.475924374108422,
+                "front": 14.332035932218554
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                87.64216453929839,
+                62.55336761267387,
+                197.37431700321213,
+                239.79090726586014
+              ],
+              "worldMinimumZ": 0.04497404903254498,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 99.0194060598957,
+                "maxX": 161.65966549555856,
+                "rear": 12.461655394244849,
+                "front": 14.47365616309018
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                86.38932926727739,
+                67.64893071741568,
+                206.50139032505786,
+                239.8396409438993
+              ],
+              "worldMinimumZ": 0.044976214469222064,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 108.24741048613214,
+                "maxX": 163.77057168669182,
+                "rear": 8.49361349096318,
+                "front": 15.381345825277483
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                89.36515798734808,
+                88.2890838029376,
+                202.991556218225,
+                239.89241331559464
+              ],
+              "worldMinimumZ": 0.04498629063410675,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 110.43969246499663,
+                "maxX": 192.00717825890405,
+                "rear": 7.550932240051451,
+                "front": 27.52308665132874
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                100.63641078920318,
+                140.0302631129202,
+                220.83233311741145,
+                239.94090570126968
+              ],
+              "worldMinimumZ": 0.044995728433265825,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 110.21396047798885,
+                "maxX": 217.02678863324195,
+                "rear": 7.647996994464795,
+                "front": 38.281519112294035
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                103.24623734453417,
+                158.77264722796568,
+                226.67258228294224,
+                239.97640866014737
+              ],
+              "worldMinimumZ": 0.03654018044471741,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 106.63647240992782,
+                "maxX": 219.62240210255777,
+                "rear": 9.186316863731038,
+                "front": 39.397632904099844
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                102.3007227819844,
+                159.0426424922613,
+                225.72823605735698,
+                239.99018493214038
+              ],
+              "worldMinimumZ": 0.018049657344818115,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 106.69312037848636,
+                "maxX": 218.8819859098644,
+                "rear": 9.161958237250866,
+                "front": 39.07925394124169
+              }
+            }
+          ],
+          "changedTransformCount": 16,
+          "changedTransforms": [
+            "duelist animation rig/root",
+            "duelist animation rig/spine",
+            "duelist animation rig/head",
+            "duelist animation rig/arm.near",
+            "duelist animation rig/forearm.near",
+            "duelist animation rig/hand.near",
+            "duelist animation rig/arm.far",
+            "duelist animation rig/forearm.far",
+            "duelist animation rig/hand.far",
+            "duelist animation rig/thigh.near",
+            "duelist animation rig/shin.near",
+            "duelist animation rig/foot.near",
+            "duelist animation rig/thigh.far",
+            "duelist animation rig/shin.far",
+            "duelist animation rig/foot.far",
+            "duelist animation rig/weapon.wrist"
+          ]
+        }
+      }
+    },
+    "rifleman": {
+      "sourceSha256": "bf7b309290e5e1b16531abc61289e2d2750e286a975d971a3955b125ff837294",
+      "canonicalSha256": "bf83c0ff1dfaa3d6159c04eab49e6ef6ffab346812d27c1649fc65fbf1536b5b",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                100.44196339432324,
+                77.97268981975554,
+                197.28580232139365,
+                239.73925073636656
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 100.44196339432324,
+                "maxX": 160.11396329457307,
+                "rear": 11.849955740441008,
+                "front": 13.80900421666642
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                97.8429078110064,
+                79.26439105741036,
+                192.28995958086387,
+                239.7392506343282
+              ],
+              "worldMinimumZ": 0.04499993413686987,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 97.8429078110064,
+                "maxX": 160.11396011419242,
+                "rear": 12.967549641267249,
+                "front": 13.809002849102741
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                99.81986716221604,
+                78.34779211620338,
+                195.78032545554083,
+                239.7392537009989
+              ],
+              "worldMinimumZ": 0.04499994665384488,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 99.81986716221604,
+                "maxX": 160.11396402850755,
+                "rear": 12.117457120247101,
+                "front": 13.809004532258248
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                101.16836633885191,
+                77.56884682982897,
+                198.97921327645741,
+                239.73925173895952
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 101.16836633885191,
+                "maxX": 160.11395974722518,
+                "rear": 11.537602474293678,
+                "front": 13.809002691306828
+              }
+            }
+          ],
+          "changedTransformCount": 14,
+          "changedTransforms": [
+            "rifleman animation rig/root",
+            "rifleman animation rig/spine",
+            "rifleman animation rig/head",
+            "rifleman animation rig/arm.near",
+            "rifleman animation rig/forearm.near",
+            "rifleman animation rig/hand.near",
+            "rifleman animation rig/arm.far",
+            "rifleman animation rig/forearm.far",
+            "rifleman animation rig/hand.far",
+            "rifleman animation rig/thigh.near",
+            "rifleman animation rig/shin.near",
+            "rifleman animation rig/thigh.far",
+            "rifleman animation rig/shin.far",
+            "rifleman animation rig/weapon.rifle"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                101.55194573568201,
+                77.36981708027974,
+                199.84644542060758,
+                239.73925391603592
+              ],
+              "worldMinimumZ": 0.04499993413686987,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 101.55194573568201,
+                "maxX": 160.11396476244204,
+                "rear": 11.372663333656735,
+                "front": 13.809004847850076
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                97.2721478218266,
+                78.59518345337978,
+                194.5567433310108,
+                239.75434298577972
+              ],
+              "worldMinimumZ": 0.04498327404312885,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 97.2721478218266,
+                "maxX": 160.2420137532897,
+                "rear": 13.212976436614564,
+                "front": 13.864065913914576
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                97.56716388168729,
+                83.72155670649781,
+                196.59311725190668,
+                239.79106249133213
+              ],
+              "worldMinimumZ": 0.04497217148629318,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 97.56716388168729,
+                "maxX": 160.5715128499619,
+                "rear": 13.086119530874464,
+                "front": 14.005750525483613
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                101.81559247409245,
+                93.33227499342254,
+                200.7511544423536,
+                239.83972024627494
+              ],
+              "worldMinimumZ": 0.04497416168532009,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 101.81559247409245,
+                "maxX": 161.02135267237577,
+                "rear": 11.259295236140245,
+                "front": 14.19918164912158
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                108.84488306519499,
+                116.09142079866683,
+                199.6740166462796,
+                239.89244096049055
+              ],
+              "worldMinimumZ": 0.044984951317780464,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 108.84488306519499,
+                "maxX": 185.70184992424117,
+                "rear": 8.236700281966153,
+                "front": 24.811795467423703
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                109.6613626982034,
+                159.98057914341982,
+                208.46789565672088,
+                239.94100893505322
+              ],
+              "worldMinimumZ": 0.04499527782216539,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 109.6613626982034,
+                "maxX": 208.46789565672088,
+                "rear": 7.885614039772536,
+                "front": 34.60119513238998
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                108.97597381298625,
+                171.29915934365744,
+                210.27837508706403,
+                239.9764975947037
+              ],
+              "worldMinimumZ": 0.03426164388656616,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 108.97597381298625,
+                "maxX": 210.27837508706403,
+                "rear": 8.18033126041591,
+                "front": 35.379701287437534
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                108.574933128253,
+                172.54252144090486,
+                209.57936451981374,
+                239.99018546944845
+              ],
+              "worldMinimumZ": 0.014340639114379883,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 108.574933128253,
+                "maxX": 209.57936451981374,
+                "rear": 8.352778754851213,
+                "front": 35.07912674351991
+              }
+            }
+          ],
+          "changedTransformCount": 16,
+          "changedTransforms": [
+            "rifleman animation rig/root",
+            "rifleman animation rig/spine",
+            "rifleman animation rig/head",
+            "rifleman animation rig/arm.near",
+            "rifleman animation rig/forearm.near",
+            "rifleman animation rig/hand.near",
+            "rifleman animation rig/arm.far",
+            "rifleman animation rig/forearm.far",
+            "rifleman animation rig/hand.far",
+            "rifleman animation rig/thigh.near",
+            "rifleman animation rig/shin.near",
+            "rifleman animation rig/foot.near",
+            "rifleman animation rig/thigh.far",
+            "rifleman animation rig/shin.far",
+            "rifleman animation rig/foot.far",
+            "rifleman animation rig/weapon.rifle"
+          ]
+        }
+      }
+    },
+    "rifleman-enemy": {
+      "sourceSha256": "fab540340f93d6ce3d3e871644db9590023e13c08a5ab0a20a65358334785021",
+      "canonicalSha256": "0a45b7fee29450efe8cbca105d73555e9a27b37bab92a5a5e4119f4c8cc2b14f",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                100.44196339432324,
+                77.97268981975554,
+                197.28580232139365,
+                239.73925073636656
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 100.44196339432324,
+                "maxX": 160.11396329457307,
+                "rear": 11.849955740441008,
+                "front": 13.80900421666642
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                97.8429078110064,
+                79.26439105741036,
+                192.28995958086387,
+                239.7392506343282
+              ],
+              "worldMinimumZ": 0.04499993413686987,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 97.8429078110064,
+                "maxX": 160.11396011419242,
+                "rear": 12.967549641267249,
+                "front": 13.809002849102741
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                99.81986716221604,
+                78.34779211620338,
+                195.78032545554083,
+                239.7392537009989
+              ],
+              "worldMinimumZ": 0.04499994665384488,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 99.81986716221604,
+                "maxX": 160.11396402850755,
+                "rear": 12.117457120247101,
+                "front": 13.809004532258248
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                101.16836633885191,
+                77.56884682982897,
+                198.97921327645741,
+                239.73925173895952
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 101.16836633885191,
+                "maxX": 160.11395974722518,
+                "rear": 11.537602474293678,
+                "front": 13.809002691306828
+              }
+            }
+          ],
+          "changedTransformCount": 14,
+          "changedTransforms": [
+            "rifleman animation rig/root",
+            "rifleman animation rig/spine",
+            "rifleman animation rig/head",
+            "rifleman animation rig/arm.near",
+            "rifleman animation rig/forearm.near",
+            "rifleman animation rig/hand.near",
+            "rifleman animation rig/arm.far",
+            "rifleman animation rig/forearm.far",
+            "rifleman animation rig/hand.far",
+            "rifleman animation rig/thigh.near",
+            "rifleman animation rig/shin.near",
+            "rifleman animation rig/thigh.far",
+            "rifleman animation rig/shin.far",
+            "rifleman animation rig/weapon.rifle"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                101.55194573568201,
+                77.36981708027974,
+                199.84644542060758,
+                239.73925391603592
+              ],
+              "worldMinimumZ": 0.04499993413686987,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 101.55194573568201,
+                "maxX": 160.11396476244204,
+                "rear": 11.372663333656735,
+                "front": 13.809004847850076
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                97.2721478218266,
+                78.59518345337978,
+                194.5567433310108,
+                239.75434298577972
+              ],
+              "worldMinimumZ": 0.04498327404312885,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 97.2721478218266,
+                "maxX": 160.2420137532897,
+                "rear": 13.212976436614564,
+                "front": 13.864065913914576
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                97.56716388168729,
+                83.72155670649781,
+                196.59311725190668,
+                239.79106249133213
+              ],
+              "worldMinimumZ": 0.04497217148629318,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 97.56716388168729,
+                "maxX": 160.5715128499619,
+                "rear": 13.086119530874464,
+                "front": 14.005750525483613
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                101.81559247409245,
+                93.33227499342254,
+                200.7511544423536,
+                239.83972024627494
+              ],
+              "worldMinimumZ": 0.04497416168532009,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 101.81559247409245,
+                "maxX": 161.02135267237577,
+                "rear": 11.259295236140245,
+                "front": 14.19918164912158
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                108.84488306519499,
+                116.09142079866683,
+                199.6740166462796,
+                239.89244096049055
+              ],
+              "worldMinimumZ": 0.044984951317780464,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 108.84488306519499,
+                "maxX": 185.70184992424117,
+                "rear": 8.236700281966153,
+                "front": 24.811795467423703
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                109.6613626982034,
+                159.98057914341982,
+                208.46789565672088,
+                239.94100893505322
+              ],
+              "worldMinimumZ": 0.04499527782216539,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 109.6613626982034,
+                "maxX": 208.46789565672088,
+                "rear": 7.885614039772536,
+                "front": 34.60119513238998
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                108.97597381298625,
+                171.29915934365744,
+                210.27837508706403,
+                239.9764975947037
+              ],
+              "worldMinimumZ": 0.03426164388656616,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 108.97597381298625,
+                "maxX": 210.27837508706403,
+                "rear": 8.18033126041591,
+                "front": 35.379701287437534
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                108.574933128253,
+                172.54252144090486,
+                209.57936451981374,
+                239.99018546944845
+              ],
+              "worldMinimumZ": 0.014340639114379883,
+              "lowestObject": "Leg binding.003",
+              "body": {
+                "minX": 108.574933128253,
+                "maxX": 209.57936451981374,
+                "rear": 8.352778754851213,
+                "front": 35.07912674351991
+              }
+            }
+          ],
+          "changedTransformCount": 16,
+          "changedTransforms": [
+            "rifleman animation rig/root",
+            "rifleman animation rig/spine",
+            "rifleman animation rig/head",
+            "rifleman animation rig/arm.near",
+            "rifleman animation rig/forearm.near",
+            "rifleman animation rig/hand.near",
+            "rifleman animation rig/arm.far",
+            "rifleman animation rig/forearm.far",
+            "rifleman animation rig/hand.far",
+            "rifleman animation rig/thigh.near",
+            "rifleman animation rig/shin.near",
+            "rifleman animation rig/foot.near",
+            "rifleman animation rig/thigh.far",
+            "rifleman animation rig/shin.far",
+            "rifleman animation rig/foot.far",
+            "rifleman animation rig/weapon.rifle"
+          ]
+        }
+      }
+    },
+    "grenadier": {
+      "sourceSha256": "12edce3a10c14fb61a6b3005cd13ced630d7524b6f7bc9c2cc28d26a0cd79c40",
+      "canonicalSha256": "bcd8352069b2b209dd7c7dde7ab7f8697f78bb66f81fe6cce09bd410fa214365",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                100.59921280906565,
+                77.94732418326095,
+                159.5911204642333,
+                239.73925607825652
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 100.59921280906565,
+                "maxX": 158.30000067469336,
+                "rear": 11.782338492101772,
+                "front": 13.029000290118146
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                98.3732564107861,
+                79.31722575962058,
+                158.30000568991022,
+                239.7392556858485
+              ],
+              "worldMinimumZ": 0.044999971687794904,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 98.3732564107861,
+                "maxX": 158.30000568991022,
+                "rear": 12.739499743361977,
+                "front": 13.029002446661396
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                100.0642942463719,
+                78.35318491360849,
+                158.79886366557432,
+                239.7392544387726
+              ],
+              "worldMinimumZ": 0.04499999672174493,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 100.0642942463719,
+                "maxX": 158.3000017755951,
+                "rear": 12.012353474060083,
+                "front": 13.02900076350589
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                101.22146561377804,
+                77.49774648664422,
+                160.49419467072792,
+                239.7392556509223
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 101.22146561377804,
+                "maxX": 158.30000532294298,
+                "rear": 11.514769786075444,
+                "front": 13.029002288865481
+              }
+            }
+          ],
+          "changedTransformCount": 15,
+          "changedTransforms": [
+            "grenadier animation rig/root",
+            "grenadier animation rig/spine",
+            "grenadier animation rig/head",
+            "grenadier animation rig/arm.near",
+            "grenadier animation rig/forearm.near",
+            "grenadier animation rig/hand.near",
+            "grenadier animation rig/arm.far",
+            "grenadier animation rig/forearm.far",
+            "grenadier animation rig/hand.far",
+            "grenadier animation rig/thigh.near",
+            "grenadier animation rig/shin.near",
+            "grenadier animation rig/thigh.far",
+            "grenadier animation rig/shin.far",
+            "grenadier animation rig/weapon.grenade",
+            "grenadier animation rig/grenade.pin"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                101.54908400435488,
+                77.27040720025633,
+                160.96191670365832,
+                239.73925715070158
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 101.54908400435488,
+                "maxX": 158.30000728010054,
+                "rear": 11.3738938781274,
+                "front": 13.029003130443234
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                97.00943073325948,
+                78.59954415663299,
+                158.427965874733,
+                239.7542004761522
+              ],
+              "worldMinimumZ": 0.04498527675913078,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 97.00943073325948,
+                "maxX": 158.427965874733,
+                "rear": 13.325944784698423,
+                "front": 13.084025326135185
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                97.29284280591787,
+                83.70298517706797,
+                158.75743854977964,
+                239.7909728102345
+              ],
+              "worldMinimumZ": 0.04497290998781889,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 97.29284280591787,
+                "maxX": 158.75743854977964,
+                "rear": 13.204077593455315,
+                "front": 13.225698576405243
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                101.77587942297578,
+                93.124444327968,
+                160.09373065071833,
+                239.8397357784605
+              ],
+              "worldMinimumZ": 0.04497391134581985,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 101.77587942297578,
+                "maxX": 159.20732069573182,
+                "rear": 11.276371848120416,
+                "front": 13.419147899164685
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                109.12626837734763,
+                115.51651728599114,
+                185.29037143592416,
+                239.89244084428861
+              ],
+              "worldMinimumZ": 0.04498463839340516,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 109.12626837734763,
+                "maxX": 185.29037143592416,
+                "rear": 8.11570459774052,
+                "front": 24.634859717447387
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                109.94147476683065,
+                159.10564413792082,
+                208.4551921017031,
+                239.9409603739203
+              ],
+              "worldMinimumZ": 0.04499500244871513,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 109.94147476683065,
+                "maxX": 208.4551921017031,
+                "rear": 7.76516585026282,
+                "front": 34.59573260373233
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                109.27579175975441,
+                170.7770894349655,
+                210.36103990586878,
+                241.80230402771477
+              ],
+              "worldMinimumZ": 0.03833423317381346,
+              "lowestObject": "Segmented grenade",
+              "body": {
+                "minX": 109.27579175975441,
+                "maxX": 210.36103990586878,
+                "rear": 8.051409543305603,
+                "front": 35.415247159523574
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                108.87724324116449,
+                172.029609045624,
+                209.64540899144208,
+                243.22285093864753
+              ],
+              "worldMinimumZ": 0.016935774808928272,
+              "lowestObject": "Segmented grenade",
+              "body": {
+                "minX": 108.87724324116449,
+                "maxX": 209.64540899144208,
+                "rear": 8.222785406299268,
+                "front": 35.107525866320096
+              }
+            }
+          ],
+          "changedTransformCount": 17,
+          "changedTransforms": [
+            "grenadier animation rig/root",
+            "grenadier animation rig/spine",
+            "grenadier animation rig/head",
+            "grenadier animation rig/arm.near",
+            "grenadier animation rig/forearm.near",
+            "grenadier animation rig/hand.near",
+            "grenadier animation rig/arm.far",
+            "grenadier animation rig/forearm.far",
+            "grenadier animation rig/hand.far",
+            "grenadier animation rig/thigh.near",
+            "grenadier animation rig/shin.near",
+            "grenadier animation rig/foot.near",
+            "grenadier animation rig/thigh.far",
+            "grenadier animation rig/shin.far",
+            "grenadier animation rig/foot.far",
+            "grenadier animation rig/weapon.grenade",
+            "grenadier animation rig/grenade.pin"
+          ]
+        }
+      }
+    },
+    "grenadier-enemy": {
+      "sourceSha256": "72e77f7ed261f92607fc49dc7f2b749561131a5f16f9694440a1eb58a2bb8e1f",
+      "canonicalSha256": "fa418ed28e10c3cc102971e3db2a3ba1eef2af219dc07089b685b031a16c743a",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                100.59921280906565,
+                77.94732418326095,
+                159.5911204642333,
+                239.73925607825652
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 100.59921280906565,
+                "maxX": 158.30000067469336,
+                "rear": 11.782338492101772,
+                "front": 13.029000290118146
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                98.3732564107861,
+                79.31722575962058,
+                158.30000568991022,
+                239.7392556858485
+              ],
+              "worldMinimumZ": 0.044999971687794904,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 98.3732564107861,
+                "maxX": 158.30000568991022,
+                "rear": 12.739499743361977,
+                "front": 13.029002446661396
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                100.0642942463719,
+                78.35318491360849,
+                158.79886366557432,
+                239.7392544387726
+              ],
+              "worldMinimumZ": 0.04499999672174493,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 100.0642942463719,
+                "maxX": 158.3000017755951,
+                "rear": 12.012353474060083,
+                "front": 13.02900076350589
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                101.22146561377804,
+                77.49774648664422,
+                160.49419467072792,
+                239.7392556509223
+              ],
+              "worldMinimumZ": 0.044999984204769916,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 101.22146561377804,
+                "maxX": 158.30000532294298,
+                "rear": 11.514769786075444,
+                "front": 13.029002288865481
+              }
+            }
+          ],
+          "changedTransformCount": 15,
+          "changedTransforms": [
+            "grenadier animation rig/root",
+            "grenadier animation rig/spine",
+            "grenadier animation rig/head",
+            "grenadier animation rig/arm.near",
+            "grenadier animation rig/forearm.near",
+            "grenadier animation rig/hand.near",
+            "grenadier animation rig/arm.far",
+            "grenadier animation rig/forearm.far",
+            "grenadier animation rig/hand.far",
+            "grenadier animation rig/thigh.near",
+            "grenadier animation rig/shin.near",
+            "grenadier animation rig/thigh.far",
+            "grenadier animation rig/shin.far",
+            "grenadier animation rig/weapon.grenade",
+            "grenadier animation rig/grenade.pin"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                101.54908400435488,
+                77.27040720025633,
+                160.96191670365832,
+                239.73925715070158
+              ],
+              "worldMinimumZ": 0.04499995917081989,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 101.54908400435488,
+                "maxX": 158.30000728010054,
+                "rear": 11.3738938781274,
+                "front": 13.029003130443234
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                97.00943073325948,
+                78.59954415663299,
+                158.427965874733,
+                239.7542004761522
+              ],
+              "worldMinimumZ": 0.04498527675913078,
+              "lowestObject": "Leather boot",
+              "body": {
+                "minX": 97.00943073325948,
+                "maxX": 158.427965874733,
+                "rear": 13.325944784698423,
+                "front": 13.084025326135185
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                97.29284280591787,
+                83.70298517706797,
+                158.75743854977964,
+                239.7909728102345
+              ],
+              "worldMinimumZ": 0.04497290998781889,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 97.29284280591787,
+                "maxX": 158.75743854977964,
+                "rear": 13.204077593455315,
+                "front": 13.225698576405243
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                101.77587942297578,
+                93.124444327968,
+                160.09373065071833,
+                239.8397357784605
+              ],
+              "worldMinimumZ": 0.04497391134581985,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 101.77587942297578,
+                "maxX": 159.20732069573182,
+                "rear": 11.276371848120416,
+                "front": 13.419147899164685
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                109.12626837734763,
+                115.51651728599114,
+                185.29037143592416,
+                239.89244084428861
+              ],
+              "worldMinimumZ": 0.04498463839340516,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 109.12626837734763,
+                "maxX": 185.29037143592416,
+                "rear": 8.11570459774052,
+                "front": 24.634859717447387
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                109.94147476683065,
+                159.10564413792082,
+                208.4551921017031,
+                239.9409603739203
+              ],
+              "worldMinimumZ": 0.04499500244871513,
+              "lowestObject": "Leather boot.001",
+              "body": {
+                "minX": 109.94147476683065,
+                "maxX": 208.4551921017031,
+                "rear": 7.76516585026282,
+                "front": 34.59573260373233
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                109.27579175975441,
+                170.7770894349655,
+                210.36103990586878,
+                241.80230402771477
+              ],
+              "worldMinimumZ": 0.03833423317381346,
+              "lowestObject": "Segmented grenade",
+              "body": {
+                "minX": 109.27579175975441,
+                "maxX": 210.36103990586878,
+                "rear": 8.051409543305603,
+                "front": 35.415247159523574
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                108.87724324116449,
+                172.029609045624,
+                209.64540899144208,
+                243.22285093864753
+              ],
+              "worldMinimumZ": 0.016935774808928272,
+              "lowestObject": "Segmented grenade",
+              "body": {
+                "minX": 108.87724324116449,
+                "maxX": 209.64540899144208,
+                "rear": 8.222785406299268,
+                "front": 35.107525866320096
+              }
+            }
+          ],
+          "changedTransformCount": 17,
+          "changedTransforms": [
+            "grenadier animation rig/root",
+            "grenadier animation rig/spine",
+            "grenadier animation rig/head",
+            "grenadier animation rig/arm.near",
+            "grenadier animation rig/forearm.near",
+            "grenadier animation rig/hand.near",
+            "grenadier animation rig/arm.far",
+            "grenadier animation rig/forearm.far",
+            "grenadier animation rig/hand.far",
+            "grenadier animation rig/thigh.near",
+            "grenadier animation rig/shin.near",
+            "grenadier animation rig/foot.near",
+            "grenadier animation rig/thigh.far",
+            "grenadier animation rig/shin.far",
+            "grenadier animation rig/foot.far",
+            "grenadier animation rig/weapon.grenade",
+            "grenadier animation rig/grenade.pin"
+          ]
+        }
+      }
+    },
+    "super-heavy": {
+      "sourceSha256": "1d866f958f00312bdeeb354c0f2b7cc08ae1e4259e38d7ece92e1a518c42cdce",
+      "canonicalSha256": "68811d164121adf2a692371ea085f7d2430fce03a43d1a54fcbf33d3c4969625",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                86.43887678119737,
+                90.2858008843607,
+                230.04302129254643,
+                244.6836990148588
+              ],
+              "worldMinimumZ": 0.019999884068965912,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 92.76184199247245,
+                "maxX": 164.67641367269061,
+                "rear": 20.0857500642907,
+                "front": 20.90555579343365
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                83.13870123559482,
+                91.4840842233047,
+                226.9344898135398,
+                244.68370088001564
+              ],
+              "worldMinimumZ": 0.01999993622303009,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 89.75023594966024,
+                "maxX": 165.64839495482556,
+                "rear": 21.802365508693665,
+                "front": 21.45958512425057
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                85.41223941442641,
+                90.63180223445227,
+                229.13282112055344,
+                244.68369939751722
+              ],
+              "worldMinimumZ": 0.019999928772449493,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 92.17938605947074,
+                "maxX": 165.002036209351,
+                "rear": 20.417749946101676,
+                "front": 21.091160639330063
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                87.662188304946,
+                89.9127686027573,
+                231.0386063078538,
+                244.6836982736096
+              ],
+              "worldMinimumZ": 0.019999932497739792,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 93.44526821903492,
+                "maxX": 164.26692475446453,
+                "rear": 19.696197115150095,
+                "front": 20.67214711004478
+              }
+            }
+          ],
+          "changedTransformCount": 14,
+          "changedTransforms": [
+            "super-heavy animation rig/root",
+            "super-heavy animation rig/spine",
+            "super-heavy animation rig/head",
+            "super-heavy animation rig/arm.near",
+            "super-heavy animation rig/forearm.near",
+            "super-heavy animation rig/hand.near",
+            "super-heavy animation rig/arm.far",
+            "super-heavy animation rig/forearm.far",
+            "super-heavy animation rig/hand.far",
+            "super-heavy animation rig/weapon.wrist",
+            "super-heavy animation rig/thigh.near",
+            "super-heavy animation rig/shin.near",
+            "super-heavy animation rig/thigh.far",
+            "super-heavy animation rig/shin.far"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                88.31642316154048,
+                89.7286566556181,
+                231.53619806640677,
+                244.68369856183813
+              ],
+              "worldMinimumZ": 0.019999943673610687,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 93.8075382166412,
+                "maxX": 164.0363613814461,
+                "rear": 19.48970321651451,
+                "front": 20.54072598742428
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                83.02355315601145,
+                90.19880585883638,
+                229.0693969209135,
+                244.6964611915779
+              ],
+              "worldMinimumZ": 0.01793251559138298,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 90.00309912037301,
+                "maxX": 164.93426613182191,
+                "rear": 21.658233501387382,
+                "front": 21.05253169513849
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                83.41654116549526,
+                92.49008579290535,
+                230.80877721988713,
+                244.72917931289294
+              ],
+              "worldMinimumZ": 0.013311430811882019,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 90.36780147831087,
+                "maxX": 166.33233335483965,
+                "rear": 21.450353157362805,
+                "front": 21.849430012258598
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                90.76246747277528,
+                97.69023005711836,
+                236.450206228272,
+                244.77341876459877
+              ],
+              "worldMinimumZ": 0.008677676320075989,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 93.74197737460781,
+                "maxX": 167.2188435683288,
+                "rear": 19.527072896473545,
+                "front": 22.35474083394741
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                100.53134801832994,
+                111.44878504948898,
+                234.38689362784885,
+                244.82135699485616
+              ],
+              "worldMinimumZ": 0.004954978823661804,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 100.53134801832994,
+                "maxX": 182.51371112840002,
+                "rear": 15.657131629551936,
+                "front": 31.072815343188008
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                99.37547592513238,
+                134.44696931429095,
+                220.59008441330502,
+                244.8652447150772
+              ],
+              "worldMinimumZ": 0.00311434268951416,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 99.37547592513238,
+                "maxX": 202.9596738031753,
+                "rear": 16.315978722674544,
+                "front": 42.72701406780991
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                98.52997230469964,
+                138.65589361277853,
+                204.81724216522275,
+                244.89735588508563
+              ],
+              "worldMinimumZ": 0.0030584484338760376,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 98.52997230469964,
+                "maxX": 204.81724216522275,
+                "rear": 16.797915786321205,
+                "front": 43.785828034176966
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                98.20174829630287,
+                135.87158384944996,
+                204.11387199502792,
+                244.90984741772888
+              ],
+              "worldMinimumZ": 0.0033302605152130127,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 98.20174829630287,
+                "maxX": 204.11387199502792,
+                "rear": 16.985003471107365,
+                "front": 43.38490703716591
+              }
+            }
+          ],
+          "changedTransformCount": 16,
+          "changedTransforms": [
+            "super-heavy animation rig/root",
+            "super-heavy animation rig/spine",
+            "super-heavy animation rig/head",
+            "super-heavy animation rig/arm.near",
+            "super-heavy animation rig/forearm.near",
+            "super-heavy animation rig/hand.near",
+            "super-heavy animation rig/arm.far",
+            "super-heavy animation rig/forearm.far",
+            "super-heavy animation rig/hand.far",
+            "super-heavy animation rig/weapon.wrist",
+            "super-heavy animation rig/thigh.near",
+            "super-heavy animation rig/shin.near",
+            "super-heavy animation rig/foot.near",
+            "super-heavy animation rig/thigh.far",
+            "super-heavy animation rig/shin.far",
+            "super-heavy animation rig/foot.far"
+          ]
+        }
+      }
+    },
+    "super-heavy-enemy": {
+      "sourceSha256": "626c65b91af9ef8a851791dd5275822b53712a9c445c3885d64e35f8c6454755",
+      "canonicalSha256": "41110e4e0bd8c71686b7d276e843cc1ecbdbfc6b18ae728c210d49299768ce10",
+      "geometryBindingsPreserved": true,
+      "cameraPreserved": true,
+      "originalActionBindingsPreserved": true,
+      "clips": {
+        "hit": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                86.43887678119737,
+                90.2858008843607,
+                230.04302129254643,
+                244.6836990148588
+              ],
+              "worldMinimumZ": 0.019999884068965912,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 92.76184199247245,
+                "maxX": 164.67641367269061,
+                "rear": 20.0857500642907,
+                "front": 20.90555579343365
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                83.13870123559482,
+                91.4840842233047,
+                226.9344898135398,
+                244.68370088001564
+              ],
+              "worldMinimumZ": 0.01999993622303009,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 89.75023594966024,
+                "maxX": 165.64839495482556,
+                "rear": 21.802365508693665,
+                "front": 21.45958512425057
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                85.41223941442641,
+                90.63180223445227,
+                229.13282112055344,
+                244.68369939751722
+              ],
+              "worldMinimumZ": 0.019999928772449493,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 92.17938605947074,
+                "maxX": 165.002036209351,
+                "rear": 20.417749946101676,
+                "front": 21.091160639330063
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                87.662188304946,
+                89.9127686027573,
+                231.0386063078538,
+                244.6836982736096
+              ],
+              "worldMinimumZ": 0.019999932497739792,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 93.44526821903492,
+                "maxX": 164.26692475446453,
+                "rear": 19.696197115150095,
+                "front": 20.67214711004478
+              }
+            }
+          ],
+          "changedTransformCount": 14,
+          "changedTransforms": [
+            "super-heavy animation rig/root",
+            "super-heavy animation rig/spine",
+            "super-heavy animation rig/head",
+            "super-heavy animation rig/arm.near",
+            "super-heavy animation rig/forearm.near",
+            "super-heavy animation rig/hand.near",
+            "super-heavy animation rig/arm.far",
+            "super-heavy animation rig/forearm.far",
+            "super-heavy animation rig/hand.far",
+            "super-heavy animation rig/weapon.wrist",
+            "super-heavy animation rig/thigh.near",
+            "super-heavy animation rig/shin.near",
+            "super-heavy animation rig/thigh.far",
+            "super-heavy animation rig/shin.far"
+          ]
+        },
+        "death": {
+          "frames": [
+            {
+              "frame": 0,
+              "projectedBounds": [
+                88.31642316154048,
+                89.7286566556181,
+                231.53619806640677,
+                244.68369856183813
+              ],
+              "worldMinimumZ": 0.019999943673610687,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 93.8075382166412,
+                "maxX": 164.0363613814461,
+                "rear": 19.48970321651451,
+                "front": 20.54072598742428
+              }
+            },
+            {
+              "frame": 1,
+              "projectedBounds": [
+                83.02355315601145,
+                90.19880585883638,
+                229.0693969209135,
+                244.6964611915779
+              ],
+              "worldMinimumZ": 0.01793251559138298,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 90.00309912037301,
+                "maxX": 164.93426613182191,
+                "rear": 21.658233501387382,
+                "front": 21.05253169513849
+              }
+            },
+            {
+              "frame": 2,
+              "projectedBounds": [
+                83.41654116549526,
+                92.49008579290535,
+                230.80877721988713,
+                244.72917931289294
+              ],
+              "worldMinimumZ": 0.013311430811882019,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 90.36780147831087,
+                "maxX": 166.33233335483965,
+                "rear": 21.450353157362805,
+                "front": 21.849430012258598
+              }
+            },
+            {
+              "frame": 3,
+              "projectedBounds": [
+                90.76246747277528,
+                97.69023005711836,
+                236.450206228272,
+                244.77341876459877
+              ],
+              "worldMinimumZ": 0.008677676320075989,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 93.74197737460781,
+                "maxX": 167.2188435683288,
+                "rear": 19.527072896473545,
+                "front": 22.35474083394741
+              }
+            },
+            {
+              "frame": 4,
+              "projectedBounds": [
+                100.53134801832994,
+                111.44878504948898,
+                234.38689362784885,
+                244.82135699485616
+              ],
+              "worldMinimumZ": 0.004954978823661804,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 100.53134801832994,
+                "maxX": 182.51371112840002,
+                "rear": 15.657131629551936,
+                "front": 31.072815343188008
+              }
+            },
+            {
+              "frame": 5,
+              "projectedBounds": [
+                99.37547592513238,
+                134.44696931429095,
+                220.59008441330502,
+                244.8652447150772
+              ],
+              "worldMinimumZ": 0.00311434268951416,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 99.37547592513238,
+                "maxX": 202.9596738031753,
+                "rear": 16.315978722674544,
+                "front": 42.72701406780991
+              }
+            },
+            {
+              "frame": 6,
+              "projectedBounds": [
+                98.52997230469964,
+                138.65589361277853,
+                204.81724216522275,
+                244.89735588508563
+              ],
+              "worldMinimumZ": 0.0030584484338760376,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 98.52997230469964,
+                "maxX": 204.81724216522275,
+                "rear": 16.797915786321205,
+                "front": 43.785828034176966
+              }
+            },
+            {
+              "frame": 7,
+              "projectedBounds": [
+                98.20174829630287,
+                135.87158384944996,
+                204.11387199502792,
+                244.90984741772888
+              ],
+              "worldMinimumZ": 0.0033302605152130127,
+              "lowestObject": "Titan broad planted outsole.001",
+              "body": {
+                "minX": 98.20174829630287,
+                "maxX": 204.11387199502792,
+                "rear": 16.985003471107365,
+                "front": 43.38490703716591
+              }
+            }
+          ],
+          "changedTransformCount": 16,
+          "changedTransforms": [
+            "super-heavy animation rig/root",
+            "super-heavy animation rig/spine",
+            "super-heavy animation rig/head",
+            "super-heavy animation rig/arm.near",
+            "super-heavy animation rig/forearm.near",
+            "super-heavy animation rig/hand.near",
+            "super-heavy animation rig/arm.far",
+            "super-heavy animation rig/forearm.far",
+            "super-heavy animation rig/hand.far",
+            "super-heavy animation rig/weapon.wrist",
+            "super-heavy animation rig/thigh.near",
+            "super-heavy animation rig/shin.near",
+            "super-heavy animation rig/foot.near",
+            "super-heavy animation rig/thigh.far",
+            "super-heavy animation rig/shin.far",
+            "super-heavy animation rig/foot.far"
+          ]
+        }
+      }
+    }
+  },
+  "errors": []
+}

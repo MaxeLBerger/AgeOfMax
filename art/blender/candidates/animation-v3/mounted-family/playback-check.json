@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "errors": [],
+  "videos": [
+    {
+      "file": "knight/motion-comparison.webm",
+      "presented": 461,
+      "wraps": 1,
+      "previous": 0.000137,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.003539,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "knight-enemy/motion-comparison.webm",
+      "presented": 401,
+      "wraps": 1,
+      "previous": 0.000139,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.003485,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "cavalry/motion-comparison.webm",
+      "presented": 464,
+      "wraps": 1,
+      "previous": 0.000103,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.003425,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "cavalry-enemy/motion-comparison.webm",
+      "presented": 426,
+      "wraps": 1,
+      "previous": 0.000037,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.002992,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "dino-rider/motion-comparison.webm",
+      "presented": 400,
+      "wraps": 1,
+      "previous": 0.000073,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.003623,
+      "paused": false,
+      "error": null
+    },
+    {
+      "file": "dino-rider-enemy/motion-comparison.webm",
+      "presented": 463,
+      "wraps": 1,
+      "previous": 0.00004,
+      "width": 640,
+      "height": 336,
+      "duration": 2.52,
+      "currentTime": 0.003292,
+      "paused": false,
+      "error": null
+    }
+  ],
+  "inspectedContactTimeSeconds": 1.72,
+  "productionChanged": false
+}

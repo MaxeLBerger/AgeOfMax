@@ -1,0 +1,41 @@
+{
+  "unit": "duelist",
+  "team": "player",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-duelist.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-duelist.blend",
+  "sourceSha256": "348bead5859aa2ebfa92bd228954f9f4e1ec3ce563fdbd792e0589f3b6a6311e",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-duelist.blend",
+  "sha256": "e191b50fee4eb32be8cc66e57f0e524811b8212bea1a0897293b10cd485f5b57",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "duelist animation rig": "Melee duelist / walk / duelist animation rig",
+      "Weapon muzzle / runtime socket": "Melee duelist / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "duelist animation rig": "Melee duelist / attack / duelist animation rig",
+      "Weapon muzzle / runtime socket": "Melee duelist / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "duelist animation rig": "Reaction duelist / hit / duelist animation rig"
+    },
+    "death": {
+      "duelist animation rig": "Reaction duelist / death / duelist animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

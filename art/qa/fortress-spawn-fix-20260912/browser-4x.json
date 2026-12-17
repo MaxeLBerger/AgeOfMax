@@ -1,0 +1,90 @@
+{
+  "setup": "Technical siege positions and starting gold; normal HP, damage, paid recruitment, real browser physics and time thereafter.",
+  "speed": 4,
+  "records": [
+    {
+      "side": "player",
+      "buys": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "goldBefore": 1000,
+      "goldAfter": 655,
+      "normalUnitPrice": 115,
+      "defenderCount": 3,
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "startPositions": [
+        105,
+        105,
+        105
+      ],
+      "attackerStartX": 193,
+      "attackerAfterRecruitX": 193,
+      "queuedOrders": 0,
+      "minColliderGap": 0,
+      "minBodyLeft": 49.483333333333334,
+      "maxBodyRight": 149.84583333333336,
+      "samples": 62,
+      "attackerDamage": 60,
+      "defenderDamage": [
+        22,
+        0,
+        0
+      ],
+      "finalPositions": [
+        105.48333333333333,
+        105.72500000000001,
+        105.84583333333335
+      ],
+      "simulationMs": 804.4400000000006
+    },
+    {
+      "side": "enemy",
+      "buys": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "goldBefore": 885,
+      "goldAfter": 885,
+      "normalUnitPrice": 115,
+      "defenderCount": 3,
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "startPositions": [
+        1175,
+        1175,
+        1175
+      ],
+      "attackerStartX": 1087,
+      "attackerAfterRecruitX": 1087,
+      "queuedOrders": 0,
+      "minColliderGap": 0,
+      "minBodyLeft": 1131,
+      "maxBodyRight": 1231,
+      "samples": 70,
+      "attackerDamage": 86,
+      "defenderDamage": [
+        0,
+        20,
+        0
+      ],
+      "finalPositions": [
+        1175,
+        1175,
+        1175
+      ],
+      "simulationMs": 800.1200000000018
+    }
+  ]
+}

@@ -123,12 +123,13 @@ await edit('vite.config.ts',text=>{
 });
 
 await edit('e2e/check-assets.ts',text=>{
- text=replace(text,"import { resolve } from 'node:path';","import { resolve } from 'node:path';\nimport { parseGaitMetadata } from '../src/game/unitAnimation';");
+ text=replace(text,"import { resolve } from 'node:path';","import { resolve } from 'node:path';\nimport { createRequire } from 'node:module';");
+ text=replace(text,'/** Do not launch',"/** Execute the game's actual validator through CommonJS so Node QA needs no JSON import attributes. */\nfunction loadRuntimeGaitValidator(): (input: unknown) => unknown {\n  const helper = resolve('src/game/unitAnimation.ts');\n  const helperRequire = createRequire(helper);\n  const ts = helperRequire('typescript') as typeof import('typescript');\n  const compiled = ts.transpileModule(readFileSync(helper, 'utf8'), {\n    fileName: helper, reportDiagnostics: true,\n    compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS, esModuleInterop: true },\n  });\n  if (compiled.diagnostics?.some(item => item.category === ts.DiagnosticCategory.Error)) {\n    throw new Error('The runtime gait validator cannot transpile for browser QA.');\n  }\n  const loaded = { exports: {} as { parseGaitMetadata?: (input: unknown) => unknown } };\n  new Function('require', 'module', 'exports', compiled.outputText)(helperRequire, loaded, loaded.exports);\n  const parseGaitMetadata = loaded.exports.parseGaitMetadata;\n  if (typeof parseGaitMetadata !== 'function') throw new Error('The runtime gait validator export is missing.');\n  return parseGaitMetadata;\n}\n\n"+'/** Do not launch');
  text=replace(text,"    'weapon-sockets.json',","    'weapon-sockets.json', 'gait-metadata.json',");
  text=replace(text,'? [2048, 256]','? [4096, 256]');
  text=replace(text,'sockets[id].length !== 8','sockets[id].length !== 16');
  text=replace(text,'must contain eight finite','must contain sixteen finite');
- text=replace(text,"  const sockets = JSON.parse(","  parseGaitMetadata(JSON.parse(readFileSync(resolve('public/assets/reborn/gait-metadata.json'), 'utf8')));\n  const sockets = JSON.parse(");
+ text=replace(text,"  const sockets = JSON.parse(","  loadRuntimeGaitValidator()(JSON.parse(readFileSync(resolve('public/assets/reborn/gait-metadata.json'), 'utf8')));\n  const sockets = JSON.parse(");
  return text;
 });
 await edit('e2e/menus-assets.spec.ts',text=>{
@@ -137,6 +138,12 @@ await edit('e2e/menus-assets.spec.ts',text=>{
  text=replace(text,'.toHaveLength(8)','.toHaveLength(16)',2);
  text=replace(text,"      sockets: game.cache.json.get('weapon-sockets'),","      sockets: game.cache.json.get('weapon-sockets'),\n      gaits: game.registry.get('unit-gaits'),");
  text=replace(text,'  expect(state.failed).toEqual([]);','  expect(state.failed).toEqual([]);\n  expect(Object.keys(state.gaits.units).sort()).toEqual(units.map(unit => unit.id).sort());\n  expect(state.gaits.contactFrame).toBe(12);');
+ return text;
+});
+await edit('src/__tests__/battleGameplay.test.ts',text=>{
+ text=replace(text,"Scenes: { Events: { SHUTDOWN: 'shutdown' } }","Scenes: { Events: { SHUTDOWN: 'shutdown', POST_UPDATE: 'postupdate' } }");
+ text=replace(text,'  const events = new EventEmitter();','  const events = new EventEmitter();\n  battle.events = new EventEmitter();');
+ text=replace(text,"  it('removes only its own UI subscriptions during restart, preserving UI listeners', () => {\n    const { battle, events } = harness();\n    const listener = jest.fn(); events.on('spawnUnit', listener);\n    battle.listenToUIEvents();\n    expect(events.listenerCount('spawnUnit')).toBe(2);\n    battle.shutdownBattle();\n    expect(events.listenerCount('spawnUnit')).toBe(1);\n    battle.listenToUIEvents();\n    expect(events.listenerCount('spawnUnit')).toBe(2);\n  });","  it('removes only its own UI and presentation listeners during restart', () => {\n    const { battle, events } = harness();\n    const listener = jest.fn(); events.on('spawnUnit', listener);\n    const otherPresentation = jest.fn();\n    battle.events.on('postupdate', battle.updateUnitPresentation);\n    battle.events.on('postupdate', otherPresentation);\n    battle.listenToUIEvents();\n    expect(events.listenerCount('spawnUnit')).toBe(2);\n    battle.events.emit('postupdate');\n    expect(battle.updateUnitPresentation).toHaveBeenCalledTimes(1);\n    battle.shutdownBattle();\n    expect(events.listeners('spawnUnit')).toEqual([listener]);\n    expect(battle.events.listeners('postupdate')).toEqual([otherPresentation]);\n    battle.events.emit('postupdate');\n    expect(battle.updateUnitPresentation).toHaveBeenCalledTimes(1);\n    expect(otherPresentation).toHaveBeenCalledTimes(2);\n    battle.listenToUIEvents();\n    battle.events.on('postupdate', battle.updateUnitPresentation);\n    expect(events.listenerCount('spawnUnit')).toBe(2);\n    expect(battle.events.listenerCount('postupdate')).toBe(2);\n    battle.shutdownBattle();\n    expect(events.listeners('spawnUnit')).toEqual([listener]);\n    expect(battle.events.listeners('postupdate')).toEqual([otherPresentation]);\n  });");
  return text;
 });
 await edit('src/__tests__/projectilePresentation.test.ts',text=>{

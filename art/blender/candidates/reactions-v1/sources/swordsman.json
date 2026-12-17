@@ -1,0 +1,41 @@
+{
+  "unit": "swordsman",
+  "team": "player",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-swordsman.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-swordsman.blend",
+  "sourceSha256": "63704929c0267eee4ab770a794bdc1afc22b67ff83e6eaab873b9f11f055f097",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-swordsman.blend",
+  "sha256": "17f70991daf8a553c3bb8339657a79428743b264268ac3ef5bce4696c3f644ec",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "swordsman animation rig": "Melee swordsman / walk / swordsman animation rig",
+      "Weapon muzzle / runtime socket": "Melee swordsman / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "swordsman animation rig": "Melee swordsman / attack / swordsman animation rig",
+      "Weapon muzzle / runtime socket": "Melee swordsman / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "swordsman animation rig": "Reaction swordsman / hit / swordsman animation rig"
+    },
+    "death": {
+      "swordsman animation rig": "Reaction swordsman / death / swordsman animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

@@ -1,0 +1,455 @@
+{
+  "at": "2026-09-12T14:26:11.908Z",
+  "status": "passed",
+  "package": ".cache/continuation-20260912/package",
+  "stagedBuildSource": "art/blender/candidates/animation-v3/runtime-stage/art/qa/animation-integration-20260912/static-qa.json",
+  "files": 74,
+  "bytes": 26623369,
+  "identicalToTestedStage": true,
+  "checks": [
+    {
+      "file": "assets/index-4csPTfjq.js",
+      "bytes": 1618771,
+      "sha256": "9f70a0f6c5b36806502ba37821cab284323d77635fc50c52c732c83166655242",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/backgrounds/castle.png",
+      "bytes": 1840608,
+      "sha256": "885f431c77ecd44f0493f908c186f339dd86abb267d7b36145f22957f7908efe",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/backgrounds/future.png",
+      "bytes": 1860461,
+      "sha256": "a996b5c56821a60b48b33e25746bbabf769dd8d7af25d824b7ecf206752cfa39",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/backgrounds/modern.png",
+      "bytes": 1861801,
+      "sha256": "c9c3a4d85f95ea39ac716c9669c10ee717d8785370dd41747e8462314441e8f8",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/backgrounds/renaissance.png",
+      "bytes": 1863622,
+      "sha256": "f425856159a807538728c2f0869f237f60539081ca94c8cbf27731d21c46ab09",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/backgrounds/stone.png",
+      "bytes": 1839104,
+      "sha256": "4f6a38d257a0c1076f01b5ea5ebe7f19f9fed97d00c7bb0b053bf98453435fe4",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/bases-enemy/castle.png",
+      "bytes": 300262,
+      "sha256": "76c1e8b12b216b33142a4c87a4dac90cf6f8fdad9c382518df644b674f610951",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/bases-enemy/future.png",
+      "bytes": 251610,
+      "sha256": "3bea07602c9d3b3199afd3c4577c398be17d19809cff0a081899f71e8b3f0aa4",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/bases-enemy/modern.png",
+      "bytes": 272416,
+      "sha256": "f492da37a9a49ed21e67b44fae0c5b8bfa6183ab0b833f1c6df13b04ace16ac9",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/bases-enemy/renaissance.png",
+      "bytes": 293346,
+      "sha256": "38a3dbf134dcc0ff42e428a7790489c471fb6ee0ffd5f278d09dbce69bf35403",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/bases-enemy/stone.png",
+      "bytes": 273288,
+      "sha256": "5e789a0263643d4f662543e513c8ec319c10416d68e089b7c9da4596c62f7205",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/bases/castle.png",
+      "bytes": 299072,
+      "sha256": "35468a334b49c100c8a30d07f87935d3f1c9be7892000b54ca46882a3a963ca6",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/bases/future.png",
+      "bytes": 248586,
+      "sha256": "f510f4f712d6330a7444f82abd89681d072eaa706fabe908a60be4d9ea545955",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/bases/modern.png",
+      "bytes": 272030,
+      "sha256": "92431e33bd6b7ff77c27ae8fe3289a8c43956e78fb4d102aa3e094786d14ddd4",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/bases/renaissance.png",
+      "bytes": 290477,
+      "sha256": "cea185ea4edbfaf1d9877a982100f950771f7ca16f59309260f874c070537313",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/bases/stone.png",
+      "bytes": 273545,
+      "sha256": "424e64aa4220a74d5a22fd8552ed9bad55d0bb675d537624d8e3f437813c21f4",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/gait-metadata.json",
+      "bytes": 6442,
+      "sha256": "2697da8e4963b9208c665c5322c010784dc6d8a3548df225081a868f3fa57f2d",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/castle-1.png",
+      "bytes": 71162,
+      "sha256": "04f1fe0041d5094634c1a986f5968397f020f5be12e1efc701e599335b5fa25b",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/castle-2.png",
+      "bytes": 42881,
+      "sha256": "035f4d1e973a6be02d4dee399658af795bbfe00ee1c8d7638f61234422ccdd74",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/castle-3.png",
+      "bytes": 55748,
+      "sha256": "20850b94fccd60997ae0a13ec45962770329715cc57f6e4ede907ab9d743bf7e",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/future-1.png",
+      "bytes": 42760,
+      "sha256": "38686b322f085358a6ed3d536fb3043976689ce93f1de446257f0e1e09287962",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/future-2.png",
+      "bytes": 43582,
+      "sha256": "8d794eebb4d6490958d252f4b5ef0a93a504177bd2c6d0d352fa3224ddf84a39",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/future-3.png",
+      "bytes": 48031,
+      "sha256": "fc84f51009091ac6b431d67b829040dee902e154fe7c0d0d397139a3bf88be43",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/modern-1.png",
+      "bytes": 43814,
+      "sha256": "d1d4d47525f677c5a2b7a03e389a85e41b18e93d91552a7a53325f847f58d89a",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/modern-2.png",
+      "bytes": 44065,
+      "sha256": "a130eaa430fbf64fcd5a29c882abe35515778facedd8e6762f2203bfd0cf998c",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/modern-3.png",
+      "bytes": 46201,
+      "sha256": "615750767bdf931728ee7182f94ab5e99d500405a1b08af0f04c8b0cbf84bab0",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/renaissance-1.png",
+      "bytes": 40545,
+      "sha256": "25c97ddc13272f1696b06dec2f3301a07dd14ff99f3f96c37d56588aa8498f4b",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/renaissance-2.png",
+      "bytes": 74325,
+      "sha256": "6697ff88ab44658e0e56a6f469d71ca357dc750be0128cc578c9e5626bab2ee1",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/renaissance-3.png",
+      "bytes": 64655,
+      "sha256": "3236a2c203d01cfb9b698df0c4ab2d88d88fa428d467efb9ea73431567d59c13",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/stone-1.png",
+      "bytes": 46869,
+      "sha256": "954c508549d1e111b356c41be85d763f03097665ca2c22cd0762e741dd4f5bc4",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/stone-2.png",
+      "bytes": 48269,
+      "sha256": "0fa10c747070148926fc9474ceff9c6eed24da55dc1291400e8ce8b10e5ee602",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/towers/stone-3.png",
+      "bytes": 65336,
+      "sha256": "201c6750a5f5fae14f0826c222f10f0a66dd0081c4de8bb03758d69ac1e588c1",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/archer.png",
+      "bytes": 279536,
+      "sha256": "5e0e1f72e4a07926e01f0e813962cc578e4e13a2a5e0c5b3244da1417538fb37",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/ballista.png",
+      "bytes": 253858,
+      "sha256": "51be96d76b8cf26c9498587215dcd03e546e6d8e3a41adf369c8e5bd96f7b852",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/cannon.png",
+      "bytes": 181583,
+      "sha256": "9b81a0895551a7acd716d470dadbd38750792a762713989ab6b8f78ab8a70af6",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/cavalry.png",
+      "bytes": 356513,
+      "sha256": "fbb58a230cff20edff72e0da77775689bce14a988279e79dea110f868d910439",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/clubman.png",
+      "bytes": 279866,
+      "sha256": "eef80f4f779f70a75acf649d62cdd86b27f1e074102c023845e44aaa90441bf9",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/dino-rider.png",
+      "bytes": 353758,
+      "sha256": "e07afefe6a07219d6def6d7f9afe197226af10292f5d2a01efda1fb17998c44b",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/duelist.png",
+      "bytes": 295652,
+      "sha256": "77ee46a41713627c4465480f923cd1f72be4cede7cee38698f7c637f63690f8e",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/grenadier.png",
+      "bytes": 252581,
+      "sha256": "77b69fbd9db8fac41dec40c5b2516dc26b06b551470293539f0cc84579d4481e",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/knight.png",
+      "bytes": 339226,
+      "sha256": "4e4cc2617d878a5c275b48a9f3f152690984bc876736aab9052b6ee9b6352548",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/laser-soldier.png",
+      "bytes": 297982,
+      "sha256": "220bdc26b7d03b7c4ff35c964a6a83115a5821c907559acfaa976c6ea5bef320",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/mech.png",
+      "bytes": 291805,
+      "sha256": "fe9a3a083475d62463a9162277a554e07b8d9943c90dc4d212566ead06617254",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/musketeer.png",
+      "bytes": 314326,
+      "sha256": "a1ec2d7103e7688a8fec66ad0a3e0d508f8d2fd29d9c73a187c0c51325b33ccb",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/plasma-trooper.png",
+      "bytes": 321364,
+      "sha256": "4bd8f6fc18b8dbf92666a0e8c302437f08471eea2c515fe59119001574198bb1",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/rifleman.png",
+      "bytes": 289876,
+      "sha256": "25f0a781de01b5e2cb4e495f8e128823153311e795d588e4132f06ee8993ddc6",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/slinger.png",
+      "bytes": 253793,
+      "sha256": "ffb19f4f9ed8b51a01e126b2ea7acffce4346a51cf223dd86b8c1b07eef26a67",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/sniper.png",
+      "bytes": 354298,
+      "sha256": "989c2d21c0aceddd91b815698b1855ee2725e880ceb0925bfcf697e3fc67b08a",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/spearman.png",
+      "bytes": 302836,
+      "sha256": "14eb0e2cba2bcb2239d0e9b566f748557754d5945f9e407bdb2a67783a570bc9",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/super-heavy.png",
+      "bytes": 454823,
+      "sha256": "df7a8dc0ffb112f7aebdcb4ed67480027262a1e58c4e250ecfcd4cf86baad982",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/swordsman.png",
+      "bytes": 328148,
+      "sha256": "fe3889becaa2a5e02db6074ef5f1964d6e7d504d280387cfcaed9d3900beef27",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units-enemy/tank.png",
+      "bytes": 263543,
+      "sha256": "290f4a37cb446743f596dd24d38319b15f0a4aeedddc5706ad4eb85be05c3437",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/archer.png",
+      "bytes": 281960,
+      "sha256": "15ea6cd515233c00c238f3b59638670f0fbecc1a3edf570cc09937ede85ddc95",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/ballista.png",
+      "bytes": 254452,
+      "sha256": "386c8cc57fab121f8d6740079cc9465fd75bbc12fc9ae45f78141cd8369da2d6",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/cannon.png",
+      "bytes": 181867,
+      "sha256": "524692431535b84f6abe58b8400e49e2a049bed773b987cb15008e636df56d3f",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/cavalry.png",
+      "bytes": 358156,
+      "sha256": "3f104c35591951181f5f6e368b723e1e6f585b9df160ba36f85fdf9b38252664",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/clubman.png",
+      "bytes": 281266,
+      "sha256": "476ab667ae297a7c2331aca425f597003553c43bf896d0a3a98063923b8ec273",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/dino-rider.png",
+      "bytes": 353644,
+      "sha256": "c005208aab8594de0f471c1e9dab2696954b88abb4f8babb8e29315db1f11d6d",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/duelist.png",
+      "bytes": 297826,
+      "sha256": "28e5eb0442ed34bd6d7740c665c9cf2fffef448193d13cbca7a66e0c9a9dfb36",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/grenadier.png",
+      "bytes": 255961,
+      "sha256": "73649e8b6b5999f857df63ccf3ed6b5cd41c3acd084f6ea77e875bf650889745",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/knight.png",
+      "bytes": 339475,
+      "sha256": "cf8623622707f75cf8d6889c1fe89c1272a4905850134dc00edf26a0bef110be",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/laser-soldier.png",
+      "bytes": 298061,
+      "sha256": "83052af3e033c739ee03beebf91d15d95099b23b8145be5b7455ee8c53a242cf",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/mech.png",
+      "bytes": 291429,
+      "sha256": "120896279ad0e3efca69eac48a9dee5402879cb933d23309bf36819827cc8789",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/musketeer.png",
+      "bytes": 320960,
+      "sha256": "ea1aa708b7f86f84a9b2b34f7a11b1614ef2ca910462deefe81604c443894f84",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/plasma-trooper.png",
+      "bytes": 320453,
+      "sha256": "efeec6bd7f9c73042923a7aa02cf02a38eeb9076c8894a2ffc32d74bd88a00fb",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/rifleman.png",
+      "bytes": 293250,
+      "sha256": "a6b3064555facc2c21c22fa93fd22e6882f021b06957a56b676f56e84006e4da",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/slinger.png",
+      "bytes": 254479,
+      "sha256": "3f8dc1b3bd55fcaf3cf8825baca3519555b0912d361dc2e655139b9335dba16e",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/sniper.png",
+      "bytes": 354454,
+      "sha256": "eebb5060fa0c3a3ddc428eadc86392a3b5bff1a9920988e6fc14fc5ed31a5a88",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/spearman.png",
+      "bytes": 305653,
+      "sha256": "2428c3d0be10fa65b675c5baf122593550cb1809d62fc7e3e441eff927f5c662",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/super-heavy.png",
+      "bytes": 454339,
+      "sha256": "9b054815a5c9408cd5e4c52aff1b568171c1e532c7a789cb659c985be57b6d9f",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/swordsman.png",
+      "bytes": 331722,
+      "sha256": "900492e70995eb94a3f4549fd33ac67760d034f3c8a9a14ebaf67fd2d7206aec",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/units/tank.png",
+      "bytes": 266977,
+      "sha256": "6f97a7626efa38274056f4729e025a432e71e421754f666120ae38669024e8cc",
+      "identical": true
+    },
+    {
+      "file": "assets/reborn/weapon-sockets.json",
+      "bytes": 15044,
+      "sha256": "69542fcad200832da5679339e75996d39646c4782cd020c5847cfeed37ad801d",
+      "identical": true
+    },
+    {
+      "file": "index.html",
+      "bytes": 2890,
+      "sha256": "82fec45ba868f924115234044b0558b4d28c3d3cb1816166f15359bb0b145922",
+      "identical": true
+    }
+  ]
+}

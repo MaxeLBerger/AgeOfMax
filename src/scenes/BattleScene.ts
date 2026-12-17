@@ -17,14 +17,23 @@ import { GoldFeedbackSystem } from '../utils/GoldFeedbackSystem';
 import { SoundEffectsManager } from '../utils/SoundEffectsManager';
 import { MusicManager } from '../utils/MusicManager';
 import { BattleEffects } from '../game/BattleEffects';
+import { UnitReactions } from '../game/UnitReactions';
 import { muzzlePoint, unitTargetHeight, projectileTexture, type WeaponSockets } from '../game/projectilePresentation';
 import { turretNames } from '../ui/catalog';
-import { loadGameSettings, saveGameSettings } from '../ui/theme';
+import { formatSeconds, loadGameSettings, saveGameSettings } from '../ui/theme';
 import { consumeKeyboardEvent } from '../ui/keyboard';
+import { isPortraitBlocked, watchPortraitBlock } from '../ui/viewportGuard';
 import { UnitSelectionSystem } from '../utils/UnitSelectionSystem';
 import { ARMY_LIMIT, BASE_HP, DIFFICULTY, FORTRESS_GUN, EPOCH_INCOME, INITIAL_PREPARE_MS, type Difficulty, WAVE_ASSAULT_MS, WAVE_RESPITE_MS, canAttack, damageAgainst, enemyEpochAt, segmentHitFraction, unitRole, FORMATION_OFFSETS, formationGap, segmentBoxHitFraction } from '../game/combatRules';
 import { KillStreakManager } from '../utils/KillStreakManager';
 import { planEnemyWave, type EnemyWavePlan } from '../game/enemyWaves';
+import { BODY_CLEARANCE, bodyExtents, bodySeparation, meleeReach, unitBody, type UnitSide } from '../game/unitBody';
+import type { TurretAccessState } from '../ui/battleAccess';
+import { UNIT_ANIMATION_LAYOUT, advanceWalkPhase, attackFrameAt, resetWalkPhase, scaledCycleDistance,
+  settledWalkPhase, walkFrameAtPhase, type GaitMetadata, type WalkPhaseState } from '../game/unitAnimation';
+
+// Every battlefield label uses the same face as the HUD; Phaser's default is a monospace fallback.
+const UI_FONT = 'Segoe UI, Arial, sans-serif';
 
 // Lane configuration constants
 const LANE_Y = 500; // Ganz unten am Boden der Basen
@@ -84,6 +93,8 @@ interface GameUnit extends Phaser.Physics.Arcade.Sprite {
 export class BattleScene extends Phaser.Scene {
   private gameOver: boolean = false;
   private effects?: BattleEffects;
+  private reactions?: UnitReactions;
+  private gaitMetadata!: GaitMetadata;
   private playerBase!: Base;
   private enemyBase!: Base;
   private projectiles!: Phaser.Physics.Arcade.Group;
@@ -115,6 +126,11 @@ export class BattleScene extends Phaser.Scene {
   private wavePlan?: EnemyWavePlan;
   private lastStatusAt = -1000;
   private kills = 0;
+  /** Income and bounty of the running battle; a tower refund is returned money, not earnings. */
+  private goldEarned = 0;
+  private recruitedUnits = 0;
+  private recruitBlocks: number[] = [];
+  private stopViewportWatch?: () => void;
   private uiSubscriptions: Array<{ event: string; callback: (...args: any[]) => void }> = [];
 
   // Feedback Systems
@@ -162,6 +178,7 @@ export class BattleScene extends Phaser.Scene {
 
   // Turret references
   private turretMenuContainer?: Phaser.GameObjects.Container;
+  private turretMenuSlot?: { row: number; col: number };
   private turretRangeGraphics?: Phaser.GameObjects.Graphics;
   private turretDragPreview?: Phaser.GameObjects.Sprite;
   private draggedTurretData?: TurretType;
@@ -175,6 +192,8 @@ export class BattleScene extends Phaser.Scene {
     
     // Reset state properties to ensure clean restarts
     this.gameOver = false;
+    this.turretMenuSlot = undefined;
+    this.gaitMetadata = this.registry.get('unit-gaits') as GaitMetadata;
     this.xp = 0;
     this.simulationSpeed = 1;
     this.currentEpochIndex = 0;
@@ -191,6 +210,9 @@ export class BattleScene extends Phaser.Scene {
     this.wavePlan = undefined;
     this.lastStatusAt = -1000;
     this.kills = 0;
+    this.goldEarned = 0;
+    this.recruitedUnits = 0;
+    this.recruitBlocks = [];
     this.selectedTurretIndex = -1;
     this.turretGrid = [];
     this.turretMenuContainer = undefined;
@@ -242,6 +264,7 @@ export class BattleScene extends Phaser.Scene {
     this.turretRangeGraphics.setDepth(1450);
     this.setupPools();
     this.effects = new BattleEffects(this);
+    this.reactions = new UnitReactions(this);
     this.setupColliders();
     this.listenToUIEvents();
     this.syncInitialStateToUI();
@@ -319,7 +342,14 @@ export class BattleScene extends Phaser.Scene {
       this.time.delayedCall(2000, () => notif.destroy());
     });
     
+    // Arcade writes Body movement back to Sprite.x during its earlier POST_UPDATE listener.
+    this.events.on(Phaser.Scenes.Events.POST_UPDATE, this.updateUnitPresentation, this);
+    this.game.events.on(Phaser.Core.Events.HIDDEN, this.handleGameHidden, this);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, this.shutdownBattle, this);
+    this.stopViewportWatch?.();
+    this.stopViewportWatch = watchPortraitBlock(() => {
+      if (!this.gameOver && !this.paused) this.setPaused(true);
+    });
   }
 
   private syncInitialStateToUI(): void {
@@ -340,6 +370,7 @@ export class BattleScene extends Phaser.Scene {
     uiScene.events.emit('updatePaused', this.paused);
     uiScene.events.emit('updateEpochReady', canAdvanceEpoch(this.xp, this.getCurrentEpoch()));
     this.emitBattleStatus();
+    this.emitTurretAccess();
     
     // Create kill streak UI element (top-center)
     this.add.text(640, 30, '', {
@@ -479,7 +510,8 @@ export class BattleScene extends Phaser.Scene {
         const x = TURRET_GRID_START_X + col * TURRET_CELL_SIZE;
         const y = TURRET_GRID_START_Y + row * TURRET_CELL_SIZE;
         this.add.ellipse(x, y, 72, 16, 0x292f28, 0.28).setStrokeStyle(1, 0xc4b88f, 0.5).setDepth(3);
-        this.add.text(x, y + 13, `BAUPLATZ ${col + 1}`, { fontFamily: 'Segoe UI, sans-serif', fontSize: '8px', color: '#d0c3a2' }).setOrigin(0.5).setAlpha(0.8).setDepth(3);
+        this.add.text(x, y + 13, `BAUPLATZ ${col + 1} [${col + 4}]`, { fontFamily: UI_FONT, fontSize: '9px', color: '#ddd2b4' })
+          .setOrigin(0.5).setAlpha(0.9).setDepth(3);
         
         // Create visual grid slot highlight (hidden by default)
         const gridVisual = this.add.rectangle(x, y, TURRET_CELL_SIZE - 4, TURRET_CELL_SIZE - 4);
@@ -594,12 +626,18 @@ export class BattleScene extends Phaser.Scene {
       ui.events.on(event, callback);
       this.uiSubscriptions.push({ event, callback });
     };
-    const active = () => !this.gameOver && !this.paused;
+    const active = () => !this.gameOver && !this.paused && !isPortraitBlocked();
     on('spawnUnit', (unitId: string) => {
       const data = this.unitsDatabase.find(unit => unit.id === unitId && unit.epoch === this.getCurrentEpoch().id);
       if (active() && data) this.spawnUnitByData('player', data);
     });
     on('selectTurret', (index: number) => { if (active()) this.selectTurretType(index); });
+    on('closeTurretMenu', () => this.closeTurretMenu());
+    on('activateTurretSlot', (index: number) => {
+      if (active() && Number.isInteger(index) && index >= 0 && index < TURRET_GRID_COLS) this.onTurretSlotClick(0, index);
+    });
+    on('turretMenuAction', (action: 'upgrade' | 'sell' | 'close') => this.performTurretMenuAction(action));
+    on('requestTurretAccess', () => this.emitTurretAccess());
     on('useRainingRocks', () => { if (active()) this.useRainingRocks(); });
     on('useArtilleryStrike', () => { if (active()) this.useArtilleryStrike(); });
     on('startTurretDrag', (index: number) => { if (active()) this.onStartTurretDrag(index); });
@@ -611,10 +649,16 @@ export class BattleScene extends Phaser.Scene {
   }
 
   private shutdownBattle(): void {
+    this.events.off(Phaser.Scenes.Events.POST_UPDATE, this.updateUnitPresentation, this);
+    this.game.events.off(Phaser.Core.Events.HIDDEN, this.handleGameHidden, this);
+    this.stopViewportWatch?.();
+    this.stopViewportWatch = undefined;
     const ui = this.scene.get('UIScene');
     this.uiSubscriptions.forEach(({ event, callback }) => ui.events.off(event, callback));
     this.uiSubscriptions = [];
     this.music?.stop();
+    this.reactions?.destroy();
+    this.reactions = undefined;
     this.effects?.destroy();
     this.effects = undefined;
     this.soundEffects?.stopAll();
@@ -624,12 +668,20 @@ export class BattleScene extends Phaser.Scene {
   }
 
   private setPaused(paused: boolean): void {
-    if (this.gameOver) return;
+    if (this.gameOver || (!paused && isPortraitBlocked())) return;
     this.paused = paused;
+    // Nothing stays open behind the pause screen and reappears on resume.
+    if (paused) this.closeTurretMenu();
     this.time.timeScale = paused ? 0 : this.simulationSpeed;
     this.tweens.timeScale = paused ? 0 : this.simulationSpeed;
     if (paused) this.physics.pause(); else this.physics.resume();
+    this.soundEffects?.setPaused(paused);
+    this.music?.setPaused(paused);
     this.scene.get('UIScene').events.emit('updatePaused', paused);
+  }
+
+  private handleGameHidden(): void {
+    if (!this.gameOver && !this.paused) this.setPaused(true);
   }
 
   private selectedTurretIndex: number = -1;
@@ -699,8 +751,9 @@ export class BattleScene extends Phaser.Scene {
         this.placeTurret(slotInfo.row, slotInfo.col, this.draggedTurretData);
         this.addGold(-this.draggedTurretData.goldCost);
       } else {
-        const uiScene = this.scene.get('UIScene');
-        uiScene.events.emit('turretPlacementFailed', 'Not enough gold!');
+        const missing = Math.ceil(this.draggedTurretData.goldCost - this.gold);
+        this.scene.get('UIScene')?.events.emit('turretPlacementFailed',
+          `Für ${turretNames[this.draggedTurretData.id] || this.draggedTurretData.name} fehlen ${missing} Gold.`);
       }
     }
 
@@ -793,7 +846,8 @@ export class BattleScene extends Phaser.Scene {
 
   private onTurretSlotClick(row: number, col: number): void {
     if (this.gameOver || this.paused) return;
-    const slot = this.turretGrid[row][col];
+    const slot = this.turretGrid[row]?.[col];
+    if (!slot) return;
 
     if (this.selectedTurretIndex >= 0) {
       this.closeTurretMenu();
@@ -806,8 +860,9 @@ export class BattleScene extends Phaser.Scene {
       if (!turretData) return;
 
       if (this.gold < turretData.goldCost) {
-        const uiScene = this.scene.get('UIScene');
-        uiScene.events.emit('turretPlacementFailed', 'Not enough gold!');
+        const missing = Math.ceil(turretData.goldCost - this.gold);
+        this.scene.get('UIScene')?.events.emit('turretPlacementFailed',
+          `Für ${turretNames[turretData.id] || turretData.name} fehlen ${missing} Gold.`);
         return;
       }
 
@@ -846,6 +901,10 @@ export class BattleScene extends Phaser.Scene {
       slot.levelText = undefined;
     }
     
+    // Replace the standing "choose a building site" instruction with the result of the order.
+    this.scene.get('UIScene')?.events.emit('purchaseCompleted');
+    this.scene.get('UIScene')?.events.emit('feedback', `${turretNames[turretData.id] || turretData.name} gebaut.`);
+    this.emitTurretAccess();
     console.log(`Placed ${turretData.name} at (${row}, ${col}) - Range: ${turretData.range}`);
   }
 
@@ -857,30 +916,27 @@ export class BattleScene extends Phaser.Scene {
     const turretData = slot.turretData;
     const lvl = slot.level || 1;
 
-    const upgradeLvl2Cost = Math.round(turretData.goldCost * 0.6);
-    const upgradeLvl3Cost = Math.round(turretData.goldCost * 0.8);
-    let totalInvested = turretData.goldCost;
-    if (lvl >= 2) totalInvested += upgradeLvl2Cost;
-    if (lvl >= 3) totalInvested += upgradeLvl3Cost;
-    const sellRefund = Math.round(totalInvested * 0.7);
+    const prices = this.turretPrices(slot);
+    const sellRefund = prices.sellRefund, upgradeCost = prices.upgradeCost ?? 0;
+    this.turretMenuSlot = { row, col };
 
-    const upgradeCost = lvl === 1 ? upgradeLvl2Cost : (lvl === 2 ? upgradeLvl3Cost : 0);
-
-    const menuWidth = 240;
-    const menuHeight = 135;
-    const menuX = Phaser.Math.Clamp(slot.x, 140, 1140);
+    const menuWidth = 300;
+    const menuHeight = 152;
+    const menuX = Phaser.Math.Clamp(slot.x, menuWidth / 2 + 12, 1280 - menuWidth / 2 - 12);
     const menuY = Math.max(menuHeight / 2 + 90, slot.y - 128);
 
     this.turretMenuContainer = this.add.container(menuX, menuY);
     this.turretMenuContainer.setDepth(3000);
 
-    const bg = this.add.rectangle(0, 0, menuWidth, menuHeight, 0x101f2a, 0.95);
+    // The panel swallows its own clicks so only a click outside dismisses it.
+    const bg = this.add.rectangle(0, 0, menuWidth, menuHeight, 0x101f2a, 0.96).setInteractive();
     bg.setStrokeStyle(2, 0xc9a66a, 1.0);
     this.turretMenuContainer.add(bg);
 
-    const title = this.add.text(0, -menuHeight / 2 + 20, `${turretNames[turretData.id] || turretData.name} · Stufe ${lvl}`, {
-      fontSize: '14px',
-      color: '#ffd700',
+    const title = this.add.text(0, -menuHeight / 2 + 22, `${turretNames[turretData.id] || turretData.name}  ·  Stufe ${lvl}`, {
+      fontFamily: UI_FONT,
+      fontSize: '15px',
+      color: '#e6c58b',
       fontStyle: 'bold'
     }).setOrigin(0.5);
     this.turretMenuContainer.add(title);
@@ -888,33 +944,38 @@ export class BattleScene extends Phaser.Scene {
     const currentDmg = this.getTurretDamage(slot);
     const currentRange = this.getTurretRange(slot);
     const currentSpeed = this.getTurretAttackSpeed(slot);
-    
-    let statsStr = `Schaden ${currentDmg} · Reichweite ${currentRange} · ${currentSpeed.toFixed(1)}s`;
+
+    let statsStr = `${currentDmg} Schaden  ·  ${currentRange} Reichweite  ·  alle ${formatSeconds(currentSpeed)} s`;
     if (lvl < 3) {
       const nextLvlSlot = { ...slot, level: lvl + 1 };
       const nextDmg = this.getTurretDamage(nextLvlSlot);
       const nextRange = this.getTurretRange(nextLvlSlot);
       const nextSpeed = this.getTurretAttackSpeed(nextLvlSlot);
-      statsStr += `\nNächste Stufe: Schaden +${nextDmg - currentDmg} · Reichweite +${nextRange - currentRange} · Takt -${(currentSpeed - nextSpeed).toFixed(1)}s`;
+      statsStr += `\nNächste Stufe: +${nextDmg - currentDmg} Schaden · +${nextRange - currentRange} Reichweite`
+        + `\n${formatSeconds(currentSpeed - nextSpeed)} s schnellerer Takt`;
     } else {
-      statsStr += `\nHÖCHSTE STUFE`;
+      statsStr += '\nHöchste Stufe erreicht';
     }
 
-    const statsText = this.add.text(0, -10, statsStr, {
+    // The upgrade line is long: wrap it inside the panel instead of letting it run off the screen.
+    const statsText = this.add.text(0, -6, statsStr, {
+      fontFamily: UI_FONT,
       fontSize: '11px',
-      color: '#ffffff',
+      color: '#c3d0cf',
       align: 'center',
-      lineSpacing: 4
+      lineSpacing: 5,
+      wordWrap: { width: menuWidth - 34 }
     }).setOrigin(0.5);
     this.turretMenuContainer.add(statsText);
 
-    const btnY = menuHeight / 2 - 25;
-    
-    const upgradeBtn = this.add.rectangle(-60, btnY, 100, 26, 0x222222);
+    const btnY = menuHeight / 2 - 26;
+
+    const upgradeBtn = this.add.rectangle(-73, btnY, 132, 30, 0x222222).setName('turret-upgrade');
     upgradeBtn.setStrokeStyle(1.5, 0x86bcb0, 0.8);
-    const upgradeText = this.add.text(-60, btnY, lvl < 3 ? `Ausbau · ${upgradeCost} G` : 'Maximum', {
+    const upgradeText = this.add.text(-73, btnY, lvl < 3 ? `Ausbau  ·  ${upgradeCost} Gold` : 'Höchste Stufe', {
+      fontFamily: UI_FONT,
       fontSize: '11px',
-      color: lvl < 3 ? '#2ecc71' : '#888888',
+      color: lvl < 3 ? '#92c9b7' : '#7f8c8a',
       fontStyle: 'bold'
     }).setOrigin(0.5);
 
@@ -923,7 +984,7 @@ export class BattleScene extends Phaser.Scene {
         const affordable = this.gold >= upgradeCost;
         upgradeBtn.setFillStyle(affordable ? 0x35564e : 0x222222, 0.4)
           .setStrokeStyle(1.5, affordable ? 0x86bcb0 : 0x555555, affordable ? 0.8 : 0.5);
-        upgradeText.setColor(affordable ? '#92c9b7' : '#666666');
+        upgradeText.setColor(affordable ? '#92c9b7' : '#6f7e7c');
         if (affordable) upgradeBtn.setInteractive({ useHandCursor: true });
         else upgradeBtn.disableInteractive();
       };
@@ -934,37 +995,37 @@ export class BattleScene extends Phaser.Scene {
       refreshUpgrade();
       upgradeBtn.on('pointerover', () => { if (this.gold >= upgradeCost) upgradeBtn.setFillStyle(0x86bcb0, 0.6); });
       upgradeBtn.on('pointerout', refreshUpgrade);
-      upgradeBtn.on('pointerdown', () => this.upgradeTurret(slot, row, col, upgradeCost));
+      upgradeBtn.on('pointerdown', () => this.performTurretMenuAction('upgrade'));
     } else {
       upgradeBtn.setStrokeStyle(1.5, 0x555555, 0.5);
       upgradeText.setColor('#666666');
     }
     this.turretMenuContainer.add([upgradeBtn, upgradeText]);
 
-    const sellBtn = this.add.rectangle(60, btnY, 100, 26, 0x222222);
+    const sellBtn = this.add.rectangle(73, btnY, 132, 30, 0x222222).setName('turret-sell');
     sellBtn.setStrokeStyle(1.5, 0xd39383, 0.8);
     sellBtn.setFillStyle(0x623e37, 0.4);
     sellBtn.setInteractive({ useHandCursor: true });
     sellBtn.on('pointerover', () => { sellBtn.setFillStyle(0xd39383, 0.6); });
     sellBtn.on('pointerout', () => { sellBtn.setFillStyle(0x623e37, 0.4); });
-    sellBtn.on('pointerdown', () => {
-      this.sellTurret(slot, row, col, sellRefund);
-    });
+    sellBtn.on('pointerdown', () => this.performTurretMenuAction('sell'));
 
-    const sellText = this.add.text(60, btnY, `Verkauf · ${sellRefund} G`, {
+    const sellText = this.add.text(73, btnY, `Verkauf  ·  ${sellRefund} Gold`, {
+      fontFamily: UI_FONT,
       fontSize: '11px',
-      color: '#e74c3c',
+      color: '#e0afa1',
       fontStyle: 'bold'
     }).setOrigin(0.5);
     this.turretMenuContainer.add([sellBtn, sellText]);
 
-    const closeBtn = this.add.text(menuWidth / 2 - 15, -menuHeight / 2 + 15, '✕', {
-      fontSize: '14px',
-      color: '#aaaaaa',
+    const closeBtn = this.add.text(menuWidth / 2 - 16, -menuHeight / 2 + 16, '✕', {
+      fontFamily: UI_FONT,
+      fontSize: '15px',
+      color: '#9fb0af',
       fontStyle: 'bold'
-    }).setOrigin(0.5).setInteractive({ useHandCursor: true });
-    closeBtn.on('pointerover', () => closeBtn.setColor('#ffffff'));
-    closeBtn.on('pointerout', () => closeBtn.setColor('#aaaaaa'));
+    }).setOrigin(0.5).setInteractive({ useHandCursor: true }).setName('turret-close');
+    closeBtn.on('pointerover', () => closeBtn.setColor('#f1ebde'));
+    closeBtn.on('pointerout', () => closeBtn.setColor('#9fb0af'));
     closeBtn.on('pointerdown', () => this.closeTurretMenu());
     this.turretMenuContainer.add(closeBtn);
 
@@ -976,6 +1037,23 @@ export class BattleScene extends Phaser.Scene {
       this.turretRangeGraphics.fillCircle(slot.x, slot.y, currentRange);
     }
     this.updateGridVisuals(row, col);
+    this.dismissTurretMenuOnOutsideClick(slot);
+    this.scene.get('UIScene')?.events.emit('turretMenuOpen', true);
+    this.emitTurretAccess();
+  }
+
+  /** A click that lands neither in the panel nor on its tower closes the menu, like any popover. */
+  private dismissTurretMenuOnOutsideClick(slot: TurretSlot): void {
+    const openedFrame = this.game.loop.frame;
+    const dismiss = (_pointer: Phaser.Input.Pointer, over: Phaser.GameObjects.GameObject[]) => {
+      const menu = this.turretMenuContainer;
+      // The click that opened this menu is still being delivered in the very same frame.
+      if (!menu || this.game.loop.frame === openedFrame) return;
+      if (over.some(object => object === slot.turret || menu.list.includes(object))) return;
+      this.closeTurretMenu();
+    };
+    this.input.on('pointerdown', dismiss);
+    this.turretMenuContainer?.once('destroy', () => this.input.off('pointerdown', dismiss));
   }
 
   private upgradeTurret(slot: TurretSlot, _row: number, _col: number, cost: number): void {
@@ -987,28 +1065,29 @@ export class BattleScene extends Phaser.Scene {
     slot.level = (slot.level || 1) + 1;
 
     if (!slot.levelText) {
-      slot.levelText = this.add.text(slot.x, slot.y - 25, `Lvl ${slot.level}`, {
-        fontSize: '12px',
-        color: '#ffd700',
+      slot.levelText = this.add.text(slot.x, slot.y - 25, `Stufe ${slot.level}`, {
+        fontFamily: UI_FONT,
+        fontSize: '11px',
+        color: '#e6c58b',
         fontStyle: 'bold',
-        stroke: '#000000',
-        strokeThickness: 2
+        stroke: '#0a151c',
+        strokeThickness: 3
       }).setOrigin(0.5);
       slot.levelText.setDepth(1600);
     } else {
-      slot.levelText.setText(`Lvl ${slot.level}`);
+      slot.levelText.setText(`Stufe ${slot.level}`);
     }
 
     this.soundEffects.playXPGain();
-    this.showFloatingFeedback(slot.x, slot.y - 40, 'LEVEL UP!', '#2ecc71');
+    this.showFloatingFeedback(slot.x, slot.y - 40, `Stufe ${slot.level}`, '#92c9b7');
     this.closeTurretMenu();
   }
 
   private sellTurret(slot: TurretSlot, _row: number, _col: number, refund: number): void {
-    if (this.gameOver) return;
+    if (this.gameOver || this.paused) return;
     if (!slot.occupied) return;
 
-    this.addGold(refund);
+    this.addGold(refund, undefined, undefined, false);
 
     if (slot.turret) {
       slot.turret.destroy();
@@ -1019,7 +1098,7 @@ export class BattleScene extends Phaser.Scene {
       slot.levelText = undefined;
     }
 
-    this.showFloatingFeedback(slot.x, slot.y - 20, `+${refund}g`, '#ffd700');
+    this.showFloatingFeedback(slot.x, slot.y - 20, `+${refund} Gold`, '#e6c58b');
     this.soundEffects.playGoldCollect();
 
     slot.occupied = false;
@@ -1029,11 +1108,47 @@ export class BattleScene extends Phaser.Scene {
     this.closeTurretMenu();
   }
 
+  private turretPrices(slot: TurretSlot): { upgradeCost: number | null; sellRefund: number } {
+    const cost = slot.turretData?.goldCost ?? 0, level = slot.level || 1;
+    const second = Math.round(cost * 0.6), third = Math.round(cost * 0.8);
+    return { upgradeCost: level >= 3 ? null : level === 1 ? second : third,
+      sellRefund: Math.round((cost + (level >= 2 ? second : 0) + (level >= 3 ? third : 0)) * 0.7) };
+  }
+
+  private performTurretMenuAction(action: 'upgrade' | 'sell' | 'close'): void {
+    if (action === 'close') { this.closeTurretMenu(); return; }
+    if (this.gameOver || this.paused || !this.turretMenuSlot || !this.turretMenuContainer) return;
+    const { row, col } = this.turretMenuSlot, slot = this.turretGrid[row]?.[col];
+    if (!slot?.occupied || !slot.turretData) return;
+    const prices = this.turretPrices(slot);
+    if (action === 'upgrade' && prices.upgradeCost !== null) this.upgradeTurret(slot, row, col, prices.upgradeCost);
+    else if (action === 'sell') this.sellTurret(slot, row, col, prices.sellRefund);
+  }
+
+  private emitTurretAccess(): void {
+    const state: TurretAccessState = { slots: (this.turretGrid[0] ?? []).map((slot, index) => ({
+      index, occupied: slot.occupied, name: slot.turretData ? turretNames[slot.turretData.id] || slot.turretData.name : `Bauplatz ${index + 1} frei`,
+      level: slot.occupied ? slot.level || 1 : 0,
+    })), menu: null };
+    if (this.turretMenuSlot && this.turretMenuContainer) {
+      const { row, col } = this.turretMenuSlot, slot = this.turretGrid[row]?.[col];
+      if (slot?.occupied && slot.turretData) {
+        const prices = this.turretPrices(slot);
+        state.menu = { slotIndex: col, name: turretNames[slot.turretData.id] || slot.turretData.name, level: slot.level || 1,
+          ...prices, canUpgrade: prices.upgradeCost !== null && this.gold >= prices.upgradeCost && !this.paused && !this.gameOver };
+      }
+    }
+    this.scene.get('UIScene')?.events.emit('updateTurretAccess', state);
+  }
+
   private closeTurretMenu(): void {
     if (this.turretMenuContainer) {
       this.turretMenuContainer.destroy();
       this.turretMenuContainer = undefined;
     }
+    this.turretMenuSlot = undefined;
+    this.scene.get('UIScene')?.events.emit('turretMenuOpen', false);
+    this.emitTurretAccess();
     if (this.turretRangeGraphics) {
       this.turretRangeGraphics.clear();
     }
@@ -1042,10 +1157,11 @@ export class BattleScene extends Phaser.Scene {
 
   private showFloatingFeedback(x: number, y: number, text: string, color: string = '#ffd700'): void {
     const fbText = this.add.text(x, y, text, {
-      fontSize: '16px',
+      fontFamily: UI_FONT,
+      fontSize: '15px',
       fontStyle: 'bold',
       color: color,
-      stroke: '#000000',
+      stroke: '#0a151c',
       strokeThickness: 3
     }).setOrigin(0.5).setDepth(3000);
     
@@ -1099,6 +1215,18 @@ export class BattleScene extends Phaser.Scene {
     return turretTextures[turretData.id] || 'stone-tower-1';
   }
 
+  private reportRecruitBlock(reason: 'army' | 'exit'): void {
+    if (reason === 'army') {
+      this.scene.get('UIScene').events.emit('commandFailed', `Armee voll (${ARMY_LIMIT}): Türme und Fähigkeiten können die Front stärken.`);
+      return;
+    }
+    this.recruitBlocks = this.recruitBlocks.filter(at => this.simulationTime - at <= 45000);
+    this.recruitBlocks.push(this.simulationTime);
+    const feedback = this.recruitBlocks.length >= 3
+      ? 'Ausgang belegt: Türme oder Fähigkeiten können die Front entlasten.' : 'Ausgang belegt: warte einen Moment.';
+    this.scene.get('UIScene').events.emit('commandFailed', feedback);
+  }
+
   private getUnitTexture(unitData: UnitType, side: 'player' | 'enemy' = 'player'): string { return `${unitData.id}${side === 'enemy' ? '-enemy' : ''}`; }
 
   private getUnitScale(unitData: UnitType): number {
@@ -1111,7 +1239,7 @@ export class BattleScene extends Phaser.Scene {
     if (this.gameOver || this.paused) return false;
     const unitGroup = side === 'player' ? this.playerUnits : this.enemyUnits;
     if (unitGroup.countActive(true) >= ARMY_LIMIT) {
-      if (side === 'player') this.scene.get('UIScene').events.emit('commandFailed', `Armee voll (${ARMY_LIMIT})`);
+      if (side === 'player') this.reportRecruitBlock('army');
       return false;
     }
     if (side === 'player' && unitData.epoch !== this.getCurrentEpoch().id) return false;
@@ -1129,7 +1257,7 @@ export class BattleScene extends Phaser.Scene {
     
     const spawn = this.findFormationSpawn(side, unitData.id);
     if (!spawn) {
-      if (side === 'player') this.scene.get('UIScene').events.emit('commandFailed', 'Ausgang belegt – kurz warten');
+      if (side === 'player') this.reportRecruitBlock('exit');
       return false;
     }
     const texture = this.getUnitTexture(unitData, side);
@@ -1139,7 +1267,11 @@ export class BattleScene extends Phaser.Scene {
     const unit = unitGroup.get(spawnX, spawnY, texture) as Phaser.Physics.Arcade.Sprite;
 
     if (unit) {
-      if (side === 'player') this.addGold(-unitData.goldCost);
+      if (side === 'player') {
+        this.addGold(-unitData.goldCost);
+        this.recruitedUnits++;
+        this.scene.get('UIScene').events.emit('purchaseCompleted');
+      }
       this.tweens.killTweensOf(unit);
       unit.setPosition(spawnX, spawnY).setAlpha(1).setRotation(0);
       unit.setVelocity(0, 0);
@@ -1167,10 +1299,18 @@ export class BattleScene extends Phaser.Scene {
       // Set appropriate scale based on unit type
       const scale = this.getUnitScale(unitData);
       unit.setScale(scale).setOrigin(0.5, 0.92).setFrame(0).setDepth(100);
-      const bodyWidth = 28 / scale, bodyHeight = 44 / scale;
-      unit.setSize(bodyWidth, bodyHeight).setOffset((256 - bodyWidth) / 2, 256 * 0.92 - bodyHeight);
+      const profile = unitBody(unitData.id), extents = bodyExtents(unitData.id, side);
+      const bodyWidth = (profile.front + profile.rear + BODY_CLEARANCE) / scale, bodyHeight = profile.height / scale;
+      unit.setSize(bodyWidth, bodyHeight).setOffset(128 - (extents.left + BODY_CLEARANCE / 2) / scale, 256 * 0.92 - bodyHeight);
+      // Combat occupies fixed ground rows: never separate large troops vertically.
+      const collisionBody = unit.body as Phaser.Physics.Arcade.Body;
+      collisionBody.checkCollision.up = false;
+      collisionBody.checkCollision.down = false;
       unit.setInteractive(new Phaser.Geom.Rectangle(92, 65, 72, 175), Phaser.Geom.Rectangle.Contains);
       unit.setData('attackUntil', 0);
+      unit.setData('walkPhase', resetWalkPhase(spawnX));
+      unit.setData('visualAttackCancelledAt', -Infinity);
+      unit.setData('attackContactPending', null);
       
       
       // Set direction: Player units face right, enemy units face left
@@ -1262,16 +1402,17 @@ export class BattleScene extends Phaser.Scene {
       this.handleRangedAttack(attacker, target);
       return;
     }
+    if (!this.unitCanReach(attacker, target)) return;
     if (!canAttack(this.simulationTime, attacker.getData('lastAttackTime') ?? -Infinity, attacker.getData('attackSpeed'))) return;
     attacker.setData('lastAttackTime', this.simulationTime);
-    attacker.setData('attackUntil', this.simulationTime + 320);
+    attacker.setData('attackUntil', this.simulationTime + UNIT_ANIMATION_LAYOUT.attackDurationMs);
     const attackerUid = attacker.getData('uid'), targetUid = target.getData('uid');
-    // Attack frames 4–7 use 80ms each: frame 6 is the visible contact.
-    this.time.delayedCall(160, () => {
+    // Eight attack samples retain the existing 320ms clip and 160ms contact.
+    this.time.delayedCall(UNIT_ANIMATION_LAYOUT.contactDelayMs, () => {
       if (this.gameOver || this.paused || !attacker.active || !target.active) return;
       if (attacker.getData('uid') !== attackerUid || target.getData('uid') !== targetUid) return;
-      const range = Math.max(34, attacker.getData('range') as number);
-      if (Phaser.Math.Distance.Between(attacker.x, attacker.y, target.x, target.y) > range) return;
+      if (!this.unitCanReach(attacker, target)) return;
+      attacker.setData('attackContactPending', attacker.getData('lastAttackTime'));
       const data = (attacker as GameUnit).unitData!;
       this.damageUnit(target, damageAgainst(data, (target as GameUnit).unitData, attacker.getData('damage')), attacker.getData('side'));
       this.soundEffects.playCombat(['clubman', 'dino-rider'].includes(data.id) ? 'wood' : 'melee');
@@ -1293,6 +1434,7 @@ export class BattleScene extends Phaser.Scene {
     this.time.delayedCall(90, () => { if (target.active && target.getData('uid') === uid) target.clearTint(); });
     this.showFloatingDamage(target.x, this.getUnitTargetY(target) - 10, dealt);
     if (hp > 0) {
+      this.reactions?.hit(target, this.simulationTime);
       if (!gameUnit.healthBar) gameUnit.healthBar = this.createHealthBar(target);
       this.updateHealthBar(gameUnit);
     }
@@ -1304,12 +1446,14 @@ export class BattleScene extends Phaser.Scene {
         this.awardEnemyKill(target);
         this.kills++;
       }
+      this.reactions?.death(target, this.simulationTime);
       this.showDeathEffect(target.x, target.y);
       this.recycleUnit(target);
     }
   }
 
   private recycleUnit(unit: Phaser.Physics.Arcade.Sprite): void {
+    this.reactions?.forget(unit);
     this.tweens.killTweensOf(unit);
     // Destroy health bar first
     const gameUnit = unit as GameUnit;
@@ -1377,14 +1521,15 @@ export class BattleScene extends Phaser.Scene {
     if (!unit.active || this.gameOver || this.paused) return;
     if (!canAttack(this.simulationTime, unit.getData('lastAttackTime') ?? -Infinity, unit.getData('attackSpeed'))) return;
     unit.setData('lastAttackTime', this.simulationTime);
-    unit.setData('attackUntil', this.simulationTime + 320);
+    unit.setData('attackUntil', this.simulationTime + UNIT_ANIMATION_LAYOUT.attackDurationMs);
     const uid = unit.getData('uid');
     const base = targetBaseSide === 'player' ? this.playerBase : this.enemyBase;
-    this.time.delayedCall(160, () => {
+    this.time.delayedCall(UNIT_ANIMATION_LAYOUT.contactDelayMs, () => {
       if (this.gameOver || this.paused || !unit.active || unit.getData('uid') !== uid || base.hp <= 0) return;
       const range = Math.max(34, unit.getData('range') as number);
       const baseRange = unit.getData('type') === 'ranged' ? Math.max(BASE_ATTACK_RANGE, range * 0.8) : BASE_ATTACK_RANGE;
       if (Math.abs(base.x - unit.x) > baseRange) return;
+      unit.setData('attackContactPending', unit.getData('lastAttackTime'));
       const data = (unit as GameUnit).unitData!;
       if (unit.getData('type') === 'ranged') this.fireBaseProjectile(unit, targetBaseSide);
       else this.damageBase(targetBaseSide, damageAgainst(data, undefined, unit.getData('damage')));
@@ -1419,17 +1564,19 @@ export class BattleScene extends Phaser.Scene {
     this.hideTurretGrid();
     this.closeTurretMenu();
     const ui = this.scene.get('UIScene');
-    ui.events.emit('updateEpoch', next);
+    // Publish spent XP before the new catalogue animates its progress bar.
     ui.events.emit('updateXP', this.xp, next.xpToNext);
+    ui.events.emit('updateEpoch', next);
     ui.events.emit('updateEpochReady', canAdvanceEpoch(this.xp, next));
     ui.events.emit('updateBaseHP', this.playerBase.hp, this.playerBase.maxHp, 'player');
     ui.events.emit('selectTurret', -1);
     this.emitBattleStatus();
   }
 
-  private addGold(amount: number, x?: number, y?: number): void {
+  private addGold(amount: number, x?: number, y?: number, earned = true): void {
     if (!Number.isFinite(amount)) return;
     this.gold = Math.max(0, this.gold + amount);
+    if (amount > 0 && earned) this.goldEarned += amount;
     
     // Play sound only for positive gains (not for spending)
     if (amount > 0 && x !== undefined) {
@@ -1438,6 +1585,7 @@ export class BattleScene extends Phaser.Scene {
     
     const uiScene = this.scene.get('UIScene');
     uiScene.events.emit('updateGold', this.gold);
+    this.emitTurretAccess();
     
     // Visual feedback with new Gold Feedback System
     if (x !== undefined && y !== undefined) {
@@ -1474,10 +1622,11 @@ export class BattleScene extends Phaser.Scene {
    */
   private showFloatingDamage(x: number, y: number, damage: number): void {
     const dmgText = this.add.text(x, y, `-${damage}`, {
+      fontFamily: UI_FONT,
       fontSize: '12px',
       fontStyle: 'bold',
       color: '#e4bcaa',
-      stroke: '#000000',
+      stroke: '#0a151c',
       strokeThickness: 3
     }).setOrigin(0.5).setDepth(3000);
     
@@ -1501,8 +1650,8 @@ export class BattleScene extends Phaser.Scene {
   private addKillToStreak(unitCost: number): number {
     const share = DIFFICULTY[this.difficulty].bounty;
     const baseBounty = Math.round(calculateKillGoldBounty(unitCost) * share);
-    const bonus = this.killStreakManager.registerKill(baseBounty, this.simulationTime);
-    return baseBounty + Math.round(bonus * share);
+    const bonus = this.killStreakManager.registerKill(baseBounty, this.simulationTime, share);
+    return baseBounty + bonus;
   }
 
   private awardEnemyKill(unit: Phaser.Physics.Arcade.Sprite): void {
@@ -1533,8 +1682,6 @@ export class BattleScene extends Phaser.Scene {
     this.updateRangedUnits(step);
     this.updateTurrets();
     this.updateFortressGun();
-    this.updateAllHealthBars();
-    this.updateUnitPresentation();
     this.updateSpecialCooldowns();
     if (this.developerMode) this.updateUnitDebugTexts();
     if (this.debugEnabled && this.simulationTime - this.debugLastUpdate >= this.DEBUG_UPDATE_INTERVAL) {
@@ -1703,16 +1850,36 @@ export class BattleScene extends Phaser.Scene {
   private findFormationSpawn(side: 'player' | 'enemy', id: string): { x: number; y: number; row: number } | null {
     const group = side === 'player' ? this.playerUnits : this.enemyUnits;
     const active = group.children.entries.filter(child => child.active) as Phaser.Physics.Arcade.Sprite[];
+    const opponents = (side === 'player' ? this.enemyUnits : this.playerUnits).children.entries
+      .filter(child => child.active) as Phaser.Physics.Arcade.Sprite[];
     const direction = side === 'player' ? 1 : -1;
     const spawnX = side === 'player' ? PLAYER_SPAWN_X : ENEMY_SPAWN_X;
+    const body = unitBody(id);
+    // The 236px fortress extends beyond the screen at the back. Keep the whole
+    // measured body inside the visible part of it, including the collision margin.
+    const rearLimit = side === 'player' ? body.rear + BODY_CLEARANCE : LANE_WIDTH - body.rear - BODY_CLEARANCE;
     const rows = FORMATION_OFFSETS.map((_, row) => ({ row,
       count: active.filter(unit => this.formationRow(unit) === row).length,
     })).sort((a, b) => a.count - b.count || a.row - b.row);
     for (const { row } of rows) {
-      const x = spawnX - direction * row * 10;
-      const occupied = active.some(unit => this.formationRow(unit) === row &&
-        Math.abs(unit.x - x) < formationGap(id, unit.getData('unitId')));
-      if (!occupied) return { x, y: LANE_Y + FORMATION_OFFSETS[row], row };
+      const exitX = spawnX - direction * row * 10;
+      // One troop reserves this row's entire exit corridor until it has left.
+      // Retreating inside the fortress must not create additional instant buys.
+      if (active.some(unit => this.formationRow(unit) === row &&
+        direction * (unit.x - exitX) < formationGap(id, unit.getData('unitId')))) continue;
+
+      let x = exitX;
+      for (const opponent of opponents) {
+        // Stay on our own side of every attacker, never beyond an invading foe.
+        // Only a new spawn moves inward; already fighting units are not moved.
+        const clearance = body.front + unitBody(opponent.getData('unitId')).front + BODY_CLEARANCE;
+        const limit = opponent.x - direction * clearance;
+        x = side === 'player' ? Math.min(x, limit) : Math.max(x, limit);
+      }
+      // Round toward the inside so fractional physics positions retain clearance.
+      x = side === 'player' ? Math.floor(x) : Math.ceil(x);
+      if (direction * (x - rearLimit) < 0) continue;
+      return { x, y: LANE_Y + FORMATION_OFFSETS[row], row };
     }
     return null;
   }
@@ -1733,7 +1900,7 @@ export class BattleScene extends Phaser.Scene {
         let front = fronts.get(row);
         const id = unit.getData('unitId');
         const range = Math.max(34, unit.getData('range') as number);
-        const target = this.findEnemyInRange(unit.x, unit.y, range, targetSide);
+        const target = this.findEnemyInRange(unit, targetSide);
         const base = targetSide === 'enemy' ? this.enemyBase : this.playerBase;
         const baseRange = unit.getData('type') === 'ranged' ? Math.max(BASE_ATTACK_RANGE, range * 0.8) : BASE_ATTACK_RANGE;
         const atBase = Math.abs(base.x - unit.x) <= baseRange;
@@ -1750,7 +1917,8 @@ export class BattleScene extends Phaser.Scene {
             const leader = fronts.get(candidate);
             const space = leader ? direction * (leader.x - unit.x) : Infinity;
             const clear = candidate !== row && units.every(other => other === unit || this.formationRow(other) !== candidate ||
-              Math.abs(other.x - unit.x) >= formationGap(id, other.getData('unitId')));
+              Math.abs(other.x - unit.x) >= (direction * (other.x - unit.x) >= 0
+                ? formationGap(id, other.getData('unitId')) : formationGap(other.getData('unitId'), id)));
             return { candidate, leader, space, clear };
           }).filter(value => value.clear && value.space > currentSpace + 12)
             .sort((a, b) => b.space - a.space || Math.abs(a.candidate - row) - Math.abs(b.candidate - row));
@@ -1764,7 +1932,11 @@ export class BattleScene extends Phaser.Scene {
         if (front) {
           const gap = formationGap(id, front.getData('unitId'));
           const limit = front.x - direction * gap;
-          if (direction * (unit.x - limit) > 0) unit.setPosition(limit, unit.y);
+          if (direction * (unit.x - limit) > 0) {
+            unit.setPosition(limit, unit.y);
+            // A spacing correction is a teleport, not a travelled footstep.
+            unit.setData('walkPhase', resetWalkPhase(limit, unit.getData('walkPhase')?.phase || 0));
+          }
           const space = Math.max(0, direction * (front.x - unit.x) - gap);
           const frontSpeed = Math.max(0, direction * (front.body?.velocity.x || 0));
           const allowed = frontSpeed + space / seconds;
@@ -1773,18 +1945,37 @@ export class BattleScene extends Phaser.Scene {
             unit.setData('formationBlocked', true);
           }
         }
-        // Physics separation may move an anchor vertically; the authored ground row stays fixed.
+        // Reserve the remaining physical space during this step, including an approaching foe.
+        // The Arcade bodies enforce the same surface boundary between scene updates at 4x.
+        const opponents = targetSide === 'enemy' ? this.enemyUnits : this.playerUnits;
+        for (const child of opponents.children.entries) {
+          const opponent = child as Phaser.Physics.Arcade.Sprite;
+          if (!opponent.active || direction * (opponent.x - unit.x) < 0) continue;
+          const space = Math.max(0, direction * (opponent.x - unit.x) - BODY_CLEARANCE
+            - bodySeparation(id, side, unit.x, opponent.getData('unitId'), targetSide, opponent.x));
+          const closingSpeed = Math.max(0, -direction * (opponent.body?.velocity.x || 0));
+          const allowed = Math.max(0, space / seconds - closingSpeed);
+          if (direction * velocity > allowed) velocity = direction * allowed;
+        }
+        // The authored ground row stays fixed while opponents separate horizontally.
         unit.setPosition(unit.x, LANE_Y + FORMATION_OFFSETS[row]);
         unit.setVelocity(velocity, 0);
         fronts.set(row, unit);
         // Recheck after spacing correction so a displaced troop never attacks beyond range.
-        if (target && Phaser.Math.Distance.Between(unit.x, unit.y, target.x, target.y) <= range) this.attackUnit(unit, target);
+        if (target && this.unitCanReach(unit, target)) this.attackUnit(unit, target);
         else if (!target && Math.abs(base.x - unit.x) <= baseRange) this.attackBase(unit, targetSide);
       }
     }
   }
 
-  private findEnemyInRange(x: number, y: number, range: number, targetSide: 'player' | 'enemy'): Phaser.Physics.Arcade.Sprite | null {
+  private unitCanReach(attacker: Phaser.Physics.Arcade.Sprite, target: Phaser.Physics.Arcade.Sprite): boolean {
+    const range = attacker.getData('type') === 'ranged' ? Math.max(34, attacker.getData('range') as number)
+      : meleeReach(attacker.getData('unitId'), attacker.getData('side') as UnitSide, attacker.x,
+        target.getData('unitId'), target.getData('side') as UnitSide, target.x, attacker.getData('range'));
+    return Phaser.Math.Distance.Between(attacker.x, attacker.y, target.x, target.y) <= range + 1e-6;
+  }
+
+  private findEnemyInRange(attacker: Phaser.Physics.Arcade.Sprite, targetSide: 'player' | 'enemy'): Phaser.Physics.Arcade.Sprite | null {
     let closestTarget: Phaser.Physics.Arcade.Sprite | null = null;
     let closestDistance = Infinity;
     
@@ -1794,9 +1985,9 @@ export class BattleScene extends Phaser.Scene {
       const sprite = unit as Phaser.Physics.Arcade.Sprite;
       if (!sprite.active) return;
       
-      const distance = Phaser.Math.Distance.Between(x, y, sprite.x, sprite.y);
+      const distance = Phaser.Math.Distance.Between(attacker.x, attacker.y, sprite.x, sprite.y);
       
-      if (distance <= range && distance < closestDistance) {
+      if (this.unitCanReach(attacker, sprite) && distance < closestDistance) {
         closestDistance = distance;
         closestTarget = sprite;
       }
@@ -1813,12 +2004,13 @@ export class BattleScene extends Phaser.Scene {
     if (!canAttack(this.simulationTime, attacker.getData('lastAttackTime') ?? -Infinity, attacker.getData('attackSpeed'))) return;
     attacker.setData('lastAttackTime', this.simulationTime);
     attacker.setData('lastRangedAttack', this.simulationTime);
-    attacker.setData('attackUntil', this.simulationTime + 320);
+    attacker.setData('attackUntil', this.simulationTime + UNIT_ANIMATION_LAYOUT.attackDurationMs);
     const attackerUid = attacker.getData('uid'), targetUid = target.getData('uid');
-    this.time.delayedCall(160, () => {
+    this.time.delayedCall(UNIT_ANIMATION_LAYOUT.contactDelayMs, () => {
       if (this.gameOver || this.paused || !attacker.active || !target.active) return;
       if (attacker.getData('uid') !== attackerUid || target.getData('uid') !== targetUid) return;
       if (Phaser.Math.Distance.Between(attacker.x, attacker.y, target.x, target.y) > Math.max(34, attacker.getData('range') as number)) return;
+      attacker.setData('attackContactPending', attacker.getData('lastAttackTime'));
       this.fireUnitProjectile(attacker, target);
       this.animateRangedAttack(attacker);
     });
@@ -1830,7 +2022,7 @@ export class BattleScene extends Phaser.Scene {
     const data = (shooter as GameUnit).unitData!;
     const damage = damageAgainst(data, (target as GameUnit).unitData, shooter.getData('damage'));
     const sockets = this.cache?.json?.get('weapon-sockets') as WeaponSockets | undefined;
-    const muzzle = muzzlePoint(sockets, data.id, 6, shooter.x, shooter.y, shooter.scaleX ?? this.getUnitScale(data),
+    const muzzle = muzzlePoint(sockets, data.id, UNIT_ANIMATION_LAYOUT.contactFrame, shooter.x, shooter.y, shooter.scaleX ?? this.getUnitScale(data),
       shooter.scaleY ?? this.getUnitScale(data), side === 'enemy');
     const projectile = this.launchProjectile(muzzle.x, muzzle.y, target, texture, side, damage, texture === 'laser' ? 800 : 520);
     if (!projectile) return;
@@ -1846,7 +2038,7 @@ export class BattleScene extends Phaser.Scene {
     const base = targetBaseSide === 'player' ? this.playerBase : this.enemyBase;
     const aim: BaseProjectileTarget = { x: base.x + (targetBaseSide === 'player' ? 60 : -60), y: LANE_Y - 52, baseSide: targetBaseSide };
     const sockets = this.cache?.json?.get('weapon-sockets') as WeaponSockets | undefined;
-    const muzzle = muzzlePoint(sockets, data.id, 6, shooter.x, shooter.y, shooter.scaleX ?? this.getUnitScale(data),
+    const muzzle = muzzlePoint(sockets, data.id, UNIT_ANIMATION_LAYOUT.contactFrame, shooter.x, shooter.y, shooter.scaleX ?? this.getUnitScale(data),
       shooter.scaleY ?? this.getUnitScale(data), side === 'enemy');
     const projectile = this.launchProjectile(muzzle.x, muzzle.y, aim, texture, side, shooter.getData('damage'), texture === 'laser' ? 800 : 520);
     if (!projectile) return;
@@ -1949,23 +2141,43 @@ export class BattleScene extends Phaser.Scene {
   }
 
   private updateUnitPresentation(): void {
+    if (this.gameOver || this.paused) return;
     this.unitShadows.clear();
     for (const group of [this.playerUnits, this.enemyUnits]) {
       for (const child of group.getChildren()) {
         const unit = child as Phaser.Physics.Arcade.Sprite;
         if (!unit.active) continue;
-        const uid = unit.getData('uid') || 0;
-        const moving = Math.abs(unit.body?.velocity.x || 0) > 1;
-        const attack = this.simulationTime < (unit.getData('attackUntil') || 0);
-        const frame = attack ? 4 + Math.min(3, Math.max(0, Math.floor((this.simulationTime - unit.getData('lastAttackTime')) / 80)))
-          : moving ? Math.floor((this.simulationTime + uid * 67) / 130) % 4 : 0;
-        unit.setFrame(frame);
+        const gait = this.gaitMetadata.units[unit.getData('unitId')];
+        const previous = unit.getData('walkPhase') as WalkPhaseState;
+        let phase = advanceWalkPhase(previous, unit.x, scaledCycleDistance(gait, unit.scaleX));
+        // A fixed physics step can leave position unchanged on a rendering frame.
+        // Keep its walk pose while commanded movement continues; phase still uses distance only.
+        const moving = Math.abs(unit.x - previous.previousX) > 1e-6 || Math.abs(unit.body?.velocity.x || 0) > 1e-6;
+        const attackStart = unit.getData('lastAttackTime') as number;
+        const activeAttack = this.simulationTime < (unit.getData('attackUntil') || 0);
+        const contact = unit.getData('attackContactPending') === attackStart;
+        if (activeAttack && moving && !unit.getData('inCombat') && !contact) unit.setData('visualAttackCancelledAt', attackStart);
+        const attack = activeAttack && unit.getData('visualAttackCancelledAt') !== attackStart;
+        let frame: number;
+        if (attack || contact) {
+          // At 4x, a real contact can occur between 40ms samples: show its authored pose once.
+          frame = contact ? UNIT_ANIMATION_LAYOUT.contactFrame : attackFrameAt(this.simulationTime - attackStart)!;
+          phase = resetWalkPhase(unit.x);
+        } else {
+          if (!moving) phase = resetWalkPhase(unit.x, settledWalkPhase(gait, phase.phase));
+          frame = walkFrameAtPhase(phase.phase);
+        }
+        unit.setData('attackContactPending', null);
+        unit.setData('walkPhase', phase);
+        if (!this.reactions?.present(unit, this.simulationTime, attack || contact)) unit.setFrame(frame);
         unit.setDepth(100 + unit.y - LANE_Y);
         this.unitShadows.fillStyle(0x0a181e, 0.25).fillEllipse(unit.x, unit.y + 1, unit.displayWidth * 0.32, 7);
         this.unitShadows.lineStyle(1.3, unit.getData('side') === 'player' ? 0x85c5bb : 0xd98d7c, 0.7)
           .strokeEllipse(unit.x, unit.y + 2, 25, 6);
       }
     }
+    this.reactions?.update(this.simulationTime);
+    this.updateAllHealthBars();
   }
 
   private spawnMuzzleFlash(x: number, y: number, side: 'player' | 'enemy', texture = 'bullet'): void {
@@ -2112,6 +2324,12 @@ export class BattleScene extends Phaser.Scene {
       winner: loserSide === 'player' ? 'enemy' : 'player', elapsedMs: this.simulationTime,
       kills: this.kills, epoch: this.getCurrentEpoch().name,
       enemyFortress: this.enemyBase.hp / this.enemyBase.maxHp,
+      goldEarned: Math.round(this.goldEarned), waves: Math.max(1, this.waveNumber),
+      bestStreak: this.killStreakManager?.bestStreak ?? 0,
+      recruitedUnits: this.recruitedUnits,
+      recentBlockedRecruitments: this.recruitBlocks.filter(at => this.simulationTime - at <= 45000).length,
+      goldRemaining: this.gold,
+      cheapestUnitCost: Math.min(...this.unitsDatabase.filter(unit => unit.epoch === this.getCurrentEpoch().id).map(unit => unit.goldCost)),
     });
   }
 

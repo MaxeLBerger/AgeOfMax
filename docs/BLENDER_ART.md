@@ -1,77 +1,99 @@
 # AgeOfMax: The Long Dawn / Blender Art
 
-Die neue Art Direction wurde eigenständig für AgeOfMax geplant. Es wurden keine vorgefertigten Skills, heruntergeladenen Modelle, fremden Texturen oder Bildgenerierungsdienste verwendet. Die Laufzeitbilder stammen aus den eigenen Blender-Szenen im Projekt.
+Die Art Direction wurde eigenständig für AgeOfMax geplant. Es wurden keine vorgefertigten Skills, heruntergeladenen Modelle, fremden Texturen oder Bildgenerierungsdienste verwendet. Die Laufzeitbilder stammen aus eigenen, editierbaren Blender-Szenen.
+
+**Stand 12. September 2026:** Zu den übernommenen 40 Gang-/Angriffssheets mit je 16 Frames kommen 40 separate Treffer-/Todessheets aus 480 neuen Blender-Frames. Die 40 zusätzlichen editierbaren Quellen bewahren den bisherigen Gang-/Angriffsbestand. Entwicklung und Produktion laden 110 verlustfreie WebP; die PNG-Master bleiben erhalten. Alle zehn Reaktions-HUDs wurden persönlich betrachtet; eine neue Normal-Partie endete mit Sieg bei angezeigten 09:31 Minuten, 143 Kills und fünf verdienten Epochen. Neustart und Produktionsübernahme sind geprüft. Port 5191 liefert die neue Fassung. Der [aktuelle Korrekturbericht](FIXES_2026-09-12.md) dokumentiert die Belege und den Abschlussstand der vollständigen Browserprüfung.
 
 ## Gestaltung und Umfang
 
-Ein wiedererkennbares Tal verbindet fünf Epochen: Megalithen, Burg, Republik, industrielle Stadt und Aether-Zitadelle. Bronze, Kalkstein, Petrol und Elfenbein verbinden Figuren und Architektur. Spieler tragen Petrol; Gegner tragen karminrote Stoffe, Schilde und lackierte Flächen. Haut, Leder, Holz und Metall behalten ihre Materialidentität. Zukunftseinheiten besitzen zusätzlich unterschiedliche Lichtfarben. Balliste und Kanone tragen in Blender gebaute, leicht animierte Fraktionswimpel.
+Ein wiedererkennbares Tal verbindet fünf Epochen: Megalithen, Burg, Republik, industrielle Stadt und Aether-Zitadelle. Bronze, Kalkstein, Petrol und Elfenbein verbinden Figuren und Architektur. Spieler tragen Petrol; Gegner karminrote Stoffe, Schilde und lackierte Flächen. Haut, Leder, Holz und Metall behalten ihre Materialidentität. Zukunftseinheiten besitzen zusätzliche Lichtfarben. Balliste und Kanone tragen in Blender gebaute Fraktionswimpel.
 
-Die Figuren sind eigenständige stilisierte Modelle mit Kleidungslagen, Waffen und modularen Rüstungen. Reittiere haben artikulierte Beine, der Panzer einzeln bewegte Kettenglieder und der Mech einen eigenen Gang. Der Plasma-Soldat besitzt ein dickes Spulengewehr und Reservoirs; der Scharfschütze trägt einen modellierten Feldumhang. Keule und Kriegshammer benutzen ein zusätzliches Handgelenk, damit der sichtbare Kontakt nach vorne erfolgt.
+Die Figuren besitzen modellierte Kleidung, Waffen und Rüstungen. Animation v3 umfasst vollständige Körperposen, gebundene Hände und Waffen, artikulierte Reittiere, gemessene Rad-/Kettenbewegung und einen eigenen mechanischen Gang für den Mech. Die sichtbaren Familien wurden anhand der tatsächlichen Frames, bewegten Vergleiche und vollständiger Spiel-HUDs abgenommen. Mehr Posen belegen für sich weder glaubwürdige Bewegung noch AAA-Qualität.
 
-| Ausgabe | Anzahl | Vertrag |
+| Ausgabe | Anzahl | Aktueller Quellen- und Ausgabeumfang |
 |---|---:|---|
-| Spieler-Einheiten | 20 | `public/assets/reborn/units/{id}.png`, 2048 × 256 RGBA |
-| Gegner-Einheiten | 20 | `public/assets/reborn/units-enemy/{id}.png`, gleicher Framevertrag |
+| Spieler-Einheiten | 20 | `units/{id}.png`, 4096 × 256 RGBA, 16 Frames |
+| Gegner-Einheiten | 20 | `units-enemy/{id}.png`, gleiches Layout, eigene Fraktionsmaterialien |
+| Treffer-/Todessheets | 40 | `reactions/{id}.png` und `reactions-enemy/{id}.png`, 3072 × 256 RGBA, 4 + 8 Frames |
 | Basen | 10 | `bases/{epoch}.png` und `bases-enemy/{epoch}.png`, 512 × 512 RGBA |
-| Verteidigungsanlagen | 30 | `towers/{epoch}-{1..3}.png` und `towers-enemy/...`, 256 × 256 RGBA |
+| Verteidigungsanlagen | 30 produziert, 15 in der Laufzeit | `towers/{epoch}-{1..3}.png` und zusätzliche Gegnerquellen, 256 × 256 RGBA |
 | Schlachtfelder | 5 | `backgrounds/{epoch}.png`, 1600 × 900 |
-| Editierbare Szenen | 85 | `art/blender/*.blend` |
-| Waffenmarker | 20 × 8 | `public/assets/reborn/weapon-sockets.json` |
+| Kanonische editierbare Szenen | 85 | `art/blender/*.blend`; 40 Einheitenszenen nach Abnahme aktualisiert |
+| Neue gespeicherte Einheitenquellen | 40 | `art/blender/candidates/animation-v3/complete-reexport/sources/` |
+| Zusätzliche editierbare Reaktionsquellen | 40 | `art/blender/candidates/reactions-v1/sources/`, getrennt von den 85 kanonischen Szenen |
+| Waffenmarker | 20 × 16 | `weapon-sockets.json`, projizierte Punkte aus animierter Geometrie |
+| Gangdatensätze | 20 | `gait-metadata.json`, Layout, Strecke, Geschwindigkeit, Skalierung und Stützphasen |
 
-Das aktuelle Spiel verwendet die 15 Spieler-Türme; die 15 passenden Gegner-Türme sind zusätzlich produziert. Portraitdateien sind verlustfreie Kopien des ersten Frames. Die Spieloberfläche erzeugt ihren Ausschnitt daraus bzw. aus dem Sprite-Sheet.
+Bildpfade in der Tabelle gelten relativ zu `public/assets/reborn/`. Sie bezeichnen die erhaltenen PNG-Master; die Laufzeit verwendet die gleichnamigen `.webp`-Dateien. 110 Bilder und drei JSON-Dateien bilden 113 geladene Runtime-Assets. Die historische 72-Dateien-Ausgabe bleibt unter `art/blender/candidates/animation-v3/runtime-stage/public/assets/reborn/` erhalten. Deren 40 Einheitenquellen ersetzten die entsprechenden 40 der 85 kanonischen Szenen; die neuen Reaktionsquellen ergänzen diesen Bestand separat. Archiv- und Baselinekopien erhöhen nicht den logischen Spielumfang.
 
-Epochen-IDs: `stone`, `castle`, `renaissance`, `modern`, `future`. Einheiten-IDs entsprechen exakt `data/units.json`. Alle Figuren schauen in den Quellen nach rechts. Ein Frame misst 256 × 256 Pixel. Gemeinsamer Fußanker: **(0.5, 0.92)**. Frameindizes **0–3** bilden den Gang; **4–7** bilden Vorbereitung, Schwung, Kontakt und Erholung. Der Kontakt liegt bei Index **6**, entsprechend Blender-Frame **7**. Humanoide besitzen elf Grund-Bones; Keulenkrieger und Dinosaurierreiter besitzen zusätzlich `weapon.wrist`. Titan und Scharfschütze besitzen je 16 Bones, einschließlich getrennter Hände, flach ausgerichteter Füße und eines eigenen Waffen-Bones.
+Epochen-IDs: `stone`, `castle`, `renaissance`, `modern`, `future`. Einheiten-IDs entsprechen exakt `data/units.json`. Alle Figuren schauen in den Quellen nach rechts. Einzelbildgröße: **256 × 256**, Fußanker **(0.5, 0.92)**. Laufzeitindizes **0–7** bilden den Gang, **8–15** den Angriff. Der Angriff zeigt alle **40 ms Spielzeit** die nächste Pose, erreicht Kontaktframe **12 nach 160 ms** und endet nach **320 ms**. Diese Indizes sind nullbasiert.
 
-## Reproduzierbare Quellen
+## Gang nach tatsächlich zurückgelegtem Weg
 
-**Die gespeicherten `.blend`-Szenen sind die verbindliche Geometriequelle.** Bei einer unterbrochenen Schreiboperation wurde die ursprüngliche 70.670 Byte große Datei `rebuild_art.py` mit Nullbytes beschädigt. Alle 85 inzwischen vorhandenen Blender-Szenen sind erhalten und wurden erneut in Blender geöffnet. Prüfsumme und Befund stehen in `art/blender/source-recovery.json`. Die alte Textquelle ließ sich nicht aus den Szenen wiederherstellen; es wird daher keine vollständige Neuerzeugung sämtlicher Geometrie aus einer leeren Szene versprochen.
+Die Laufzeit liest die X-Position nach dem abgeschlossenen Physikschritt. Pro Schritt wächst die Gangphase um `abs(neuesX − vorherigesX) / skalierteZyklusstrecke`. Kein zusätzlicher Zeit-, Geschwindigkeits- oder Tempo-Faktor wird darauf multipliziert. Spiegelung kehrt die Blickrichtung um; die positive Weglänge bleibt erhalten. Bei abweichender Darstellungsgröße wird die gespeicherte Zyklusstrecke einmal mit `abs(scaleX) / referenceDisplayScale` angepasst.
 
-Der neu geschriebene `tools/blender/export_scenes.py` öffnet die editierbaren Quellen, ergänzt Wimpel und Umhang, korrigiert die Handgelenk-Animationen, erstellt Fraktionsmaterialien, speichert die Szenen und rendert daraus. `scene_details.py` enthält die zusätzlichen Modellierungsschritte. `rebuild_art.py` ist ein kompatibler Einstiegspunkt für diesen Exporter. Änderungen an Geometrie können direkt in den `.blend`-Dateien vorgenommen und anschließend erneut exportiert werden.
+Die Blender-Quellen enthalten die zu ihren Posen passenden Gangwerte. Beispiel: Der Keulenkämpfer legt bei 40 Pixeln/s in einem nominalen 520-ms-Zyklus **20,8 Spielpixel** bei Skalierung 0,43 zurück. Beim Mech sind es **17,68 Pixel** bei 34 Pixeln/s, 520 ms und Skalierung 0,57. Die Balliste nutzt einen eigenen gemessenen Radzyklus von etwa **3,551154 Pixeln / 131,524228 ms**, nicht denselben Takt wie ein Humanoid.
 
-Produziert mit **Blender 4.5.13 LTS**, Cycles und OptiX auf einer RTX 4070 Ti SUPER. Die lokale portable Runtime liegt unter `downloads/blender-runtime/`. Eine andere Blender-4.5-Installation kann über `-BlenderPath` angegeben werden. Die verlustfreie Bildmontage benötigt Pillow; die vorhandene Umgebung `.conda/python.exe` enthält es.
+Bei Stillstand wählen Zweibeiner und Reittiere die nächste gespeicherte Stützpose. Das ist ein diskreter, kleiner Posewechsel und noch keine ausgearbeitete Übergangsanimation. Räder und Ketten behalten ihre aktuelle Phase. Bei Wiederverwendung eines Einheitenobjekts wird die alte Gang-/Angriffsphase zurückgesetzt. [Tatsächlicher Stage-Helfer](../art/blender/candidates/animation-v3/runtime-stage/src/game/unitAnimation.ts), [geprüfte Gangdaten](../art/blender/candidates/animation-v3/runtime-stage/public/assets/reborn/gait-metadata.json).
+
+## Reproduzierbare Quellen und Export
+
+**Die gespeicherten `.blend`-Szenen sind die verbindliche Geometriequelle.** Bei einer unterbrochenen Schreiboperation wurde die ursprüngliche 70.670 Byte große Datei `rebuild_art.py` mit Nullbytes beschädigt. Die 85 damaligen Blender-Szenen blieben erhalten und wurden erneut geöffnet. Prüfsumme und Befund stehen im [Quellrettungsbericht](../art/blender/source-recovery.json). Die alte Textquelle ließ sich daraus nicht vollständig rekonstruieren. Eine vollständige Neuerzeugung sämtlicher Geometrie aus einer leeren Szene allein aus dem ursprünglichen Python-Code wird weiterhin nicht versprochen.
+
+Der [reguläre Exporter](../tools/blender/export_scenes.py) öffnet und exportiert die gespeicherten Szenen. Er erhält die ausdrücklich verfassten neueren Figuren-/Animationsrevisionen. Die einzelnen Familienwerkzeuge bauen und prüfen deren Pose-, Griff-, Fuß-, Rad- und Waffenverträge auf erhaltenen Ausgangsquellen. [Familienfreigaben einschließlich 40 Quellenhashes](../art/blender/candidates/animation-v3/accepted-families.json) und [unabhängige Exportaudits](../art/blender/candidates/animation-v3/exporter-audits/) halten diese Herkunft nachvollziehbar fest.
+
+Die vollständige Animation-v3-Produktion verwendete **Blender 4.5.13 LTS, Cycles/OptiX, RTX 4070 Ti SUPER und 48 Samples je Frame**. `reexport_animation_migration.py` kopiert die 40 freigegebenen Quellen nach `complete-reexport/sources/` und rendert über die reguläre gespeicherte Szenenpipeline **640 tatsächliche Frames zu 40 Sheets**. Kamera und Bildgröße entsprechen den freigegebenen Quellen. Der anschließende unabhängige Pixelvergleich toleriert höchstens eine RGB-Stufe; Alpha muss exakt gleich sein. Das ist keine Behauptung byteidentischer unabhängiger Renderläufe.
+
+`render-validation.json` bestätigt 640 Frames, 40 Sheets, 20 Gänge und 20 Markerreihen. `pixel-validation.json` bestätigt für alle 640 Frames korrekte Maße, acht verschiedene Gang- und acht verschiedene Angriffsbilder, keine leeren/geclippten Figuren sowie unveränderte Quellen- und Referenzhashes. Der Stage-Assembler übernimmt anschließend die tatsächlichen regulären Sheets byteidentisch; er validiert zusätzlich PNG-Struktur/CRCs, Metadaten mit dem echten TypeScript-Validator und sämtliche Quell-/Codehashes.
+
+Die [isolierten Reproduktionsbefehle](ANIMATION_INTEGRATION_2026-09-12.md#isoliert-reproduzieren) dokumentieren die abgeschlossene 16-Frame-Abnahme. Die `render.ps1`-Befehle exportieren die inzwischen übernommenen **kanonischen** Quellen mit standardmäßig **16 Frames**; auch reguläre Export-CLI, Packer und Verifier wurden gemeinsam umgestellt:
 
 ```powershell
-# Alle gespeicherten Szenen exportieren, beide Fraktionen und anschließende Prüfung.
 ./tools/blender/render.ps1 -Kind all -Epoch all -Faction both
-
-# Einzelne Einheit einschließlich beider Fraktionen und Waffenmarker.
 ./tools/blender/render.ps1 -Kind units -Unit plasma-trooper
-
-# Einzelnes Schlachtfeld.
 ./tools/blender/render.ps1 -Kind backgrounds -Epoch stone
-
-# Nur Waffenmarker neu aus den animierten Geometrien projizieren.
-& ./downloads/blender-runtime/blender-4.5.13-windows-x64/blender.exe `
-  -b --python-exit-code 1 --python tools/blender/export_scenes.py -- --kind units --sockets-only
-
-# Pixelvertrag und Öffnen aller editierbaren Quellen prüfen.
 ./.conda/python.exe tools/blender/verify_art.py
-& ./downloads/blender-runtime/blender-4.5.13-windows-x64/blender.exe `
-  -b --python-exit-code 1 --python tools/blender/validate_blend_sources.py
 ```
 
-Zwischenbilder liegen unter `art/blender/frames/{player,enemy}/{id}/{0..7}.png`, außerhalb des öffentlichen Assetverzeichnisses. Sie werden nicht mit der Website ausgeliefert und müssen nicht in Git gespeichert werden. `pack_sheets.py` montiert sie verlustfrei nebeneinander und erstellt Kontaktbögen. Die endgültigen PNGs, Blender-Szenen und Socketdaten werden über temporäre Dateien und anschließendes atomisches Ersetzen veröffentlicht; kurzzeitige Windows-Dateisperren werden begrenzt wiederholt.
+Ein kompletter Neurender ist GPU-Produktion, kein gewöhnlicher Spielbuild. Die portable Blender-Runtime unter `downloads/blender-runtime/` gehört nicht in Git. Pillow montiert die PNG-Frames verlustfrei; Zwischenbilder und Kontaktbögen bleiben außerhalb der ausgelieferten Website. Die v3-Zwischenbilder liegen unter `complete-reexport/sources/frames/{player,enemy}/{id}/{0..15}.png`; die früheren `art/blender/frames/{player,enemy}/{id}/{0..7}.png` gehören zum historischen 8-Frame-Vertrag.
+
+## Reaktionen und WebP-Ausgabe
+
+Die [Reaktionsproduktion](../art/blender/candidates/reactions-v1/README.md) enthält eigene Blender-Actions für alle 20 Einheitentypen und beide Fraktionen. `sources/unit-{id}[-enemy].blend` sind 40 separate editierbare Quellen; `render_reactions.py` rendert sie mit 48 Cycles-Samples zu 480 Einzelbildern. `audit_reactions.py` prüft die gespeicherten Posen, erhaltenen Ausgangsquellen, Kamera, Bindungen, Boden und Körpergrenzen. `review_reactions.py` montiert vier Treffer- und acht Todesframes verlustfrei und prüft Pixel, Ränder und Hashes. Alle Werkzeuge liegen im verlinkten Reaktionsordner und schreiben dorthin.
+
+Die Zusatzsheets besitzen 3072 × 256 Pixel und denselben Fußanker `(0.5, 0.92)` wie die Hauptanimation. Trefferframes 0–3 dauern je 40 ms, Todesframes 4–11 je 80 ms Spielzeit. Neue Posen entstehen aus bewegten Gelenken, Körpern und Waffen in Blender. Die Hauptsheets mit Gang 0–7 und Angriff 8–15 bleiben unverändert. Die [Gesamtprovenienz](../art/blender/candidates/reactions-v1/export-validation.json) umfasst alle 40 Quellen und 480 Frames; die [Integrationsfreigabe](../art/qa/fix-all-20260912/reaction-integration.json) hält die fünf persönlich betrachteten Epochenübersichten und die übernommenen PNG-/Quellhashes fest.
+
+Nach der Übernahme aller PNGs und `reaction-metadata.json` erzeugt der [Laufzeitencoder](../tools/blender/encode_runtime_images.py) die WebP-Dateien. Er prüft identische dekodierte RGBA-Werte und bindet Original-/Ausgabehashes im [Manifest](../public/assets/reborn/runtime-images.json). Die kanonischen PNGs werden nicht verändert.
+
+```powershell
+./.conda/python.exe tools/blender/encode_runtime_images.py
+npm run build
+```
+
+Entwicklung und Produktion laden dieselben 110 verlustfreien Bilder: 40 Gang-/Angriffssheets, 40 Reaktionssheets, fünf Hintergründe, zehn Basen und 15 Türme. Waffen-, Gang- und Reaktionsmetadaten ergänzen sie zu 113 Runtime-Assets. Die Bildsumme sinkt von **35.364.252 auf 22.992.008 Bytes**, rund **35 % weniger**. Dies ist kein Größenwert für das gesamte Spielpaket. Der [Chrome-Vergleich](../art/qa/fix-all-20260912/browser-image-equivalence-110.json) bestätigt alle 110 Bilder; Alpha und deckende Pixel sind exakt, teilweise transparente zusammengesetzte Randpixel dürfen höchstens eine RGB-Stufe abweichen.
 
 ## Waffenmarker
 
-`weapon-sockets.json` ist ein Objekt mit einer Eigenschaft je Einheiten-ID. Jeder Wert enthält exakt acht `[x, y]`-Paare in den ungespiegelten 256-Pixel-Framekoordinaten. Die Punkte werden aus dem ausgewerteten, animierten Waffenmesh projiziert. Es gibt keine geratenen pauschalen Bildschirmhöhen. Dieselben Koordinaten gelten für die Gegner; das Spiel spiegelt deren X-Offset zusammen mit dem Bild. Jede Einheitsszene enthält zusätzlich den animierten Empty `Weapon muzzle / runtime socket`.
+Die neue `weapon-sockets.json` enthält exakt **16 endliche `[x, y]`-Paare je Einheiten-ID** in ungespiegelten 256-Pixel-Koordinaten. Die Punkte werden aus der ausgewerteten animierten Waffen-Geometrie projiziert. Jede Einheitsszene führt zusätzlich den animierten Empty `Weapon muzzle / runtime socket`. Spieler- und Gegnerquelle müssen passende geometrische Marker liefern; das Spiel spiegelt deren X-Offset zusammen mit dem Bild.
 
 ```text
-Bildschirm-X = Einheit-X + (Marker-X - 128) × Skalierung × Blickrichtung
-Bildschirm-Y = Einheit-Y + (Marker-Y - 235,52) × Skalierung
+Bildschirm-X = Einheit-X + (Marker-X − 128) × Skalierung × Blickrichtung
+Bildschirm-Y = Einheit-Y + (Marker-Y − 235,52) × Skalierung
 ```
 
-Die Blickrichtung beträgt rechts `1`, links `-1`. Für den Angriff wird der Marker des Kontaktframes 6 verwendet. Das Spiel legt Trefferpunkte am gegnerischen Körper unabhängig davon fest.
+Die Blickrichtung beträgt rechts `1`, links `-1`. Die Freigabe des Projektils nutzt Marker **12** nach **160 ms Spielzeit**. Bei Fernkampf entsteht Schaden beim späteren tatsächlichen Projektiltreffer; bei Nahkampf am verzögerten Kontakt. Wird ein Zielobjekt davor entfernt und wiederverwendet, verhindert der Vergleich seiner Einheiten-ID die Ausführung des veralteten Angriffs. Mit „ID“ ist hier die eindeutige Laufzeit-UID gemeint, nicht der Einheitentyp.
 
 ## Nachweise und Grenzen
 
-`art/blender/verification.json` dokumentiert die Prüfung von **85 Bildern und 85 Quellen**: Abmessungen, RGBA-Transparenz, nicht leere Einzelbilder, Rand-Clipping, unterscheidbare Gang-/Angriffsposen, unterschiedliche Fraktionsbilder und vollständige endliche Waffenkoordinaten. `art/blender/blend-validation.json` protokolliert das erfolgreiche Öffnen aller **85** Quellen mit Kameras und Geometrie in Blender. Die abschließende Pixelprüfung meldete **keine Fehler**.
+**Historische Animation-v3-Abnahme:** Der [Integrationsbericht](ANIMATION_INTEGRATION_2026-09-12.md) verbindet Freigaben, Quell-/Bildhashes, regulären Reexport, **172/172 Jest-Tests, 47/47 Browserfälle**, TypeScript, Lint und den Stage-Build mit **74 Dateien / 26.623.369 Bytes**. Die natürliche Normal-Partie endete nach 19 Minuten 21,837 Sekunden mit einer regulären Niederlage, 316 Kills, fünf verdienten Zeitaltern und bestandenem Neustart. Sie ist von technisch eingerichteten HUDs und Tests getrennt dokumentiert. Die anschließende [lokale Übernahme von 139 Dateien](../art/blender/candidates/animation-v3/promotion.json) erhält ihre Vorgänger als Sicherung; der anschließende [Release auf Port 5191](../art/qa/releases/animation-v3/release-validation.json) ist mit 74 bytegenau verglichenen HTTP-Dateien und einem fehlerfreien Produktionsstart geprüft.
 
-`art/blender/unit-contact-sheet.jpg` und `unit-contact-sheet-enemy.jpg` wurden visuell verglichen. Das Team ist anhand der tatsächlichen Materialvarianten klar erkennbar. Die korrigierte Keule sowie sämtliche acht Posen der neu modellierten Titan- und Scharfschützenvarianten wurden zusätzlich im Vorher-/Nachher-Vergleich angesehen. Diese technischen und visuellen Kontrollen ersetzen keine tatsächliche Spielpartie; die Laufzeitintegration und Partien werden im Hauptauftrag geprüft.
+Der erhaltene kanonische [verification.json](../art/blender/verification.json)-Nachweis bestand nach der damaligen Übernahme mit **16 Frames, 85/85 Bildern, 85/85 Quellen, 20 Waffenmarkerreihen und 20 Gängen**. Der ältere [Öffnungsbericht blend-validation.json](../art/blender/blend-validation.json) und frühere Kontaktbögen dokumentieren jeweils ihren damaligen Quellenstand. Gleiches gilt für die folgenden historischen Figurenrevisionen; deren vier Gang-/vier Angriffsframes wurden durch v3 ersetzt. Die anschließend beschriebenen Umgebungsrevisionen bleiben erhaltene Herkunftsnachweise.
 
-Der Stand besitzt eine zusammenhängende stilisierte Strategieästhetik. **Er erreicht damit noch nicht die visuelle Produktionsbreite eines AAA-Spiels.** Die acht kompakten Animationsframes, vereinfachten Gesichter und Kleidungsfalten, begrenzten Trefferreaktionen und wiederholten Umweltmotive bleiben erkennbare Grenzen. Höhere Renderauflösung allein würde diese gestalterischen Grenzen nicht beheben.
+**Das AAA-Ziel ist offen.** Die [historische Gesamtsicht im wirklichen HUD](../art/blender/candidates/animation-v3/runtime-stage/art/qa/animation-integration-20260912/visual-review/README.md) belegte alle 40 Varianten und deutliche Überschneidungen großer Nahkämpfer und Reittiere. Die aktuelle Fortsetzung adressiert dies mit aus Blender gemessenen Körperprofilen und ergänzt eigenständige Treffer-/Sterbeposen. Sie ist im [Korrekturbericht](FIXES_2026-09-12.md) mit ihrem eigenen Abnahmestand dokumentiert; die frühere Partie nimmt diese Änderungen nicht nachträglich ab.
 
-## Zweite Figurenrevision: Titan und Scharfschütze
+Weichere Poseübergänge, tiefere Gesichts-/Materialgestaltung, stärker belebte Umgebungen, künstlerisch abgenommenes Audio und unabhängige Spieltests bleiben weitere Qualitätsarbeit. Die aktuelle Leistungsmessung mit RTX 4070 Ti SUPER und gedrosselter CPU ersetzt keine Prüfung auf physischen Zielgeräten. Die [eigene neue Partie](../art/qa/fix-all-20260912/manual/manual-validation.json), [persönliche Sichtabnahme aller zehn Reaktions-HUDs](../art/qa/fix-all-20260912/root-visual-review.json) und [lokale Produktionsübernahme](../art/qa/fix-all-20260912/production/http-5191.json) sind separat dokumentiert; eine einzelne Partie und technisch arrangierte HUDs belegen keine allgemeine AAA-Qualität.
+
+## Historische Figurenrevision v2: Titan und Scharfschütze
 
 Die kanonischen Einheiten `super-heavy` und `sniper` wurden nach einer getrennten Staging-Prüfung ersetzt. Der Titan besitzt nun einen breiten Rumpf, geschichtete Schulter- und Beinplatten, sichtbare Knieaktuatoren, große flache Stiefel und einen konstruierten Stahlhammer mit getrennten Schlagflächen. Er führt einen beidhändigen Überkopfschwung mit Körpereinsatz aus. Der Scharfschütze besitzt eine gefaltete Feldkapuze, einen ausgearbeiteten Mantel, einen neu gebauten Präzisionsverschluss samt Zielfernrohr und eine abgesenkte, abgestützte Schussstellung. Schulterstütze, Griffhand, Stützhand und Auge sind an den tatsächlichen Waffenpositionen ausgerichtet.
 

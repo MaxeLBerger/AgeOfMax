@@ -1,5 +1,5 @@
 {
-  "stagedAt": "2026-09-09T03:45:44.229Z",
+  "stagedAt": "2026-09-12T13:27:47.103Z",
   "status": "prepared_only_not_applied",
   "stage": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\runtime-stage",
   "changed": [
@@ -10,8 +10,8 @@
     },
     {
       "file": "src/scenes/BattleScene.ts",
-      "beforeSha256": "076ee302eb9f97af2d2acf6d6c747f8b0c785f85c221fd7e09142fd2c5b998af",
-      "stagedSha256": "cffdfa4b4191916d2c8e00d1493e4733f09d7b7e441f4514996b517d171f6149"
+      "beforeSha256": "bdda71c235726ea55141e8d40fbb4ff5740c5c1e28cb07974d3456e2ea7b0537",
+      "stagedSha256": "398ed7c0d1b34ea79fbdf0784117d550f8265c7af64ab5052b0dc8216b4cd784"
     },
     {
       "file": "vite.config.ts",
@@ -21,12 +21,17 @@
     {
       "file": "e2e/check-assets.ts",
       "beforeSha256": "83fc2fc4b982ce8d5a5206e82dd31891473ce2d558f9779976376b0f797a179f",
-      "stagedSha256": "b763d6fe43ccc2f25b194c9a0dcc3eafcb1f1af7a6cb04d678d5f7fa8fb9b93c"
+      "stagedSha256": "729dd7a14ef7900ebdbbd93cb2d9a66e36e53f402456cbf7a8b02f44840bd0ee"
     },
     {
       "file": "e2e/menus-assets.spec.ts",
-      "beforeSha256": "a81670fb0a177205dbbe6c6aae616c4e82cb68e867f3eba9b0430189e5cd03de",
-      "stagedSha256": "a653b62943ecf92315b0fee6a00dd8d3265c4c71781d6cb38cb53831f6fada8b"
+      "beforeSha256": "34fcc95564bf99aac2354f337c7bbe3336e115799e67771ecde66cdec6f3d93e",
+      "stagedSha256": "d6a468877260d0fd2d2bb3074861e9ed64debc1cb9334b2364e52f285798e75b"
+    },
+    {
+      "file": "src/__tests__/battleGameplay.test.ts",
+      "beforeSha256": "c1fea63a194698cd6b883604cac0ea8e5fffbea3bf2e9fad032f0b93618f46d3",
+      "stagedSha256": "5a05fa413cd617cff8116853159b085859582a53db29b59bdcd7d43993ba8508"
     },
     {
       "file": "src/__tests__/projectilePresentation.test.ts",
@@ -45,8 +50,8 @@
     },
     {
       "file": "tools/combat-playthrough.mjs",
-      "beforeSha256": "a78f6dac83a8cfd498a04098f5ce4a83a6d64e44635d719570d791757d26acd4",
-      "stagedSha256": "2959c203b435540a757239e7d53434079a36deb0e2c95eb2d90081db7f7484df"
+      "beforeSha256": "a7953a58cf859285e4913a46c15d7073e49da28c453504e5c9f4b68e408e699b",
+      "stagedSha256": "dd8133497119e8d865bc05dc26b6a7a87b8412bf6a381004c7c3873d7decdcab"
     },
     {
       "file": "tools/blender/render.ps1",

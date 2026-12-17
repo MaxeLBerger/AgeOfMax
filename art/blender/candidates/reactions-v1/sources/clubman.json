@@ -1,0 +1,41 @@
+{
+  "unit": "clubman",
+  "team": "player",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-clubman.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-clubman.blend",
+  "sourceSha256": "1906439f7ecdcf6fa3034927622ddf7a1827e7d4c2949c5115444754334240bf",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-clubman.blend",
+  "sha256": "ede7f9323ee6236de4e4f023c6a20577635ea064ce8dd24153ac3d555a16ac77",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "clubman animation rig": "Melee clubman / walk / clubman animation rig",
+      "Weapon muzzle / runtime socket": "Melee clubman / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "clubman animation rig": "Melee clubman / attack / clubman animation rig",
+      "Weapon muzzle / runtime socket": "Melee clubman / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "clubman animation rig": "Reaction clubman / hit / clubman animation rig"
+    },
+    "death": {
+      "clubman animation rig": "Reaction clubman / death / clubman animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

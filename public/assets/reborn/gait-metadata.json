@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "animationLayoutVersion": 3,
+  "frameSize": [
+    256,
+    256
+  ],
+  "walkFrames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "attackFrames": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "attackFrameDurationMs": 40,
+  "contactFrame": 12,
+  "contactDelayMs": 160,
+  "units": {
+    "clubman": {
+      "nominalSpeedPxPerSecond": 40,
+      "referenceDisplayScale": 0.43,
+      "cycleDistancePixels": 20.8,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "spearman": {
+      "nominalSpeedPxPerSecond": 38,
+      "referenceDisplayScale": 0.43,
+      "cycleDistancePixels": 19.76,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "slinger": {
+      "nominalSpeedPxPerSecond": 36,
+      "referenceDisplayScale": 0.43,
+      "cycleDistancePixels": 18.72,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "dino-rider": {
+      "nominalSpeedPxPerSecond": 58,
+      "referenceDisplayScale": 0.51,
+      "cycleDistancePixels": 30.16,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "mounted",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "swordsman": {
+      "nominalSpeedPxPerSecond": 43,
+      "referenceDisplayScale": 0.43,
+      "cycleDistancePixels": 22.36,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "archer": {
+      "nominalSpeedPxPerSecond": 39,
+      "referenceDisplayScale": 0.43,
+      "cycleDistancePixels": 20.28,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "knight": {
+      "nominalSpeedPxPerSecond": 55,
+      "referenceDisplayScale": 0.51,
+      "cycleDistancePixels": 28.6,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "mounted",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "ballista": {
+      "nominalSpeedPxPerSecond": 27,
+      "referenceDisplayScale": 0.51,
+      "cycleDistancePixels": 3.5511541572134764,
+      "nominalCycleDurationMs": 131.52422804494358,
+      "motionKind": "wheel-or-track",
+      "stanceFraction": 0,
+      "doubleSupportFrames": []
+    },
+    "musketeer": {
+      "nominalSpeedPxPerSecond": 40,
+      "referenceDisplayScale": 0.43,
+      "cycleDistancePixels": 20.8,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "cavalry": {
+      "nominalSpeedPxPerSecond": 67,
+      "referenceDisplayScale": 0.51,
+      "cycleDistancePixels": 34.84,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "mounted",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "cannon": {
+      "nominalSpeedPxPerSecond": 25,
+      "referenceDisplayScale": 0.51,
+      "cycleDistancePixels": 36.82678420799417,
+      "nominalCycleDurationMs": 1473.0713683197669,
+      "motionKind": "wheel-or-track",
+      "stanceFraction": 0,
+      "doubleSupportFrames": []
+    },
+    "duelist": {
+      "nominalSpeedPxPerSecond": 47,
+      "referenceDisplayScale": 0.43,
+      "cycleDistancePixels": 24.44,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "rifleman": {
+      "nominalSpeedPxPerSecond": 44,
+      "referenceDisplayScale": 0.43,
+      "cycleDistancePixels": 22.88,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "grenadier": {
+      "nominalSpeedPxPerSecond": 39,
+      "referenceDisplayScale": 0.43,
+      "cycleDistancePixels": 20.28,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "tank": {
+      "nominalSpeedPxPerSecond": 31,
+      "referenceDisplayScale": 0.51,
+      "cycleDistancePixels": 10.047837817067121,
+      "nominalCycleDurationMs": 324.1238005505523,
+      "motionKind": "wheel-or-track",
+      "stanceFraction": 0,
+      "doubleSupportFrames": []
+    },
+    "sniper": {
+      "nominalSpeedPxPerSecond": 36,
+      "referenceDisplayScale": 0.43,
+      "cycleDistancePixels": 18.72,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "laser-soldier": {
+      "nominalSpeedPxPerSecond": 48,
+      "referenceDisplayScale": 0.43,
+      "cycleDistancePixels": 24.96,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "mech": {
+      "nominalSpeedPxPerSecond": 34,
+      "referenceDisplayScale": 0.57,
+      "cycleDistancePixels": 17.68,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "mechanical-biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "plasma-trooper": {
+      "nominalSpeedPxPerSecond": 42,
+      "referenceDisplayScale": 0.43,
+      "cycleDistancePixels": 21.84,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    },
+    "super-heavy": {
+      "nominalSpeedPxPerSecond": 31,
+      "referenceDisplayScale": 0.57,
+      "cycleDistancePixels": 16.12,
+      "nominalCycleDurationMs": 520,
+      "motionKind": "biped",
+      "stanceFraction": 0.6,
+      "doubleSupportFrames": [
+        0,
+        4
+      ]
+    }
+  }
+}

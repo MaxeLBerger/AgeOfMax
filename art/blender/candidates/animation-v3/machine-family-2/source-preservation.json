@@ -1,0 +1,214 @@
+{
+  "passed": true,
+  "units": {
+    "ballista": {
+      "passed": true,
+      "meshes_preserved": 16,
+      "mesh_topology_material_bindings_equal": true,
+      "curve_topology_equal": true,
+      "camera_equal": true,
+      "camera": {
+        "name": "Sprite camera / ground anchor 0.5 0.92",
+        "type": "ORTHO",
+        "lens": 50.0,
+        "ortho_scale": 3.6500000953674316,
+        "sensor_width": 36.0,
+        "shift_x": 0.0,
+        "shift_y": 0.0,
+        "matrix_world": [
+          [
+            0.9363291263580322,
+            -0.1022210344672203,
+            0.33591458201408386,
+            5.843295097351074
+          ],
+          [
+            0.35112354159355164,
+            0.27258938550949097,
+            -0.895771861076355,
+            -15.582120895385742
+          ],
+          [
+            -2.7939030644574814e-08,
+            0.9566848278045654,
+            0.2911255955696106,
+            6.666597366333008
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "resolution": [
+          256,
+          256,
+          100
+        ]
+      },
+      "read_only_hashes": {
+        "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\ballista\\unit-ballista.blend": "6127514a5a29ee3685ac9d5d9422e5ac65a8cd88acb27181f5cf12ce676ebf92",
+        "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\ballista\\baseline\\unit-ballista.blend": "55e5b748754e60def32eac19046993fe28093dd5259e182eeb890b1896c8d44e"
+      },
+      "intentional_changes": "Object walk/attack actions, wheel/leg/weapon pose, and physical muzzle binding; Ballista curve coordinates are driven by its animated nock with fixed limb/string lengths."
+    },
+    "ballista-enemy": {
+      "passed": true,
+      "meshes_preserved": 16,
+      "mesh_topology_material_bindings_equal": true,
+      "curve_topology_equal": true,
+      "camera_equal": true,
+      "camera": {
+        "name": "Sprite camera / ground anchor 0.5 0.92",
+        "type": "ORTHO",
+        "lens": 50.0,
+        "ortho_scale": 3.6500000953674316,
+        "sensor_width": 36.0,
+        "shift_x": 0.0,
+        "shift_y": 0.0,
+        "matrix_world": [
+          [
+            0.9363291263580322,
+            -0.1022210344672203,
+            0.33591458201408386,
+            5.843295097351074
+          ],
+          [
+            0.35112354159355164,
+            0.27258938550949097,
+            -0.895771861076355,
+            -15.582120895385742
+          ],
+          [
+            -2.7939030644574814e-08,
+            0.9566848278045654,
+            0.2911255955696106,
+            6.666597366333008
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "resolution": [
+          256,
+          256,
+          100
+        ]
+      },
+      "read_only_hashes": {
+        "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\ballista-enemy\\unit-ballista-enemy.blend": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+        "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\ballista-enemy\\baseline\\unit-ballista-enemy.blend": "21ab7cd915176f4965b6583aa48d9c2589be342c2ea9a6620fc21237c288a0f3"
+      },
+      "intentional_changes": "Object walk/attack actions, wheel/leg/weapon pose, and physical muzzle binding; Ballista curve coordinates are driven by its animated nock with fixed limb/string lengths."
+    },
+    "mech": {
+      "passed": true,
+      "meshes_preserved": 44,
+      "mesh_topology_material_bindings_equal": true,
+      "curve_topology_equal": true,
+      "camera_equal": true,
+      "camera": {
+        "name": "Sprite camera / ground anchor 0.5 0.92",
+        "type": "ORTHO",
+        "lens": 50.0,
+        "ortho_scale": 4.300000190734863,
+        "sensor_width": 36.0,
+        "shift_x": 0.0,
+        "shift_y": 0.0,
+        "matrix_world": [
+          [
+            0.9363291263580322,
+            -0.1022210344672203,
+            0.33591458201408386,
+            5.8153886795043945
+          ],
+          [
+            0.35112354159355164,
+            0.27258938550949097,
+            -0.895771861076355,
+            -15.50770378112793
+          ],
+          [
+            -2.7939030644574814e-08,
+            0.9566848278045654,
+            0.2911255955696106,
+            6.927772521972656
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "resolution": [
+          256,
+          256,
+          100
+        ]
+      },
+      "read_only_hashes": {
+        "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\mech\\unit-mech.blend": "619fe46a9cf5fa1518d33489c67946c27639bcce6eded4c452c7b93d85dbbff9",
+        "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\mech\\baseline\\unit-mech.blend": "ec4a11c28e58d2c028374c4794e9248b739d06ed2ce1bc7a5422152aa27cc534"
+      },
+      "intentional_changes": "Object walk/attack actions, wheel/leg/weapon pose, and physical muzzle binding; Ballista curve coordinates are driven by its animated nock with fixed limb/string lengths."
+    },
+    "mech-enemy": {
+      "passed": true,
+      "meshes_preserved": 44,
+      "mesh_topology_material_bindings_equal": true,
+      "curve_topology_equal": true,
+      "camera_equal": true,
+      "camera": {
+        "name": "Sprite camera / ground anchor 0.5 0.92",
+        "type": "ORTHO",
+        "lens": 50.0,
+        "ortho_scale": 4.300000190734863,
+        "sensor_width": 36.0,
+        "shift_x": 0.0,
+        "shift_y": 0.0,
+        "matrix_world": [
+          [
+            0.9363291263580322,
+            -0.1022210344672203,
+            0.33591458201408386,
+            5.8153886795043945
+          ],
+          [
+            0.35112354159355164,
+            0.27258938550949097,
+            -0.895771861076355,
+            -15.50770378112793
+          ],
+          [
+            -2.7939030644574814e-08,
+            0.9566848278045654,
+            0.2911255955696106,
+            6.927772521972656
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "resolution": [
+          256,
+          256,
+          100
+        ]
+      },
+      "read_only_hashes": {
+        "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\mech-enemy\\unit-mech-enemy.blend": "a0f0b1791ae6e5f0d155f1851420eee41013f67a0727ea4461e080e5e59d4668",
+        "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\mech-enemy\\baseline\\unit-mech-enemy.blend": "92aad9fca83846ba0bf830b24e337949fb4e0693b52c8b6f65b686463d854447"
+      },
+      "intentional_changes": "Object walk/attack actions, wheel/leg/weapon pose, and physical muzzle binding; Ballista curve coordinates are driven by its animated nock with fixed limb/string lengths."
+    }
+  },
+  "scope": "Read-only Blender comparison of the archived original and the authored candidate; intentional animation changes and bow curve drivers are separate from preserved mesh geometry."
+}

@@ -3,7 +3,7 @@ import { units, epochs } from './catalog';
 import { installAudioProbe, audioSnapshot } from './audio-probe';
 import { DIFFICULTY, EPOCH_INCOME } from '../src/game/combatRules';
 
-test('Boot loads the complete five-epoch texture contract and eight real frames per troop', async ({ page }) => {
+test('Boot loads the complete five-epoch texture contract and sixteen real frames per troop', async ({ page }) => {
   await openMenu(page);
   await expect(page).toHaveTitle(/Age of Max/);
   const state = await page.evaluate(({ units, epochs }) => {
@@ -18,20 +18,23 @@ test('Boot loads the complete five-epoch texture contract and eight real frames 
       scenery: epochs.flatMap(epoch => [`base-${epoch.id}`, `base-${epoch.id}-enemy`, ...[1, 2, 3].map(tower => `${epoch.id}-tower-${tower}`)])
         .map(key => ({ key, loaded: game.textures.exists(key) })),
       sockets: game.cache.json.get('weapon-sockets'),
+      gaits: game.registry.get('unit-gaits'),
       backgrounds: ['stone-age-bg', 'castle-age-bg', 'renaissance-bg', 'modern-bg', 'future-bg'].map(key => game.textures.exists(key)),
     };
   }, { units, epochs });
   expect(state.failed).toEqual([]);
+  expect(Object.keys(state.gaits.units).sort()).toEqual(units.map(unit => unit.id).sort());
+  expect(state.gaits.contactFrame).toBe(12);
   for (const unit of state.units) {
     expect(unit.key).toBe(unit.id);
-    expect([unit.width, unit.height]).toEqual([2048, 256]);
-    expect(unit.frames).toHaveLength(8);
+    expect([unit.width, unit.height]).toEqual([4096, 256]);
+    expect(unit.frames).toHaveLength(16);
     expect(unit.frames.every(frame => frame.width === 256 && frame.height === 256)).toBe(true);
   }
   expect(state.scenery.every(texture => texture.loaded)).toBe(true);
   expect(state.backgrounds).toEqual([true, true, true, true, true]);
   for (const { id } of units) {
-    expect(state.sockets[id]).toHaveLength(8);
+    expect(state.sockets[id]).toHaveLength(16);
     expect(state.sockets[id].every((point: number[]) => point.length === 2 && point.every(Number.isFinite))).toBe(true);
   }
 });

@@ -1,0 +1,205 @@
+PASS src/__tests__/battleGameplay.test.ts (14.036 s)
+  ● Console
+
+    console.log
+      ✅ Spawned Clubman (player) | Texture: clubman | HP: 96/96 | DMG: 12 | SPD: 40 | Epoch: stone
+
+      at BattleScene.spawnUnitByData (src/scenes/BattleScene.ts:1368:15)
+
+    console.log
+      [SPAWN] Spawned Clubman (player) | Texture: clubman | HP: 96/96 | DMG: 12 | SPD: 40 | Epoch: stone {
+        name: 'Clubman',
+        side: 'player',
+        texture: 'clubman',
+        hp: '96/96',
+        damage: 12,
+        speed: 40,
+        epoch: 'stone'
+      }
+
+      at GameLogger.log (src/utils/logger.ts:33:13)
+
+    console.log
+      ✅ Spawned Clubman (player) | Texture: clubman | HP: 96/96 | DMG: 12 | SPD: 40 | Epoch: stone
+
+      at BattleScene.spawnUnitByData (src/scenes/BattleScene.ts:1368:15)
+
+    console.log
+      [SPAWN] Spawned Clubman (player) | Texture: clubman | HP: 96/96 | DMG: 12 | SPD: 40 | Epoch: stone {
+        name: 'Clubman',
+        side: 'player',
+        texture: 'clubman',
+        hp: '96/96',
+        damage: 12,
+        speed: 40,
+        epoch: 'stone'
+      }
+
+      at GameLogger.log (src/utils/logger.ts:33:13)
+
+    console.log
+      ✅ Spawned Clubman (player) | Texture: clubman | HP: 96/96 | DMG: 12 | SPD: 40 | Epoch: stone
+
+      at BattleScene.spawnUnitByData (src/scenes/BattleScene.ts:1368:15)
+
+    console.log
+      [SPAWN] Spawned Clubman (player) | Texture: clubman | HP: 96/96 | DMG: 12 | SPD: 40 | Epoch: stone {
+        name: 'Clubman',
+        side: 'player',
+        texture: 'clubman',
+        hp: '96/96',
+        damage: 12,
+        speed: 40,
+        epoch: 'stone'
+      }
+
+      at GameLogger.log (src/utils/logger.ts:33:13)
+
+    console.log
+      ✅ Spawned Clubman (player) | Texture: clubman | HP: 96/96 | DMG: 12 | SPD: 40 | Epoch: stone
+
+      at BattleScene.spawnUnitByData (src/scenes/BattleScene.ts:1368:15)
+
+    console.log
+      [SPAWN] Spawned Clubman (player) | Texture: clubman | HP: 96/96 | DMG: 12 | SPD: 40 | Epoch: stone {
+        name: 'Clubman',
+        side: 'player',
+        texture: 'clubman',
+        hp: '96/96',
+        damage: 12,
+        speed: 40,
+        epoch: 'stone'
+      }
+
+      at GameLogger.log (src/utils/logger.ts:33:13)
+
+    console.log
+      ✅ Spawned Clubman (enemy) | Texture: clubman-enemy | HP: 106/96 | DMG: 13 | SPD: 40 | Epoch: stone
+
+      at BattleScene.spawnUnitByData (src/scenes/BattleScene.ts:1368:15)
+
+    console.log
+      [SPAWN] Spawned Clubman (enemy) | Texture: clubman-enemy | HP: 106/96 | DMG: 13 | SPD: 40 | Epoch: stone {
+        name: 'Clubman',
+        side: 'enemy',
+        texture: 'clubman-enemy',
+        hp: '106/96',
+        damage: 13,
+        speed: 40,
+        epoch: 'stone'
+      }
+
+      at GameLogger.log (src/utils/logger.ts:33:13)
+
+    console.log
+      ✅ Spawned Clubman (enemy) | Texture: clubman-enemy | HP: 106/96 | DMG: 13 | SPD: 40 | Epoch: stone
+
+      at BattleScene.spawnUnitByData (src/scenes/BattleScene.ts:1368:15)
+
+    console.log
+      [SPAWN] Spawned Clubman (enemy) | Texture: clubman-enemy | HP: 106/96 | DMG: 13 | SPD: 40 | Epoch: stone {
+        name: 'Clubman',
+        side: 'enemy',
+        texture: 'clubman-enemy',
+        hp: '106/96',
+        damage: 13,
+        speed: 40,
+        epoch: 'stone'
+      }
+
+      at GameLogger.log (src/utils/logger.ts:33:13)
+
+    console.log
+      ✅ Spawned Clubman (enemy) | Texture: clubman-enemy | HP: 106/96 | DMG: 13 | SPD: 40 | Epoch: stone
+
+      at BattleScene.spawnUnitByData (src/scenes/BattleScene.ts:1368:15)
+
+    console.log
+      [SPAWN] Spawned Clubman (enemy) | Texture: clubman-enemy | HP: 106/96 | DMG: 13 | SPD: 40 | Epoch: stone {
+        name: 'Clubman',
+        side: 'enemy',
+        texture: 'clubman-enemy',
+        hp: '106/96',
+        damage: 13,
+        speed: 40,
+        epoch: 'stone'
+      }
+
+      at GameLogger.log (src/utils/logger.ts:33:13)
+
+    console.log
+      ✅ Spawned Clubman (enemy) | Texture: clubman-enemy | HP: 106/96 | DMG: 13 | SPD: 40 | Epoch: stone
+
+      at BattleScene.spawnUnitByData (src/scenes/BattleScene.ts:1368:15)
+
+    console.log
+      [SPAWN] Spawned Clubman (enemy) | Texture: clubman-enemy | HP: 106/96 | DMG: 13 | SPD: 40 | Epoch: stone {
+        name: 'Clubman',
+        side: 'enemy',
+        texture: 'clubman-enemy',
+        hp: '106/96',
+        damage: 13,
+        speed: 40,
+        epoch: 'stone'
+      }
+
+      at GameLogger.log (src/utils/logger.ts:33:13)
+
+    console.log
+      ✅ Spawned Slinger (player) | Texture: slinger | HP: 50/50 | DMG: 18 | SPD: 36 | Epoch: stone
+
+      at BattleScene.spawnUnitByData (src/scenes/BattleScene.ts:1368:15)
+
+    console.log
+      [SPAWN] Spawned Slinger (player) | Texture: slinger | HP: 50/50 | DMG: 18 | SPD: 36 | Epoch: stone {
+        name: 'Slinger',
+        side: 'player',
+        texture: 'slinger',
+        hp: '50/50',
+        damage: 18,
+        speed: 36,
+        epoch: 'stone'
+      }
+
+      at GameLogger.log (src/utils/logger.ts:33:13)
+
+    console.log
+      💥 Enemy base destroyed!
+
+      at BattleScene.damageBase (src/scenes/BattleScene.ts:2310:15)
+
+    console.log
+      ✅ Spawned Clubman (enemy) | Texture: clubman-enemy | HP: 158/96 | DMG: 20 | SPD: 40 | Epoch: stone
+
+      at BattleScene.spawnUnitByData (src/scenes/BattleScene.ts:1368:15)
+
+    console.log
+      [SPAWN] Spawned Clubman (enemy) | Texture: clubman-enemy | HP: 158/96 | DMG: 20 | SPD: 40 | Epoch: stone {
+        name: 'Clubman',
+        side: 'enemy',
+        texture: 'clubman-enemy',
+        hp: '158/96',
+        damage: 20,
+        speed: 40,
+        epoch: 'stone'
+      }
+
+      at GameLogger.log (src/utils/logger.ts:33:13)
+
+PASS src/__tests__/enemyWaves.test.ts (5.358 s)
+PASS src/__tests__/inputCommands.test.ts
+PASS src/__tests__/uxFeedback.test.ts
+PASS src/__tests__/unitAnimation.test.ts
+PASS src/__tests__/unitBody.test.ts
+PASS src/__tests__/gameHelpers.test.ts
+PASS src/__tests__/combatRules.test.ts
+PASS src/__tests__/unitReactions.test.ts
+PASS src/utils/__tests__/xpClamp.test.ts
+PASS src/__tests__/projectilePresentation.test.ts
+
+Test Suites: 11 passed, 11 total
+Tests:       187 passed, 187 total
+Snapshots:   0 total
+Time:        25.554 s
+Ran all test suites.
+Test results written to: art\qa\fix-all-20260912\jest-result.json

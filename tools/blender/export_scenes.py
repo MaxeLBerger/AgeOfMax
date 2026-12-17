@@ -433,7 +433,7 @@ def main():
     parser.add_argument('--sockets-only', action='store_true')
     parser.add_argument('--faction', choices=['player','enemy','both'], default='both')
     parser.add_argument('--samples', type=int, default=48)
-    parser.add_argument('--frames', type=int, choices=[8,16], default=8,
+    parser.add_argument('--frames', type=int, choices=[8,16], default=16,
                         help='Expected complete animation contract; reject mixed source layouts.')
     args = parser.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
     factions = ['player','enemy'] if args.faction == 'both' else [args.faction]

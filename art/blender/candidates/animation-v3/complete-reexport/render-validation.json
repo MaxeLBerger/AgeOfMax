@@ -1,0 +1,764 @@
+{
+  "passed": true,
+  "renderedFrames": 640,
+  "teamSheets": 40,
+  "samples": 48,
+  "sourceAndPublicUnchanged": true,
+  "gaitUnits": 20,
+  "socketUnits": 20,
+  "files": {
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\rifleman.png": {
+      "bytes": 293250,
+      "sha256": "a6b3064555facc2c21c22fa93fd22e6882f021b06957a56b676f56e84006e4da"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\rifleman.png": {
+      "bytes": 289876,
+      "sha256": "25f0a781de01b5e2cb4e495f8e128823153311e795d588e4132f06ee8993ddc6"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\sniper.png": {
+      "bytes": 354454,
+      "sha256": "eebb5060fa0c3a3ddc428eadc86392a3b5bff1a9920988e6fc14fc5ed31a5a88"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\sniper.png": {
+      "bytes": 354298,
+      "sha256": "989c2d21c0aceddd91b815698b1855ee2725e880ceb0925bfcf697e3fc67b08a"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\musketeer.png": {
+      "bytes": 320960,
+      "sha256": "ea1aa708b7f86f84a9b2b34f7a11b1614ef2ca910462deefe81604c443894f84"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\musketeer.png": {
+      "bytes": 314326,
+      "sha256": "a1ec2d7103e7688a8fec66ad0a3e0d508f8d2fd29d9c73a187c0c51325b33ccb"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\laser-soldier.png": {
+      "bytes": 298061,
+      "sha256": "83052af3e033c739ee03beebf91d15d95099b23b8145be5b7455ee8c53a242cf"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\laser-soldier.png": {
+      "bytes": 297982,
+      "sha256": "220bdc26b7d03b7c4ff35c964a6a83115a5821c907559acfaa976c6ea5bef320"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\plasma-trooper.png": {
+      "bytes": 320453,
+      "sha256": "efeec6bd7f9c73042923a7aa02cf02a38eeb9076c8894a2ffc32d74bd88a00fb"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\plasma-trooper.png": {
+      "bytes": 321364,
+      "sha256": "4bd8f6fc18b8dbf92666a0e8c302437f08471eea2c515fe59119001574198bb1"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\cannon.png": {
+      "bytes": 181867,
+      "sha256": "524692431535b84f6abe58b8400e49e2a049bed773b987cb15008e636df56d3f"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\cannon.png": {
+      "bytes": 181583,
+      "sha256": "9b81a0895551a7acd716d470dadbd38750792a762713989ab6b8f78ab8a70af6"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\tank.png": {
+      "bytes": 266977,
+      "sha256": "6f97a7626efa38274056f4729e025a432e71e421754f666120ae38669024e8cc"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\tank.png": {
+      "bytes": 263543,
+      "sha256": "290f4a37cb446743f596dd24d38319b15f0a4aeedddc5706ad4eb85be05c3437"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\clubman.png": {
+      "bytes": 281266,
+      "sha256": "476ab667ae297a7c2331aca425f597003553c43bf896d0a3a98063923b8ec273"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\clubman.png": {
+      "bytes": 279866,
+      "sha256": "eef80f4f779f70a75acf649d62cdd86b27f1e074102c023845e44aaa90441bf9"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\spearman.png": {
+      "bytes": 305653,
+      "sha256": "2428c3d0be10fa65b675c5baf122593550cb1809d62fc7e3e441eff927f5c662"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\spearman.png": {
+      "bytes": 302836,
+      "sha256": "14eb0e2cba2bcb2239d0e9b566f748557754d5945f9e407bdb2a67783a570bc9"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\swordsman.png": {
+      "bytes": 331722,
+      "sha256": "900492e70995eb94a3f4549fd33ac67760d034f3c8a9a14ebaf67fd2d7206aec"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\swordsman.png": {
+      "bytes": 328148,
+      "sha256": "fe3889becaa2a5e02db6074ef5f1964d6e7d504d280387cfcaed9d3900beef27"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\duelist.png": {
+      "bytes": 297826,
+      "sha256": "28e5eb0442ed34bd6d7740c665c9cf2fffef448193d13cbca7a66e0c9a9dfb36"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\duelist.png": {
+      "bytes": 295652,
+      "sha256": "77ee46a41713627c4465480f923cd1f72be4cede7cee38698f7c637f63690f8e"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\super-heavy.png": {
+      "bytes": 454339,
+      "sha256": "9b054815a5c9408cd5e4c52aff1b568171c1e532c7a789cb659c985be57b6d9f"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\super-heavy.png": {
+      "bytes": 454823,
+      "sha256": "df7a8dc0ffb112f7aebdcb4ed67480027262a1e58c4e250ecfcd4cf86baad982"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\archer.png": {
+      "bytes": 281960,
+      "sha256": "15ea6cd515233c00c238f3b59638670f0fbecc1a3edf570cc09937ede85ddc95"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\archer.png": {
+      "bytes": 279536,
+      "sha256": "5e0e1f72e4a07926e01f0e813962cc578e4e13a2a5e0c5b3244da1417538fb37"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\slinger.png": {
+      "bytes": 254479,
+      "sha256": "3f8dc1b3bd55fcaf3cf8825baca3519555b0912d361dc2e655139b9335dba16e"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\slinger.png": {
+      "bytes": 253793,
+      "sha256": "ffb19f4f9ed8b51a01e126b2ea7acffce4346a51cf223dd86b8c1b07eef26a67"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\grenadier.png": {
+      "bytes": 255961,
+      "sha256": "73649e8b6b5999f857df63ccf3ed6b5cd41c3acd084f6ea77e875bf650889745"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\grenadier.png": {
+      "bytes": 252581,
+      "sha256": "77b69fbd9db8fac41dec40c5b2516dc26b06b551470293539f0cc84579d4481e"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\ballista.png": {
+      "bytes": 254452,
+      "sha256": "386c8cc57fab121f8d6740079cc9465fd75bbc12fc9ae45f78141cd8369da2d6"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\ballista.png": {
+      "bytes": 253858,
+      "sha256": "51be96d76b8cf26c9498587215dcd03e546e6d8e3a41adf369c8e5bd96f7b852"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\mech.png": {
+      "bytes": 291429,
+      "sha256": "120896279ad0e3efca69eac48a9dee5402879cb933d23309bf36819827cc8789"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\mech.png": {
+      "bytes": 291805,
+      "sha256": "fe9a3a083475d62463a9162277a554e07b8d9943c90dc4d212566ead06617254"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\dino-rider.png": {
+      "bytes": 353644,
+      "sha256": "c005208aab8594de0f471c1e9dab2696954b88abb4f8babb8e29315db1f11d6d"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\dino-rider.png": {
+      "bytes": 353758,
+      "sha256": "e07afefe6a07219d6def6d7f9afe197226af10292f5d2a01efda1fb17998c44b"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\knight.png": {
+      "bytes": 339475,
+      "sha256": "cf8623622707f75cf8d6889c1fe89c1272a4905850134dc00edf26a0bef110be"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\knight.png": {
+      "bytes": 339226,
+      "sha256": "4e4cc2617d878a5c275b48a9f3f152690984bc876736aab9052b6ee9b6352548"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units\\cavalry.png": {
+      "bytes": 358156,
+      "sha256": "3f104c35591951181f5f6e368b723e1e6f585b9df160ba36f85fdf9b38252664"
+    },
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\exports\\units-enemy\\cavalry.png": {
+      "bytes": 356513,
+      "sha256": "fbb58a230cff20edff72e0da77775689bce14a988279e79dea110f868d910439"
+    }
+  },
+  "references": {
+    "rifleman": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family\\rifleman\\rifleman-16.png",
+      "sha256": "ea5fbc673bef593b6a8e7c61379f52552f3eba5fb76a9f2789e31807e1709f90"
+    },
+    "rifleman-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family\\rifleman-enemy\\rifleman-enemy-16.png",
+      "sha256": "ee576ce43f0e8e818f8d9aafe66da006ddc4ea1662358668c618194159d6ca74"
+    },
+    "sniper": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family\\sniper\\sniper-16.png",
+      "sha256": "d31b95c1a3412d8c1b8d1fbdb5789d9d108a1df07b009116505686e17c08ca1f"
+    },
+    "sniper-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family\\sniper-enemy\\sniper-enemy-16.png",
+      "sha256": "a87ce337e762f1f2586f2b08521c55febf33629f5e998f79381e5f0a26356de9"
+    },
+    "musketeer": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family-2\\musketeer\\musketeer-16.png",
+      "sha256": "24a2db110fc3c28f28b98b49376d6bad2964f9727f5247306940cb6572172a94"
+    },
+    "musketeer-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family-2\\musketeer-enemy\\musketeer-enemy-16.png",
+      "sha256": "24226a67cb573a6db45e248c9554174276b0052163db079bf79241bceef69e1a"
+    },
+    "laser-soldier": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family-2\\laser-soldier\\laser-soldier-16.png",
+      "sha256": "4508480d56adacca2cef53cbdc935e772d1665df109e50eb7035bd7a0983c376"
+    },
+    "laser-soldier-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family-2\\laser-soldier-enemy\\laser-soldier-enemy-16.png",
+      "sha256": "fc1527a0bbb466a6ae960576d0c4fc4c2435b9b7ccc831d1e18e9f022caca4e6"
+    },
+    "plasma-trooper": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family-2\\plasma-trooper\\plasma-trooper-16.png",
+      "sha256": "945970c04110dc0aed7033c255f191f1bd7e84f464dc7d54e92c9f7d8ef54b21"
+    },
+    "plasma-trooper-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family-2\\plasma-trooper-enemy\\plasma-trooper-enemy-16.png",
+      "sha256": "16740aac96f868f0b96cfe45914abcb02beea109ba6e9a8d7639f1af1db71bab"
+    },
+    "cannon": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family\\cannon\\cannon-16.png",
+      "sha256": "5b6b75ffcf988e7d543ef0709c8d6837d2c6bd6208113f03447bbe32adce5f71"
+    },
+    "cannon-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family\\cannon-enemy\\cannon-enemy-16.png",
+      "sha256": "190d4e6934108399f22e7e61f5e9e2cf7e7a020bcf42e4fef1ee876ebc891c30"
+    },
+    "tank": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family\\tank\\tank-16.png",
+      "sha256": "ccbc658a26c0a9e87cfa97e9b988e9b9a549b5a5ec0465cf4bef529211f14a4a"
+    },
+    "tank-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family\\tank-enemy\\tank-enemy-16.png",
+      "sha256": "f8e2264ebb7fd78471ba28f2ef80230c0c8769e9ac175da3122f05fdc1af375b"
+    },
+    "clubman": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\clubman\\clubman-16.png",
+      "sha256": "fa43158127fa49d2f1e6559b153b7150efdb8d3d097285bdfff0221263ff67da"
+    },
+    "clubman-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\clubman-enemy\\clubman-enemy-16.png",
+      "sha256": "90a183f3e581ad835492a5e695ee96284c00e112fd4995709b95951c2d323238"
+    },
+    "spearman": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\spearman\\spearman-16.png",
+      "sha256": "7878f48c68334d8bb082061a132e1126b0cf5dbe5fe2cf43b894798a0e390f5a"
+    },
+    "spearman-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\spearman-enemy\\spearman-enemy-16.png",
+      "sha256": "f1e8edab26b4cc03942265e9c5529571edac47e66df088d79394f239696f050a"
+    },
+    "swordsman": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\swordsman\\swordsman-16.png",
+      "sha256": "cf72119f45d86e7f0f6ae4372f52c68d70d806498f4a62f8411d8eda23542e1b"
+    },
+    "swordsman-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\swordsman-enemy\\swordsman-enemy-16.png",
+      "sha256": "1e566b3e3e2187c9fb13c744a110b7a62f1c06983a675ab31d5acbcfbecbeb53"
+    },
+    "duelist": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\duelist\\duelist-16.png",
+      "sha256": "bad6ba274c59869501a393d1f754b00a7793f338fe6e5a9c28aa2b544d2f141a"
+    },
+    "duelist-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\duelist-enemy\\duelist-enemy-16.png",
+      "sha256": "e7fc44aaf6d828956d2995d37bf3f8e2e2fa4ede0de8d3b8ebf6dd5df97cae39"
+    },
+    "super-heavy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\super-heavy\\super-heavy-16.png",
+      "sha256": "b1ec08cb94aefbf8ed0d919db7d5bdfdf11ff84f015d90ee23982d04046bb7f2"
+    },
+    "super-heavy-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\super-heavy-enemy\\super-heavy-enemy-16.png",
+      "sha256": "3cd1f32b25affc556089d7045fbb3cf593939b7a5767a38859b958f1176e079f"
+    },
+    "archer": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\bow-throw-family\\archer\\archer-16.png",
+      "sha256": "6b50101efe49840ad2038def4edebc6665ee05d43b929e570092f311ba412960"
+    },
+    "archer-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\bow-throw-family\\archer-enemy\\archer-enemy-16.png",
+      "sha256": "57198028cab3b1558395866e881774e0aeb92582534011c7fadaeb4e5e9eb722"
+    },
+    "slinger": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\bow-throw-family\\slinger\\slinger-16.png",
+      "sha256": "fe5b7b272242b26a68255a4fcc2329d7b90ff4146622fd8aed856de1dcda0db0"
+    },
+    "slinger-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\bow-throw-family\\slinger-enemy\\slinger-enemy-16.png",
+      "sha256": "b0fb96264c922765058809389053d2a1c0bd2cf3896a4da384ab9778d2aa0f0a"
+    },
+    "grenadier": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\bow-throw-family\\grenadier\\grenadier-16.png",
+      "sha256": "bb6bed8255d10f6950801b4167a839c9e756db89cbd090a9ce953ebb683440f2"
+    },
+    "grenadier-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\bow-throw-family\\grenadier-enemy\\grenadier-enemy-16.png",
+      "sha256": "11b295b2e27cb0d7e2dfd267e85c95492f54d79e5971e4992502a165f3d6cdbc"
+    },
+    "ballista": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\ballista\\ballista-16.png",
+      "sha256": "00533de5d945daa90d6f1b94bd531eadefb9c71dc8cfa88ef10e485a7b2ca41f"
+    },
+    "ballista-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\ballista-enemy\\ballista-enemy-16.png",
+      "sha256": "e4bfac718b897fa13547183eb65fd9c74beafb6cd7630fc25fa0b90315d6c685"
+    },
+    "mech": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\mech\\mech-16.png",
+      "sha256": "dc993fe97a5dddd77b5249e3b447936c665416e9d06b99d10b3a1981b125b479"
+    },
+    "mech-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\mech-enemy\\mech-enemy-16.png",
+      "sha256": "09ce87b5a396f87a50f71152dd40b1331eb17379d9f41ad4ebda5d00a963ef3b"
+    },
+    "dino-rider": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\mounted-family\\dino-rider\\dino-rider-16.png",
+      "sha256": "090ae756bd4b5f13ea6648712b506866813388d8047fbfffe56837f756488a9a"
+    },
+    "dino-rider-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\mounted-family\\dino-rider-enemy\\dino-rider-enemy-16.png",
+      "sha256": "3cddffb97063aa59f9d07fff3ca44f39766689a1029a01a3fec3a0fb0039d420"
+    },
+    "knight": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\mounted-family\\knight\\knight-16.png",
+      "sha256": "bab6ec2bde4edffd7aab1ed8e126da9a3f2cc62f4eff18634812e174af13ccfa"
+    },
+    "knight-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\mounted-family\\knight-enemy\\knight-enemy-16.png",
+      "sha256": "ce5ccfa5a48acdc0083eb3fc49c5bbf09f26975e46a2203f6b2cc10d22446cc5"
+    },
+    "cavalry": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\mounted-family\\cavalry\\cavalry-16.png",
+      "sha256": "1e81890bf88250f923e1d61f2aa5c6ee59d9ee693dfff6d9f34e022189b0b602"
+    },
+    "cavalry-enemy": {
+      "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\mounted-family\\cavalry-enemy\\cavalry-enemy-16.png",
+      "sha256": "69c21532bed5ed261343855247d6b3574db6c2629d30d41ffba237ff61bea1d1"
+    }
+  },
+  "watchedHashes": {
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family\\rifleman\\unit-rifleman.blend": "bf83c0ff1dfaa3d6159c04eab49e6ef6ffab346812d27c1649fc65fbf1536b5b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-rifleman.blend": "bf83c0ff1dfaa3d6159c04eab49e6ef6ffab346812d27c1649fc65fbf1536b5b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family\\rifleman-enemy\\unit-rifleman-enemy.blend": "0a45b7fee29450efe8cbca105d73555e9a27b37bab92a5a5e4119f4c8cc2b14f",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-rifleman-enemy.blend": "0a45b7fee29450efe8cbca105d73555e9a27b37bab92a5a5e4119f4c8cc2b14f",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family\\sniper\\unit-sniper.blend": "04514b38ba362fb618ca2431e7c3c185cfc40f9f7c98923d4dd7079ac347a904",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-sniper.blend": "04514b38ba362fb618ca2431e7c3c185cfc40f9f7c98923d4dd7079ac347a904",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family\\sniper-enemy\\unit-sniper-enemy.blend": "cba30ed5045cae1ed70547951f9626f3daf37e44d1b8eb74ce2e803df5e20ae2",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-sniper-enemy.blend": "cba30ed5045cae1ed70547951f9626f3daf37e44d1b8eb74ce2e803df5e20ae2",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family-2\\musketeer\\unit-musketeer.blend": "325158c973967714e6361e52765f15118cd448d87ca939ad0d1a636d0063f7d6",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-musketeer.blend": "325158c973967714e6361e52765f15118cd448d87ca939ad0d1a636d0063f7d6",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family-2\\musketeer-enemy\\unit-musketeer-enemy.blend": "7a1dd4f2446f504ba705665dd9d504ca0fd4e8790da4731be2880a26731487b5",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-musketeer-enemy.blend": "7a1dd4f2446f504ba705665dd9d504ca0fd4e8790da4731be2880a26731487b5",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family-2\\laser-soldier\\unit-laser-soldier.blend": "30a5509e260c27bd4b7e38846cca96223c9b0457420ce8fc0c528415d8c4e8a7",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-laser-soldier.blend": "30a5509e260c27bd4b7e38846cca96223c9b0457420ce8fc0c528415d8c4e8a7",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family-2\\laser-soldier-enemy\\unit-laser-soldier-enemy.blend": "667b00515f31d1525ab173d8e1add2f886a000f0f47f4ebb3ea43115174bff79",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-laser-soldier-enemy.blend": "667b00515f31d1525ab173d8e1add2f886a000f0f47f4ebb3ea43115174bff79",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family-2\\plasma-trooper\\unit-plasma-trooper.blend": "9e55ba35fa62b4d3cdafad3c3ae409955d4fe2796d3dba12bdfb83345ae1cb6b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-plasma-trooper.blend": "9e55ba35fa62b4d3cdafad3c3ae409955d4fe2796d3dba12bdfb83345ae1cb6b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\ranged-family-2\\plasma-trooper-enemy\\unit-plasma-trooper-enemy.blend": "94c15fee903cea064c3eb62c941b465521875eb6efb5abc5e98e6157eb73fe6e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-plasma-trooper-enemy.blend": "94c15fee903cea064c3eb62c941b465521875eb6efb5abc5e98e6157eb73fe6e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family\\cannon\\unit-cannon.blend": "bdc148711deab2d2547db348b16351c941e81c313f5a02f9b2a75edc82c7aa91",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-cannon.blend": "bdc148711deab2d2547db348b16351c941e81c313f5a02f9b2a75edc82c7aa91",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family\\cannon-enemy\\unit-cannon-enemy.blend": "eafb27323803e63efdfca0778d29ea34ff04745ca4db135d5a3ad25fcefaac71",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-cannon-enemy.blend": "eafb27323803e63efdfca0778d29ea34ff04745ca4db135d5a3ad25fcefaac71",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family\\tank\\unit-tank.blend": "6fe658934ba6d7ffbb66a20fd699741f57d4043b2dca174919309facc5a0ad46",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-tank.blend": "6fe658934ba6d7ffbb66a20fd699741f57d4043b2dca174919309facc5a0ad46",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family\\tank-enemy\\unit-tank-enemy.blend": "1c40ff8529fecf4057035a9455a1786381847b3cb731f6c06b5b8380f301d8e9",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-tank-enemy.blend": "1c40ff8529fecf4057035a9455a1786381847b3cb731f6c06b5b8380f301d8e9",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\clubman\\unit-clubman.blend": "1906439f7ecdcf6fa3034927622ddf7a1827e7d4c2949c5115444754334240bf",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-clubman.blend": "1906439f7ecdcf6fa3034927622ddf7a1827e7d4c2949c5115444754334240bf",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\clubman-enemy\\unit-clubman-enemy.blend": "df6c0b9eb105bbf5d448e215737eb9ffe7b1724032bca24e4aed1c69f392b23a",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-clubman-enemy.blend": "df6c0b9eb105bbf5d448e215737eb9ffe7b1724032bca24e4aed1c69f392b23a",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\spearman\\unit-spearman.blend": "e20fabc76c96db785d64f9a6909c6a5e031830168a046bf6f02ff55bba59b70e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-spearman.blend": "e20fabc76c96db785d64f9a6909c6a5e031830168a046bf6f02ff55bba59b70e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\spearman-enemy\\unit-spearman-enemy.blend": "33727abec33091bddd95cd782a7d505af14475581e6d302a8751a8d065d2e540",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-spearman-enemy.blend": "33727abec33091bddd95cd782a7d505af14475581e6d302a8751a8d065d2e540",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\swordsman\\unit-swordsman.blend": "63704929c0267eee4ab770a794bdc1afc22b67ff83e6eaab873b9f11f055f097",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-swordsman.blend": "63704929c0267eee4ab770a794bdc1afc22b67ff83e6eaab873b9f11f055f097",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\swordsman-enemy\\unit-swordsman-enemy.blend": "f4df3cf70b0d47a8a73abba77c9c76a604b8281ce74a630499ebc275c1bb8d45",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-swordsman-enemy.blend": "f4df3cf70b0d47a8a73abba77c9c76a604b8281ce74a630499ebc275c1bb8d45",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\duelist\\unit-duelist.blend": "348bead5859aa2ebfa92bd228954f9f4e1ec3ce563fdbd792e0589f3b6a6311e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-duelist.blend": "348bead5859aa2ebfa92bd228954f9f4e1ec3ce563fdbd792e0589f3b6a6311e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\duelist-enemy\\unit-duelist-enemy.blend": "78cacfa8ee48a8b8cc907a6021419cb783ea2ab0991fe62ab8fce1a9755bfc76",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-duelist-enemy.blend": "78cacfa8ee48a8b8cc907a6021419cb783ea2ab0991fe62ab8fce1a9755bfc76",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\super-heavy\\unit-super-heavy.blend": "68811d164121adf2a692371ea085f7d2430fce03a43d1a54fcbf33d3c4969625",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-super-heavy.blend": "68811d164121adf2a692371ea085f7d2430fce03a43d1a54fcbf33d3c4969625",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\melee-family\\super-heavy-enemy\\unit-super-heavy-enemy.blend": "41110e4e0bd8c71686b7d276e843cc1ecbdbfc6b18ae728c210d49299768ce10",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-super-heavy-enemy.blend": "41110e4e0bd8c71686b7d276e843cc1ecbdbfc6b18ae728c210d49299768ce10",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\bow-throw-family\\archer\\unit-archer.blend": "0a9138ea79f48fbe3d4bb513307eae2016f8d885aa73ab1646ddf1062b45f29c",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-archer.blend": "0a9138ea79f48fbe3d4bb513307eae2016f8d885aa73ab1646ddf1062b45f29c",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\bow-throw-family\\archer-enemy\\unit-archer-enemy.blend": "c37e6cfb5724be06b96b526c22288dc5c7d0c66a9daac1392ae77593c26cfe76",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-archer-enemy.blend": "c37e6cfb5724be06b96b526c22288dc5c7d0c66a9daac1392ae77593c26cfe76",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\bow-throw-family\\slinger\\unit-slinger.blend": "124fe8506bcfb1380f24de0bbd914e1658b2a95c8fd8f1983704ccd462fdf6ed",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-slinger.blend": "124fe8506bcfb1380f24de0bbd914e1658b2a95c8fd8f1983704ccd462fdf6ed",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\bow-throw-family\\slinger-enemy\\unit-slinger-enemy.blend": "12208fda827e00a2e05519443251ae8ee4eabf55455eb21a2515de78270464b0",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-slinger-enemy.blend": "12208fda827e00a2e05519443251ae8ee4eabf55455eb21a2515de78270464b0",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\bow-throw-family\\grenadier\\unit-grenadier.blend": "bcd8352069b2b209dd7c7dde7ab7f8697f78bb66f81fe6cce09bd410fa214365",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-grenadier.blend": "bcd8352069b2b209dd7c7dde7ab7f8697f78bb66f81fe6cce09bd410fa214365",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\bow-throw-family\\grenadier-enemy\\unit-grenadier-enemy.blend": "fa418ed28e10c3cc102971e3db2a3ba1eef2af219dc07089b685b031a16c743a",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-grenadier-enemy.blend": "fa418ed28e10c3cc102971e3db2a3ba1eef2af219dc07089b685b031a16c743a",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\ballista\\unit-ballista.blend": "6127514a5a29ee3685ac9d5d9422e5ac65a8cd88acb27181f5cf12ce676ebf92",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-ballista.blend": "6127514a5a29ee3685ac9d5d9422e5ac65a8cd88acb27181f5cf12ce676ebf92",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\ballista-enemy\\unit-ballista-enemy.blend": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-ballista-enemy.blend": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\mech\\unit-mech.blend": "619fe46a9cf5fa1518d33489c67946c27639bcce6eded4c452c7b93d85dbbff9",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-mech.blend": "619fe46a9cf5fa1518d33489c67946c27639bcce6eded4c452c7b93d85dbbff9",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\machine-family-2\\mech-enemy\\unit-mech-enemy.blend": "a0f0b1791ae6e5f0d155f1851420eee41013f67a0727ea4461e080e5e59d4668",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-mech-enemy.blend": "a0f0b1791ae6e5f0d155f1851420eee41013f67a0727ea4461e080e5e59d4668",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\mounted-family\\dino-rider\\unit-dino-rider.blend": "59df9e21951112dae3db874aae655b0a75691685d4c7bc9c672d854a994c5ea0",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-dino-rider.blend": "59df9e21951112dae3db874aae655b0a75691685d4c7bc9c672d854a994c5ea0",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\mounted-family\\dino-rider-enemy\\unit-dino-rider-enemy.blend": "1388b8dbf12a4ad99e1729115ffd74ba4e8a08f11c467bb259b91322573f10aa",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-dino-rider-enemy.blend": "1388b8dbf12a4ad99e1729115ffd74ba4e8a08f11c467bb259b91322573f10aa",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\mounted-family\\knight\\unit-knight.blend": "274513d89ec13a9dd64639e2068f5c58aa3d3d11ec02602428135199503aae73",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-knight.blend": "274513d89ec13a9dd64639e2068f5c58aa3d3d11ec02602428135199503aae73",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\mounted-family\\knight-enemy\\unit-knight-enemy.blend": "c487bffe4de01f350489922c83e1044d085cc94bcdea1d13bdfa3750dd5fa3d4",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-knight-enemy.blend": "c487bffe4de01f350489922c83e1044d085cc94bcdea1d13bdfa3750dd5fa3d4",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\mounted-family\\cavalry\\unit-cavalry.blend": "0a22ce6fe6de816b72127f8c74b3b83ab3e8bd39794b838b2b0b906dc20c87cb",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-cavalry.blend": "0a22ce6fe6de816b72127f8c74b3b83ab3e8bd39794b838b2b0b906dc20c87cb",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\mounted-family\\cavalry-enemy\\unit-cavalry-enemy.blend": "0de6e55e7579be5614b7f2400b6096f4676059848a778630fc485bf43ffd4d59",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\animation-v3\\complete-reexport\\sources\\unit-cavalry-enemy.blend": "0de6e55e7579be5614b7f2400b6096f4676059848a778630fc485bf43ffd4d59",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\.gitignore": "e8b5501088f71b4f287e13587e5a98ca6ad05e1f378ef560f1229233a92680d5",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\manifest-enemy.json": "bc03d0185538eea9faea3edcb70a5db27fe8c4d793133835f7411d867de61a11",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\manifest.json": "a8d20ce1776249913f60eab78731143f35f3c34732116115b4e7c7617b200543",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\weapon-sockets.json": "40f9fe76b2dd2d54b9a4161df792571ce9d83a900e5c6ee36a699743a29444a4",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\backgrounds\\castle.png": "885f431c77ecd44f0493f908c186f339dd86abb267d7b36145f22957f7908efe",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\backgrounds\\future.png": "a996b5c56821a60b48b33e25746bbabf769dd8d7af25d824b7ecf206752cfa39",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\backgrounds\\modern.png": "c9c3a4d85f95ea39ac716c9669c10ee717d8785370dd41747e8462314441e8f8",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\backgrounds\\renaissance.png": "f425856159a807538728c2f0869f237f60539081ca94c8cbf27731d21c46ab09",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\backgrounds\\stone.png": "4f6a38d257a0c1076f01b5ea5ebe7f19f9fed97d00c7bb0b053bf98453435fe4",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\bases\\castle.png": "35468a334b49c100c8a30d07f87935d3f1c9be7892000b54ca46882a3a963ca6",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\bases\\future.png": "f510f4f712d6330a7444f82abd89681d072eaa706fabe908a60be4d9ea545955",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\bases\\modern.png": "92431e33bd6b7ff77c27ae8fe3289a8c43956e78fb4d102aa3e094786d14ddd4",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\bases\\renaissance.png": "cea185ea4edbfaf1d9877a982100f950771f7ca16f59309260f874c070537313",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\bases\\stone.png": "424e64aa4220a74d5a22fd8552ed9bad55d0bb675d537624d8e3f437813c21f4",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\bases-enemy\\castle.png": "76c1e8b12b216b33142a4c87a4dac90cf6f8fdad9c382518df644b674f610951",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\bases-enemy\\future.png": "3bea07602c9d3b3199afd3c4577c398be17d19809cff0a081899f71e8b3f0aa4",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\bases-enemy\\modern.png": "f492da37a9a49ed21e67b44fae0c5b8bfa6183ab0b833f1c6df13b04ace16ac9",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\bases-enemy\\renaissance.png": "38a3dbf134dcc0ff42e428a7790489c471fb6ee0ffd5f278d09dbce69bf35403",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\bases-enemy\\stone.png": "5e789a0263643d4f662543e513c8ec319c10416d68e089b7c9da4596c62f7205",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\archer.png": "bff00cb2eaa34eff86ff10a7990c1c4768c9c6922a4ec0effc68eee6525e5aab",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\ballista.png": "f66ec7496d043772b6bfcce68f8a263349861a5158cdd75dcae52eea2d4fddef",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\cannon.png": "d03285228bcaf12405c210a3a5ec15e2ad14c036fd9b9a249c8e8dda05f9d5bc",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\cavalry.png": "c28be0f706281392c938cc215e0742cab8e8c95f7be3f6860570bf3d3909aacd",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\clubman.png": "05017677f4ac95c9918aa71dcc248fece124916a8f1b30040a42189161787285",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\dino-rider.png": "cd0a42b03bdcb7a285e73af5ccfaccbb3464070f4149c211de1fb155fc87fa31",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\duelist.png": "6acbadc1e6ee4116c239e7468b5169cd8b749cec52e24c9af29edf18cf0d0ef0",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\grenadier.png": "3915f60292fafc14966e5817aa4297a7b122c3d333b63345661b1e595f7b8aee",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\knight.png": "ce6f01ebe877c623fb342277205d06e06b1b80e5458d9341873b2f755002cd06",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\laser-soldier.png": "4913d2d0c40025ccfad39474aa6498f7f2819f5daa63403c74226e633b79ee4e",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\mech.png": "85cd9849710dd72917743ce2d7b8fac38ab558ed894a70af8d6622c7f106e539",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\musketeer.png": "3b841e84eef312ee554f624195ab9abc12679750adc0d44d1ec908979f8cfc75",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\plasma-trooper.png": "095c68d8a04ae1ee8daa76134e3cc71fdc5088b62ac340a8c8c1a96e1a909f7f",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\rifleman.png": "8e54ca145fa19f52695a399601f70646d80b23f586d89b801ecfa91f586fc3e9",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\slinger.png": "d5c77eb634037666657a869780a944a0124b538c1e23905a4c53ab60bd3ec179",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\sniper.png": "a63032db8ac844e1e82536e44411cb902c28d16799e845a10de390c9f1c79786",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\spearman.png": "9077404c6ec1635b7fad4d9417a819bc526a9f7334f64118af6af8b0dae3a125",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\super-heavy.png": "9c9a0241e3b004f96a59b0dfa8046b3de50db9d426ac3cea49d6dfa4cc8a6298",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\swordsman.png": "788d3c0c50100c4e3fc468c28b33975aa9593489e01654c25f0e892785c2c017",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits\\tank.png": "6d7db866ae77c4e1713fb2541cf9abc90046502600f4b3643f3014c2a468f83b",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\archer.png": "d39b6263e9a926b75eacc071ceb2663b1e4ea1bb5eced36cab0476db2bc85cd8",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\ballista.png": "64fdadc76e0849a33c04a297fd3cca6a556938f14e6d60e82dd52233a20dccc4",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\cannon.png": "11952f6952a67566faac873303bf69d90f2262eb39322e482f03a4ed14143a07",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\cavalry.png": "e06938c84ba8b99309c72735ba3b2aa4de4e0881e4dac7b39c4d40a25baf7080",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\clubman.png": "118960e7972cc5a59f4a71b665033c5233ad0ca139c17f59a6e44b9b15166430",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\dino-rider.png": "8b6ef6e1e2f35ce2c286c7f1b2b422841df6638ed973fcaabd9e6b12b76f2cb9",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\duelist.png": "34bed8553d19c426b5dfb5cf498a5d5d29b620de4b89e51ec3c68cdeb5a1b226",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\grenadier.png": "37dd59db6b99fdd71026c7b37e3cf2c9a6071a71b37f0ffe91732681479fe707",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\knight.png": "477fe604f08281dc2f915e8f2faa5c864e7c479afd4a14be7febfa6cb4a05220",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\laser-soldier.png": "abb1dc05cfc9dbacaed8a252ad7689addc2ffc5c300d988f72fc040bf7c5ffca",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\mech.png": "b8c015e4e220e36b94853f8f1fd767346be2705497bfb946cf189c71a7198d74",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\musketeer.png": "a40ca8ca681e3edab1f3dac8143b5da5a3376eff8b01e4b36da2d3dd9c27809d",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\plasma-trooper.png": "c052c60ca1c9ea11ffadba68cc34a0b5fcf1303300c37fac6578468632680e7a",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\rifleman.png": "43aceac7ea76c9c4b60894dcc136040528653d0798516e4e861fe17197b95118",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\slinger.png": "9c4b3e0acf9ea7a3515690e558b62b4385f294ecd0809a837e4e780f0ba52297",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\sniper.png": "e37b85c2b271a9fa6ed368c714af9f51a51871bc229ea1afc312b9545799e3b9",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\spearman.png": "0a4f24fa53635833dd294b356b7547d5a2c89af7eae5c1aa1ea2a67d0aa32203",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\super-heavy.png": "957d580657c8eace0229277f86c98214f00d8f16d01e55367cf7670ed822618a",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\swordsman.png": "97dca36c8dd035e3b54e9d0d2da5b7df4969b75924b6275a62235fb7356dfa3f",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\portraits-enemy\\tank.png": "a4a606ff520be5956ce792c725d103898966d8452c0d2a11ad50d7c8815761fb",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\castle-1.png": "04f1fe0041d5094634c1a986f5968397f020f5be12e1efc701e599335b5fa25b",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\castle-2.png": "035f4d1e973a6be02d4dee399658af795bbfe00ee1c8d7638f61234422ccdd74",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\castle-3.png": "20850b94fccd60997ae0a13ec45962770329715cc57f6e4ede907ab9d743bf7e",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\future-1.png": "38686b322f085358a6ed3d536fb3043976689ce93f1de446257f0e1e09287962",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\future-2.png": "8d794eebb4d6490958d252f4b5ef0a93a504177bd2c6d0d352fa3224ddf84a39",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\future-3.png": "fc84f51009091ac6b431d67b829040dee902e154fe7c0d0d397139a3bf88be43",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\modern-1.png": "d1d4d47525f677c5a2b7a03e389a85e41b18e93d91552a7a53325f847f58d89a",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\modern-2.png": "a130eaa430fbf64fcd5a29c882abe35515778facedd8e6762f2203bfd0cf998c",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\modern-3.png": "615750767bdf931728ee7182f94ab5e99d500405a1b08af0f04c8b0cbf84bab0",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\renaissance-1.png": "25c97ddc13272f1696b06dec2f3301a07dd14ff99f3f96c37d56588aa8498f4b",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\renaissance-2.png": "6697ff88ab44658e0e56a6f469d71ca357dc750be0128cc578c9e5626bab2ee1",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\renaissance-3.png": "3236a2c203d01cfb9b698df0c4ab2d88d88fa428d467efb9ea73431567d59c13",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\stone-1.png": "954c508549d1e111b356c41be85d763f03097665ca2c22cd0762e741dd4f5bc4",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\stone-2.png": "0fa10c747070148926fc9474ceff9c6eed24da55dc1291400e8ce8b10e5ee602",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers\\stone-3.png": "201c6750a5f5fae14f0826c222f10f0a66dd0081c4de8bb03758d69ac1e588c1",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\castle-1.png": "8099091d45a4b85ac7ff173c118ee7cc765e0a340f74c24c25a89ed00d90d3f9",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\castle-2.png": "b95a9687e272811018697b355e0fbb1972d3f8949f81658d3b8d92eb7e0c1aa4",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\castle-3.png": "00381bc4795e33313a1c65e9f3562d56e526be83ed8b3a5afa65ce3d174f830c",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\future-1.png": "bfc24d6112c76c3a7987fd9a31a1a4582c27279a273afcfc8f43e12faf45c726",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\future-2.png": "e4dedc8d465778656d6d0167e76c1ed9d009d2c207551272b2e48fbc2d1ce7c6",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\future-3.png": "d70286b4be27379ffb2393e9f8aceda0eed68ae6704f83e431a7ff7a51f08477",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\modern-1.png": "1b71ed7bdd0a54d0a937522e30946e5cd5aa87924655060ad87707e867969ea5",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\modern-2.png": "d4423c6a2fb7d0f01f87ab08a86d3e0c3681e601eff2220ddf6abad8941b0da8",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\modern-3.png": "6fb1d8c12e3cd4bb3bbc57bfc807ffaf8bec7899581f1d47edc5acfc60ae0365",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\renaissance-1.png": "319a1258219d8c321e1e596ce45ae37c3e1b8c8d2c84e8edd304e044652f31d0",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\renaissance-2.png": "fb9451186a23405e8751706be924478fea87104c8fbd3064d3c35c57502469fc",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\renaissance-3.png": "631606a802d5fac7e5a8dd96549027b728804c57085e9fa34619f047c4914a80",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\stone-1.png": "64961d77220929f8975b427135c43138ff5094e2727dbfd2720f4eece390da81",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\stone-2.png": "d1bd49a301eabd4a836905f09060d0b742d338947dd82a8aa01f014fc7dc8df8",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\towers-enemy\\stone-3.png": "1df4c74740c25edffaa22652298794f29dbe0b92fdbcd76cfb68acfcf774f973",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\archer.png": "155eb0c3a3717b2a4d9d5a3484b0db279f0a4115283ab923fa7afbe37dfeda12",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\ballista.png": "7d3e19eb249665b7cbc9a7a1430837498822e5c5d514536c4b5a4226af3c58bc",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\cannon.png": "286beaac149f9cd89692554a698263d80ea57398ac873f28707dcf3914650de0",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\cavalry.png": "47dcac7f3aeee0b5bf8e7382c56b53dd68487bd7ad9d26e9306e11c14830422f",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\clubman.png": "39810c58c6d86ea03898a398069fab2e7ac8ada02b00f7792c3ccba9d858ca4f",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\dino-rider.png": "5d5b6cc2cce4d583cfb1143b84a45d8d68a3f1832d3610f3af369246b1d212fa",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\duelist.png": "4ad13a1220fa3f4a94425849b4fe3b77a784eeb071cd1482ed391f13591311a1",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\grenadier.png": "73b4d02f26ead9dd1d3cb4fec70296cdf22f81366a093f03c42614f449bb5b95",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\knight.png": "74b162013da6493692bdd0e34ec7aa776a39f692787b3d5b6744ea6780b1b31e",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\laser-soldier.png": "ff9d2eb40126b50f4b1786e56c04eaebc498c73ce3e31845ba212744ff02eac1",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\mech.png": "d0c2bbbe8036934fb50ef1896a0c2666a8e92f8ab7f0c2f1232dbfa722d03690",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\musketeer.png": "6f205df497a3906e456d89455c5dca43c7d165e67589d57b5c497d104265d47b",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\plasma-trooper.png": "82d2763a4ce2b5d572b9adf9610e24d13d4a85e755b3580a33fb9844dca0f7d9",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\rifleman.png": "780297694f9ccb3301019cb82444545c75d29ad30f8b2310966636d7c07288b8",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\slinger.png": "28089aaf23bab1da9f4e548d57167a70d711e20780468601a773ed72a5f6db17",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\sniper.png": "3e31f79cf2dc292c89582a31c98940e1408009ba5d501c198f6abb8867aeebf5",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\spearman.png": "a88ae8331096d3095e6c132a063be80850a78d5ecbf284884b3f69cf8323fb55",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\super-heavy.png": "59c8543809333e8f2e446aeabb81c808e1c680f5180a481d8189cced6cb3e90e",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\swordsman.png": "98a8ffdd3c4b3db7f80f6f07d5e91475fc8fe8cc790173a9b0fcb14acd68d14e",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units\\tank.png": "02790966f3c4e52fabf9ce6b412d4e058eba707ac8a3a2962ee7b05645f9b556",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\archer.png": "bcc4782d044f9fdc9e96c3512a01b81d4ec7ea90c3d93ad10bee12795f3963b0",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\ballista.png": "3d4ad53e2f4e3d291f462309dca68917fc1747c50129378fdf975a34d5263ac4",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\cannon.png": "30746141ff8d239ae8014741ca710fadd3db72af4e7863f2759f3f23d8cf1cce",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\cavalry.png": "595f5b16d7ca10a7019d30f58f21150abbd7c9c428a78e23ddc9dcc936b35e5f",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\clubman.png": "afd00e3452e3801ea3570788c3d5b7ee7b858df97ecf876a2843b19f70a1ee4e",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\dino-rider.png": "ecda3a4b329fad27f67622f3a0bd5b3c92569b83b005797036e858038277a27d",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\duelist.png": "d50a7123845590d72b486853dc8ef1bea93a396a1b40208dda4a35d44768da4e",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\grenadier.png": "d790458b685f3f11d269d6432346c69c7c04554d0d48ea8a0a848c927221e85b",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\knight.png": "f73a455ef776b6510cf9a15c042d5db4027e032da46cbfb8193d93a5f5c6f143",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\laser-soldier.png": "590124313c9a4f8864eed4ca4398bbbf3ccd95d5ee4db9ea676aad88100509de",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\mech.png": "fb15cdad6ac670a59e85b116a6c2068016d99508cc99933718cb28e3864b9719",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\musketeer.png": "9e44aabe333f5f537d89536aabfc6e2af57336f1b5cf01394f8ae3b336f509e8",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\plasma-trooper.png": "e86a9ebd152bffecfe9cf2a2815a6f7be09b4ac5dd0bb4ef3f22299fa69c399f",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\rifleman.png": "00bd69cefb73a158092cfbab80b202b206d4ce7f44dc1af79906d412221c0ca8",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\slinger.png": "9ae931afb7ce6653cf5fbb200eb686432cc9dd54e69de7ba98a42e13402ac6e1",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\sniper.png": "9d03b9f4dce1a0ea797176ea6c6ebe1c8439720a122f736544cc1af69d78888d",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\spearman.png": "dde2870461e387fae859a4604b900789f94e29e728e75ac6c98f30a90548ea5d",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\super-heavy.png": "31cf0cdf839a111774b296d373caca0f76e44f5bdb63b602ef7476ee7a4f5778",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\swordsman.png": "9ccf13b1322634ee3e713c229c1c860401e96cb257ff5505b7531cdc5fa19b01",
+    "G:\\Repositories\\AgeOfMax\\public\\assets\\reborn\\units-enemy\\tank.png": "a9406dece1aa700cc03aa1177bababdee0dbc13d8008fc67fbdeb4fc2671038e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\.gitignore": "ba99c572d7846ef03b885d1f3c112131e25fed2e1d129c38b2411d60c56da8b4",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\animation-gait-catalog.log": "50ddd43d019bd968bb65226106fe42ee2104770f77387ac222c742ca381b28fa",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\animation-study-audit.log": "a6cb7c132f77037b5651d5c88c080f4c8c3621a7d250eac34c3d2e21fecac22b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\animation-study-build.log": "8a69e539cc8148a92fb89b021243ee2536bcaaa44852b05bbbf1603fdd12b287",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\animation-study-grip.log": "07afa974116066552de7275f2069fb6c9089edc66db45c54c834de9882a9b750",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\animation-study-inspection.log": "5766fe59a6e855a25663e91b59ed0897df567630b8d44c8e7c83aee320311e0b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\animation-study-preview.log": "a85194066ee17ff1e9295e1e739bba76889bc2a673c1f9fcb255847e0e91e665",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\animation-study-render.log": "a67685e06e80de762456e2c9d1dbb784a8bfd8975dfb9a981538d60485ad189d",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\archer-build.log": "6591c8d678ca9f36b017caa03b549ac37b3a490549486001701267a390fa0c23",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\attack-clubman.log": "f1c5bf587b034bb90fb9a8061e1f88a9baf34f583c4df6b4ce043c71ad603ced",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-castle.blend": "b6cf17dcaa6ec9f30ee669731630dbe32c2417bf9a22526b2be388aad875747a",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-castle.blend1": "85bb0822b273f16951116bc8173f04052c49e5fcc90dd01a508ec926affa350d",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-future.blend": "6f0165df7c62e07c4f820c816619c2ef86bc8a857e70abfaf6e0a024e616975d",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-future.blend1": "f679fe8c329500e312aae53aad0be41dc864b6d0e662868a79fb76fbc88cedee",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-modern.blend": "a147ddb71bc747a1505550225eef31c8bc0d6a9a0cd2b43b25b5bafa588feb7d",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-modern.blend1": "1647cf608eff93e9cf85c7ad6d592eebb86fbc9c484680c54181bc05c2dcdc00",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-renaissance.blend": "291a2383b2d4d1258bf7692fa9d6a79a97ffc2d05d639bca39eb6df75c78975b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-renaissance.blend1": "75c13764e7573c871624c94efad6b30616e65a16b702954cd885585b43d3f93a",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-stone-final.log": "d5540fff758aefa426ddfc61c949c9b034379656d542163e87b5b25320c1d3c9",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-stone-grade.log": "e2948bd789913be6505140b609c587571232092370245fbb20aa8dadd53200ef",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-stone.blend": "bb4d3c94184c1c9b9ed4a767e6f13dc8647380e011911ef1ddb78522cd9c6071",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-stone.blend1": "d65905ea43da3474a02c31ba9fbbb05b495481619a6edd019c233a03f5111a72",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\background-stone.log": "d156c747cb8bf4cd0147d6581d1dd296a395d9e4fae449e50d663767405b1ed5",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\base-castle-enemy.blend": "27ac90479af287dca574c41d802dfae629eb1c59f8bf4d642b838e6aa0c26d98",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\base-castle.blend": "ba74a50d3c43be278889e10a8313437cff3131b463beca9f41549a1aa75e7773",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\base-future-enemy.blend": "456585153235f9abbf05519cc422b8a4c648c1770bbf890fcfcaf50f7974bedf",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\base-future.blend": "26bbefcfe767a5eff353e6ac588bcb069415d14726d0768d5efdc002bbacaecb",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\base-modern-enemy.blend": "10f21a44599d1e0bb0b07d8a96a0ed2419079174be79d0b316315d9de30f62a1",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\base-modern.blend": "723b9113ed13e0d697053ff136abb01bdb24b693bdfaa058161a9c80c3defd3e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\base-renaissance-enemy.blend": "bad418e9111cef0d441844a2dd2e5286815137ca8a1868b6e2431b3ef645a10f",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\base-renaissance.blend": "aa780f51237efa6159716a9f5bd01ccad71fb21d397c0c1c0c0805c2cf5cb383",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\base-stone-enemy.blend": "a2d414e36a2940739f2fd64e4c1497dc66e470a6fddcd64720d2ff2e33f7717f",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\base-stone.blend": "3261d1ef401bb8638c32b0cf8ab7c38fb0fa40f66a96250cd470319c444a34cf",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\blend-validation.json": "529d3177a0df1aaa2f5399661484ac8fe5781d4e5fdfe8bc5dfa521875667add",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\bow-mechanics-inspection.log": "44c0a49ace7d469944641315c0b993d40fc48918ea9231da08c2015c976633b9",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\bow-throw-audit.log": "18eb11d23011eb1e19d9ecdf1ad3fd054984b941cfc2034c3aa58255c2413e55",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\bow-throw-build.log": "6591c8d678ca9f36b017caa03b549ac37b3a490549486001701267a390fa0c23",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\bow-throw-enemy-build.log": "2c895ff8a200c358e5155d3e446941c5f7601417f9f8273b6613bcdb0ee44e45",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\bow-throw-inspection.log": "f6c646dcb2d0597768889c323983ab129b5d188d4c8f00ac8de56f5615c53a2e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\bow-throw-player-audit.log": "928aaaf7422d798f4418d5b47d5641509693c1467df453f66843458a1c670124",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\bow-throw-preview.log": "bf15478165d256a3dca4a40241a81ae30bf7a6720292e6e193020b36f49277af",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidate-source-audit.log": "d0f77867115042af5336673170ed7dfeb1a42392f695126a985345954488d855",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates-full-render.log": "73cd64e632994578b17b68454b75619639a885284c26411223ff186bf14a2640",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates-preview.log": "91c41a40c47bb33354b3176ec6a4266eaec0ee294b50d046d489b46881b18367",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates-titan-v2.log": "09917ccca2a0a11ca4f139073d38dd70b2ac31b10523e35de27cb19a8b8223d9",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\enemy-bases.log": "94ae01c02fd49ce1cdb481381567fd1f834da335c06b0ff33d0e7b35c6523119",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\enemy-towers.log": "7cb84d671cdb0ffb968717d9f097bf0c8b9d4c37a62c7d38d45ecd7769e43cd6",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\final-clubman.log": "907fd4e02eb707a816ba2cdf7cd2c78a395607d699f33c77060003c2005e754d",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\final-pack-enemy.log": "481514b6b01567a471c7d377ad132a5f5ed28dbc99d0a07e8c50d2b8746df35e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\final-pack-player.log": "94213bf485737a40a6c06ebd93f7838565d000333bdc152729bd48e0a3fe2974",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\final-sockets.log": "29174473945f01ca2949f5cf1ad699a9bd943e829b808a141c508dedabbc7cf1",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\final-units-resume.log": "1e759334cb47edf9ea4f3862f24b43f27c926f7956293a55f2efa1b9e2bac058",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\final-units.log": "46963004ea3172fb3bc8bf8a9c5d60d11de2ead4efd6ae1aa5828652b5e9ad35",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\future-candidate-audit.log": "053b9f83626080510d5c5968fddde31a24aff4106786f85db615b958d89650ec",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\future-candidate-build.log": "6925e58afbfe6770f25cb4180417a8708b86e434a052901d15cdcd50fb75f19f",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\future-candidate-render.log": "9e60cafbc8c20a6a5e0225dd8d3b30b8be462d762c4044bad45adcb6abf78e49",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\future-canonical-audit.log": "dd1df3df1a68db702ea659ea7a05e9692e90f4d985fcac3785b62dd5a54b73a0",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\grade-castle.log": "d9204e4d39548c7f32479a9ac4c7507637d5b5d71725a9a2fb12cb73969b88c9",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\grade-future.log": "355a6174cf2c7343825b1df3febee41adf97c939779b975ac69f115130fac02b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\grade-modern.log": "9e8d74883bd10320803cf806d6a2879ae1eae011a413aab652d8ca138f6f6cc3",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\grade-renaissance.log": "c3c387bccd7dc1d2ade6c43bb7c6db09b8f8134579c23cc2e09cf8751d417d04",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\grenadier-audit.log": "13e9ed13e492608d008e4980f49dae4436f560f921cfffdb7fc5a6bed5004107",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\grenadier-build.log": "7f3401e2192239181a245d3f471622225584bab97160e63d3da687c81a232086",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\grenadier-preview.log": "24580327010909c750b8d06531c4130b387fe7be1bb7dfbd51c71824d56dd30e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-audit.log": "85d3ce0334ac39660e748aa7a0d6f8511aebd0e0883c505e4d3f1a44560068a5",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-browser-video.log": "13ee38db7151f44e99e99c4a4057d4f121e07fe2f27a2d4cdbd3b39f5d7237da",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-build.log": "852876618687b642b9525aa72e6bd6c95d88a427e4d118c4521519ff9b1c6ed5",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-clubman-final-render.log": "9d9554a4174c0ecaa0ef52bb98a1c3d09785d5c38deb2770d2e311930ff9072b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-duelist-build.log": "6499ecb2b2b3bfe9ebbaaa6b65352cc91d3a2ad2d766159a09d5b80ea5ff6055",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-duelist-final-render.log": "3e9411b7ef6218c9fc6e0c8b147526a7780d2ba40de7bd75fd6fcf7fd6163af6",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-duelist-preview.log": "1107749b068a1b2fb29118865fe01966d4afd6b4e6a8688537cd16c8642a8689",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-family-audit.log": "6ecda5d8e6fee37c66bc28d21eec38c3d3eb64e8c6908374daf8268c319dca01",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-gait-stamp.log": "3fde8d4158f768aa5f1218fb1692e08a4ce4458f1c811a77142b013c6b0922da",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-pack-review.log": "95fa8e9b091f45c3138f9c125a9844a332a583117bbaff69b919755d4a063c55",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-preview-render.log": "381172e078366c0d6fea1d7261a8ee04374890df276aa7d17a0f2185fac29f17",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-source-inspection.log": "0cfc0106b75d5ec707f44a490b9fe6e2463aea85444e9a179316d470842a75b3",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-source-preservation.log": "9c7b114bcb7e6e2167a393933252d766a58b8ad04a245557a4aa3e1d121ed825",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-spear-build.log": "104e3518b173dab868abb88dee253f2556cfccde3759565127b131992d04a9c3",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-spearman-final-render.log": "ff7121b0fa4ea4992aa04ec5ac0692be4c5bdff2be8d63aefafde6998f0d0030",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-spearman-preview.log": "5c4d6bbf381fd0ffa7c58df36e1e9a903e5d6e52ea67e4788551d3e7aa953a0c",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-super-heavy-final-render.log": "2f79a1c0b8d50a8e21a3bd6771e0d115742b6ea5e20143b77c89677287ed2e70",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-super-heavy-preview.log": "0831ec7ffe4c63e9042df9c8c6503be1d74a879d304b15e39fd1ec04995b1822",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-swordsman-final-render.log": "4e8a4daffe204e22682cad46c9467c7a1d091a3351449804afc89af2d1fcda41",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-titan-build.log": "e01e758d330d3e22bcca383728bb5de26f4774c019a4e0b8997d354a60878566",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\melee-titan-surface-audit.log": "f4da3e66a8d401042915e161afb458f13126e7d393bdb4c9aeaec2e17f6fd891",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\plasma-socket.log": "b41d92578cc749b4022d097e23dc1ea8f702cb2b35e535e491c22f44cdd91718",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\pose-study-2.log": "ee2ece722a5cd536df3d8c3a55dcd508f4bd89b68ae5c04d1787cb2856984a48",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\pose-study.log": "7afe49eecb8c68f60cc54b79141da10444ffd960f80b9086627edfbdf11b3590",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\post-character-promotion-sources.log": "e079376daee9e1d2461f35a848015ed7643b4d03171d48a6cc521bab06ca02fa",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\production-castle.log": "4218890e7863639a08e79f8c597c54fca4c5174db37f0acea788023779fdfbc4",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\production-future.log": "cb7b3383b0fa8d5e54db164508c809f922bd27c3745586fb698ac9e3bef73f86",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\production-modern.log": "861e16763b7a7570c17342e34968c7074257eea29782900f435b8e7b63d6b52f",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\production-renaissance.log": "aecf22ba670f9c0dfdf47ce5acb232f09407085363eedf865eb9af93954fab8c",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\production-stone.log": "7d32e4f042f97fc6936796ce5d81dff9c9fc07e3233f2246a495b79c46a4a361",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\ranged-gait-motion.log": "48ac6a907bc4560259d6f474dd84ca8c4edb74ea9b513193d5a481596b1e0c4c",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\ranged-study-aim-preview.log": "23aebbd16d1c1e0e9e2a9d477b2871fad437b3dce4c2c97cd336265d4c4c629f",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\ranged-study-audit.log": "4fd5692410f663940c16b14735ae9b44c2479921386b07cc40f909aa6b69103b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\ranged-study-build.log": "d866cf790fca0aabaaa027e18a5fe492eea50b0e94dd4bf77664b19151e4d5cc",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\ranged-study-inspection.log": "1a5fc63689d401adcb31ffb06e536cc9de694f1898380ef1cd73ebb31adc7ed6",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\ranged-study-playback.log": "d82022e2737498ca3f6b2b6c44b245c605abbc002b2c112f95ab9cbccfa82b85",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\ranged-study-preview.log": "30bc25e265d829de9440e226bdc838429b573a34bdcd0cf578eff2230bfe767d",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\ranged-study-render.log": "5fa7476ea220ea19f5cb7ebf1190d87f02e9703977e2648dcc2f4f35cb781624",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\ranged-study-review.log": "d46e3e507c7487caaca1805f3475214a25c70d60e46915b51c2e8b1d2e75bd39",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\refine-cavalry.log": "46f66393cf599b62734e7a83db206854d82c2cb7133bbacd4c0f81a8adc6ba69",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\refine-dino-rider.log": "09eb36be9c2e65e4e2014ce2c8f54425579596283a55dc8e9862114a59968306",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\refine-grenadier.log": "3e3b0562250572f560e216c7aad7dadf824fe197c2f7bc9c58942b683be563aa",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\refine-knight.log": "d23008f5e54b9c868dbc131d9317313cba67a4a56664def336d9a8a45650b08d",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\refine-mech.log": "5fe6f60ac712c2a8f09e1b89e0197b225b4dcd1441e6b18d28fe5f272a67fa8d",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\refine-plasma-trooper.log": "0c40267c26a5180b3a84afc645a30e08197dee449e97d39e260837603ce282b8",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\refine-sniper.log": "87b800348c092947e4354e3827942a74485c107372024a2aa29db70301f42e15",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\refine-spearman.log": "a598a5953781a281f6b4aaf09465c4979c01208647326a3d5cce75f968287780",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\refine-super-heavy.log": "1181e651c7579afc662916c2af7435cf6cc86b39b2ad0a93f20c1fb53b81adc8",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\refine-tank.log": "d4ea6d4339a2d74cba6eb0a3564e6f5da9de431ea8b16e288d36d5a1722aa8ba",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\scene-inspection.json": "2310a022389250b839efafd4e1be3e8c3341964ca62cc467b55e0d8ec027cd01",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\sheet-audit.json": "38ea5aa4fdd3ebe7ffcdf63e48b1faa0c5cd7bbb0d871b9d4f92dc318abdd4fd",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\shooter-family-audit.log": "a7bc973fcc7187f2ba290261b697a53adb24ca3dc186da91a99b3433c39c2921",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\shooter-family-build.log": "54ab7a532ac44fa36d5734ef61461d5cbc7008c7311ad94e34e40f5a68dbdd39",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\shooter-family-enemy-build.log": "cb00de84fdd61cad80a685c834746baebe1f3389bbfec81211a71c20a6921564",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\shooter-family-inspection.log": "00a2771df196bf6608d88e750a8a96fb6932796a43b90d9c7f51405e1fe7c08c",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\shooter-family-playback.log": "d8e85ec188b186067e050b4dacfa8ec4f289488e48df03d033a0827686dd48f3",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\shooter-family-preview.log": "b72434ba891e939550de20830cee44d066a224c10fea9450b057b0b425f62fa5",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\shooter-family-render.log": "1eba9d0f66a5b79cec5bfde0e3cc5644c3d502e82a10a74737715801539f5333",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\shooter-family-review.log": "675ae9b12430390cf61b5773a219a0ea5c6f53625d7b7ea3a16141882b074b5b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\shooter-gait-metadata.log": "7cd9c4bb9f59a3abff7a88d8d6773ea45b76495be6f1e4b8be171557c3562914",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\shooter-gait-motion.log": "4584fb8d59b03bf5d95215d3fb2d8968e9f1b1e3dedbe403ec3801953f70a4d3",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\shooter-plasma-anchor-build.log": "2f10e13d2b5aee94e8a766420d269af22b186a605cab3a4c43d7f482a140d485",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\slinger-build.log": "2defb62663a26b95c30d716f04932d71da50421fc1ee47c4752c3e7816d9c6ef",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\slinger-preview.log": "35cd5e9c18e4e77d784e9943c8b72c6c7e2482f1b2697531f1c4caee1370d5d0",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\source-recovery.json": "90ea14bb84a09575852f14cd0e2cbf34c83bbd23c1e215bb7c522c3be082e5a4",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\stone-v2-build.log": "6e4e21c9cbd72b45c4e26ee718069cbbf19aafd9ec0c0d9e6cec602781a8f4a9",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\stone-v2-canonical-export-audit.log": "b37da7f87cf8aaa65f70702c289890b240be159d5773310eeb94fae57ac6ed9c",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\stone-v2-export-audit.log": "08fd3b1bc14a105c0a345f9a38ba046e2e46e87caab2805886a8e45127d33969",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\stone-v2-render.log": "9fd905b5e3d0ac7b9936a45b370fd1eba6baf580f03b7751d7f48bf45259ed8d",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-castle-1-enemy.blend": "41f088b048208eee76edc574c889c36f7b1704f4bcc941b09fd22c1683a58c69",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-castle-1.blend": "bf088718d5ed05d13781eac1fc877ba3b5c1066fb795a8cf42ab51e142652c0f",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-castle-2-enemy.blend": "d72d3d4bcb0c783f5038435443b0fb03e561a82cc890e26c999659fd5aa9e74b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-castle-2.blend": "a0aeaf3d4d4d1cf47ae95f6cc1e84e38acdf0e1d9437f1e6c85fc72495476778",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-castle-3-enemy.blend": "813589bb45adb7d68fcabcde4a74fccebb658c7f9e880aed41544c305fe8eff5",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-castle-3.blend": "25df9d47358a4bba53b777d41feeb32bc74188e0f901430bad3703a876f3e277",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-future-1-enemy.blend": "99aa09ec8a1b3878f412dc6be0208e3c8c1d789f5752544ee35674ea6b36f328",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-future-1.blend": "957c92e74433e2287a2750dd346ee36761c6b9df762ef988c582c7920f7847a8",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-future-2-enemy.blend": "5d09b2181b61e5d03a716ca595a4c7dfada7e169a9391e632d9f6b7b7d65b7dd",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-future-2.blend": "32db574fd9367cac84a12a3e4047f0cd426065e2a820150a266b6d2810e0a885",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-future-3-enemy.blend": "9e21ea9205614b3e4c9f5760bc292fd3b41aadc7800d64199facf813ccab5b08",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-future-3.blend": "9ff75dbb201c5d19798374146afcb4f19f84d8f3f0493d6a13406422636de5f3",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-modern-1-enemy.blend": "b03182e3a15cf340a757866e13be6cf7409664795595f91da312f382ac0b84db",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-modern-1.blend": "23143a1ac452ec8ad013cbeca70ac1622086f37a941399830652f66d83e26598",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-modern-2-enemy.blend": "dc767db6e78d4204aa81fe46b68e67181408bfad564f8f04764eec74196ad42b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-modern-2.blend": "cad91250fd768e0a713392ce8d5efce5e05273c63f9cc262b8be9231afdef594",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-modern-3-enemy.blend": "72decf3531b738641253b43e5d4982f000ccbb504904aafd26e73c3273f970ad",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-modern-3.blend": "3249b3aa7d9b153a81cb579c0f757d132dc4f9be599dbc4cb954ad07e04d35dc",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-renaissance-1-enemy.blend": "d2337183e2c4b73f6800be51cf65f25e7ad7ef52dc3c11545ac445a8f9582fdb",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-renaissance-1.blend": "4d8f62c505e37bd30978067ff7521e965ae72b47a5d060b51835b094291eaf39",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-renaissance-2-enemy.blend": "e8132d753897c0895352f8a6c42a4b6b11b332161c9bf439d2afe8f6a88e1f35",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-renaissance-2.blend": "502f94965d5896decfc18748e6490fa2d97445dc99c61fcbd628925d68adc9ca",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-renaissance-3-enemy.blend": "0844d0807f255d16ab3b7ce3a4611a69491eae4060432d6ee0b5c76e66a3a691",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-renaissance-3.blend": "24671a9b8551f2cf1102b7771f4a56139c1130fac06e5150f8f7ba3fab5ebcbf",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-stone-1-enemy.blend": "9336171ea341db12bcf8f6615afd837b4324b074727bc784020c813b911d06a2",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-stone-1.blend": "1b189befa74e8b32884bae062f96ad2fccf821700bb8ff1ef685ae28dbaa04c4",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-stone-2-enemy.blend": "976ccef9455bd44590a288dc9e83364adaa481206cb2c90def9911cdb93df266",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-stone-2.blend": "8a08c29043638c7eb285ae73751ebd957b1bd0e686d9fe3ab3d99443558b527b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-stone-3-enemy.blend": "a039c9d20b9c9cfa9b6a9185708f0c2820325fd0673a300d2ef0fb6dfc9528eb",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\tower-stone-3.blend": "6cc07270d7c4ea2531cddff1ad8b38d38a4b2288f176fb581fcea764f6f2804b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-archer-enemy.blend": "4e3eb254caf03a072d3e536fe46c6b5f581541bfb48cf0ced2600465f6ace1dc",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-archer.blend": "6232d51fca187c5bd2ab1df785ba0cfe21c62bebc8b467646597ec85773826fd",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-ballista-enemy.blend": "21ab7cd915176f4965b6583aa48d9c2589be342c2ea9a6620fc21237c288a0f3",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-ballista.blend": "55e5b748754e60def32eac19046993fe28093dd5259e182eeb890b1896c8d44e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-cannon-enemy.blend": "17da2973564a2533d87ba4b2b260095a99cc5e51e072fcf0d1045fac98770cb6",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-cannon.blend": "3c301ffeddd622604f2ba467a218b9780576a5f00bcc072ab3d82bfdb3da3085",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-cavalry-enemy.blend": "46541e9488faaaf07ed7a2c1b478a16c234a1a446b6488348d76ae2458a78134",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-cavalry.blend": "5ece0a73b4c319ee1b1242d42b9ee8e34f9616191ab15561dc8e2079d8f79a99",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-cavalry.blend1": "b6429cca49e21b24f118f0c322923e6c4cc101019fd80b4925cb13c94163c7f0",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-clubman-enemy.blend": "a99162d1227334691e07ae41290c847df9d97802df83d0683b5c358aeb059f79",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-clubman.blend": "93356a5d993d6eb73aa16572b6a71f7af421d5d8c62c98f5b4fcc3872713d05c",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-clubman.blend1": "b5288edecb234dc1f30a32ccf346134743b49fa98e7850b35344eca08378aa51",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-clubman.log": "fed9162007d090af19709a48343ee7699918fa732fa40a51ab8aa93f41f43da9",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-contact-sheet-enemy.jpg": "1c714b957b2383778a4136dd78397879c8c32a99f4b9501d862aeac78067d25f",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-contact-sheet.jpg": "59e31b7d1bad273ca22c17cf2de4afefabc3bd0016f36926edd72c98737c5ecc",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-dino-rider-enemy.blend": "5b29676b4c60760397260c96acb5655d95a8ba1c76c8ea3be69d950ea35b58ca",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-dino-rider.blend": "1401fbd6dd02308851ed3e99fc3e1032b3387a767ecf8b0795f80c3986a67a47",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-dino-rider.blend1": "32c33153dbf0d1e0fa095b9cecf5dc346c35c031dfb06a1060b9248c83a5dd2b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-duelist-enemy.blend": "0cd7850ee2276a4f3811fc893b223e8f6a5d258c00c924f31091b3469631ed66",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-duelist.blend": "8966c375175e33e212776afc5aad57441cdf987191adf357a31c923326ff02c7",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-grenadier-enemy.blend": "efb6116f83db9f0eb93a186162f591f0ed2c86a9d8c275bc4a827cb14738e67f",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-grenadier.blend": "dde91073262e6a8bd9b418107b7ca63d7fe8e2e3d6def0d84028a5a5323622a8",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-grenadier.blend1": "261eedeb2371dee1ba762b9f7f5fb3b08924450f2b48df4537d06b09de255ace",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-knight-enemy.blend": "f0f4a58c6723e3e4a52cf099a48baae6d1264e77c39beeb160921348d75b618f",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-knight.blend": "9443eaaee5ed04bb8963d230ba00a2b55b70197cd9c887b78e422144293fe321",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-knight.blend1": "52c01560f8caf483ae0965b161ceabff39bbc3fd56c45b92e202ef16ef112641",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-laser-soldier-enemy.blend": "354868874e298c98c0d6f4bf091643e1b789cdfb9e1e19e6096ba17e75405205",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-laser-soldier.blend": "4255bef88ad41eeecf0c7324fcd727e1a224d3d5375174434e625c655b642ae0",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-mech-enemy.blend": "92aad9fca83846ba0bf830b24e337949fb4e0693b52c8b6f65b686463d854447",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-mech.blend": "ec4a11c28e58d2c028374c4794e9248b739d06ed2ce1bc7a5422152aa27cc534",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-mech.blend1": "6f42e3ec2229c0c9a668869ef74d0846368a63066ac85f2141549f85de96408e",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-musketeer-enemy.blend": "5ee74fa70dbcd4e43a54a4afaa123a20abc5b3fd38ed6bde6c65e93e35ccf61b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-musketeer.blend": "fae21e63719fd4282b80416dab2cc674238d78aea75e76459d471d2dc00911ac",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-plasma-trooper-enemy.blend": "59ef30c413f36b2d061d0ac4270b111e00b2675b26f88575324ae18569d1c366",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-plasma-trooper.blend": "73154ac8d8f7737f329fb6a0cd65eceac31b03beb63e776232a7e601e48c2ff8",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-plasma-trooper.blend1": "8294d3b9c93a56db63180aa550bea3dd3ec4469b5209cb4187b129dd8eb0605b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-rifleman-enemy.blend": "c82488082e8103f2f75185c368b227fe556542ab44c969c88a96a057d5fce831",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-rifleman.blend": "b5053569c71766197e7d75a6174c62f7307e93553da17f8262b1031b20ae4336",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-slinger-enemy.blend": "2f6638cfa67a983a67e87838bf96f9dfc4b752fd74718b0ba5f4750ff0bddce4",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-slinger.blend": "975cfad1c75e29ecb4e6d1c8e33040acf01e654f47186744216f2dd519d58d95",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-sniper-enemy.blend": "6201b6804afd2d916fb4f9bc885d17c1c5eb2832b3c4a9e344fc3ba0f78d63f3",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-sniper.blend": "be3ea20ad37d1cb5e68f9efd9d74fc5328100328e3c279ae1a4fc6ecbc1a2fde",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-sniper.blend1": "54e9107c7905469eb4ef39012d010b34110c483727ff35a06746c6cc88d4bcd6",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-spearman-enemy.blend": "1d96c41e15902b4c135b45d008f2c2ac38d3a9ca444841e8fd1122c3164d77e8",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-spearman.blend": "62d3e4a110eae1d290c9362311b53795e9a9fd8ce37ae451de1ae870452eee1c",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-spearman.blend1": "ebc9a95ef2b19d09e405b70d732198bf29e7175089f82659922ea5a16ca65b52",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-super-heavy-enemy.blend": "b7c2b3ab07747aca3e1ad9a61f790fb0eb55b273719e6504b6715704af8b2ff3",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-super-heavy.blend": "d0cd3fec6a47789a025d618a067bac2f1ec5c41142d5f42831cc6a32b09deeda",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-super-heavy.blend1": "9b39302c795f18faaf6232ce55f78e15bb01fd4258cc68d30f8e8db93d7fa156",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-swordsman-enemy.blend": "211f75d179f78c1a062683c0b4f3b80d83b4159c1456491d8058a58ef665747d",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-swordsman.blend": "d3b01798a7afd3064f78ddf5338b18d87d4dabbdc3af9ad1813c489be528e212",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-tank-enemy.blend": "dd3107a5e7155992e46e82589c638e4914910868473df8ba82cb2bbbe94a7a4b",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-tank.blend": "b5d28ced845dfcee6ee4556b2b7009373b6f167f34afd648ac9f5955f249e540",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-tank.blend1": "70ec48d9b0b7b4a2de34be271bd54058ceb3847a1c7f8f4a346eb928a258c301",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\validate-sources.log": "e079376daee9e1d2461f35a848015ed7643b4d03171d48a6cc521bab06ca02fa",
+    "G:\\Repositories\\AgeOfMax\\art\\blender\\verification.json": "c77a31b28150652a9cf098a3dfbbfe6c5103b752add053cfae43135bbc4bf6cf"
+  },
+  "next": "Compare pixels against all approved sheets, then inspect and test the complete staged runtime before promotion."
+}

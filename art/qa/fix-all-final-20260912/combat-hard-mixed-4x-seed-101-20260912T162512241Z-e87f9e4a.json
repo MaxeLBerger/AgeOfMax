@@ -1,0 +1,5756 @@
+{
+  "sourcesStable": true,
+  "runId": "20260912T162512241Z-e87f9e4a",
+  "createdAt": "2026-09-12T16:25:43.138Z",
+  "options": {
+    "difficulty": "hard",
+    "mode": "mixed",
+    "speed": 4,
+    "abilities": true,
+    "seed": "101",
+    "maxMinutes": 24
+  },
+  "sourceFingerprint": "70258962307d5ada24f9cbc4a21a7cf18eef3a8b1df202fabbd627aec1302d61",
+  "sourceHashes": {
+    "src/scenes/BattleScene.ts": "ab94da3a88cc84dbdc252771d7c17a1ad2b47c5dbf455a9fe354c5ca45fa7487",
+    "src/game/combatRules.ts": "a82a1b32461048d220f97ff984f74c52b601e6ff4633e1894cb78141a78b48ac",
+    "src/game/enemyWaves.ts": "d4fc45c05b92969c0a32521c1a889800cbf11318793ce0893b7f6fc82de57fda",
+    "src/game/BattleEffects.ts": "06769e65c0c6e2163109bd54b19bf10244c94f362c94207b0cde8ad9b98f5839",
+    "src/utils/KillStreakManager.ts": "736d17e013242fdfb1221b806c2fa2d631eebab081bf935414dd67d8efe48e06",
+    "data/units.json": "d0a35b91c5e2838785c7fe4dabae50f71a7686cd72b387cc1272fc07638b50c3",
+    "data/turrets.json": "88521fa5cfdd89e700f8e6fde0aa1d32c6a2aa07c5c17ad0ca8ebcec4c84f162",
+    "data/epochs.json": "a87321643ff35724fd92864653ea5fb0b62e9b335ecc171b10779c3f70b90151",
+    "public/assets/reborn/weapon-sockets.json": "69542fcad200832da5679339e75996d39646c4782cd020c5847cfeed37ad801d",
+    "public/assets/reborn/gait-metadata.json": "2697da8e4963b9208c665c5322c010784dc6d8a3548df225081a868f3fa57f2d",
+    "src/game/unitAnimation.ts": "0c06d3d773c71bfb6a7cbc841326bc23904b43ba594411e355291199c2a0d126",
+    "src/game/unitBody.ts": "34751195a1b9d6cd1819961c6248851eaed26d58015ec15158cf546ed683d39e",
+    "src/game/UnitReactions.ts": "f6683c3b7f0e6ac78a929ba0263feb73ba470b68f553c700e95071217738fe63",
+    "src/game/unitReactionLayout.ts": "da38bc5bd1f2ff04354f604039e7098eb658b1ca876aab82de5ad6ecebad64b3",
+    "src/scenes/UIScene.ts": "0fc210a49846df9ce6f017331bead2dd8121a4a8a466a0332f0722a1284a510c",
+    "tools/combat-playthrough.mjs": "08d3570d3aa4c0e40ad03787f2e7bc2cea3830f92d4d99dd403b3775d865e389"
+  },
+  "initial": {
+    "simulationTime": 0,
+    "gold": 150,
+    "xp": 0,
+    "kills": 0,
+    "epoch": 0,
+    "enemyEpoch": 0,
+    "wave": 0,
+    "phase": "prepare",
+    "phaseEndsAt": 12000,
+    "speed": 4,
+    "playerBase": {
+      "hp": 4200,
+      "maxHp": 4200,
+      "x": 100,
+      "y": 500,
+      "side": "player"
+    },
+    "enemyBase": {
+      "hp": 6300,
+      "maxHp": 6300,
+      "x": 1180,
+      "y": 500,
+      "side": "enemy"
+    },
+    "playerArmy": 0,
+    "enemyArmy": 0,
+    "incomeAccumulator": 0,
+    "wavePlan": {
+      "number": 1,
+      "epoch": "stone",
+      "tactic": "mixed",
+      "title": "Mischformation",
+      "advice": "Kombiniere eine starke Front mit Fernkampf. Halte Gold für Verstärkung zurück.",
+      "unitIds": [
+        "clubman",
+        "slinger",
+        "dino-rider",
+        "spearman",
+        "clubman",
+        "slinger",
+        "spearman",
+        "slinger",
+        "dino-rider",
+        "clubman"
+      ],
+      "roster": [
+        {
+          "id": "clubman",
+          "count": 3
+        },
+        {
+          "id": "dino-rider",
+          "count": 2
+        },
+        {
+          "id": "slinger",
+          "count": 3
+        },
+        {
+          "id": "spearman",
+          "count": 2
+        }
+      ],
+      "cost": 715,
+      "referenceCost": 720
+    },
+    "rng": {
+      "mathState": 2307612913,
+      "mathCalls": 2170,
+      "phaserState": "!rnd,1,0.41742285736836493,0.725287250475958,0.7940097081009299"
+    }
+  },
+  "virtualWallClock": true,
+  "frameTimestampOrigin": 0,
+  "startSimulationTimeMs": 0,
+  "simulationStepMs": 16.666666666666668,
+  "frameCount": 8070,
+  "relativeSeconds": 538.0000000000531,
+  "seconds": 538.0000000000531,
+  "gameOver": true,
+  "winner": "player",
+  "endedBy": "base-destroyed",
+  "playerHP": 14000,
+  "enemyHP": 0,
+  "kills": 138,
+  "recruits": 100,
+  "goldSpentOnUnits": 26530,
+  "recruitsById": {
+    "clubman": 4,
+    "slinger": 7,
+    "spearman": 3,
+    "dino-rider": 3,
+    "knight": 2,
+    "archer": 5,
+    "ballista": 3,
+    "swordsman": 3,
+    "cavalry": 5,
+    "duelist": 9,
+    "cannon": 5,
+    "musketeer": 4,
+    "tank": 6,
+    "rifleman": 11,
+    "grenadier": 5,
+    "sniper": 5,
+    "plasma-trooper": 4,
+    "mech": 8,
+    "super-heavy": 4,
+    "laser-soldier": 4
+  },
+  "purchases": [
+    {
+      "t": 0,
+      "id": "clubman",
+      "epoch": 0,
+      "paid": 50,
+      "goldBefore": 150,
+      "goldAfter": 100
+    },
+    {
+      "t": 1533.3333333333337,
+      "id": "slinger",
+      "epoch": 0,
+      "paid": 65,
+      "goldBefore": 108,
+      "goldAfter": 43
+    },
+    {
+      "t": 6133.3333333333385,
+      "id": "spearman",
+      "epoch": 0,
+      "paid": 70,
+      "goldBefore": 83,
+      "goldAfter": 13
+    },
+    {
+      "t": 13799.999999999964,
+      "id": "slinger",
+      "epoch": 0,
+      "paid": 65,
+      "goldBefore": 69,
+      "goldAfter": 4
+    },
+    {
+      "t": 26066.666666666784,
+      "id": "dino-rider",
+      "epoch": 0,
+      "paid": 115,
+      "goldBefore": 128,
+      "goldAfter": 13
+    },
+    {
+      "t": 32200.00000000023,
+      "id": "clubman",
+      "epoch": 0,
+      "paid": 50,
+      "goldBefore": 61,
+      "goldAfter": 11
+    },
+    {
+      "t": 35266.66666666682,
+      "id": "slinger",
+      "epoch": 0,
+      "paid": 65,
+      "goldBefore": 108,
+      "goldAfter": 43
+    },
+    {
+      "t": 39866.66666666665,
+      "id": "spearman",
+      "epoch": 0,
+      "paid": 70,
+      "goldBefore": 75,
+      "goldAfter": 5
+    },
+    {
+      "t": 42933.333333333205,
+      "id": "slinger",
+      "epoch": 0,
+      "paid": 65,
+      "goldBefore": 86,
+      "goldAfter": 21
+    },
+    {
+      "t": 52133.33333333287,
+      "id": "dino-rider",
+      "epoch": 0,
+      "paid": 115,
+      "goldBefore": 126,
+      "goldAfter": 11
+    },
+    {
+      "t": 58266.66666666598,
+      "id": "clubman",
+      "epoch": 0,
+      "paid": 50,
+      "goldBefore": 59,
+      "goldAfter": 9
+    },
+    {
+      "t": 64399.99999999909,
+      "id": "slinger",
+      "epoch": 0,
+      "paid": 65,
+      "goldBefore": 77,
+      "goldAfter": 12
+    },
+    {
+      "t": 72066.66666666619,
+      "id": "spearman",
+      "epoch": 0,
+      "paid": 70,
+      "goldBefore": 76,
+      "goldAfter": 6
+    },
+    {
+      "t": 81266.66666666686,
+      "id": "slinger",
+      "epoch": 0,
+      "paid": 65,
+      "goldBefore": 165,
+      "goldAfter": 100
+    },
+    {
+      "t": 84333.33333333375,
+      "id": "dino-rider",
+      "epoch": 0,
+      "paid": 115,
+      "goldBefore": 124,
+      "goldAfter": 9
+    },
+    {
+      "t": 90466.66666666753,
+      "id": "clubman",
+      "epoch": 0,
+      "paid": 50,
+      "goldBefore": 57,
+      "goldAfter": 7
+    },
+    {
+      "t": 93533.33333333442,
+      "id": "slinger",
+      "epoch": 0,
+      "paid": 65,
+      "goldBefore": 68,
+      "goldAfter": 3
+    },
+    {
+      "t": 104266.66666666853,
+      "id": "knight",
+      "epoch": 1,
+      "paid": 180,
+      "goldBefore": 191,
+      "goldAfter": 11
+    },
+    {
+      "t": 110400.00000000231,
+      "id": "archer",
+      "epoch": 1,
+      "paid": 110,
+      "goldBefore": 141,
+      "goldAfter": 31
+    },
+    {
+      "t": 121133.33333333643,
+      "id": "ballista",
+      "epoch": 1,
+      "paid": 210,
+      "goldBefore": 217,
+      "goldAfter": 7
+    },
+    {
+      "t": 125733.33333333676,
+      "id": "swordsman",
+      "epoch": 1,
+      "paid": 95,
+      "goldBefore": 151,
+      "goldAfter": 56
+    },
+    {
+      "t": 127266.66666667021,
+      "id": "archer",
+      "epoch": 1,
+      "paid": 110,
+      "goldBefore": 228,
+      "goldAfter": 118
+    },
+    {
+      "t": 131866.66666667038,
+      "id": "ballista",
+      "epoch": 1,
+      "paid": 210,
+      "goldBefore": 315,
+      "goldAfter": 105
+    },
+    {
+      "t": 133400.0000000035,
+      "id": "swordsman",
+      "epoch": 1,
+      "paid": 95,
+      "goldBefore": 216,
+      "goldAfter": 121
+    },
+    {
+      "t": 134933.3333333366,
+      "id": "archer",
+      "epoch": 1,
+      "paid": 110,
+      "goldBefore": 136,
+      "goldAfter": 26
+    },
+    {
+      "t": 142600.00000000215,
+      "id": "knight",
+      "epoch": 1,
+      "paid": 180,
+      "goldBefore": 194,
+      "goldAfter": 14
+    },
+    {
+      "t": 150266.6666666677,
+      "id": "archer",
+      "epoch": 1,
+      "paid": 110,
+      "goldBefore": 134,
+      "goldAfter": 24
+    },
+    {
+      "t": 156400.00000000015,
+      "id": "ballista",
+      "epoch": 1,
+      "paid": 210,
+      "goldBefore": 239,
+      "goldAfter": 29
+    },
+    {
+      "t": 159466.66666666637,
+      "id": "swordsman",
+      "epoch": 1,
+      "paid": 95,
+      "goldBefore": 108,
+      "goldAfter": 13
+    },
+    {
+      "t": 164066.6666666657,
+      "id": "archer",
+      "epoch": 1,
+      "paid": 110,
+      "goldBefore": 130,
+      "goldAfter": 20
+    },
+    {
+      "t": 173266.66666666436,
+      "id": "cavalry",
+      "epoch": 2,
+      "paid": 250,
+      "goldBefore": 290,
+      "goldAfter": 40
+    },
+    {
+      "t": 176333.33333333058,
+      "id": "duelist",
+      "epoch": 2,
+      "paid": 145,
+      "goldBefore": 241,
+      "goldAfter": 96
+    },
+    {
+      "t": 182466.66666666302,
+      "id": "cannon",
+      "epoch": 2,
+      "paid": 285,
+      "goldBefore": 326,
+      "goldAfter": 41
+    },
+    {
+      "t": 187066.66666666235,
+      "id": "duelist",
+      "epoch": 2,
+      "paid": 145,
+      "goldBefore": 171,
+      "goldAfter": 26
+    },
+    {
+      "t": 193199.9999999948,
+      "id": "musketeer",
+      "epoch": 2,
+      "paid": 175,
+      "goldBefore": 214,
+      "goldAfter": 39
+    },
+    {
+      "t": 202399.99999999345,
+      "id": "cavalry",
+      "epoch": 2,
+      "paid": 250,
+      "goldBefore": 273,
+      "goldAfter": 23
+    },
+    {
+      "t": 206999.99999999278,
+      "id": "duelist",
+      "epoch": 2,
+      "paid": 145,
+      "goldBefore": 159,
+      "goldAfter": 14
+    },
+    {
+      "t": 211599.9999999921,
+      "id": "cannon",
+      "epoch": 2,
+      "paid": 285,
+      "goldBefore": 538,
+      "goldAfter": 253
+    },
+    {
+      "t": 213133.33333332522,
+      "id": "duelist",
+      "epoch": 2,
+      "paid": 145,
+      "goldBefore": 342,
+      "goldAfter": 197
+    },
+    {
+      "t": 214666.66666665833,
+      "id": "musketeer",
+      "epoch": 2,
+      "paid": 175,
+      "goldBefore": 266,
+      "goldAfter": 91
+    },
+    {
+      "t": 222333.33333332388,
+      "id": "cavalry",
+      "epoch": 2,
+      "paid": 250,
+      "goldBefore": 299,
+      "goldAfter": 49
+    },
+    {
+      "t": 226933.33333332321,
+      "id": "duelist",
+      "epoch": 2,
+      "paid": 145,
+      "goldBefore": 153,
+      "goldAfter": 8
+    },
+    {
+      "t": 236133.33333332188,
+      "id": "cannon",
+      "epoch": 2,
+      "paid": 285,
+      "goldBefore": 300,
+      "goldAfter": 15
+    },
+    {
+      "t": 240733.3333333212,
+      "id": "duelist",
+      "epoch": 2,
+      "paid": 145,
+      "goldBefore": 155,
+      "goldAfter": 10
+    },
+    {
+      "t": 246866.66666665365,
+      "id": "musketeer",
+      "epoch": 2,
+      "paid": 175,
+      "goldBefore": 200,
+      "goldAfter": 25
+    },
+    {
+      "t": 254533.3333333192,
+      "id": "cavalry",
+      "epoch": 2,
+      "paid": 250,
+      "goldBefore": 344,
+      "goldAfter": 94
+    },
+    {
+      "t": 256066.6666666523,
+      "id": "duelist",
+      "epoch": 2,
+      "paid": 145,
+      "goldBefore": 146,
+      "goldAfter": 1
+    },
+    {
+      "t": 260666.66666665164,
+      "id": "cannon",
+      "epoch": 2,
+      "paid": 285,
+      "goldBefore": 289,
+      "goldAfter": 4
+    },
+    {
+      "t": 262199.99999998475,
+      "id": "duelist",
+      "epoch": 2,
+      "paid": 145,
+      "goldBefore": 156,
+      "goldAfter": 11
+    },
+    {
+      "t": 266799.9999999861,
+      "id": "musketeer",
+      "epoch": 2,
+      "paid": 175,
+      "goldBefore": 178,
+      "goldAfter": 3
+    },
+    {
+      "t": 277533.33333332255,
+      "id": "cavalry",
+      "epoch": 2,
+      "paid": 250,
+      "goldBefore": 289,
+      "goldAfter": 39
+    },
+    {
+      "t": 282133.3333333239,
+      "id": "duelist",
+      "epoch": 2,
+      "paid": 145,
+      "goldBefore": 267,
+      "goldAfter": 122
+    },
+    {
+      "t": 286733.3333333252,
+      "id": "cannon",
+      "epoch": 2,
+      "paid": 285,
+      "goldBefore": 299,
+      "goldAfter": 14
+    },
+    {
+      "t": 295933.3333333279,
+      "id": "tank",
+      "epoch": 3,
+      "paid": 420,
+      "goldBefore": 661,
+      "goldAfter": 241
+    },
+    {
+      "t": 297466.6666666617,
+      "id": "rifleman",
+      "epoch": 3,
+      "paid": 230,
+      "goldBefore": 325,
+      "goldAfter": 95
+    },
+    {
+      "t": 302066.666666663,
+      "id": "grenadier",
+      "epoch": 3,
+      "paid": 285,
+      "goldBefore": 378,
+      "goldAfter": 93
+    },
+    {
+      "t": 306666.66666666436,
+      "id": "rifleman",
+      "epoch": 3,
+      "paid": 230,
+      "goldBefore": 261,
+      "goldAfter": 31
+    },
+    {
+      "t": 312799.9999999995,
+      "id": "sniper",
+      "epoch": 3,
+      "paid": 340,
+      "goldBefore": 409,
+      "goldAfter": 69
+    },
+    {
+      "t": 320466.6666666684,
+      "id": "tank",
+      "epoch": 3,
+      "paid": 420,
+      "goldBefore": 461,
+      "goldAfter": 41
+    },
+    {
+      "t": 325066.6666666697,
+      "id": "rifleman",
+      "epoch": 3,
+      "paid": 230,
+      "goldBefore": 296,
+      "goldAfter": 66
+    },
+    {
+      "t": 328133.3333333373,
+      "id": "grenadier",
+      "epoch": 3,
+      "paid": 285,
+      "goldBefore": 313,
+      "goldAfter": 28
+    },
+    {
+      "t": 331200.00000000483,
+      "id": "rifleman",
+      "epoch": 3,
+      "paid": 230,
+      "goldBefore": 241,
+      "goldAfter": 11
+    },
+    {
+      "t": 337333.33333333995,
+      "id": "sniper",
+      "epoch": 3,
+      "paid": 340,
+      "goldBefore": 421,
+      "goldAfter": 81
+    },
+    {
+      "t": 345000.00000000885,
+      "id": "tank",
+      "epoch": 3,
+      "paid": 420,
+      "goldBefore": 420,
+      "goldAfter": 0
+    },
+    {
+      "t": 348066.6666666764,
+      "id": "rifleman",
+      "epoch": 3,
+      "paid": 230,
+      "goldBefore": 337,
+      "goldAfter": 107
+    },
+    {
+      "t": 352666.66666667775,
+      "id": "grenadier",
+      "epoch": 3,
+      "paid": 285,
+      "goldBefore": 323,
+      "goldAfter": 38
+    },
+    {
+      "t": 355733.3333333453,
+      "id": "rifleman",
+      "epoch": 3,
+      "paid": 230,
+      "goldBefore": 322,
+      "goldAfter": 92
+    },
+    {
+      "t": 360333.33333334664,
+      "id": "sniper",
+      "epoch": 3,
+      "paid": 340,
+      "goldBefore": 398,
+      "goldAfter": 58
+    },
+    {
+      "t": 369533.3333333493,
+      "id": "tank",
+      "epoch": 3,
+      "paid": 420,
+      "goldBefore": 481,
+      "goldAfter": 61
+    },
+    {
+      "t": 372600.0000000169,
+      "id": "rifleman",
+      "epoch": 3,
+      "paid": 230,
+      "goldBefore": 308,
+      "goldAfter": 78
+    },
+    {
+      "t": 375666.66666668444,
+      "id": "grenadier",
+      "epoch": 3,
+      "paid": 285,
+      "goldBefore": 291,
+      "goldAfter": 6
+    },
+    {
+      "t": 380266.6666666858,
+      "id": "rifleman",
+      "epoch": 3,
+      "paid": 230,
+      "goldBefore": 364,
+      "goldAfter": 134
+    },
+    {
+      "t": 383333.33333335334,
+      "id": "sniper",
+      "epoch": 3,
+      "paid": 340,
+      "goldBefore": 345,
+      "goldAfter": 5
+    },
+    {
+      "t": 391000.00000002224,
+      "id": "tank",
+      "epoch": 3,
+      "paid": 420,
+      "goldBefore": 483,
+      "goldAfter": 63
+    },
+    {
+      "t": 394066.6666666898,
+      "id": "rifleman",
+      "epoch": 3,
+      "paid": 230,
+      "goldBefore": 291,
+      "goldAfter": 61
+    },
+    {
+      "t": 397133.33333335735,
+      "id": "grenadier",
+      "epoch": 3,
+      "paid": 285,
+      "goldBefore": 354,
+      "goldAfter": 69
+    },
+    {
+      "t": 400200.0000000249,
+      "id": "rifleman",
+      "epoch": 3,
+      "paid": 230,
+      "goldBefore": 304,
+      "goldAfter": 74
+    },
+    {
+      "t": 407866.6666666938,
+      "id": "sniper",
+      "epoch": 3,
+      "paid": 340,
+      "goldBefore": 368,
+      "goldAfter": 28
+    },
+    {
+      "t": 417066.6666666965,
+      "id": "tank",
+      "epoch": 3,
+      "paid": 420,
+      "goldBefore": 448,
+      "goldAfter": 28
+    },
+    {
+      "t": 420133.33333336405,
+      "id": "rifleman",
+      "epoch": 3,
+      "paid": 230,
+      "goldBefore": 271,
+      "goldAfter": 41
+    },
+    {
+      "t": 429333.3333333667,
+      "id": "plasma-trooper",
+      "epoch": 4,
+      "paid": 490,
+      "goldBefore": 564,
+      "goldAfter": 74
+    },
+    {
+      "t": 433933.33333336806,
+      "id": "mech",
+      "epoch": 4,
+      "paid": 540,
+      "goldBefore": 747,
+      "goldAfter": 207
+    },
+    {
+      "t": 441600.00000003696,
+      "id": "super-heavy",
+      "epoch": 4,
+      "paid": 750,
+      "goldBefore": 868,
+      "goldAfter": 118
+    },
+    {
+      "t": 446200.0000000383,
+      "id": "mech",
+      "epoch": 4,
+      "paid": 540,
+      "goldBefore": 575,
+      "goldAfter": 35
+    },
+    {
+      "t": 452333.3333333734,
+      "id": "laser-soldier",
+      "epoch": 4,
+      "paid": 340,
+      "goldBefore": 443,
+      "goldAfter": 103
+    },
+    {
+      "t": 458466.66666670854,
+      "id": "plasma-trooper",
+      "epoch": 4,
+      "paid": 490,
+      "goldBefore": 511,
+      "goldAfter": 21
+    },
+    {
+      "t": 466133.33333337744,
+      "id": "mech",
+      "epoch": 4,
+      "paid": 540,
+      "goldBefore": 632,
+      "goldAfter": 92
+    },
+    {
+      "t": 475333.3333333801,
+      "id": "super-heavy",
+      "epoch": 4,
+      "paid": 750,
+      "goldBefore": 999,
+      "goldAfter": 249
+    },
+    {
+      "t": 478400.0000000477,
+      "id": "mech",
+      "epoch": 4,
+      "paid": 540,
+      "goldBefore": 657,
+      "goldAfter": 117
+    },
+    {
+      "t": 483000.000000049,
+      "id": "laser-soldier",
+      "epoch": 4,
+      "paid": 340,
+      "goldBefore": 389,
+      "goldAfter": 49
+    },
+    {
+      "t": 489133.33333338413,
+      "id": "plasma-trooper",
+      "epoch": 4,
+      "paid": 490,
+      "goldBefore": 525,
+      "goldAfter": 35
+    },
+    {
+      "t": 498333.3333333868,
+      "id": "mech",
+      "epoch": 4,
+      "paid": 540,
+      "goldBefore": 714,
+      "goldAfter": 174
+    },
+    {
+      "t": 504466.6666667219,
+      "id": "super-heavy",
+      "epoch": 4,
+      "paid": 750,
+      "goldBefore": 890,
+      "goldAfter": 140
+    },
+    {
+      "t": 509066.66666672326,
+      "id": "mech",
+      "epoch": 4,
+      "paid": 540,
+      "goldBefore": 806,
+      "goldAfter": 266
+    },
+    {
+      "t": 512133.3333333908,
+      "id": "laser-soldier",
+      "epoch": 4,
+      "paid": 340,
+      "goldBefore": 678,
+      "goldAfter": 338
+    },
+    {
+      "t": 513666.6666667246,
+      "id": "plasma-trooper",
+      "epoch": 4,
+      "paid": 490,
+      "goldBefore": 515,
+      "goldAfter": 25
+    },
+    {
+      "t": 518266.66666672594,
+      "id": "mech",
+      "epoch": 4,
+      "paid": 540,
+      "goldBefore": 710,
+      "goldAfter": 170
+    },
+    {
+      "t": 524400.000000061,
+      "id": "super-heavy",
+      "epoch": 4,
+      "paid": 750,
+      "goldBefore": 823,
+      "goldAfter": 73
+    },
+    {
+      "t": 530533.3333333908,
+      "id": "mech",
+      "epoch": 4,
+      "paid": 540,
+      "goldBefore": 637,
+      "goldAfter": 97
+    },
+    {
+      "t": 535133.3333333881,
+      "id": "laser-soldier",
+      "epoch": 4,
+      "paid": 340,
+      "goldBefore": 437,
+      "goldAfter": 97
+    }
+  ],
+  "blockedOrders": 2,
+  "unaffordableDecisions": 249,
+  "meteorCasts": 5,
+  "artilleryCasts": 3,
+  "abilityUses": [
+    {
+      "t": 33733.33333333354,
+      "type": "meteor",
+      "enemies": 8
+    },
+    {
+      "t": 79733.33333333342,
+      "type": "meteor",
+      "enemies": 13
+    },
+    {
+      "t": 125733.33333333676,
+      "type": "meteor",
+      "enemies": 13
+    },
+    {
+      "t": 171733.33333333125,
+      "type": "meteor",
+      "enemies": 6
+    },
+    {
+      "t": 210066.666666659,
+      "type": "artillery",
+      "enemies": 7
+    },
+    {
+      "t": 259133.33333331853,
+      "type": "meteor",
+      "enemies": 6
+    },
+    {
+      "t": 294399.9999999941,
+      "type": "artillery",
+      "enemies": 7
+    },
+    {
+      "t": 432400.0000000343,
+      "type": "artillery",
+      "enemies": 7
+    }
+  ],
+  "towerAttempts": [
+    {
+      "t": 130333.3333333371,
+      "built": false,
+      "id": null,
+      "paid": 0
+    }
+  ],
+  "epochTransitions": [
+    {
+      "t": 0,
+      "side": "player",
+      "index": 0,
+      "id": "stone"
+    },
+    {
+      "t": 0,
+      "side": "enemy",
+      "index": 0,
+      "id": "stone"
+    },
+    {
+      "t": 95066.66666666786,
+      "side": "player",
+      "index": 1,
+      "id": "castle"
+    },
+    {
+      "t": 144200.00000000192,
+      "side": "enemy",
+      "index": 1,
+      "id": "castle"
+    },
+    {
+      "t": 173266.66666666436,
+      "side": "player",
+      "index": 2,
+      "id": "renaissance"
+    },
+    {
+      "t": 276533.33333332225,
+      "side": "enemy",
+      "index": 2,
+      "id": "renaissance"
+    },
+    {
+      "t": 292866.66666666034,
+      "side": "player",
+      "index": 3,
+      "id": "modern"
+    },
+    {
+      "t": 408533.3333333607,
+      "side": "enemy",
+      "index": 3,
+      "id": "modern"
+    },
+    {
+      "t": 426266.66666669917,
+      "side": "player",
+      "index": 4,
+      "id": "future"
+    }
+  ],
+  "minimumBase": {
+    "player": {
+      "fraction": 0.8648214285714285,
+      "hp": 4843,
+      "maxHp": 5600,
+      "t": 127000.00000000352,
+      "epoch": 1
+    },
+    "enemy": {
+      "fraction": 0,
+      "hp": 0,
+      "maxHp": 15000,
+      "t": 538000.0000000531,
+      "epoch": 3
+    }
+  },
+  "minimumBaseByEpoch": {
+    "player": {
+      "0": {
+        "fraction": 0.866904761904762,
+        "hp": 3641,
+        "maxHp": 4200,
+        "t": 94533.33333333449,
+        "epoch": 0
+      },
+      "1": {
+        "fraction": 0.8648214285714285,
+        "hp": 4843,
+        "maxHp": 5600,
+        "t": 127000.00000000352,
+        "epoch": 1
+      },
+      "2": {
+        "fraction": 0.9648684210526316,
+        "hp": 7333,
+        "maxHp": 7600,
+        "t": 173266.66666666436,
+        "epoch": 2
+      },
+      "3": {
+        "fraction": 1,
+        "hp": 10000,
+        "maxHp": 10000,
+        "t": 292866.66666666034,
+        "epoch": 3
+      },
+      "4": {
+        "fraction": 1,
+        "hp": 14000,
+        "maxHp": 14000,
+        "t": 426266.66666669917,
+        "epoch": 4
+      }
+    },
+    "enemy": {
+      "0": {
+        "fraction": 1,
+        "hp": 6300,
+        "maxHp": 6300,
+        "t": 0,
+        "epoch": 0
+      },
+      "1": {
+        "fraction": 0.8778571428571429,
+        "hp": 7374,
+        "maxHp": 8400,
+        "t": 276133.33333332214,
+        "epoch": 1
+      },
+      "2": {
+        "fraction": 0.7851754385964912,
+        "hp": 8951,
+        "maxHp": 11400,
+        "t": 408000.0000000272,
+        "epoch": 2
+      },
+      "3": {
+        "fraction": 0,
+        "hp": 0,
+        "maxHp": 15000,
+        "t": 538000.0000000531,
+        "epoch": 3
+      }
+    }
+  },
+  "samples": [
+    {
+      "t": 0,
+      "absoluteTimeMs": 0,
+      "gold": 150,
+      "xp": 0,
+      "kills": 0,
+      "epoch": 0,
+      "enemyEpoch": 0,
+      "wave": 0,
+      "phase": "prepare",
+      "plannedWave": 1,
+      "tactic": "mixed",
+      "attempted": 0,
+      "arrived": 0,
+      "player": 4200,
+      "enemy": 6300,
+      "pArmy": 0,
+      "eArmy": 0,
+      "shots": 0,
+      "pFront": 0,
+      "objects": 26
+    },
+    {
+      "t": 30,
+      "absoluteTimeMs": 30000.00000000019,
+      "gold": 37,
+      "xp": 249,
+      "kills": 1,
+      "epoch": 0,
+      "enemyEpoch": 0,
+      "wave": 1,
+      "phase": "assault",
+      "plannedWave": 1,
+      "tactic": "mixed",
+      "attempted": 8,
+      "arrived": 8,
+      "player": 4200,
+      "enemy": 6300,
+      "pArmy": 2,
+      "eArmy": 7,
+      "shots": 0,
+      "pFront": 625,
+      "objects": 40
+    },
+    {
+      "t": 60,
+      "absoluteTimeMs": 60066.666666665915,
+      "gold": 25,
+      "xp": 1227,
+      "kills": 7,
+      "epoch": 0,
+      "enemyEpoch": 0,
+      "wave": 2,
+      "phase": "assault",
+      "plannedWave": 2,
+      "tactic": "charge",
+      "attempted": 2,
+      "arrived": 2,
+      "player": 4200,
+      "enemy": 6300,
+      "pArmy": 1,
+      "eArmy": 5,
+      "shots": 0,
+      "pFront": 222,
+      "objects": 58
+    },
+    {
+      "t": 90,
+      "absoluteTimeMs": 90066.6666666675,
+      "gold": 57,
+      "xp": 2071,
+      "kills": 11,
+      "epoch": 0,
+      "enemyEpoch": 0,
+      "wave": 2,
+      "phase": "respite",
+      "plannedWave": 3,
+      "tactic": "volley",
+      "attempted": 11,
+      "arrived": 11,
+      "player": 3725,
+      "enemy": 6300,
+      "pArmy": 1,
+      "eArmy": 10,
+      "shots": 0,
+      "pFront": 105,
+      "objects": 63
+    },
+    {
+      "t": 120,
+      "absoluteTimeMs": 120066.66666666968,
+      "gold": 202,
+      "xp": 434,
+      "kills": 16,
+      "epoch": 1,
+      "enemyEpoch": 0,
+      "wave": 3,
+      "phase": "assault",
+      "plannedWave": 3,
+      "tactic": "volley",
+      "attempted": 9,
+      "arrived": 9,
+      "player": 4948,
+      "enemy": 6300,
+      "pArmy": 0,
+      "eArmy": 14,
+      "shots": 0,
+      "pFront": 0,
+      "objects": 50
+    },
+    {
+      "t": 150,
+      "absoluteTimeMs": 150133.3333333344,
+      "gold": 134,
+      "xp": 2584,
+      "kills": 32,
+      "epoch": 1,
+      "enemyEpoch": 1,
+      "wave": 4,
+      "phase": "assault",
+      "plannedWave": 4,
+      "tactic": "mixed",
+      "attempted": 3,
+      "arrived": 3,
+      "player": 4843,
+      "enemy": 8400,
+      "pArmy": 6,
+      "eArmy": 3,
+      "shots": 1,
+      "pFront": 842,
+      "objects": 59
+    },
+    {
+      "t": 180,
+      "absoluteTimeMs": 180199.99999999668,
+      "gold": 274,
+      "xp": 838,
+      "kills": 44,
+      "epoch": 2,
+      "enemyEpoch": 1,
+      "wave": 4,
+      "phase": "respite",
+      "plannedWave": 5,
+      "tactic": "siege",
+      "attempted": 12,
+      "arrived": 12,
+      "player": 7333,
+      "enemy": 8400,
+      "pArmy": 3,
+      "eArmy": 0,
+      "shots": 0,
+      "pFront": 595,
+      "objects": 55
+    },
+    {
+      "t": 210,
+      "absoluteTimeMs": 210266.66666665897,
+      "gold": 154,
+      "xp": 1492,
+      "kills": 47,
+      "epoch": 2,
+      "enemyEpoch": 1,
+      "wave": 5,
+      "phase": "assault",
+      "plannedWave": 5,
+      "tactic": "siege",
+      "attempted": 11,
+      "arrived": 10,
+      "player": 7333,
+      "enemy": 8316,
+      "pArmy": 2,
+      "eArmy": 7,
+      "shots": 0,
+      "pFront": 677,
+      "objects": 86
+    },
+    {
+      "t": 240,
+      "absoluteTimeMs": 240333.33333332126,
+      "gold": 155,
+      "xp": 3634,
+      "kills": 57,
+      "epoch": 2,
+      "enemyEpoch": 1,
+      "wave": 6,
+      "phase": "assault",
+      "plannedWave": 6,
+      "tactic": "charge",
+      "attempted": 5,
+      "arrived": 5,
+      "player": 7333,
+      "enemy": 7953,
+      "pArmy": 5,
+      "eArmy": 3,
+      "shots": 1,
+      "pFront": 1061,
+      "objects": 71
+    },
+    {
+      "t": 270,
+      "absoluteTimeMs": 270399.99999998714,
+      "gold": 107,
+      "xp": 6514,
+      "kills": 67,
+      "epoch": 2,
+      "enemyEpoch": 1,
+      "wave": 6,
+      "phase": "respite",
+      "plannedWave": 7,
+      "tactic": "volley",
+      "attempted": 13,
+      "arrived": 12,
+      "player": 7333,
+      "enemy": 7869,
+      "pArmy": 7,
+      "eArmy": 0,
+      "shots": 0,
+      "pFront": 1088,
+      "objects": 54
+    },
+    {
+      "t": 300,
+      "absoluteTimeMs": 300399.99999999587,
+      "gold": 221,
+      "xp": 1599,
+      "kills": 76,
+      "epoch": 3,
+      "enemyEpoch": 2,
+      "wave": 7,
+      "phase": "assault",
+      "plannedWave": 7,
+      "tactic": "volley",
+      "attempted": 13,
+      "arrived": 13,
+      "player": 10000,
+      "enemy": 9852,
+      "pArmy": 3,
+      "eArmy": 4,
+      "shots": 0,
+      "pFront": 490,
+      "objects": 54
+    },
+    {
+      "t": 330,
+      "absoluteTimeMs": 330400.0000000046,
+      "gold": 112,
+      "xp": 3782,
+      "kills": 83,
+      "epoch": 3,
+      "enemyEpoch": 2,
+      "wave": 8,
+      "phase": "assault",
+      "plannedWave": 8,
+      "tactic": "siege",
+      "attempted": 6,
+      "arrived": 6,
+      "player": 10000,
+      "enemy": 9852,
+      "pArmy": 7,
+      "eArmy": 3,
+      "shots": 3,
+      "pFront": 940,
+      "objects": 63
+    },
+    {
+      "t": 360,
+      "absoluteTimeMs": 360400.00000001333,
+      "gold": 58,
+      "xp": 6527,
+      "kills": 93,
+      "epoch": 3,
+      "enemyEpoch": 2,
+      "wave": 8,
+      "phase": "respite",
+      "plannedWave": 9,
+      "tactic": "mixed",
+      "attempted": 14,
+      "arrived": 13,
+      "player": 10000,
+      "enemy": 9852,
+      "pArmy": 6,
+      "eArmy": 0,
+      "shots": 0,
+      "pFront": 824,
+      "objects": 54
+    },
+    {
+      "t": 390,
+      "absoluteTimeMs": 390400.00000002206,
+      "gold": 413,
+      "xp": 9688,
+      "kills": 102,
+      "epoch": 3,
+      "enemyEpoch": 2,
+      "wave": 9,
+      "phase": "assault",
+      "plannedWave": 9,
+      "tactic": "mixed",
+      "attempted": 14,
+      "arrived": 14,
+      "player": 10000,
+      "enemy": 9702,
+      "pArmy": 5,
+      "eArmy": 5,
+      "shots": 1,
+      "pFront": 778,
+      "objects": 69
+    },
+    {
+      "t": 420,
+      "absoluteTimeMs": 420400.0000000308,
+      "gold": 41,
+      "xp": 12457,
+      "kills": 108,
+      "epoch": 3,
+      "enemyEpoch": 3,
+      "wave": 10,
+      "phase": "assault",
+      "plannedWave": 10,
+      "tactic": "charge",
+      "attempted": 8,
+      "arrived": 4,
+      "player": 10000,
+      "enemy": 11778,
+      "pArmy": 6,
+      "eArmy": 3,
+      "shots": 1,
+      "pFront": 944,
+      "objects": 65
+    },
+    {
+      "t": 450,
+      "absoluteTimeMs": 450400.0000000395,
+      "gold": 307,
+      "xp": 131,
+      "kills": 116,
+      "epoch": 4,
+      "enemyEpoch": 3,
+      "wave": 10,
+      "phase": "respite",
+      "plannedWave": 11,
+      "tactic": "volley",
+      "attempted": 15,
+      "arrived": 9,
+      "player": 14000,
+      "enemy": 11778,
+      "pArmy": 5,
+      "eArmy": 0,
+      "shots": 1,
+      "pFront": 950,
+      "objects": 57
+    },
+    {
+      "t": 480,
+      "absoluteTimeMs": 480400.00000004825,
+      "gold": 253,
+      "xp": 131,
+      "kills": 122,
+      "epoch": 4,
+      "enemyEpoch": 3,
+      "wave": 11,
+      "phase": "assault",
+      "plannedWave": 11,
+      "tactic": "volley",
+      "attempted": 15,
+      "arrived": 6,
+      "player": 14000,
+      "enemy": 10834,
+      "pArmy": 6,
+      "eArmy": 0,
+      "shots": 1,
+      "pFront": 1051,
+      "objects": 64
+    },
+    {
+      "t": 510,
+      "absoluteTimeMs": 510400.000000057,
+      "gold": 334,
+      "xp": 131,
+      "kills": 129,
+      "epoch": 4,
+      "enemyEpoch": 3,
+      "wave": 12,
+      "phase": "assault",
+      "plannedWave": 12,
+      "tactic": "mixed",
+      "attempted": 9,
+      "arrived": 9,
+      "player": 14000,
+      "enemy": 6450,
+      "pArmy": 7,
+      "eArmy": 2,
+      "shots": 4,
+      "pFront": 969,
+      "objects": 63
+    },
+    {
+      "t": 538,
+      "absoluteTimeMs": 538000.0000000531,
+      "gold": 233,
+      "xp": 131,
+      "kills": 138,
+      "epoch": 4,
+      "enemyEpoch": 3,
+      "wave": 12,
+      "phase": "respite",
+      "plannedWave": 13,
+      "tactic": "siege",
+      "attempted": 16,
+      "arrived": 16,
+      "player": 14000,
+      "enemy": 0,
+      "pArmy": 13,
+      "eArmy": 0,
+      "shots": 1,
+      "pFront": 1084,
+      "objects": 67
+    }
+  ],
+  "wavePlans": [
+    {
+      "announcedAt": 0,
+      "phase": "prepare",
+      "attackAt": 12000,
+      "number": 1,
+      "epoch": "stone",
+      "tactic": "mixed",
+      "title": "Mischformation",
+      "advice": "Kombiniere eine starke Front mit Fernkampf. Halte Gold für Verstärkung zurück.",
+      "unitIds": [
+        "clubman",
+        "slinger",
+        "dino-rider",
+        "spearman",
+        "clubman",
+        "slinger",
+        "spearman",
+        "slinger",
+        "dino-rider",
+        "clubman"
+      ],
+      "roster": [
+        {
+          "id": "clubman",
+          "count": 3
+        },
+        {
+          "id": "dino-rider",
+          "count": 2
+        },
+        {
+          "id": "slinger",
+          "count": 3
+        },
+        {
+          "id": "spearman",
+          "count": 2
+        }
+      ],
+      "cost": 715,
+      "referenceCost": 720
+    },
+    {
+      "announcedAt": 40066.66666666664,
+      "phase": "respite",
+      "attackAt": 56066.66666666664,
+      "number": 2,
+      "epoch": "stone",
+      "tactic": "charge",
+      "title": "Durchbruch",
+      "advice": "Speerwächter sind stark gegen Reiter. Lass deine Schleuderer hinter ihnen kämpfen.",
+      "unitIds": [
+        "clubman",
+        "dino-rider",
+        "slinger",
+        "dino-rider",
+        "clubman",
+        "clubman",
+        "spearman",
+        "dino-rider",
+        "clubman",
+        "dino-rider",
+        "clubman"
+      ],
+      "roster": [
+        {
+          "id": "clubman",
+          "count": 5
+        },
+        {
+          "id": "dino-rider",
+          "count": 4
+        },
+        {
+          "id": "slinger",
+          "count": 1
+        },
+        {
+          "id": "spearman",
+          "count": 1
+        }
+      ],
+      "cost": 845,
+      "referenceCost": 785
+    },
+    {
+      "announcedAt": 84133.33333333374,
+      "phase": "respite",
+      "attackAt": 100133.33333333374,
+      "number": 3,
+      "epoch": "stone",
+      "tactic": "volley",
+      "title": "Schützenformation",
+      "advice": "Schütze deine schnellen Angreifer mit einer stabilen Front und erreiche die gegnerischen Schützen.",
+      "unitIds": [
+        "clubman",
+        "slinger",
+        "dino-rider",
+        "slinger",
+        "spearman",
+        "slinger",
+        "clubman",
+        "slinger",
+        "dino-rider",
+        "slinger",
+        "slinger"
+      ],
+      "roster": [
+        {
+          "id": "clubman",
+          "count": 2
+        },
+        {
+          "id": "dino-rider",
+          "count": 2
+        },
+        {
+          "id": "slinger",
+          "count": 6
+        },
+        {
+          "id": "spearman",
+          "count": 1
+        }
+      ],
+      "cost": 790,
+      "referenceCost": 765
+    },
+    {
+      "announcedAt": 128133.33333333694,
+      "phase": "respite",
+      "attackAt": 144133.33333333692,
+      "number": 4,
+      "epoch": "castle",
+      "tactic": "mixed",
+      "title": "Mischformation",
+      "advice": "Kombiniere eine starke Front mit Fernkampf. Halte Gold für Verstärkung zurück.",
+      "unitIds": [
+        "swordsman",
+        "archer",
+        "knight",
+        "swordsman",
+        "ballista",
+        "archer",
+        "swordsman",
+        "archer",
+        "knight",
+        "swordsman",
+        "ballista",
+        "swordsman"
+      ],
+      "roster": [
+        {
+          "id": "archer",
+          "count": 3
+        },
+        {
+          "id": "ballista",
+          "count": 2
+        },
+        {
+          "id": "knight",
+          "count": 2
+        },
+        {
+          "id": "swordsman",
+          "count": 5
+        }
+      ],
+      "cost": 1585,
+      "referenceCost": 1670
+    },
+    {
+      "announcedAt": 172266.6666666645,
+      "phase": "respite",
+      "attackAt": 188266.6666666645,
+      "number": 5,
+      "epoch": "castle",
+      "tactic": "siege",
+      "title": "Belagerung",
+      "advice": "Fange die Angreifer früh ab: Ihre Belagerungswaffen bedrohen deine Festung.",
+      "unitIds": [
+        "swordsman",
+        "ballista",
+        "ballista",
+        "swordsman",
+        "ballista",
+        "archer",
+        "swordsman",
+        "ballista",
+        "swordsman",
+        "swordsman",
+        "ballista",
+        "archer"
+      ],
+      "roster": [
+        {
+          "id": "archer",
+          "count": 2
+        },
+        {
+          "id": "ballista",
+          "count": 5
+        },
+        {
+          "id": "swordsman",
+          "count": 5
+        }
+      ],
+      "cost": 1745,
+      "referenceCost": 1670
+    },
+    {
+      "announcedAt": 216399.9999999914,
+      "phase": "respite",
+      "attackAt": 232399.9999999914,
+      "number": 6,
+      "epoch": "castle",
+      "tactic": "charge",
+      "title": "Durchbruch",
+      "advice": "Schwere Angreifer suchen den Nahkampf. Halte deine Schützen hinter einer belastbaren Front.",
+      "unitIds": [
+        "swordsman",
+        "knight",
+        "archer",
+        "knight",
+        "swordsman",
+        "knight",
+        "knight",
+        "knight",
+        "archer",
+        "knight",
+        "swordsman",
+        "archer",
+        "knight"
+      ],
+      "roster": [
+        {
+          "id": "archer",
+          "count": 3
+        },
+        {
+          "id": "knight",
+          "count": 7
+        },
+        {
+          "id": "swordsman",
+          "count": 3
+        }
+      ],
+      "cost": 1875,
+      "referenceCost": 1765
+    },
+    {
+      "announcedAt": 260533.33333331833,
+      "phase": "respite",
+      "attackAt": 276533.33333331835,
+      "number": 7,
+      "epoch": "renaissance",
+      "tactic": "volley",
+      "title": "Schützenformation",
+      "advice": "Schütze deine schnellen Angreifer mit einer stabilen Front und erreiche die gegnerischen Schützen.",
+      "unitIds": [
+        "duelist",
+        "musketeer",
+        "cavalry",
+        "musketeer",
+        "musketeer",
+        "cannon",
+        "duelist",
+        "musketeer",
+        "cavalry",
+        "musketeer",
+        "musketeer",
+        "cavalry",
+        "musketeer"
+      ],
+      "roster": [
+        {
+          "id": "cannon",
+          "count": 1
+        },
+        {
+          "id": "cavalry",
+          "count": 3
+        },
+        {
+          "id": "duelist",
+          "count": 2
+        },
+        {
+          "id": "musketeer",
+          "count": 7
+        }
+      ],
+      "cost": 2550,
+      "referenceCost": 2770
+    },
+    {
+      "announcedAt": 304533.3333333304,
+      "phase": "respite",
+      "attackAt": 320533.3333333304,
+      "number": 8,
+      "epoch": "renaissance",
+      "tactic": "siege",
+      "title": "Belagerung",
+      "advice": "Fange die Angreifer früh ab: Ihre Belagerungswaffen bedrohen deine Festung.",
+      "unitIds": [
+        "duelist",
+        "cavalry",
+        "cannon",
+        "duelist",
+        "cannon",
+        "musketeer",
+        "cannon",
+        "cavalry",
+        "cannon",
+        "duelist",
+        "cannon",
+        "musketeer",
+        "duelist",
+        "cannon"
+      ],
+      "roster": [
+        {
+          "id": "cannon",
+          "count": 6
+        },
+        {
+          "id": "cavalry",
+          "count": 2
+        },
+        {
+          "id": "duelist",
+          "count": 4
+        },
+        {
+          "id": "musketeer",
+          "count": 2
+        }
+      ],
+      "cost": 3140,
+      "referenceCost": 3020
+    },
+    {
+      "announcedAt": 348533.3333333432,
+      "phase": "respite",
+      "attackAt": 364533.3333333432,
+      "number": 9,
+      "epoch": "renaissance",
+      "tactic": "mixed",
+      "title": "Mischformation",
+      "advice": "Kombiniere eine starke Front mit Fernkampf. Halte Gold für Verstärkung zurück.",
+      "unitIds": [
+        "duelist",
+        "musketeer",
+        "cavalry",
+        "duelist",
+        "cannon",
+        "musketeer",
+        "duelist",
+        "cannon",
+        "cavalry",
+        "duelist",
+        "cannon",
+        "musketeer",
+        "duelist",
+        "cavalry"
+      ],
+      "roster": [
+        {
+          "id": "cannon",
+          "count": 3
+        },
+        {
+          "id": "cavalry",
+          "count": 3
+        },
+        {
+          "id": "duelist",
+          "count": 5
+        },
+        {
+          "id": "musketeer",
+          "count": 3
+        }
+      ],
+      "cost": 2855,
+      "referenceCost": 3055
+    },
+    {
+      "announcedAt": 392533.333333356,
+      "phase": "respite",
+      "attackAt": 408533.333333356,
+      "number": 10,
+      "epoch": "modern",
+      "tactic": "charge",
+      "title": "Panzerkeil",
+      "advice": "Verstärke deine Front. Panzerabwehr und konzentriertes Feuer helfen gegen schwere Fahrzeuge.",
+      "unitIds": [
+        "rifleman",
+        "tank",
+        "sniper",
+        "rifleman",
+        "tank",
+        "grenadier",
+        "rifleman",
+        "tank",
+        "rifleman",
+        "tank",
+        "rifleman",
+        "grenadier",
+        "tank",
+        "rifleman",
+        "tank"
+      ],
+      "roster": [
+        {
+          "id": "grenadier",
+          "count": 2
+        },
+        {
+          "id": "rifleman",
+          "count": 6
+        },
+        {
+          "id": "sniper",
+          "count": 1
+        },
+        {
+          "id": "tank",
+          "count": 6
+        }
+      ],
+      "cost": 4810,
+      "referenceCost": 4460
+    },
+    {
+      "announcedAt": 436533.3333333688,
+      "phase": "respite",
+      "attackAt": 452533.3333333688,
+      "number": 11,
+      "epoch": "modern",
+      "tactic": "volley",
+      "title": "Schützenformation",
+      "advice": "Panzer nach vorn, Scharfschützen dahinter. Nutze Artillerie gegen dichte Gruppen.",
+      "unitIds": [
+        "rifleman",
+        "sniper",
+        "sniper",
+        "sniper",
+        "rifleman",
+        "grenadier",
+        "tank",
+        "sniper",
+        "sniper",
+        "sniper",
+        "rifleman",
+        "sniper",
+        "rifleman",
+        "sniper",
+        "sniper"
+      ],
+      "roster": [
+        {
+          "id": "grenadier",
+          "count": 1
+        },
+        {
+          "id": "rifleman",
+          "count": 4
+        },
+        {
+          "id": "sniper",
+          "count": 9
+        },
+        {
+          "id": "tank",
+          "count": 1
+        }
+      ],
+      "cost": 4685,
+      "referenceCost": 4460
+    },
+    {
+      "announcedAt": 480533.3333333816,
+      "phase": "respite",
+      "attackAt": 496533.3333333816,
+      "number": 12,
+      "epoch": "modern",
+      "tactic": "mixed",
+      "title": "Mischformation",
+      "advice": "Kombiniere eine starke Front mit Fernkampf. Halte Gold für Verstärkung zurück.",
+      "unitIds": [
+        "rifleman",
+        "sniper",
+        "tank",
+        "rifleman",
+        "grenadier",
+        "sniper",
+        "tank",
+        "sniper",
+        "grenadier",
+        "rifleman",
+        "grenadier",
+        "sniper",
+        "tank",
+        "sniper",
+        "rifleman",
+        "tank"
+      ],
+      "roster": [
+        {
+          "id": "grenadier",
+          "count": 3
+        },
+        {
+          "id": "rifleman",
+          "count": 4
+        },
+        {
+          "id": "sniper",
+          "count": 5
+        },
+        {
+          "id": "tank",
+          "count": 4
+        }
+      ],
+      "cost": 5155,
+      "referenceCost": 4990
+    },
+    {
+      "announcedAt": 524533.3333333943,
+      "phase": "respite",
+      "attackAt": 540533.3333333943,
+      "number": 13,
+      "epoch": "future",
+      "tactic": "siege",
+      "title": "Belagerung",
+      "advice": "Fange die Angreifer früh ab: Ihre Belagerungswaffen bedrohen deine Festung.",
+      "unitIds": [
+        "mech",
+        "super-heavy",
+        "plasma-trooper",
+        "plasma-trooper",
+        "plasma-trooper",
+        "laser-soldier",
+        "mech",
+        "plasma-trooper",
+        "plasma-trooper",
+        "mech",
+        "plasma-trooper",
+        "laser-soldier",
+        "mech",
+        "super-heavy",
+        "plasma-trooper",
+        "plasma-trooper"
+      ],
+      "roster": [
+        {
+          "id": "laser-soldier",
+          "count": 2
+        },
+        {
+          "id": "mech",
+          "count": 4
+        },
+        {
+          "id": "plasma-trooper",
+          "count": 8
+        },
+        {
+          "id": "super-heavy",
+          "count": 2
+        }
+      ],
+      "cost": 8260,
+      "referenceCost": 7660
+    }
+  ],
+  "waveAttempts": [
+    {
+      "t": 12066.666666666646,
+      "wave": 1,
+      "epoch": "stone",
+      "firstIndex": 0,
+      "plannedIds": [
+        "clubman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 1,
+      "arrived": 1
+    },
+    {
+      "t": 14599.999999999956,
+      "wave": 1,
+      "epoch": "stone",
+      "firstIndex": 1,
+      "plannedIds": [
+        "slinger"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 2,
+      "arrived": 2
+    },
+    {
+      "t": 17133.33333333329,
+      "wave": 1,
+      "epoch": "stone",
+      "firstIndex": 2,
+      "plannedIds": [
+        "dino-rider"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 3,
+      "arrived": 3
+    },
+    {
+      "t": 19600,
+      "wave": 1,
+      "epoch": "stone",
+      "firstIndex": 3,
+      "plannedIds": [
+        "spearman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 4,
+      "arrived": 4
+    },
+    {
+      "t": 22066.66666666671,
+      "wave": 1,
+      "epoch": "stone",
+      "firstIndex": 4,
+      "plannedIds": [
+        "clubman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 5,
+      "arrived": 5
+    },
+    {
+      "t": 24600.00000000009,
+      "wave": 1,
+      "epoch": "stone",
+      "firstIndex": 5,
+      "plannedIds": [
+        "slinger"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 6,
+      "arrived": 6
+    },
+    {
+      "t": 27066.666666666802,
+      "wave": 1,
+      "epoch": "stone",
+      "firstIndex": 6,
+      "plannedIds": [
+        "spearman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 7,
+      "arrived": 7
+    },
+    {
+      "t": 29600.000000000182,
+      "wave": 1,
+      "epoch": "stone",
+      "firstIndex": 7,
+      "plannedIds": [
+        "slinger"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 8,
+      "arrived": 8
+    },
+    {
+      "t": 32066.666666666893,
+      "wave": 1,
+      "epoch": "stone",
+      "firstIndex": 8,
+      "plannedIds": [
+        "dino-rider"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 9,
+      "arrived": 9
+    },
+    {
+      "t": 34600.000000000175,
+      "wave": 1,
+      "epoch": "stone",
+      "firstIndex": 9,
+      "plannedIds": [
+        "clubman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 10,
+      "arrived": 10
+    },
+    {
+      "t": 56133.333333332725,
+      "wave": 2,
+      "epoch": "stone",
+      "firstIndex": 0,
+      "plannedIds": [
+        "clubman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 1,
+      "arrived": 1
+    },
+    {
+      "t": 58466.66666666597,
+      "wave": 2,
+      "epoch": "stone",
+      "firstIndex": 1,
+      "plannedIds": [
+        "dino-rider"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 2,
+      "arrived": 2
+    },
+    {
+      "t": 60733.33333333256,
+      "wave": 2,
+      "epoch": "stone",
+      "firstIndex": 2,
+      "plannedIds": [
+        "slinger"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 3,
+      "arrived": 3
+    },
+    {
+      "t": 62999.99999999914,
+      "wave": 2,
+      "epoch": "stone",
+      "firstIndex": 3,
+      "plannedIds": [
+        "dino-rider"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 4,
+      "arrived": 4
+    },
+    {
+      "t": 65266.666666665726,
+      "wave": 2,
+      "epoch": "stone",
+      "firstIndex": 4,
+      "plannedIds": [
+        "clubman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 5,
+      "arrived": 5
+    },
+    {
+      "t": 67533.33333333253,
+      "wave": 2,
+      "epoch": "stone",
+      "firstIndex": 5,
+      "plannedIds": [
+        "clubman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 6,
+      "arrived": 6
+    },
+    {
+      "t": 69799.99999999936,
+      "wave": 2,
+      "epoch": "stone",
+      "firstIndex": 6,
+      "plannedIds": [
+        "spearman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 7,
+      "arrived": 7
+    },
+    {
+      "t": 72066.66666666619,
+      "wave": 2,
+      "epoch": "stone",
+      "firstIndex": 7,
+      "plannedIds": [
+        "dino-rider"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 8,
+      "arrived": 8
+    },
+    {
+      "t": 74333.33333333302,
+      "wave": 2,
+      "epoch": "stone",
+      "firstIndex": 8,
+      "plannedIds": [
+        "clubman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 9,
+      "arrived": 9
+    },
+    {
+      "t": 76599.99999999985,
+      "wave": 2,
+      "epoch": "stone",
+      "firstIndex": 9,
+      "plannedIds": [
+        "dino-rider"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 10,
+      "arrived": 10
+    },
+    {
+      "t": 78866.66666666669,
+      "wave": 2,
+      "epoch": "stone",
+      "firstIndex": 10,
+      "plannedIds": [
+        "clubman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 11,
+      "arrived": 11
+    },
+    {
+      "t": 100133.3333333349,
+      "wave": 3,
+      "epoch": "stone",
+      "firstIndex": 0,
+      "plannedIds": [
+        "clubman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 1,
+      "arrived": 1
+    },
+    {
+      "t": 102466.6666666684,
+      "wave": 3,
+      "epoch": "stone",
+      "firstIndex": 1,
+      "plannedIds": [
+        "slinger"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 2,
+      "arrived": 2
+    },
+    {
+      "t": 104733.33333333523,
+      "wave": 3,
+      "epoch": "stone",
+      "firstIndex": 2,
+      "plannedIds": [
+        "dino-rider"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 3,
+      "arrived": 3
+    },
+    {
+      "t": 107000.00000000207,
+      "wave": 3,
+      "epoch": "stone",
+      "firstIndex": 3,
+      "plannedIds": [
+        "slinger"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 4,
+      "arrived": 4
+    },
+    {
+      "t": 109266.6666666689,
+      "wave": 3,
+      "epoch": "stone",
+      "firstIndex": 4,
+      "plannedIds": [
+        "spearman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 5,
+      "arrived": 5
+    },
+    {
+      "t": 111533.33333333573,
+      "wave": 3,
+      "epoch": "stone",
+      "firstIndex": 5,
+      "plannedIds": [
+        "slinger"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 6,
+      "arrived": 6
+    },
+    {
+      "t": 113800.00000000256,
+      "wave": 3,
+      "epoch": "stone",
+      "firstIndex": 6,
+      "plannedIds": [
+        "clubman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 7,
+      "arrived": 7
+    },
+    {
+      "t": 116066.6666666694,
+      "wave": 3,
+      "epoch": "stone",
+      "firstIndex": 7,
+      "plannedIds": [
+        "slinger"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 8,
+      "arrived": 8
+    },
+    {
+      "t": 118333.33333333622,
+      "wave": 3,
+      "epoch": "stone",
+      "firstIndex": 8,
+      "plannedIds": [
+        "dino-rider"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 9,
+      "arrived": 9
+    },
+    {
+      "t": 120600.00000000306,
+      "wave": 3,
+      "epoch": "stone",
+      "firstIndex": 9,
+      "plannedIds": [
+        "slinger"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 10,
+      "arrived": 10
+    },
+    {
+      "t": 122866.66666666989,
+      "wave": 3,
+      "epoch": "stone",
+      "firstIndex": 10,
+      "plannedIds": [
+        "slinger"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 11,
+      "arrived": 11
+    },
+    {
+      "t": 144200.00000000192,
+      "wave": 4,
+      "epoch": "castle",
+      "firstIndex": 0,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 1,
+      "arrived": 1
+    },
+    {
+      "t": 146333.33333333494,
+      "wave": 4,
+      "epoch": "castle",
+      "firstIndex": 1,
+      "plannedIds": [
+        "archer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 2,
+      "arrived": 2
+    },
+    {
+      "t": 148400.0000000013,
+      "wave": 4,
+      "epoch": "castle",
+      "firstIndex": 2,
+      "plannedIds": [
+        "knight"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 3,
+      "arrived": 3
+    },
+    {
+      "t": 150466.66666666768,
+      "wave": 4,
+      "epoch": "castle",
+      "firstIndex": 3,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 4,
+      "arrived": 4
+    },
+    {
+      "t": 152600.0000000007,
+      "wave": 4,
+      "epoch": "castle",
+      "firstIndex": 4,
+      "plannedIds": [
+        "ballista"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 5,
+      "arrived": 5
+    },
+    {
+      "t": 154666.66666666706,
+      "wave": 4,
+      "epoch": "castle",
+      "firstIndex": 5,
+      "plannedIds": [
+        "archer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 6,
+      "arrived": 6
+    },
+    {
+      "t": 156733.33333333343,
+      "wave": 4,
+      "epoch": "castle",
+      "firstIndex": 6,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 7,
+      "arrived": 7
+    },
+    {
+      "t": 158799.9999999998,
+      "wave": 4,
+      "epoch": "castle",
+      "firstIndex": 7,
+      "plannedIds": [
+        "archer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 8,
+      "arrived": 8
+    },
+    {
+      "t": 160933.33333333282,
+      "wave": 4,
+      "epoch": "castle",
+      "firstIndex": 8,
+      "plannedIds": [
+        "knight"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 9,
+      "arrived": 9
+    },
+    {
+      "t": 162999.99999999919,
+      "wave": 4,
+      "epoch": "castle",
+      "firstIndex": 9,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 10,
+      "arrived": 10
+    },
+    {
+      "t": 165066.66666666555,
+      "wave": 4,
+      "epoch": "castle",
+      "firstIndex": 10,
+      "plannedIds": [
+        "ballista"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 11,
+      "arrived": 11
+    },
+    {
+      "t": 167133.33333333192,
+      "wave": 4,
+      "epoch": "castle",
+      "firstIndex": 11,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 12,
+      "arrived": 12
+    },
+    {
+      "t": 188333.33333332883,
+      "wave": 5,
+      "epoch": "castle",
+      "firstIndex": 0,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 1,
+      "arrived": 1
+    },
+    {
+      "t": 190466.66666666185,
+      "wave": 5,
+      "epoch": "castle",
+      "firstIndex": 1,
+      "plannedIds": [
+        "ballista"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 2,
+      "arrived": 2
+    },
+    {
+      "t": 192533.33333332822,
+      "wave": 5,
+      "epoch": "castle",
+      "firstIndex": 2,
+      "plannedIds": [
+        "ballista"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 3,
+      "arrived": 3
+    },
+    {
+      "t": 194599.9999999946,
+      "wave": 5,
+      "epoch": "castle",
+      "firstIndex": 3,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 4,
+      "arrived": 4
+    },
+    {
+      "t": 196733.3333333276,
+      "wave": 5,
+      "epoch": "castle",
+      "firstIndex": 4,
+      "plannedIds": [
+        "ballista"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 5,
+      "arrived": 4
+    },
+    {
+      "t": 198799.99999999398,
+      "wave": 5,
+      "epoch": "castle",
+      "firstIndex": 5,
+      "plannedIds": [
+        "archer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 6,
+      "arrived": 5
+    },
+    {
+      "t": 200866.66666666034,
+      "wave": 5,
+      "epoch": "castle",
+      "firstIndex": 6,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 7,
+      "arrived": 6
+    },
+    {
+      "t": 202933.3333333267,
+      "wave": 5,
+      "epoch": "castle",
+      "firstIndex": 7,
+      "plannedIds": [
+        "ballista"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 8,
+      "arrived": 7
+    },
+    {
+      "t": 205066.66666665973,
+      "wave": 5,
+      "epoch": "castle",
+      "firstIndex": 8,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 9,
+      "arrived": 8
+    },
+    {
+      "t": 207133.3333333261,
+      "wave": 5,
+      "epoch": "castle",
+      "firstIndex": 9,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 10,
+      "arrived": 9
+    },
+    {
+      "t": 209199.99999999246,
+      "wave": 5,
+      "epoch": "castle",
+      "firstIndex": 10,
+      "plannedIds": [
+        "ballista"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 11,
+      "arrived": 10
+    },
+    {
+      "t": 211266.66666665883,
+      "wave": 5,
+      "epoch": "castle",
+      "firstIndex": 11,
+      "plannedIds": [
+        "archer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 12,
+      "arrived": 11
+    },
+    {
+      "t": 232466.66666665574,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 0,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 1,
+      "arrived": 1
+    },
+    {
+      "t": 234399.9999999888,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 1,
+      "plannedIds": [
+        "knight"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 2,
+      "arrived": 2
+    },
+    {
+      "t": 236333.33333332185,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 2,
+      "plannedIds": [
+        "archer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 3,
+      "arrived": 3
+    },
+    {
+      "t": 238266.6666666549,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 3,
+      "plannedIds": [
+        "knight"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 4,
+      "arrived": 4
+    },
+    {
+      "t": 240199.99999998795,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 4,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 5,
+      "arrived": 5
+    },
+    {
+      "t": 242133.333333321,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 5,
+      "plannedIds": [
+        "knight"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 6,
+      "arrived": 5
+    },
+    {
+      "t": 244066.66666665406,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 6,
+      "plannedIds": [
+        "knight"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 7,
+      "arrived": 6
+    },
+    {
+      "t": 245933.33333332045,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 7,
+      "plannedIds": [
+        "knight"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 8,
+      "arrived": 7
+    },
+    {
+      "t": 247866.6666666535,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 8,
+      "plannedIds": [
+        "archer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 9,
+      "arrived": 8
+    },
+    {
+      "t": 249799.99999998655,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 9,
+      "plannedIds": [
+        "knight"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 10,
+      "arrived": 9
+    },
+    {
+      "t": 251733.3333333196,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 10,
+      "plannedIds": [
+        "swordsman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 11,
+      "arrived": 10
+    },
+    {
+      "t": 253666.66666665266,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 11,
+      "plannedIds": [
+        "archer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 12,
+      "arrived": 11
+    },
+    {
+      "t": 255599.9999999857,
+      "wave": 6,
+      "epoch": "castle",
+      "firstIndex": 12,
+      "plannedIds": [
+        "knight"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 13,
+      "arrived": 12
+    },
+    {
+      "t": 276533.33333332225,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 0,
+      "plannedIds": [
+        "duelist"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 1,
+      "arrived": 1
+    },
+    {
+      "t": 278466.66666665615,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 1,
+      "plannedIds": [
+        "musketeer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 2,
+      "arrived": 2
+    },
+    {
+      "t": 280399.99999999005,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 2,
+      "plannedIds": [
+        "cavalry"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 3,
+      "arrived": 3
+    },
+    {
+      "t": 282333.33333332394,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 3,
+      "plannedIds": [
+        "musketeer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 4,
+      "arrived": 4
+    },
+    {
+      "t": 284266.66666665784,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 4,
+      "plannedIds": [
+        "musketeer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 5,
+      "arrived": 5
+    },
+    {
+      "t": 286199.99999999173,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 5,
+      "plannedIds": [
+        "cannon"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 6,
+      "arrived": 6
+    },
+    {
+      "t": 288133.33333332563,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 6,
+      "plannedIds": [
+        "duelist"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 7,
+      "arrived": 7
+    },
+    {
+      "t": 289999.99999999284,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 7,
+      "plannedIds": [
+        "musketeer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 8,
+      "arrived": 8
+    },
+    {
+      "t": 291933.33333332674,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 8,
+      "plannedIds": [
+        "cavalry"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 9,
+      "arrived": 9
+    },
+    {
+      "t": 293866.66666666063,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 9,
+      "plannedIds": [
+        "musketeer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 10,
+      "arrived": 10
+    },
+    {
+      "t": 295799.9999999945,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 10,
+      "plannedIds": [
+        "musketeer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 11,
+      "arrived": 11
+    },
+    {
+      "t": 297733.3333333284,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 11,
+      "plannedIds": [
+        "cavalry"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 12,
+      "arrived": 12
+    },
+    {
+      "t": 299666.6666666623,
+      "wave": 7,
+      "epoch": "renaissance",
+      "firstIndex": 12,
+      "plannedIds": [
+        "musketeer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 13,
+      "arrived": 13
+    },
+    {
+      "t": 320533.33333333506,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 0,
+      "plannedIds": [
+        "duelist"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 1,
+      "arrived": 1
+    },
+    {
+      "t": 322333.3333333356,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 1,
+      "plannedIds": [
+        "cavalry"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 2,
+      "arrived": 2
+    },
+    {
+      "t": 324133.3333333361,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 2,
+      "plannedIds": [
+        "cannon"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 3,
+      "arrived": 3
+    },
+    {
+      "t": 325933.33333333663,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 3,
+      "plannedIds": [
+        "duelist"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 4,
+      "arrived": 4
+    },
+    {
+      "t": 327733.33333333716,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 4,
+      "plannedIds": [
+        "cannon"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 5,
+      "arrived": 5
+    },
+    {
+      "t": 329466.666666671,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 5,
+      "plannedIds": [
+        "musketeer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 6,
+      "arrived": 6
+    },
+    {
+      "t": 331266.6666666715,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 6,
+      "plannedIds": [
+        "cannon"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 7,
+      "arrived": 7
+    },
+    {
+      "t": 333066.66666667204,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 7,
+      "plannedIds": [
+        "cavalry"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 8,
+      "arrived": 7
+    },
+    {
+      "t": 334866.66666667257,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 8,
+      "plannedIds": [
+        "cannon"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 9,
+      "arrived": 8
+    },
+    {
+      "t": 336666.6666666731,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 9,
+      "plannedIds": [
+        "duelist"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 10,
+      "arrived": 9
+    },
+    {
+      "t": 338400.0000000069,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 10,
+      "plannedIds": [
+        "cannon"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 11,
+      "arrived": 10
+    },
+    {
+      "t": 340200.00000000745,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 11,
+      "plannedIds": [
+        "musketeer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 12,
+      "arrived": 11
+    },
+    {
+      "t": 342000.000000008,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 12,
+      "plannedIds": [
+        "duelist"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 13,
+      "arrived": 12
+    },
+    {
+      "t": 343800.0000000085,
+      "wave": 8,
+      "epoch": "renaissance",
+      "firstIndex": 13,
+      "plannedIds": [
+        "cannon"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 14,
+      "arrived": 13
+    },
+    {
+      "t": 364533.33333334787,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 0,
+      "plannedIds": [
+        "duelist"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 1,
+      "arrived": 1
+    },
+    {
+      "t": 366333.3333333484,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 1,
+      "plannedIds": [
+        "musketeer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 2,
+      "arrived": 2
+    },
+    {
+      "t": 368133.3333333489,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 2,
+      "plannedIds": [
+        "cavalry"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 3,
+      "arrived": 3
+    },
+    {
+      "t": 369933.33333334944,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 3,
+      "plannedIds": [
+        "duelist"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 4,
+      "arrived": 4
+    },
+    {
+      "t": 371733.33333334996,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 4,
+      "plannedIds": [
+        "cannon"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 5,
+      "arrived": 5
+    },
+    {
+      "t": 373466.6666666838,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 5,
+      "plannedIds": [
+        "musketeer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 6,
+      "arrived": 6
+    },
+    {
+      "t": 375266.6666666843,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 6,
+      "plannedIds": [
+        "duelist"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 7,
+      "arrived": 7
+    },
+    {
+      "t": 377066.66666668485,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 7,
+      "plannedIds": [
+        "cannon"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 8,
+      "arrived": 8
+    },
+    {
+      "t": 378866.66666668537,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 8,
+      "plannedIds": [
+        "cavalry"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 9,
+      "arrived": 9
+    },
+    {
+      "t": 380666.6666666859,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 9,
+      "plannedIds": [
+        "duelist"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 10,
+      "arrived": 10
+    },
+    {
+      "t": 382400.00000001973,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 10,
+      "plannedIds": [
+        "cannon"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 11,
+      "arrived": 11
+    },
+    {
+      "t": 384200.00000002026,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 11,
+      "plannedIds": [
+        "musketeer"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 12,
+      "arrived": 12
+    },
+    {
+      "t": 386000.0000000208,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 12,
+      "plannedIds": [
+        "duelist"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 13,
+      "arrived": 13
+    },
+    {
+      "t": 387800.0000000213,
+      "wave": 9,
+      "epoch": "renaissance",
+      "firstIndex": 13,
+      "plannedIds": [
+        "cavalry"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 14,
+      "arrived": 14
+    },
+    {
+      "t": 408533.3333333607,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 0,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 1,
+      "arrived": 1
+    },
+    {
+      "t": 410200.0000000278,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 1,
+      "plannedIds": [
+        "tank"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 2,
+      "arrived": 2
+    },
+    {
+      "t": 411866.666666695,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 2,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 3,
+      "arrived": 3
+    },
+    {
+      "t": 413533.3333333621,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 3,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 4,
+      "arrived": 3
+    },
+    {
+      "t": 415200.0000000293,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 4,
+      "plannedIds": [
+        "tank"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 5,
+      "arrived": 3
+    },
+    {
+      "t": 416866.66666669643,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 5,
+      "plannedIds": [
+        "grenadier"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 6,
+      "arrived": 3
+    },
+    {
+      "t": 418533.3333333636,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 6,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 7,
+      "arrived": 4
+    },
+    {
+      "t": 420200.00000003073,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 7,
+      "plannedIds": [
+        "tank"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 8,
+      "arrived": 4
+    },
+    {
+      "t": 421866.6666666979,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 8,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 9,
+      "arrived": 5
+    },
+    {
+      "t": 423533.33333336504,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 9,
+      "plannedIds": [
+        "tank"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 10,
+      "arrived": 5
+    },
+    {
+      "t": 425200.0000000322,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 10,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 11,
+      "arrived": 5
+    },
+    {
+      "t": 426866.66666669934,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 11,
+      "plannedIds": [
+        "grenadier"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 12,
+      "arrived": 6
+    },
+    {
+      "t": 428533.3333333665,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 12,
+      "plannedIds": [
+        "tank"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 13,
+      "arrived": 7
+    },
+    {
+      "t": 430200.00000003364,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 13,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 14,
+      "arrived": 8
+    },
+    {
+      "t": 431866.6666667008,
+      "wave": 10,
+      "epoch": "modern",
+      "firstIndex": 14,
+      "plannedIds": [
+        "tank"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 15,
+      "arrived": 9
+    },
+    {
+      "t": 452533.3333333735,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 0,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 1,
+      "arrived": 1
+    },
+    {
+      "t": 454200.0000000406,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 1,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 2,
+      "arrived": 2
+    },
+    {
+      "t": 455866.6666667078,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 2,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 3,
+      "arrived": 3
+    },
+    {
+      "t": 457533.33333337493,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 3,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 4,
+      "arrived": 3
+    },
+    {
+      "t": 459200.0000000421,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 4,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 5,
+      "arrived": 3
+    },
+    {
+      "t": 460866.66666670924,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 5,
+      "plannedIds": [
+        "grenadier"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 6,
+      "arrived": 4
+    },
+    {
+      "t": 462533.3333333764,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 6,
+      "plannedIds": [
+        "tank"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 7,
+      "arrived": 5
+    },
+    {
+      "t": 464200.00000004354,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 7,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 8,
+      "arrived": 5
+    },
+    {
+      "t": 465866.6666667107,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 8,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 9,
+      "arrived": 5
+    },
+    {
+      "t": 467533.33333337784,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 9,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 10,
+      "arrived": 5
+    },
+    {
+      "t": 469200.000000045,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 10,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 11,
+      "arrived": 5
+    },
+    {
+      "t": 470866.66666671215,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 11,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 12,
+      "arrived": 5
+    },
+    {
+      "t": 472533.3333333793,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 12,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 13,
+      "arrived": 5
+    },
+    {
+      "t": 474200.00000004645,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 13,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 0,
+      "attempted": 14,
+      "arrived": 5
+    },
+    {
+      "t": 475866.6666667136,
+      "wave": 11,
+      "epoch": "modern",
+      "firstIndex": 14,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 15,
+      "arrived": 6
+    },
+    {
+      "t": 496533.3333333863,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 0,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 1,
+      "arrived": 1
+    },
+    {
+      "t": 498133.33333338675,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 1,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 2,
+      "arrived": 2
+    },
+    {
+      "t": 499666.6666667205,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 2,
+      "plannedIds": [
+        "tank"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 3,
+      "arrived": 3
+    },
+    {
+      "t": 501266.666666721,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 3,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 4,
+      "arrived": 4
+    },
+    {
+      "t": 502800.0000000548,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 4,
+      "plannedIds": [
+        "grenadier"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 5,
+      "arrived": 5
+    },
+    {
+      "t": 504400.00000005524,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 5,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 6,
+      "arrived": 6
+    },
+    {
+      "t": 505933.333333389,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 6,
+      "plannedIds": [
+        "tank"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 7,
+      "arrived": 7
+    },
+    {
+      "t": 507533.3333333895,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 7,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 8,
+      "arrived": 8
+    },
+    {
+      "t": 509066.66666672326,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 8,
+      "plannedIds": [
+        "grenadier"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 9,
+      "arrived": 9
+    },
+    {
+      "t": 510600.00000005704,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 9,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 10,
+      "arrived": 10
+    },
+    {
+      "t": 512200.0000000575,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 10,
+      "plannedIds": [
+        "grenadier"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 11,
+      "arrived": 11
+    },
+    {
+      "t": 513733.3333333913,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 11,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 12,
+      "arrived": 12
+    },
+    {
+      "t": 515333.33333339175,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 12,
+      "plannedIds": [
+        "tank"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 13,
+      "arrived": 13
+    },
+    {
+      "t": 516866.66666672553,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 13,
+      "plannedIds": [
+        "sniper"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 14,
+      "arrived": 14
+    },
+    {
+      "t": 518466.666666726,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 14,
+      "plannedIds": [
+        "rifleman"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 15,
+      "arrived": 15
+    },
+    {
+      "t": 520000.0000000598,
+      "wave": 12,
+      "epoch": "modern",
+      "firstIndex": 15,
+      "plannedIds": [
+        "tank"
+      ],
+      "attemptedDelta": 1,
+      "arrivedDelta": 1,
+      "attempted": 16,
+      "arrived": 16
+    }
+  ],
+  "observedEnemySpawns": [
+    {
+      "t": 12066.666666666646,
+      "wave": 1,
+      "uid": 4,
+      "id": "clubman",
+      "epoch": "stone",
+      "spawnedAt": 12066.666666666646,
+      "goldCost": 50,
+      "maxHp": 110,
+      "damage": 14
+    },
+    {
+      "t": 14599.999999999956,
+      "wave": 1,
+      "uid": 6,
+      "id": "slinger",
+      "epoch": "stone",
+      "spawnedAt": 14599.999999999956,
+      "goldCost": 65,
+      "maxHp": 57,
+      "damage": 21
+    },
+    {
+      "t": 17133.33333333329,
+      "wave": 1,
+      "uid": 7,
+      "id": "dino-rider",
+      "epoch": "stone",
+      "spawnedAt": 17133.33333333329,
+      "goldCost": 115,
+      "maxHp": 241,
+      "damage": 23
+    },
+    {
+      "t": 19600,
+      "wave": 1,
+      "uid": 8,
+      "id": "spearman",
+      "epoch": "stone",
+      "spawnedAt": 19600,
+      "goldCost": 70,
+      "maxHp": 144,
+      "damage": 17
+    },
+    {
+      "t": 22066.66666666671,
+      "wave": 1,
+      "uid": 9,
+      "id": "clubman",
+      "epoch": "stone",
+      "spawnedAt": 22066.66666666671,
+      "goldCost": 50,
+      "maxHp": 110,
+      "damage": 14
+    },
+    {
+      "t": 24600.00000000009,
+      "wave": 1,
+      "uid": 10,
+      "id": "slinger",
+      "epoch": "stone",
+      "spawnedAt": 24600.00000000009,
+      "goldCost": 65,
+      "maxHp": 57,
+      "damage": 21
+    },
+    {
+      "t": 27066.666666666802,
+      "wave": 1,
+      "uid": 12,
+      "id": "spearman",
+      "epoch": "stone",
+      "spawnedAt": 27066.666666666802,
+      "goldCost": 70,
+      "maxHp": 144,
+      "damage": 17
+    },
+    {
+      "t": 29600.000000000182,
+      "wave": 1,
+      "uid": 13,
+      "id": "slinger",
+      "epoch": "stone",
+      "spawnedAt": 29600.000000000182,
+      "goldCost": 65,
+      "maxHp": 57,
+      "damage": 21
+    },
+    {
+      "t": 32066.666666666893,
+      "wave": 1,
+      "uid": 14,
+      "id": "dino-rider",
+      "epoch": "stone",
+      "spawnedAt": 32066.666666666893,
+      "goldCost": 115,
+      "maxHp": 241,
+      "damage": 23
+    },
+    {
+      "t": 34600.000000000175,
+      "wave": 1,
+      "uid": 16,
+      "id": "clubman",
+      "epoch": "stone",
+      "spawnedAt": 34600.000000000175,
+      "goldCost": 50,
+      "maxHp": 110,
+      "damage": 14
+    },
+    {
+      "t": 56133.333333332725,
+      "wave": 2,
+      "uid": 21,
+      "id": "clubman",
+      "epoch": "stone",
+      "spawnedAt": 56133.333333332725,
+      "goldCost": 50,
+      "maxHp": 110,
+      "damage": 14
+    },
+    {
+      "t": 58466.66666666597,
+      "wave": 2,
+      "uid": 23,
+      "id": "dino-rider",
+      "epoch": "stone",
+      "spawnedAt": 58466.66666666597,
+      "goldCost": 115,
+      "maxHp": 241,
+      "damage": 23
+    },
+    {
+      "t": 60733.33333333256,
+      "wave": 2,
+      "uid": 24,
+      "id": "slinger",
+      "epoch": "stone",
+      "spawnedAt": 60733.33333333256,
+      "goldCost": 65,
+      "maxHp": 57,
+      "damage": 21
+    },
+    {
+      "t": 62999.99999999914,
+      "wave": 2,
+      "uid": 25,
+      "id": "dino-rider",
+      "epoch": "stone",
+      "spawnedAt": 62999.99999999914,
+      "goldCost": 115,
+      "maxHp": 241,
+      "damage": 23
+    },
+    {
+      "t": 65266.666666665726,
+      "wave": 2,
+      "uid": 27,
+      "id": "clubman",
+      "epoch": "stone",
+      "spawnedAt": 65266.666666665726,
+      "goldCost": 50,
+      "maxHp": 110,
+      "damage": 14
+    },
+    {
+      "t": 67533.33333333253,
+      "wave": 2,
+      "uid": 28,
+      "id": "clubman",
+      "epoch": "stone",
+      "spawnedAt": 67533.33333333253,
+      "goldCost": 50,
+      "maxHp": 110,
+      "damage": 14
+    },
+    {
+      "t": 69799.99999999936,
+      "wave": 2,
+      "uid": 29,
+      "id": "spearman",
+      "epoch": "stone",
+      "spawnedAt": 69799.99999999936,
+      "goldCost": 70,
+      "maxHp": 144,
+      "damage": 17
+    },
+    {
+      "t": 72066.66666666619,
+      "wave": 2,
+      "uid": 30,
+      "id": "dino-rider",
+      "epoch": "stone",
+      "spawnedAt": 72066.66666666619,
+      "goldCost": 115,
+      "maxHp": 241,
+      "damage": 23
+    },
+    {
+      "t": 74333.33333333302,
+      "wave": 2,
+      "uid": 32,
+      "id": "clubman",
+      "epoch": "stone",
+      "spawnedAt": 74333.33333333302,
+      "goldCost": 50,
+      "maxHp": 110,
+      "damage": 14
+    },
+    {
+      "t": 76599.99999999985,
+      "wave": 2,
+      "uid": 33,
+      "id": "dino-rider",
+      "epoch": "stone",
+      "spawnedAt": 76599.99999999985,
+      "goldCost": 115,
+      "maxHp": 241,
+      "damage": 23
+    },
+    {
+      "t": 78866.66666666669,
+      "wave": 2,
+      "uid": 34,
+      "id": "clubman",
+      "epoch": "stone",
+      "spawnedAt": 78866.66666666669,
+      "goldCost": 50,
+      "maxHp": 110,
+      "damage": 14
+    },
+    {
+      "t": 100133.3333333349,
+      "wave": 3,
+      "uid": 39,
+      "id": "clubman",
+      "epoch": "stone",
+      "spawnedAt": 100133.3333333349,
+      "goldCost": 50,
+      "maxHp": 110,
+      "damage": 14
+    },
+    {
+      "t": 102466.6666666684,
+      "wave": 3,
+      "uid": 40,
+      "id": "slinger",
+      "epoch": "stone",
+      "spawnedAt": 102466.6666666684,
+      "goldCost": 65,
+      "maxHp": 57,
+      "damage": 21
+    },
+    {
+      "t": 104733.33333333523,
+      "wave": 3,
+      "uid": 42,
+      "id": "dino-rider",
+      "epoch": "stone",
+      "spawnedAt": 104733.33333333523,
+      "goldCost": 115,
+      "maxHp": 241,
+      "damage": 23
+    },
+    {
+      "t": 107000.00000000207,
+      "wave": 3,
+      "uid": 43,
+      "id": "slinger",
+      "epoch": "stone",
+      "spawnedAt": 107000.00000000207,
+      "goldCost": 65,
+      "maxHp": 57,
+      "damage": 21
+    },
+    {
+      "t": 109266.6666666689,
+      "wave": 3,
+      "uid": 44,
+      "id": "spearman",
+      "epoch": "stone",
+      "spawnedAt": 109266.6666666689,
+      "goldCost": 70,
+      "maxHp": 144,
+      "damage": 17
+    },
+    {
+      "t": 111533.33333333573,
+      "wave": 3,
+      "uid": 46,
+      "id": "slinger",
+      "epoch": "stone",
+      "spawnedAt": 111533.33333333573,
+      "goldCost": 65,
+      "maxHp": 57,
+      "damage": 21
+    },
+    {
+      "t": 113800.00000000256,
+      "wave": 3,
+      "uid": 47,
+      "id": "clubman",
+      "epoch": "stone",
+      "spawnedAt": 113800.00000000256,
+      "goldCost": 50,
+      "maxHp": 110,
+      "damage": 14
+    },
+    {
+      "t": 116066.6666666694,
+      "wave": 3,
+      "uid": 48,
+      "id": "slinger",
+      "epoch": "stone",
+      "spawnedAt": 116066.6666666694,
+      "goldCost": 65,
+      "maxHp": 57,
+      "damage": 21
+    },
+    {
+      "t": 118333.33333333622,
+      "wave": 3,
+      "uid": 49,
+      "id": "dino-rider",
+      "epoch": "stone",
+      "spawnedAt": 118333.33333333622,
+      "goldCost": 115,
+      "maxHp": 241,
+      "damage": 23
+    },
+    {
+      "t": 120600.00000000306,
+      "wave": 3,
+      "uid": 50,
+      "id": "slinger",
+      "epoch": "stone",
+      "spawnedAt": 120600.00000000306,
+      "goldCost": 65,
+      "maxHp": 57,
+      "damage": 21
+    },
+    {
+      "t": 122866.66666666989,
+      "wave": 3,
+      "uid": 52,
+      "id": "slinger",
+      "epoch": "stone",
+      "spawnedAt": 122866.66666666989,
+      "goldCost": 65,
+      "maxHp": 57,
+      "damage": 21
+    },
+    {
+      "t": 144200.00000000192,
+      "wave": 4,
+      "uid": 59,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 144200.00000000192,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 146333.33333333494,
+      "wave": 4,
+      "uid": 60,
+      "id": "archer",
+      "epoch": "castle",
+      "spawnedAt": 146333.33333333494,
+      "goldCost": 110,
+      "maxHp": 101,
+      "damage": 37
+    },
+    {
+      "t": 148400.0000000013,
+      "wave": 4,
+      "uid": 61,
+      "id": "knight",
+      "epoch": "castle",
+      "spawnedAt": 148400.0000000013,
+      "goldCost": 180,
+      "maxHp": 379,
+      "damage": 44
+    },
+    {
+      "t": 150466.66666666768,
+      "wave": 4,
+      "uid": 63,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 150466.66666666768,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 152600.0000000007,
+      "wave": 4,
+      "uid": 64,
+      "id": "ballista",
+      "epoch": "castle",
+      "spawnedAt": 152600.0000000007,
+      "goldCost": 210,
+      "maxHp": 173,
+      "damage": 69
+    },
+    {
+      "t": 154666.66666666706,
+      "wave": 4,
+      "uid": 65,
+      "id": "archer",
+      "epoch": "castle",
+      "spawnedAt": 154666.66666666706,
+      "goldCost": 110,
+      "maxHp": 101,
+      "damage": 37
+    },
+    {
+      "t": 156733.33333333343,
+      "wave": 4,
+      "uid": 67,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 156733.33333333343,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 158799.9999999998,
+      "wave": 4,
+      "uid": 68,
+      "id": "archer",
+      "epoch": "castle",
+      "spawnedAt": 158799.9999999998,
+      "goldCost": 110,
+      "maxHp": 101,
+      "damage": 37
+    },
+    {
+      "t": 160933.33333333282,
+      "wave": 4,
+      "uid": 70,
+      "id": "knight",
+      "epoch": "castle",
+      "spawnedAt": 160933.33333333282,
+      "goldCost": 180,
+      "maxHp": 379,
+      "damage": 44
+    },
+    {
+      "t": 162999.99999999919,
+      "wave": 4,
+      "uid": 71,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 162999.99999999919,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 165066.66666666555,
+      "wave": 4,
+      "uid": 73,
+      "id": "ballista",
+      "epoch": "castle",
+      "spawnedAt": 165066.66666666555,
+      "goldCost": 210,
+      "maxHp": 173,
+      "damage": 69
+    },
+    {
+      "t": 167133.33333333192,
+      "wave": 4,
+      "uid": 74,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 167133.33333333192,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 188333.33333332883,
+      "wave": 5,
+      "uid": 79,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 188333.33333332883,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 190466.66666666185,
+      "wave": 5,
+      "uid": 80,
+      "id": "ballista",
+      "epoch": "castle",
+      "spawnedAt": 190466.66666666185,
+      "goldCost": 210,
+      "maxHp": 173,
+      "damage": 69
+    },
+    {
+      "t": 192533.33333332822,
+      "wave": 5,
+      "uid": 81,
+      "id": "ballista",
+      "epoch": "castle",
+      "spawnedAt": 192533.33333332822,
+      "goldCost": 210,
+      "maxHp": 173,
+      "damage": 69
+    },
+    {
+      "t": 194599.9999999946,
+      "wave": 5,
+      "uid": 83,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 194599.9999999946,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 198799.99999999398,
+      "wave": 5,
+      "uid": 84,
+      "id": "archer",
+      "epoch": "castle",
+      "spawnedAt": 198799.99999999398,
+      "goldCost": 110,
+      "maxHp": 101,
+      "damage": 37
+    },
+    {
+      "t": 200866.66666666034,
+      "wave": 5,
+      "uid": 85,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 200866.66666666034,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 202933.3333333267,
+      "wave": 5,
+      "uid": 87,
+      "id": "ballista",
+      "epoch": "castle",
+      "spawnedAt": 202933.3333333267,
+      "goldCost": 210,
+      "maxHp": 173,
+      "damage": 69
+    },
+    {
+      "t": 205066.66666665973,
+      "wave": 5,
+      "uid": 88,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 205066.66666665973,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 207133.3333333261,
+      "wave": 5,
+      "uid": 90,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 207133.3333333261,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 209199.99999999246,
+      "wave": 5,
+      "uid": 91,
+      "id": "ballista",
+      "epoch": "castle",
+      "spawnedAt": 209199.99999999246,
+      "goldCost": 210,
+      "maxHp": 173,
+      "damage": 69
+    },
+    {
+      "t": 211266.66666665883,
+      "wave": 5,
+      "uid": 92,
+      "id": "archer",
+      "epoch": "castle",
+      "spawnedAt": 211266.66666665883,
+      "goldCost": 110,
+      "maxHp": 101,
+      "damage": 37
+    },
+    {
+      "t": 232466.66666665574,
+      "wave": 6,
+      "uid": 98,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 232466.66666665574,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 234399.9999999888,
+      "wave": 6,
+      "uid": 99,
+      "id": "knight",
+      "epoch": "castle",
+      "spawnedAt": 234399.9999999888,
+      "goldCost": 180,
+      "maxHp": 379,
+      "damage": 44
+    },
+    {
+      "t": 236333.33333332185,
+      "wave": 6,
+      "uid": 101,
+      "id": "archer",
+      "epoch": "castle",
+      "spawnedAt": 236333.33333332185,
+      "goldCost": 110,
+      "maxHp": 101,
+      "damage": 37
+    },
+    {
+      "t": 238266.6666666549,
+      "wave": 6,
+      "uid": 102,
+      "id": "knight",
+      "epoch": "castle",
+      "spawnedAt": 238266.6666666549,
+      "goldCost": 180,
+      "maxHp": 379,
+      "damage": 44
+    },
+    {
+      "t": 240199.99999998795,
+      "wave": 6,
+      "uid": 103,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 240199.99999998795,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 244066.66666665406,
+      "wave": 6,
+      "uid": 105,
+      "id": "knight",
+      "epoch": "castle",
+      "spawnedAt": 244066.66666665406,
+      "goldCost": 180,
+      "maxHp": 379,
+      "damage": 44
+    },
+    {
+      "t": 245933.33333332045,
+      "wave": 6,
+      "uid": 106,
+      "id": "knight",
+      "epoch": "castle",
+      "spawnedAt": 245933.33333332045,
+      "goldCost": 180,
+      "maxHp": 379,
+      "damage": 44
+    },
+    {
+      "t": 247866.6666666535,
+      "wave": 6,
+      "uid": 108,
+      "id": "archer",
+      "epoch": "castle",
+      "spawnedAt": 247866.6666666535,
+      "goldCost": 110,
+      "maxHp": 101,
+      "damage": 37
+    },
+    {
+      "t": 249799.99999998655,
+      "wave": 6,
+      "uid": 109,
+      "id": "knight",
+      "epoch": "castle",
+      "spawnedAt": 249799.99999998655,
+      "goldCost": 180,
+      "maxHp": 379,
+      "damage": 44
+    },
+    {
+      "t": 251733.3333333196,
+      "wave": 6,
+      "uid": 110,
+      "id": "swordsman",
+      "epoch": "castle",
+      "spawnedAt": 251733.3333333196,
+      "goldCost": 95,
+      "maxHp": 207,
+      "damage": 29
+    },
+    {
+      "t": 253666.66666665266,
+      "wave": 6,
+      "uid": 111,
+      "id": "archer",
+      "epoch": "castle",
+      "spawnedAt": 253666.66666665266,
+      "goldCost": 110,
+      "maxHp": 101,
+      "damage": 37
+    },
+    {
+      "t": 255599.9999999857,
+      "wave": 6,
+      "uid": 113,
+      "id": "knight",
+      "epoch": "castle",
+      "spawnedAt": 255599.9999999857,
+      "goldCost": 180,
+      "maxHp": 379,
+      "damage": 44
+    },
+    {
+      "t": 276533.33333332225,
+      "wave": 7,
+      "uid": 118,
+      "id": "duelist",
+      "epoch": "renaissance",
+      "spawnedAt": 276533.33333332225,
+      "goldCost": 145,
+      "maxHp": 282,
+      "damage": 45
+    },
+    {
+      "t": 278466.66666665615,
+      "wave": 7,
+      "uid": 120,
+      "id": "musketeer",
+      "epoch": "renaissance",
+      "spawnedAt": 278466.66666665615,
+      "goldCost": 175,
+      "maxHp": 161,
+      "damage": 69
+    },
+    {
+      "t": 280399.99999999005,
+      "wave": 7,
+      "uid": 121,
+      "id": "cavalry",
+      "epoch": "renaissance",
+      "spawnedAt": 280399.99999999005,
+      "goldCost": 250,
+      "maxHp": 506,
+      "damage": 69
+    },
+    {
+      "t": 282333.33333332394,
+      "wave": 7,
+      "uid": 123,
+      "id": "musketeer",
+      "epoch": "renaissance",
+      "spawnedAt": 282333.33333332394,
+      "goldCost": 175,
+      "maxHp": 161,
+      "damage": 69
+    },
+    {
+      "t": 284266.66666665784,
+      "wave": 7,
+      "uid": 124,
+      "id": "musketeer",
+      "epoch": "renaissance",
+      "spawnedAt": 284266.66666665784,
+      "goldCost": 175,
+      "maxHp": 161,
+      "damage": 69
+    },
+    {
+      "t": 286199.99999999173,
+      "wave": 7,
+      "uid": 125,
+      "id": "cannon",
+      "epoch": "renaissance",
+      "spawnedAt": 286199.99999999173,
+      "goldCost": 285,
+      "maxHp": 265,
+      "damage": 109
+    },
+    {
+      "t": 288133.33333332563,
+      "wave": 7,
+      "uid": 127,
+      "id": "duelist",
+      "epoch": "renaissance",
+      "spawnedAt": 288133.33333332563,
+      "goldCost": 145,
+      "maxHp": 282,
+      "damage": 45
+    },
+    {
+      "t": 289999.99999999284,
+      "wave": 7,
+      "uid": 128,
+      "id": "musketeer",
+      "epoch": "renaissance",
+      "spawnedAt": 289999.99999999284,
+      "goldCost": 175,
+      "maxHp": 161,
+      "damage": 69
+    },
+    {
+      "t": 291933.33333332674,
+      "wave": 7,
+      "uid": 129,
+      "id": "cavalry",
+      "epoch": "renaissance",
+      "spawnedAt": 291933.33333332674,
+      "goldCost": 250,
+      "maxHp": 506,
+      "damage": 69
+    },
+    {
+      "t": 293866.66666666063,
+      "wave": 7,
+      "uid": 130,
+      "id": "musketeer",
+      "epoch": "renaissance",
+      "spawnedAt": 293866.66666666063,
+      "goldCost": 175,
+      "maxHp": 161,
+      "damage": 69
+    },
+    {
+      "t": 295799.9999999945,
+      "wave": 7,
+      "uid": 131,
+      "id": "musketeer",
+      "epoch": "renaissance",
+      "spawnedAt": 295799.9999999945,
+      "goldCost": 175,
+      "maxHp": 161,
+      "damage": 69
+    },
+    {
+      "t": 297733.3333333284,
+      "wave": 7,
+      "uid": 134,
+      "id": "cavalry",
+      "epoch": "renaissance",
+      "spawnedAt": 297733.3333333284,
+      "goldCost": 250,
+      "maxHp": 506,
+      "damage": 69
+    },
+    {
+      "t": 299666.6666666623,
+      "wave": 7,
+      "uid": 135,
+      "id": "musketeer",
+      "epoch": "renaissance",
+      "spawnedAt": 299666.6666666623,
+      "goldCost": 175,
+      "maxHp": 161,
+      "damage": 69
+    },
+    {
+      "t": 320533.33333333506,
+      "wave": 8,
+      "uid": 140,
+      "id": "duelist",
+      "epoch": "renaissance",
+      "spawnedAt": 320533.33333333506,
+      "goldCost": 145,
+      "maxHp": 282,
+      "damage": 45
+    },
+    {
+      "t": 322333.3333333356,
+      "wave": 8,
+      "uid": 141,
+      "id": "cavalry",
+      "epoch": "renaissance",
+      "spawnedAt": 322333.3333333356,
+      "goldCost": 250,
+      "maxHp": 506,
+      "damage": 69
+    },
+    {
+      "t": 324133.3333333361,
+      "wave": 8,
+      "uid": 142,
+      "id": "cannon",
+      "epoch": "renaissance",
+      "spawnedAt": 324133.3333333361,
+      "goldCost": 285,
+      "maxHp": 265,
+      "damage": 109
+    },
+    {
+      "t": 325933.33333333663,
+      "wave": 8,
+      "uid": 144,
+      "id": "duelist",
+      "epoch": "renaissance",
+      "spawnedAt": 325933.33333333663,
+      "goldCost": 145,
+      "maxHp": 282,
+      "damage": 45
+    },
+    {
+      "t": 327733.33333333716,
+      "wave": 8,
+      "uid": 145,
+      "id": "cannon",
+      "epoch": "renaissance",
+      "spawnedAt": 327733.33333333716,
+      "goldCost": 285,
+      "maxHp": 265,
+      "damage": 109
+    },
+    {
+      "t": 329466.666666671,
+      "wave": 8,
+      "uid": 147,
+      "id": "musketeer",
+      "epoch": "renaissance",
+      "spawnedAt": 329466.666666671,
+      "goldCost": 175,
+      "maxHp": 161,
+      "damage": 69
+    },
+    {
+      "t": 331266.6666666715,
+      "wave": 8,
+      "uid": 149,
+      "id": "cannon",
+      "epoch": "renaissance",
+      "spawnedAt": 331266.6666666715,
+      "goldCost": 285,
+      "maxHp": 265,
+      "damage": 109
+    },
+    {
+      "t": 334866.66666667257,
+      "wave": 8,
+      "uid": 150,
+      "id": "cannon",
+      "epoch": "renaissance",
+      "spawnedAt": 334866.66666667257,
+      "goldCost": 285,
+      "maxHp": 265,
+      "damage": 109
+    },
+    {
+      "t": 336666.6666666731,
+      "wave": 8,
+      "uid": 151,
+      "id": "duelist",
+      "epoch": "renaissance",
+      "spawnedAt": 336666.6666666731,
+      "goldCost": 145,
+      "maxHp": 282,
+      "damage": 45
+    },
+    {
+      "t": 338400.0000000069,
+      "wave": 8,
+      "uid": 153,
+      "id": "cannon",
+      "epoch": "renaissance",
+      "spawnedAt": 338400.0000000069,
+      "goldCost": 285,
+      "maxHp": 265,
+      "damage": 109
+    },
+    {
+      "t": 340200.00000000745,
+      "wave": 8,
+      "uid": 154,
+      "id": "musketeer",
+      "epoch": "renaissance",
+      "spawnedAt": 340200.00000000745,
+      "goldCost": 175,
+      "maxHp": 161,
+      "damage": 69
+    },
+    {
+      "t": 342000.000000008,
+      "wave": 8,
+      "uid": 155,
+      "id": "duelist",
+      "epoch": "renaissance",
+      "spawnedAt": 342000.000000008,
+      "goldCost": 145,
+      "maxHp": 282,
+      "damage": 45
+    },
+    {
+      "t": 343800.0000000085,
+      "wave": 8,
+      "uid": 156,
+      "id": "cannon",
+      "epoch": "renaissance",
+      "spawnedAt": 343800.0000000085,
+      "goldCost": 285,
+      "maxHp": 265,
+      "damage": 109
+    },
+    {
+      "t": 364533.33333334787,
+      "wave": 9,
+      "uid": 162,
+      "id": "duelist",
+      "epoch": "renaissance",
+      "spawnedAt": 364533.33333334787,
+      "goldCost": 145,
+      "maxHp": 282,
+      "damage": 45
+    },
+    {
+      "t": 366333.3333333484,
+      "wave": 9,
+      "uid": 163,
+      "id": "musketeer",
+      "epoch": "renaissance",
+      "spawnedAt": 366333.3333333484,
+      "goldCost": 175,
+      "maxHp": 161,
+      "damage": 69
+    },
+    {
+      "t": 368133.3333333489,
+      "wave": 9,
+      "uid": 164,
+      "id": "cavalry",
+      "epoch": "renaissance",
+      "spawnedAt": 368133.3333333489,
+      "goldCost": 250,
+      "maxHp": 506,
+      "damage": 69
+    },
+    {
+      "t": 369933.33333334944,
+      "wave": 9,
+      "uid": 166,
+      "id": "duelist",
+      "epoch": "renaissance",
+      "spawnedAt": 369933.33333334944,
+      "goldCost": 145,
+      "maxHp": 282,
+      "damage": 45
+    },
+    {
+      "t": 371733.33333334996,
+      "wave": 9,
+      "uid": 167,
+      "id": "cannon",
+      "epoch": "renaissance",
+      "spawnedAt": 371733.33333334996,
+      "goldCost": 285,
+      "maxHp": 265,
+      "damage": 109
+    },
+    {
+      "t": 373466.6666666838,
+      "wave": 9,
+      "uid": 169,
+      "id": "musketeer",
+      "epoch": "renaissance",
+      "spawnedAt": 373466.6666666838,
+      "goldCost": 175,
+      "maxHp": 161,
+      "damage": 69
+    },
+    {
+      "t": 375266.6666666843,
+      "wave": 9,
+      "uid": 170,
+      "id": "duelist",
+      "epoch": "renaissance",
+      "spawnedAt": 375266.6666666843,
+      "goldCost": 145,
+      "maxHp": 282,
+      "damage": 45
+    },
+    {
+      "t": 377066.66666668485,
+      "wave": 9,
+      "uid": 172,
+      "id": "cannon",
+      "epoch": "renaissance",
+      "spawnedAt": 377066.66666668485,
+      "goldCost": 285,
+      "maxHp": 265,
+      "damage": 109
+    },
+    {
+      "t": 378866.66666668537,
+      "wave": 9,
+      "uid": 173,
+      "id": "cavalry",
+      "epoch": "renaissance",
+      "spawnedAt": 378866.66666668537,
+      "goldCost": 250,
+      "maxHp": 506,
+      "damage": 69
+    },
+    {
+      "t": 380666.6666666859,
+      "wave": 9,
+      "uid": 175,
+      "id": "duelist",
+      "epoch": "renaissance",
+      "spawnedAt": 380666.6666666859,
+      "goldCost": 145,
+      "maxHp": 282,
+      "damage": 45
+    },
+    {
+      "t": 382400.00000001973,
+      "wave": 9,
+      "uid": 176,
+      "id": "cannon",
+      "epoch": "renaissance",
+      "spawnedAt": 382400.00000001973,
+      "goldCost": 285,
+      "maxHp": 265,
+      "damage": 109
+    },
+    {
+      "t": 384200.00000002026,
+      "wave": 9,
+      "uid": 178,
+      "id": "musketeer",
+      "epoch": "renaissance",
+      "spawnedAt": 384200.00000002026,
+      "goldCost": 175,
+      "maxHp": 161,
+      "damage": 69
+    },
+    {
+      "t": 386000.0000000208,
+      "wave": 9,
+      "uid": 179,
+      "id": "duelist",
+      "epoch": "renaissance",
+      "spawnedAt": 386000.0000000208,
+      "goldCost": 145,
+      "maxHp": 282,
+      "damage": 45
+    },
+    {
+      "t": 387800.0000000213,
+      "wave": 9,
+      "uid": 180,
+      "id": "cavalry",
+      "epoch": "renaissance",
+      "spawnedAt": 387800.0000000213,
+      "goldCost": 250,
+      "maxHp": 506,
+      "damage": 69
+    },
+    {
+      "t": 408533.3333333607,
+      "wave": 10,
+      "uid": 186,
+      "id": "rifleman",
+      "epoch": "modern",
+      "spawnedAt": 408533.3333333607,
+      "goldCost": 230,
+      "maxHp": 368,
+      "damage": 70
+    },
+    {
+      "t": 410200.0000000278,
+      "wave": 10,
+      "uid": 187,
+      "id": "tank",
+      "epoch": "modern",
+      "spawnedAt": 410200.0000000278,
+      "goldCost": 420,
+      "maxHp": 920,
+      "damage": 117
+    },
+    {
+      "t": 411866.666666695,
+      "wave": 10,
+      "uid": 188,
+      "id": "sniper",
+      "epoch": "modern",
+      "spawnedAt": 411866.666666695,
+      "goldCost": 340,
+      "maxHp": 195,
+      "damage": 173
+    },
+    {
+      "t": 418533.3333333636,
+      "wave": 10,
+      "uid": 190,
+      "id": "rifleman",
+      "epoch": "modern",
+      "spawnedAt": 418533.3333333636,
+      "goldCost": 230,
+      "maxHp": 368,
+      "damage": 70
+    },
+    {
+      "t": 421866.6666666979,
+      "wave": 10,
+      "uid": 192,
+      "id": "rifleman",
+      "epoch": "modern",
+      "spawnedAt": 421866.6666666979,
+      "goldCost": 230,
+      "maxHp": 368,
+      "damage": 70
+    },
+    {
+      "t": 426866.66666669934,
+      "wave": 10,
+      "uid": 193,
+      "id": "grenadier",
+      "epoch": "modern",
+      "spawnedAt": 426866.66666669934,
+      "goldCost": 285,
+      "maxHp": 299,
+      "damage": 109
+    },
+    {
+      "t": 428533.3333333665,
+      "wave": 10,
+      "uid": 194,
+      "id": "tank",
+      "epoch": "modern",
+      "spawnedAt": 428533.3333333665,
+      "goldCost": 420,
+      "maxHp": 920,
+      "damage": 117
+    },
+    {
+      "t": 430200.00000003364,
+      "wave": 10,
+      "uid": 196,
+      "id": "rifleman",
+      "epoch": "modern",
+      "spawnedAt": 430200.00000003364,
+      "goldCost": 230,
+      "maxHp": 368,
+      "damage": 70
+    },
+    {
+      "t": 431866.6666667008,
+      "wave": 10,
+      "uid": 197,
+      "id": "tank",
+      "epoch": "modern",
+      "spawnedAt": 431866.6666667008,
+      "goldCost": 420,
+      "maxHp": 920,
+      "damage": 117
+    },
+    {
+      "t": 452533.3333333735,
+      "wave": 11,
+      "uid": 202,
+      "id": "rifleman",
+      "epoch": "modern",
+      "spawnedAt": 452533.3333333735,
+      "goldCost": 230,
+      "maxHp": 368,
+      "damage": 70
+    },
+    {
+      "t": 454200.0000000406,
+      "wave": 11,
+      "uid": 203,
+      "id": "sniper",
+      "epoch": "modern",
+      "spawnedAt": 454200.0000000406,
+      "goldCost": 340,
+      "maxHp": 195,
+      "damage": 173
+    },
+    {
+      "t": 455866.6666667078,
+      "wave": 11,
+      "uid": 204,
+      "id": "sniper",
+      "epoch": "modern",
+      "spawnedAt": 455866.6666667078,
+      "goldCost": 340,
+      "maxHp": 195,
+      "damage": 173
+    },
+    {
+      "t": 460866.66666670924,
+      "wave": 11,
+      "uid": 206,
+      "id": "grenadier",
+      "epoch": "modern",
+      "spawnedAt": 460866.66666670924,
+      "goldCost": 285,
+      "maxHp": 299,
+      "damage": 109
+    },
+    {
+      "t": 462533.3333333764,
+      "wave": 11,
+      "uid": 207,
+      "id": "tank",
+      "epoch": "modern",
+      "spawnedAt": 462533.3333333764,
+      "goldCost": 420,
+      "maxHp": 920,
+      "damage": 117
+    },
+    {
+      "t": 475866.6666667136,
+      "wave": 11,
+      "uid": 210,
+      "id": "sniper",
+      "epoch": "modern",
+      "spawnedAt": 475866.6666667136,
+      "goldCost": 340,
+      "maxHp": 195,
+      "damage": 173
+    },
+    {
+      "t": 496533.3333333863,
+      "wave": 12,
+      "uid": 214,
+      "id": "rifleman",
+      "epoch": "modern",
+      "spawnedAt": 496533.3333333863,
+      "goldCost": 230,
+      "maxHp": 368,
+      "damage": 70
+    },
+    {
+      "t": 498133.33333338675,
+      "wave": 12,
+      "uid": 215,
+      "id": "sniper",
+      "epoch": "modern",
+      "spawnedAt": 498133.33333338675,
+      "goldCost": 340,
+      "maxHp": 195,
+      "damage": 173
+    },
+    {
+      "t": 499666.6666667205,
+      "wave": 12,
+      "uid": 217,
+      "id": "tank",
+      "epoch": "modern",
+      "spawnedAt": 499666.6666667205,
+      "goldCost": 420,
+      "maxHp": 920,
+      "damage": 117
+    },
+    {
+      "t": 501266.666666721,
+      "wave": 12,
+      "uid": 218,
+      "id": "rifleman",
+      "epoch": "modern",
+      "spawnedAt": 501266.666666721,
+      "goldCost": 230,
+      "maxHp": 368,
+      "damage": 70
+    },
+    {
+      "t": 502800.0000000548,
+      "wave": 12,
+      "uid": 219,
+      "id": "grenadier",
+      "epoch": "modern",
+      "spawnedAt": 502800.0000000548,
+      "goldCost": 285,
+      "maxHp": 299,
+      "damage": 109
+    },
+    {
+      "t": 504400.00000005524,
+      "wave": 12,
+      "uid": 220,
+      "id": "sniper",
+      "epoch": "modern",
+      "spawnedAt": 504400.00000005524,
+      "goldCost": 340,
+      "maxHp": 195,
+      "damage": 173
+    },
+    {
+      "t": 505933.333333389,
+      "wave": 12,
+      "uid": 222,
+      "id": "tank",
+      "epoch": "modern",
+      "spawnedAt": 505933.333333389,
+      "goldCost": 420,
+      "maxHp": 920,
+      "damage": 117
+    },
+    {
+      "t": 507533.3333333895,
+      "wave": 12,
+      "uid": 223,
+      "id": "sniper",
+      "epoch": "modern",
+      "spawnedAt": 507533.3333333895,
+      "goldCost": 340,
+      "maxHp": 195,
+      "damage": 173
+    },
+    {
+      "t": 509066.66666672326,
+      "wave": 12,
+      "uid": 224,
+      "id": "grenadier",
+      "epoch": "modern",
+      "spawnedAt": 509066.66666672326,
+      "goldCost": 285,
+      "maxHp": 299,
+      "damage": 109
+    },
+    {
+      "t": 510600.00000005704,
+      "wave": 12,
+      "uid": 226,
+      "id": "rifleman",
+      "epoch": "modern",
+      "spawnedAt": 510600.00000005704,
+      "goldCost": 230,
+      "maxHp": 368,
+      "damage": 70
+    },
+    {
+      "t": 512200.0000000575,
+      "wave": 12,
+      "uid": 228,
+      "id": "grenadier",
+      "epoch": "modern",
+      "spawnedAt": 512200.0000000575,
+      "goldCost": 285,
+      "maxHp": 299,
+      "damage": 109
+    },
+    {
+      "t": 513733.3333333913,
+      "wave": 12,
+      "uid": 230,
+      "id": "sniper",
+      "epoch": "modern",
+      "spawnedAt": 513733.3333333913,
+      "goldCost": 340,
+      "maxHp": 195,
+      "damage": 173
+    },
+    {
+      "t": 515333.33333339175,
+      "wave": 12,
+      "uid": 231,
+      "id": "tank",
+      "epoch": "modern",
+      "spawnedAt": 515333.33333339175,
+      "goldCost": 420,
+      "maxHp": 920,
+      "damage": 117
+    },
+    {
+      "t": 516866.66666672553,
+      "wave": 12,
+      "uid": 232,
+      "id": "sniper",
+      "epoch": "modern",
+      "spawnedAt": 516866.66666672553,
+      "goldCost": 340,
+      "maxHp": 195,
+      "damage": 173
+    },
+    {
+      "t": 518466.666666726,
+      "wave": 12,
+      "uid": 234,
+      "id": "rifleman",
+      "epoch": "modern",
+      "spawnedAt": 518466.666666726,
+      "goldCost": 230,
+      "maxHp": 368,
+      "damage": 70
+    },
+    {
+      "t": 520000.0000000598,
+      "wave": 12,
+      "uid": 235,
+      "id": "tank",
+      "epoch": "modern",
+      "spawnedAt": 520000.0000000598,
+      "goldCost": 420,
+      "maxHp": 920,
+      "damage": 117
+    }
+  ],
+  "waveReporting": "Read-only observations before/after each original frame; attempt counters include every attempt, active-sprite observations may omit a same-frame death.",
+  "rng": {
+    "seeded": true,
+    "algorithm": "FNV-1a seed hash; 32-bit LCG for Math.random; Phaser RND.sow",
+    "beforeCreate": {
+      "mathState": 1748227631,
+      "mathCalls": 0,
+      "phaserState": "!rnd,1,0.41742285736836493,0.725287250475958,0.7940097081009299"
+    },
+    "final": {
+      "mathState": 3138546037,
+      "mathCalls": 87358,
+      "phaserState": "!rnd,1,0.41742285736836493,0.725287250475958,0.7940097081009299"
+    }
+  },
+  "policy": {
+    "decisionEveryMs": 1500,
+    "automaticEvolution": true,
+    "rosters": [
+      [
+        "clubman",
+        "slinger",
+        "spearman",
+        "slinger",
+        "dino-rider"
+      ],
+      [
+        "swordsman",
+        "archer",
+        "knight",
+        "archer",
+        "ballista"
+      ],
+      [
+        "duelist",
+        "musketeer",
+        "cavalry",
+        "duelist",
+        "cannon"
+      ],
+      [
+        "tank",
+        "rifleman",
+        "grenadier",
+        "rifleman",
+        "sniper"
+      ],
+      [
+        "mech",
+        "laser-soldier",
+        "plasma-trooper",
+        "mech",
+        "super-heavy"
+      ]
+    ],
+    "line": "first roster entry of each epoch",
+    "meteor": "at least five enemies and one left of x=650",
+    "artillery": "at least seven enemies from Renaissance",
+    "defense": "one attempt to build stone tower 1 when gold reaches 200 after recruitment"
+  },
+  "errors": [],
+  "artifacts": {
+    "json": "art\\qa\\fix-all-final-20260912\\combat-hard-mixed-4x-seed-101-20260912T162512241Z-e87f9e4a.json",
+    "screenshot": "art\\qa\\fix-all-final-20260912\\combat-hard-mixed-4x-seed-101-20260912T162512241Z-e87f9e4a.png"
+  }
+}

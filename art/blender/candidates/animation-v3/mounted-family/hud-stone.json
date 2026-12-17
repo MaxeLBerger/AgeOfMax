@@ -1,0 +1,44 @@
+{
+  "epoch": "stone",
+  "errors": [],
+  "shown": [
+    {
+      "texture": "dino-rider-animation-review",
+      "frame": 12,
+      "x": 557,
+      "y": 493,
+      "scale": [
+        0.51,
+        0.51
+      ],
+      "origin": [
+        0.5,
+        0.92
+      ]
+    },
+    {
+      "texture": "dino-rider-enemy-animation-review",
+      "frame": 12,
+      "x": 723,
+      "y": 493,
+      "scale": [
+        0.51,
+        0.51
+      ],
+      "origin": [
+        0.5,
+        0.92
+      ]
+    }
+  ],
+  "sheetSha256": {
+    "knight": "bab6ec2bde4edffd7aab1ed8e126da9a3f2cc62f4eff18634812e174af13ccfa",
+    "knight-enemy": "ce5ccfa5a48acdc0083eb3fc49c5bbf09f26975e46a2203f6b2cc10d22446cc5",
+    "cavalry": "1e81890bf88250f923e1d61f2aa5c6ee59d9ee693dfff6d9f34e022189b0b602",
+    "cavalry-enemy": "69c21532bed5ed261343855247d6b3574db6c2629d30d41ffba237ff61bea1d1",
+    "dino-rider": "090ae756bd4b5f13ea6648712b506866813388d8047fbfffe56837f756488a9a",
+    "dino-rider-enemy": "3cddffb97063aa59f9d07fff3ca44f39766689a1029a01a3fec3a0fb0039d420"
+  },
+  "capturedAt": "2026-09-12T13:02:09.570Z",
+  "setup": "Deliberate technical scene, four units per faction in attack pose, no claim of earned progress."
+}

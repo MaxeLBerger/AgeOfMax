@@ -1,0 +1,2264 @@
+{
+  "knight": {
+    "passed": true,
+    "samples_per_clip": 513,
+    "bearing_leg_count": 4,
+    "forelimb_count": 0,
+    "loop_seam_world": 1.884864366154897e-07,
+    "recovery_seam_world": 1.884864366154897e-07,
+    "entry_seam_world": 1.884864366154897e-07,
+    "attack_contact_ahead_of_head_world": 0.7935645543038845,
+    "attack_contact_ahead_of_head_pixels": 47.244781494140625,
+    "weapon_extension": {
+      "method": "Actual cylinder axis; shaft stretches from fixed rear endpoint, head/socket/bindings rigidly translated",
+      "axis_in_rider_rig": [
+        0.883787989616394,
+        2.518655506378309e-08,
+        0.46788761019706726
+      ],
+      "extension_in_rider_rig": 1.5,
+      "extension_world": 0.9599999451885608,
+      "original_shaft_length_in_rider_rig": 1.9235390728486568,
+      "shaft_longitudinal_scale": 1.7798125970888554,
+      "modified_object_transforms": [
+        "Long ash spear",
+        "Spear socket",
+        "Knapped spearhead"
+      ],
+      "original_world_matrices": {
+        "Long ash spear": [
+          [
+            -2.7975287864023812e-08,
+            -0.29944807291030884,
+            0.5656242966651917,
+            0.07600000500679016
+          ],
+          [
+            0.6399999856948853,
+            -2.934286058575708e-08,
+            1.6119395596092545e-08,
+            -0.2239999920129776
+          ],
+          [
+            1.8390803546708412e-08,
+            0.5656242966651917,
+            0.29944807291030884,
+            1.8883998394012451
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Spear socket": [
+          [
+            4.831865396681678e-08,
+            -0.2994483411312103,
+            0.5656241774559021,
+            0.5591999292373657
+          ],
+          [
+            0.6399999856948853,
+            8.804708073739675e-08,
+            -8.059039657837275e-09,
+            -0.2239999920129776
+          ],
+          [
+            -7.404420188095173e-08,
+            0.5656241774559021,
+            0.2994483411312103,
+            2.147599697113037
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Knapped spearhead": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            -0.18000000715255737
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            1.0499999523162842
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rest_world_matrices": {
+        "Long ash spear": [
+          [
+            -2.7975287864023812e-08,
+            -0.299448162317276,
+            1.0067051649093628,
+            0.5002181529998779
+          ],
+          [
+            0.6399999856948853,
+            -3.768220224742436e-08,
+            2.0831729230508245e-08,
+            -0.2239999771118164
+          ],
+          [
+            2.78267009434785e-08,
+            0.5656243562698364,
+            0.5329615473747253,
+            2.1129860877990723
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Spear socket": [
+          [
+            2.0090654118121165e-07,
+            -0.2994484007358551,
+            0.5656241178512573,
+            1.4076364040374756
+          ],
+          [
+            0.6399999856948853,
+            2.086269290657583e-07,
+            -1.1687476586530465e-07,
+            -0.22399994730949402
+          ],
+          [
+            -1.2969759666248137e-07,
+            0.5656241178512573,
+            0.2994484007358551,
+            2.596771717071533
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Knapped spearhead": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            0.6684364080429077
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            2.4179094282317237e-08
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            1.4991719722747803
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "attack_foot_drift_world": 0,
+    "advected_stance_drift_world": 6.181737337318522e-07,
+    "ground_level_error_world": 0,
+    "grip_error_world": 4.2230240478663154e-05,
+    "shield_grip_error_world": 1.90759599933074e-06,
+    "hand_center_to_actual_shaft_surface_world": 0.01607285626232624,
+    "rider_pelvis_drift_relative_to_saddle_body_world": 2.1457672119140625e-06,
+    "rider_boot_drift_relative_to_saddle_body_world": 8.36591055847299e-07,
+    "lowest_bearing_vertex_world_z": 0.07000000029802322,
+    "lowest_raised_forelimb_vertex_world_z": null,
+    "marker_subframe_error_world": 1.7408236523160168e-05,
+    "socket_projection_error_pixels": 0.0006743711550154861,
+    "measured_all_feet_support_frames": [
+      0,
+      4
+    ],
+    "frames": [
+      {
+        "clip": "walk",
+        "frame": 0,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 1,
+        "grounded_feet": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 2,
+        "grounded_feet": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 3,
+        "grounded_feet": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 4,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 5,
+        "grounded_feet": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 6,
+        "grounded_feet": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 7,
+        "grounded_feet": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 0,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 1,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 2,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 3,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 4,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 5,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 6,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 7,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "production_unchanged": true,
+    "staged_source_unchanged": true,
+    "source_sha256": "274513d89ec13a9dd64639e2068f5c58aa3d3d11ec02602428135199503aae73",
+    "anatomy_change": "Four original leg chains articulated individually, diagonal trot pairs"
+  },
+  "cavalry": {
+    "passed": true,
+    "samples_per_clip": 513,
+    "bearing_leg_count": 4,
+    "forelimb_count": 0,
+    "loop_seam_world": 6.664001874625056e-08,
+    "recovery_seam_world": 6.664001874625056e-08,
+    "entry_seam_world": 6.664001874625056e-08,
+    "attack_contact_ahead_of_head_world": 0.8106944523751736,
+    "attack_contact_ahead_of_head_pixels": 48.26460266113281,
+    "weapon_extension": {
+      "method": "Actual cylinder axis; shaft stretches from fixed rear endpoint, head/socket/bindings rigidly translated",
+      "axis_in_rider_rig": [
+        0.883787989616394,
+        2.518655506378309e-08,
+        0.46788761019706726
+      ],
+      "extension_in_rider_rig": 1.5,
+      "extension_world": 0.9599999451885608,
+      "original_shaft_length_in_rider_rig": 1.9235390728486568,
+      "shaft_longitudinal_scale": 1.7798125970888554,
+      "modified_object_transforms": [
+        "Long ash spear",
+        "Spear socket",
+        "Knapped spearhead"
+      ],
+      "original_world_matrices": {
+        "Long ash spear": [
+          [
+            -2.7975287864023812e-08,
+            -0.29944807291030884,
+            0.5656242966651917,
+            0.07600000500679016
+          ],
+          [
+            0.6399999856948853,
+            -2.934286058575708e-08,
+            1.6119395596092545e-08,
+            -0.2239999920129776
+          ],
+          [
+            1.8390803546708412e-08,
+            0.5656242966651917,
+            0.29944807291030884,
+            1.8883998394012451
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Spear socket": [
+          [
+            4.831865396681678e-08,
+            -0.2994483411312103,
+            0.5656241774559021,
+            0.5591999292373657
+          ],
+          [
+            0.6399999856948853,
+            8.804708073739675e-08,
+            -8.059039657837275e-09,
+            -0.2239999920129776
+          ],
+          [
+            -7.404420188095173e-08,
+            0.5656241774559021,
+            0.2994483411312103,
+            2.147599697113037
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Knapped spearhead": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            -0.18000000715255737
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            1.0499999523162842
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rest_world_matrices": {
+        "Long ash spear": [
+          [
+            -2.7975287864023812e-08,
+            -0.299448162317276,
+            1.0067051649093628,
+            0.5002181529998779
+          ],
+          [
+            0.6399999856948853,
+            -3.768220224742436e-08,
+            2.0831729230508245e-08,
+            -0.2239999771118164
+          ],
+          [
+            2.78267009434785e-08,
+            0.5656243562698364,
+            0.5329615473747253,
+            2.1129860877990723
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Spear socket": [
+          [
+            2.0090654118121165e-07,
+            -0.2994484007358551,
+            0.5656241178512573,
+            1.4076364040374756
+          ],
+          [
+            0.6399999856948853,
+            2.086269290657583e-07,
+            -1.1687476586530465e-07,
+            -0.22399994730949402
+          ],
+          [
+            -1.2969759666248137e-07,
+            0.5656241178512573,
+            0.2994484007358551,
+            2.596771717071533
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Knapped spearhead": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            0.6684364080429077
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            2.4179094282317237e-08
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            1.4991719722747803
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "attack_foot_drift_world": 0,
+    "advected_stance_drift_world": 6.038188811944369e-07,
+    "ground_level_error_world": 0,
+    "grip_error_world": 4.831134332062677e-05,
+    "shield_grip_error_world": 0,
+    "hand_center_to_actual_shaft_surface_world": 0.016072867438197136,
+    "rider_pelvis_drift_relative_to_saddle_body_world": 2.1457672119140625e-06,
+    "rider_boot_drift_relative_to_saddle_body_world": 8.36591055847299e-07,
+    "lowest_bearing_vertex_world_z": 0.07000000029802322,
+    "lowest_raised_forelimb_vertex_world_z": null,
+    "marker_subframe_error_world": 1.7408236523160168e-05,
+    "socket_projection_error_pixels": 0.0006743711550154861,
+    "measured_all_feet_support_frames": [
+      0,
+      4
+    ],
+    "frames": [
+      {
+        "clip": "walk",
+        "frame": 0,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 1,
+        "grounded_feet": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 2,
+        "grounded_feet": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 3,
+        "grounded_feet": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 4,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 5,
+        "grounded_feet": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 6,
+        "grounded_feet": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 7,
+        "grounded_feet": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 0,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 1,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 2,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 3,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 4,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 5,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 6,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 7,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "production_unchanged": true,
+    "staged_source_unchanged": true,
+    "source_sha256": "0a22ce6fe6de816b72127f8c74b3b83ab3e8bd39794b838b2b0b906dc20c87cb",
+    "anatomy_change": "Four original leg chains articulated individually, diagonal trot pairs"
+  },
+  "dino-rider": {
+    "passed": true,
+    "samples_per_clip": 513,
+    "bearing_leg_count": 2,
+    "forelimb_count": 2,
+    "loop_seam_world": 1.1920928955078125e-07,
+    "recovery_seam_world": 1.1920928955078125e-07,
+    "entry_seam_world": 1.1920928955078125e-07,
+    "attack_contact_ahead_of_head_world": 0.31865641847252846,
+    "attack_contact_ahead_of_head_pixels": 18.971160888671875,
+    "weapon_extension": {
+      "method": "Actual cylinder axis; shaft stretches from fixed rear endpoint, head/socket/bindings rigidly translated",
+      "axis_in_rider_rig": [
+        0.12403476238250732,
+        -3.545906395174825e-07,
+        0.9922779202461243
+      ],
+      "extension_in_rider_rig": 1.9,
+      "extension_world": 1.2160000610765525,
+      "original_shaft_length_in_rider_rig": 0.886848848395303,
+      "shaft_longitudinal_scale": 3.142416944486008,
+      "modified_object_transforms": [
+        "Carved club handle",
+        "Club leather binding",
+        "Club leather binding.001",
+        "Stone warclub head"
+      ],
+      "original_world_matrices": {
+        "Carved club handle": [
+          [
+            -2.7975287864023812e-08,
+            -0.635057806968689,
+            0.07938224077224731,
+            0.09839999675750732
+          ],
+          [
+            0.6399999856948853,
+            -5.656025692246658e-08,
+            -2.269379990593734e-07,
+            -0.2239999920129776
+          ],
+          [
+            2.3220098910314846e-07,
+            0.07938224077224731,
+            0.635057806968689,
+            1.9779999256134033
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Club leather binding": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            0.12719997763633728
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            -0.2239999920129776
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            2.1124000549316406
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Club leather binding.001": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            0.12719997763633728
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            -0.2239999920129776
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            2.208399772644043
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Stone warclub head": [
+          [
+            -0.05673159286379814,
+            -0.08864489942789078,
+            0.032527800649404526,
+            0.13999998569488525
+          ],
+          [
+            0.10734885931015015,
+            -0.04536695405840874,
+            0.027978811413049698,
+            -0.2239999920129776
+          ],
+          [
+            -0.00665643997490406,
+            0.023867972195148468,
+            0.17398783564567566,
+            2.2339999675750732
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rest_world_matrices": {
+        "Carved club handle": [
+          [
+            -2.7975287864023812e-08,
+            -0.6350576877593994,
+            0.249452143907547,
+            0.17381301522254944
+          ],
+          [
+            0.6399999856948853,
+            -5.572544026222204e-08,
+            -6.921472959220409e-07,
+            -0.22400020062923431
+          ],
+          [
+            2.254705577797722e-07,
+            0.07938224077224731,
+            1.9956164360046387,
+            2.5813040733337402
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Club leather binding": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            0.2780262529850006
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            -0.22400040924549103
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            3.319010019302368
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Club leather binding.001": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            0.2780262529850006
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            -0.22400040924549103
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            3.4150097370147705
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Stone warclub head": [
+          [
+            -0.05673159286379814,
+            -0.08864489197731018,
+            0.03252779692411423,
+            0.2908262312412262
+          ],
+          [
+            0.10734885931015015,
+            -0.04536695033311844,
+            0.027978811413049698,
+            -0.22400040924549103
+          ],
+          [
+            -0.006656439043581486,
+            0.02386796846985817,
+            0.17398783564567566,
+            3.440609931945801
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "attack_foot_drift_world": 0,
+    "advected_stance_drift_world": 1.3411368446458222e-07,
+    "ground_level_error_world": 7.450580596923828e-09,
+    "grip_error_world": 0.0008731064660061019,
+    "shield_grip_error_world": 0,
+    "hand_center_to_actual_shaft_surface_world": 0.005035971291363239,
+    "rider_pelvis_drift_relative_to_saddle_body_world": 2.1457672119140625e-06,
+    "rider_boot_drift_relative_to_saddle_body_world": 8.36591055847299e-07,
+    "lowest_bearing_vertex_world_z": 0.10206223279237747,
+    "lowest_raised_forelimb_vertex_world_z": 0.8817898631095886,
+    "marker_subframe_error_world": 0.0007050667507246756,
+    "socket_projection_error_pixels": 0.0005078707487371196,
+    "measured_all_feet_support_frames": [
+      0,
+      4
+    ],
+    "frames": [
+      {
+        "clip": "walk",
+        "frame": 0,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 1,
+        "grounded_feet": [
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 2,
+        "grounded_feet": [
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 3,
+        "grounded_feet": [
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 4,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 5,
+        "grounded_feet": [
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 6,
+        "grounded_feet": [
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 7,
+        "grounded_feet": [
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 0,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 1,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 2,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 3,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 4,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 5,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 6,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 7,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      }
+    ],
+    "production_unchanged": true,
+    "staged_source_unchanged": true,
+    "source_sha256": "59df9e21951112dae3db874aae655b0a75691685d4c7bc9c672d854a994c5ea0",
+    "anatomy_change": "Two original front leg assemblies scaled to 48% and raised as forelimbs; rear hips shifted 0.30 forward under body"
+  },
+  "knight-enemy": {
+    "passed": true,
+    "samples_per_clip": 513,
+    "bearing_leg_count": 4,
+    "forelimb_count": 0,
+    "loop_seam_world": 1.884864366154897e-07,
+    "recovery_seam_world": 1.884864366154897e-07,
+    "entry_seam_world": 1.884864366154897e-07,
+    "attack_contact_ahead_of_head_world": 0.7935645543038845,
+    "attack_contact_ahead_of_head_pixels": 47.244781494140625,
+    "weapon_extension": {
+      "method": "Actual cylinder axis; shaft stretches from fixed rear endpoint, head/socket/bindings rigidly translated",
+      "axis_in_rider_rig": [
+        0.883787989616394,
+        2.518655506378309e-08,
+        0.46788761019706726
+      ],
+      "extension_in_rider_rig": 1.5,
+      "extension_world": 0.9599999451885608,
+      "original_shaft_length_in_rider_rig": 1.9235390728486568,
+      "shaft_longitudinal_scale": 1.7798125970888554,
+      "modified_object_transforms": [
+        "Long ash spear",
+        "Spear socket",
+        "Knapped spearhead"
+      ],
+      "original_world_matrices": {
+        "Long ash spear": [
+          [
+            -2.7975287864023812e-08,
+            -0.29944807291030884,
+            0.5656242966651917,
+            0.07600000500679016
+          ],
+          [
+            0.6399999856948853,
+            -2.934286058575708e-08,
+            1.6119395596092545e-08,
+            -0.2239999920129776
+          ],
+          [
+            1.8390803546708412e-08,
+            0.5656242966651917,
+            0.29944807291030884,
+            1.8883998394012451
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Spear socket": [
+          [
+            4.831865396681678e-08,
+            -0.2994483411312103,
+            0.5656241774559021,
+            0.5591999292373657
+          ],
+          [
+            0.6399999856948853,
+            8.804708073739675e-08,
+            -8.059039657837275e-09,
+            -0.2239999920129776
+          ],
+          [
+            -7.404420188095173e-08,
+            0.5656241774559021,
+            0.2994483411312103,
+            2.147599697113037
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Knapped spearhead": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            -0.18000000715255737
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            1.0499999523162842
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rest_world_matrices": {
+        "Long ash spear": [
+          [
+            -2.7975287864023812e-08,
+            -0.299448162317276,
+            1.0067051649093628,
+            0.5002181529998779
+          ],
+          [
+            0.6399999856948853,
+            -3.768220224742436e-08,
+            2.0831729230508245e-08,
+            -0.2239999771118164
+          ],
+          [
+            2.78267009434785e-08,
+            0.5656243562698364,
+            0.5329615473747253,
+            2.1129860877990723
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Spear socket": [
+          [
+            2.0090654118121165e-07,
+            -0.2994484007358551,
+            0.5656241178512573,
+            1.4076364040374756
+          ],
+          [
+            0.6399999856948853,
+            2.086269290657583e-07,
+            -1.1687476586530465e-07,
+            -0.22399994730949402
+          ],
+          [
+            -1.2969759666248137e-07,
+            0.5656241178512573,
+            0.2994484007358551,
+            2.596771717071533
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Knapped spearhead": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            0.6684364080429077
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            2.4179094282317237e-08
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            1.4991719722747803
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "attack_foot_drift_world": 0,
+    "advected_stance_drift_world": 6.181737337318522e-07,
+    "ground_level_error_world": 0,
+    "grip_error_world": 4.2230240478663154e-05,
+    "shield_grip_error_world": 1.90759599933074e-06,
+    "hand_center_to_actual_shaft_surface_world": 0.01607285626232624,
+    "rider_pelvis_drift_relative_to_saddle_body_world": 2.1457672119140625e-06,
+    "rider_boot_drift_relative_to_saddle_body_world": 8.36591055847299e-07,
+    "lowest_bearing_vertex_world_z": 0.07000000029802322,
+    "lowest_raised_forelimb_vertex_world_z": null,
+    "marker_subframe_error_world": 1.7408236523160168e-05,
+    "socket_projection_error_pixels": 0.0006743711550154861,
+    "measured_all_feet_support_frames": [
+      0,
+      4
+    ],
+    "frames": [
+      {
+        "clip": "walk",
+        "frame": 0,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 1,
+        "grounded_feet": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 2,
+        "grounded_feet": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 3,
+        "grounded_feet": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 4,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 5,
+        "grounded_feet": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 6,
+        "grounded_feet": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 7,
+        "grounded_feet": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 0,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 1,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 2,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 3,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 4,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 5,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 6,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 7,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "production_unchanged": true,
+    "staged_source_unchanged": true,
+    "source_sha256": "c487bffe4de01f350489922c83e1044d085cc94bcdea1d13bdfa3750dd5fa3d4",
+    "anatomy_change": "Four original leg chains articulated individually, diagonal trot pairs"
+  },
+  "cavalry-enemy": {
+    "passed": true,
+    "samples_per_clip": 513,
+    "bearing_leg_count": 4,
+    "forelimb_count": 0,
+    "loop_seam_world": 6.664001874625056e-08,
+    "recovery_seam_world": 6.664001874625056e-08,
+    "entry_seam_world": 6.664001874625056e-08,
+    "attack_contact_ahead_of_head_world": 0.8106944523751736,
+    "attack_contact_ahead_of_head_pixels": 48.26460266113281,
+    "weapon_extension": {
+      "method": "Actual cylinder axis; shaft stretches from fixed rear endpoint, head/socket/bindings rigidly translated",
+      "axis_in_rider_rig": [
+        0.883787989616394,
+        2.518655506378309e-08,
+        0.46788761019706726
+      ],
+      "extension_in_rider_rig": 1.5,
+      "extension_world": 0.9599999451885608,
+      "original_shaft_length_in_rider_rig": 1.9235390728486568,
+      "shaft_longitudinal_scale": 1.7798125970888554,
+      "modified_object_transforms": [
+        "Long ash spear",
+        "Spear socket",
+        "Knapped spearhead"
+      ],
+      "original_world_matrices": {
+        "Long ash spear": [
+          [
+            -2.7975287864023812e-08,
+            -0.29944807291030884,
+            0.5656242966651917,
+            0.07600000500679016
+          ],
+          [
+            0.6399999856948853,
+            -2.934286058575708e-08,
+            1.6119395596092545e-08,
+            -0.2239999920129776
+          ],
+          [
+            1.8390803546708412e-08,
+            0.5656242966651917,
+            0.29944807291030884,
+            1.8883998394012451
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Spear socket": [
+          [
+            4.831865396681678e-08,
+            -0.2994483411312103,
+            0.5656241774559021,
+            0.5591999292373657
+          ],
+          [
+            0.6399999856948853,
+            8.804708073739675e-08,
+            -8.059039657837275e-09,
+            -0.2239999920129776
+          ],
+          [
+            -7.404420188095173e-08,
+            0.5656241774559021,
+            0.2994483411312103,
+            2.147599697113037
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Knapped spearhead": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            -0.18000000715255737
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            1.0499999523162842
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rest_world_matrices": {
+        "Long ash spear": [
+          [
+            -2.7975287864023812e-08,
+            -0.299448162317276,
+            1.0067051649093628,
+            0.5002181529998779
+          ],
+          [
+            0.6399999856948853,
+            -3.768220224742436e-08,
+            2.0831729230508245e-08,
+            -0.2239999771118164
+          ],
+          [
+            2.78267009434785e-08,
+            0.5656243562698364,
+            0.5329615473747253,
+            2.1129860877990723
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Spear socket": [
+          [
+            2.0090654118121165e-07,
+            -0.2994484007358551,
+            0.5656241178512573,
+            1.4076364040374756
+          ],
+          [
+            0.6399999856948853,
+            2.086269290657583e-07,
+            -1.1687476586530465e-07,
+            -0.22399994730949402
+          ],
+          [
+            -1.2969759666248137e-07,
+            0.5656241178512573,
+            0.2994484007358551,
+            2.596771717071533
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Knapped spearhead": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            0.6684364080429077
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            2.4179094282317237e-08
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            1.4991719722747803
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "attack_foot_drift_world": 0,
+    "advected_stance_drift_world": 6.038188811944369e-07,
+    "ground_level_error_world": 0,
+    "grip_error_world": 4.831134332062677e-05,
+    "shield_grip_error_world": 0,
+    "hand_center_to_actual_shaft_surface_world": 0.016072867438197136,
+    "rider_pelvis_drift_relative_to_saddle_body_world": 2.1457672119140625e-06,
+    "rider_boot_drift_relative_to_saddle_body_world": 8.36591055847299e-07,
+    "lowest_bearing_vertex_world_z": 0.07000000029802322,
+    "lowest_raised_forelimb_vertex_world_z": null,
+    "marker_subframe_error_world": 1.7408236523160168e-05,
+    "socket_projection_error_pixels": 0.0006743711550154861,
+    "measured_all_feet_support_frames": [
+      0,
+      4
+    ],
+    "frames": [
+      {
+        "clip": "walk",
+        "frame": 0,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 1,
+        "grounded_feet": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 2,
+        "grounded_feet": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 3,
+        "grounded_feet": [
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 4,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 5,
+        "grounded_feet": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 6,
+        "grounded_feet": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 7,
+        "grounded_feet": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 0,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 1,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 2,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 3,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 4,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 5,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 6,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 7,
+        "grounded_feet": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "production_unchanged": true,
+    "staged_source_unchanged": true,
+    "source_sha256": "0de6e55e7579be5614b7f2400b6096f4676059848a778630fc485bf43ffd4d59",
+    "anatomy_change": "Four original leg chains articulated individually, diagonal trot pairs"
+  },
+  "dino-rider-enemy": {
+    "passed": true,
+    "samples_per_clip": 513,
+    "bearing_leg_count": 2,
+    "forelimb_count": 2,
+    "loop_seam_world": 1.1920928955078125e-07,
+    "recovery_seam_world": 1.1920928955078125e-07,
+    "entry_seam_world": 1.1920928955078125e-07,
+    "attack_contact_ahead_of_head_world": 0.31865641847252846,
+    "attack_contact_ahead_of_head_pixels": 18.971160888671875,
+    "weapon_extension": {
+      "method": "Actual cylinder axis; shaft stretches from fixed rear endpoint, head/socket/bindings rigidly translated",
+      "axis_in_rider_rig": [
+        0.12403476238250732,
+        -3.545906395174825e-07,
+        0.9922779202461243
+      ],
+      "extension_in_rider_rig": 1.9,
+      "extension_world": 1.2160000610765525,
+      "original_shaft_length_in_rider_rig": 0.886848848395303,
+      "shaft_longitudinal_scale": 3.142416944486008,
+      "modified_object_transforms": [
+        "Carved club handle",
+        "Club leather binding",
+        "Club leather binding.001",
+        "Stone warclub head"
+      ],
+      "original_world_matrices": {
+        "Carved club handle": [
+          [
+            -2.7975287864023812e-08,
+            -0.635057806968689,
+            0.07938224077224731,
+            0.09839999675750732
+          ],
+          [
+            0.6399999856948853,
+            -5.656025692246658e-08,
+            -2.269379990593734e-07,
+            -0.2239999920129776
+          ],
+          [
+            2.3220098910314846e-07,
+            0.07938224077224731,
+            0.635057806968689,
+            1.9779999256134033
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Club leather binding": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            0.12719997763633728
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            -0.2239999920129776
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            2.1124000549316406
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Club leather binding.001": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            0.12719997763633728
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            -0.2239999920129776
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            2.208399772644043
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Stone warclub head": [
+          [
+            -0.05673159286379814,
+            -0.08864489942789078,
+            0.032527800649404526,
+            0.13999998569488525
+          ],
+          [
+            0.10734885931015015,
+            -0.04536695405840874,
+            0.027978811413049698,
+            -0.2239999920129776
+          ],
+          [
+            -0.00665643997490406,
+            0.023867972195148468,
+            0.17398783564567566,
+            2.2339999675750732
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "rest_world_matrices": {
+        "Carved club handle": [
+          [
+            -2.7975287864023812e-08,
+            -0.6350576877593994,
+            0.249452143907547,
+            0.17381301522254944
+          ],
+          [
+            0.6399999856948853,
+            -5.572544026222204e-08,
+            -6.921472959220409e-07,
+            -0.22400020062923431
+          ],
+          [
+            2.254705577797722e-07,
+            0.07938224077224731,
+            1.9956164360046387,
+            2.5813040733337402
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Club leather binding": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            0.2780262529850006
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            -0.22400040924549103
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            3.319010019302368
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Club leather binding.001": [
+          [
+            0.6399999856948853,
+            0.0,
+            0.0,
+            0.2780262529850006
+          ],
+          [
+            0.0,
+            0.6399999856948853,
+            0.0,
+            -0.22400040924549103
+          ],
+          [
+            0.0,
+            0.0,
+            0.6399999856948853,
+            3.4150097370147705
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "Stone warclub head": [
+          [
+            -0.05673159286379814,
+            -0.08864489197731018,
+            0.03252779692411423,
+            0.2908262312412262
+          ],
+          [
+            0.10734885931015015,
+            -0.04536695033311844,
+            0.027978811413049698,
+            -0.22400040924549103
+          ],
+          [
+            -0.006656439043581486,
+            0.02386796846985817,
+            0.17398783564567566,
+            3.440609931945801
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "attack_foot_drift_world": 0,
+    "advected_stance_drift_world": 1.3411368446458222e-07,
+    "ground_level_error_world": 7.450580596923828e-09,
+    "grip_error_world": 0.0008731064660061019,
+    "shield_grip_error_world": 0,
+    "hand_center_to_actual_shaft_surface_world": 0.005035971291363239,
+    "rider_pelvis_drift_relative_to_saddle_body_world": 2.1457672119140625e-06,
+    "rider_boot_drift_relative_to_saddle_body_world": 8.36591055847299e-07,
+    "lowest_bearing_vertex_world_z": 0.10206223279237747,
+    "lowest_raised_forelimb_vertex_world_z": 0.8817898631095886,
+    "marker_subframe_error_world": 0.0007050667507246756,
+    "socket_projection_error_pixels": 0.0005078707487371196,
+    "measured_all_feet_support_frames": [
+      0,
+      4
+    ],
+    "frames": [
+      {
+        "clip": "walk",
+        "frame": 0,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 1,
+        "grounded_feet": [
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 2,
+        "grounded_feet": [
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 3,
+        "grounded_feet": [
+          true,
+          false
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 4,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 5,
+        "grounded_feet": [
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 6,
+        "grounded_feet": [
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "walk",
+        "frame": 7,
+        "grounded_feet": [
+          false,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 0,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 1,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 2,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 3,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 4,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 5,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 6,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      },
+      {
+        "clip": "attack",
+        "frame": 7,
+        "grounded_feet": [
+          true,
+          true
+        ]
+      }
+    ],
+    "production_unchanged": true,
+    "staged_source_unchanged": true,
+    "source_sha256": "1388b8dbf12a4ad99e1729115ffd74ba4e8a08f11c467bb259b91322573f10aa",
+    "anatomy_change": "Two original front leg assemblies scaled to 48% and raised as forelimbs; rear hips shifted 0.30 forward under body"
+  }
+}

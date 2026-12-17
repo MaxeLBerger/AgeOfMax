@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "passed": true,
+  "completedAt": "2026-09-12T14:30:00.104Z",
+  "url": "http://127.0.0.1:5191/AgeOfMax/",
+  "scope": "Validated local Animation V3 and UX integration; not an AAA certification.",
+  "aaaAchieved": false,
+  "baseCommit": "a7b707cab1ec67b90a098f420556f766e153e3ef",
+  "localBranch": "codex/aaa-continuation-20260912",
+  "remotePublication": false,
+  "promotion": {
+    "files": 139,
+    "frames": 16,
+    "unitTypes": 20,
+    "teamSources": 40,
+    "backup": ".cache/animation-promotion/2026-09-12T14-24-53-025Z-4c2d4981-466a-4381-823f-56f8be0c1c7c"
+  },
+  "verification": {
+    "rootUnitTests": 172,
+    "unitSuites": 9,
+    "browserTests": 47,
+    "animationBrowserCases": 16,
+    "rootTypesAndLint": true,
+    "canonicalImages": 85,
+    "canonicalSources": 85,
+    "gaitTypes": 20,
+    "socketTypes": 20,
+    "runtimeAssets": 72,
+    "packageFiles": 74,
+    "packageBytes": 26623369,
+    "packageByteIdenticalToTestedStage": true,
+    "httpBytesMatch": true,
+    "productionDevelopmentBridge": false,
+    "productionRuntimeErrors": [],
+    "productionMenuAndBattlePersonallyViewed": true
+  },
+  "manualPlaythrough": {
+    "difficulty": "Normal",
+    "winner": "enemy",
+    "elapsedMs": 1161837,
+    "kills": 316,
+    "epochs": 5,
+    "realMouseKeyboardOnly": true,
+    "resourcesInjected": false,
+    "internalClockSkipping": false,
+    "runtimeErrors": [],
+    "restartPassed": true
+  },
+  "knownLimits": [
+    "Large opposing melee sprites still overlap; collider, formation and attack reach must be addressed together.",
+    "Dedicated hit and death clips and animation transitions remain to be produced.",
+    "A single unseeded Normal defeat does not establish balance or player enjoyment.",
+    "Cross-device performance, audio quality and broader playtesting remain open."
+  ],
+  "evidence": {
+    "promotion": {
+      "file": "art/blender/candidates/animation-v3/promotion.json",
+      "sha256": "0515f6dfca482194b35ba7862ccefe4e6b74e56c276a6e180315b8f7e4482630",
+      "bytes": 34218
+    },
+    "integration": {
+      "file": "art/blender/candidates/animation-v3/runtime-stage/qa-validation.json",
+      "sha256": "e9aa8f24f09c1ab7cb097ba8c8ecc50642bb7e0c1de21ff8d52d4634e7b83527",
+      "bytes": 15995
+    },
+    "rootChecks": {
+      "file": "art/qa/releases/animation-v3/root-checks.json",
+      "sha256": "81f0410d208216e8efdcc6804c919783fc43af93ffa8d011700c8117d756b173",
+      "bytes": 17410
+    },
+    "rootBuild": {
+      "file": "art/qa/releases/animation-v3/root-build-comparison.json",
+      "sha256": "ee5f613c1fe4e78dc224276aaded0fea7f66fad7666350a12cc4ca22fc9862a0",
+      "bytes": 14831
+    },
+    "http": {
+      "file": "art/qa/releases/animation-v3/production-manifest.json",
+      "sha256": "d7a593fd50f4f609c47436e33a9fb8174b0a041e4962653aaefc4d6725afbe95",
+      "bytes": 16277
+    },
+    "productionSmoke": {
+      "file": "art/qa/releases/animation-v3/production-smoke.json",
+      "sha256": "1edce82db751c91857fb3fdc8ab63e8438342976ec244e28ab667f66ec594b3f",
+      "bytes": 285
+    },
+    "canonicalArt": {
+      "file": "art/blender/verification.json",
+      "sha256": "54a18f1a5df7ea690b85435edbbd12f2a42ebf05ac1e264468adb3f7cab2d9ed",
+      "bytes": 36292
+    },
+    "manualPlaythrough": {
+      "file": "art/blender/candidates/animation-v3/runtime-stage/art/qa/animation-integration-20260912/manual-final/manual-result.json",
+      "sha256": "ac055d87ba9213fcedc63c15e76935808111a3d752c19fc70f617b7c0b83a77c",
+      "bytes": 3713
+    },
+    "production-menu.jpg": {
+      "file": "art/qa/releases/animation-v3/production-menu.jpg",
+      "sha256": "6b6cb21619735ec934608ec51f3518895aea73f58946c065474e5b7786a896d0",
+      "bytes": 81524
+    },
+    "production-battle.jpg": {
+      "file": "art/qa/releases/animation-v3/production-battle.jpg",
+      "sha256": "7856ea1043565c0c85d64f8d919cb40c8a012b62a3f1cf4f9f8012fea5339ecf",
+      "bytes": 121584
+    }
+  }
+}

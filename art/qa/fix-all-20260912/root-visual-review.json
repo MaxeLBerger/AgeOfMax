@@ -1,0 +1,73 @@
+{
+  "at": "2026-09-12T16:59:35.453Z",
+  "acceptedForThisIntegration": true,
+  "scope": "Root personally viewed all ten actual HUD screenshots, every epoch and faction in hit and final death poses, and the actual production menu and initial battle. Normal footprint, scale, side reflection, full visibility above HUD and separate fallen sprites accepted for this version.",
+  "caveats": [
+    "HUD gallery deliberately stages positions, gold, XP and damage; it is not own play.",
+    "Still images do not by themselves establish animation smoothness or AAA quality.",
+    "Root own game and result are separately bound in manual/manual-validation.json."
+  ],
+  "watchedInputsUnchanged": true,
+  "images": [
+    {
+      "file": "art/qa/fix-all-20260912/reaction-hud/stone-hit.jpg",
+      "bytes": 203427,
+      "sha256": "245496f2f033a30cb3efdd871f6ac56ece766baffad4601cd9309c2e7ca3f336"
+    },
+    {
+      "file": "art/qa/fix-all-20260912/reaction-hud/stone-death.jpg",
+      "bytes": 201320,
+      "sha256": "2264943e8a93a3ccc68803cdc2b171ae43681e6d320c1c7c249400fa92a9ebd2"
+    },
+    {
+      "file": "art/qa/fix-all-20260912/reaction-hud/castle-hit.jpg",
+      "bytes": 207925,
+      "sha256": "238e4424ab9266eab3a655158c09377997b8a38fb6165199b1e032c5de7f49d0"
+    },
+    {
+      "file": "art/qa/fix-all-20260912/reaction-hud/castle-death.jpg",
+      "bytes": 205341,
+      "sha256": "6091e49c716cfd3931c070144caa36ef89aff97e2210e246efd07cc832430f42"
+    },
+    {
+      "file": "art/qa/fix-all-20260912/reaction-hud/renaissance-hit.jpg",
+      "bytes": 210841,
+      "sha256": "de87512aed3ee38d57e045f2839236c1f2a766f03f31f6b92e63df8aa45f2d60"
+    },
+    {
+      "file": "art/qa/fix-all-20260912/reaction-hud/renaissance-death.jpg",
+      "bytes": 208272,
+      "sha256": "932e3d093b8bfe699937af40a6d0a470a9fb5448954195e7cc3901a5e1e368f9"
+    },
+    {
+      "file": "art/qa/fix-all-20260912/reaction-hud/modern-hit.jpg",
+      "bytes": 206391,
+      "sha256": "95be512c0727abd67ab7c3054d38e83859a04433acdaeeffd2542d0e8dbea4f8"
+    },
+    {
+      "file": "art/qa/fix-all-20260912/reaction-hud/modern-death.jpg",
+      "bytes": 203859,
+      "sha256": "65dd7ca3a4676b32b2e8e31484f3f51f89e43ffc1c8bda558baf844ff00e6488"
+    },
+    {
+      "file": "art/qa/fix-all-20260912/reaction-hud/future-hit.jpg",
+      "bytes": 210712,
+      "sha256": "a426a8159553c63869f6cb69b5c7cede1d8b57c5a2a75fb8bf64a4766d75d11d"
+    },
+    {
+      "file": "art/qa/fix-all-20260912/reaction-hud/future-death.jpg",
+      "bytes": 206264,
+      "sha256": "0ebcfc35b0dc6667d530b470debd8cb6c6767af0208b89eca6c302159d6ae238"
+    },
+    {
+      "file": "art/qa/fix-all-20260912/production/production-menu.jpg",
+      "bytes": 81524,
+      "sha256": "6b6cb21619735ec934608ec51f3518895aea73f58946c065474e5b7786a896d0"
+    },
+    {
+      "file": "art/qa/fix-all-20260912/production/production-battle.jpg",
+      "bytes": 122059,
+      "sha256": "d9e692754989977f606d147f7d4e77aac3ecbcbc52505bcf36870b76d8ace591"
+    }
+  ]
+}

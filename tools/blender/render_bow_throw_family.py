@@ -1,4 +1,4 @@
-"""Render only the four isolated ranged animation sources and selected samples."""
+"""Render the six isolated bow and throw animation sources and selected samples."""
 import argparse,json,sys
 from pathlib import Path
 import bpy
@@ -23,4 +23,4 @@ for unit in ['archer','slinger','grenadier'] if args.unit=='both' else [args.uni
                 bpy.data.objects[name].animation_data.action=bpy.data.actions[action]
             scene.frame_set(frame%8)
             BUILD.ART['render_atomic'](directory/'frames'/f'{frame:02d}.png')
-        print('RANGED_STUDY_RENDERED',key,frames,flush=True)
+        print('BOW_THROW_STUDY_RENDERED',key,frames,flush=True)

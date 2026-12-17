@@ -1,0 +1,9 @@
+{
+  "speed": 1,
+  "units": 24,
+  "samples": 2331,
+  "minFriendlyBodyGap": 3.366666666667925,
+  "minOpponentBodyGap": 5.333333333343489,
+  "maxRowDrift": 0,
+  "moved": true
+}

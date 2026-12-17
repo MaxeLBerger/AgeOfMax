@@ -1,0 +1,19 @@
+{
+  "at": "2026-09-12T12:44:27.421Z",
+  "commit": "3db6b8bbbf93d19d32aa00d8792668dc8b9a893c",
+  "typescriptSource": true,
+  "typescriptQA": true,
+  "eslint": true,
+  "jest": {
+    "passed": 164,
+    "suites": 8
+  },
+  "playwright": {
+    "passed": 23
+  },
+  "build": true,
+  "productionHttpFiles": 73,
+  "productionRuntimeAssets": 71,
+  "manualResult": "defeat",
+  "manualRestart": true
+}

@@ -12,14 +12,17 @@ const options = {
   speed: Number(process.env.QA_SPEED ?? 1),
   abilities: process.env.QA_ABILITIES !== '0',
   seed: process.env.QA_SEED ?? null,
+  maxMinutes: Number(process.env.QA_MAX_MINUTES ?? 16),
 };
 if (!['easy', 'medium', 'hard'].includes(options.difficulty) || !['mixed', 'line', 'idle'].includes(options.mode)
-  || ![1, 2, 4].includes(options.speed)) throw new Error('Invalid QA difficulty, strategy or speed.');
+  || ![1, 2, 4].includes(options.speed) || !Number.isFinite(options.maxMinutes) || options.maxMinutes < 1 || options.maxMinutes > 60) throw new Error('Invalid QA difficulty, strategy or speed.');
 
 const fingerprintFiles = [
   'src/scenes/BattleScene.ts', 'src/game/combatRules.ts', 'src/game/enemyWaves.ts', 'src/game/BattleEffects.ts',
   'src/utils/KillStreakManager.ts', 'data/units.json', 'data/turrets.json', 'data/epochs.json',
-  'public/assets/reborn/weapon-sockets.json', 'tools/combat-playthrough.mjs',
+  'public/assets/reborn/weapon-sockets.json', 'public/assets/reborn/gait-metadata.json',
+  'src/game/unitAnimation.ts', 'src/game/unitBody.ts', 'src/game/UnitReactions.ts', 'src/game/unitReactionLayout.ts',
+  'src/scenes/UIScene.ts', 'tools/combat-playthrough.mjs',
 ];
 const sourceHashes = Object.fromEntries(await Promise.all(fingerprintFiles.map(async file =>
   [file, createHash('sha256').update(await fs.readFile(file)).digest('hex')])));
@@ -46,7 +49,7 @@ try {
   const result = await page.evaluate(async options => {
     const game = window.__AGE_OF_MAX__;
     const phaserUrl = performance.getEntriesByType('resource').map(entry => entry.name)
-      .find(url => new URL(url).pathname.endsWith('/node_modules/.vite/deps/phaser.js'));
+      .find(url => new URL(url).pathname.endsWith('/deps/phaser.js'));
     if (!phaserUrl) throw new Error('The live Phaser module was not found; do not seed a second module instance.');
     const module = await import(phaserUrl);
     const Phaser = module.default?.__esModule ? module.default.default : module.default;
@@ -94,7 +97,7 @@ try {
       || initial.incomeAccumulator !== 0 || initial.phaseEndsAt !== 12000) throw new Error('The initial snapshot is not a fresh, unmodified battle.');
 
     let timestamp = options.seed === null ? game.loop.now : 0;
-    const dt = 1000 / 60, maximumDurationMs = 16 * 60 * 1000;
+    const dt = 1000 / 60, maximumDurationMs = options.maxMinutes * 60 * 1000;
     let lastDecision = -4000, lastSample = -30000, choice = 0, built = false, frames = 0;
     let meteorCasts = 0, artilleryCasts = 0, blockedOrders = 0, unaffordableDecisions = 0;
     const purchases = [], towerAttempts = [], abilityUses = [], samples = [];
@@ -174,7 +177,7 @@ try {
     samples.push(sample());
     lastSample = 0;
 
-    for (; relativeTime() < maximumDurationMs && frames < 60 * 60 * 16 && !battle.gameOver; frames++) {
+    for (; relativeTime() < maximumDurationMs && frames < Math.ceil(maximumDurationMs / dt) + 1 && !battle.gameOver; frames++) {
       if (options.mode !== 'idle' && relativeTime() - lastDecision >= 1500) {
         lastDecision = relativeTime();
         ui.events.emit('advanceEpoch');
@@ -255,10 +258,13 @@ try {
         defense: 'one attempt to build stone tower 1 when gold reaches 200 after recruitment' },
     };
   }, options);
-  const report = { runId, createdAt: new Date().toISOString(), options, sourceFingerprint, sourceHashes, ...result, errors, artifacts };
+  const sourcesStable = (await Promise.all(fingerprintFiles.map(async file =>
+    createHash('sha256').update(await fs.readFile(file)).digest('hex') === sourceHashes[file]))).every(Boolean);
+  const report = { sourcesStable, runId, createdAt: new Date().toISOString(), options, sourceFingerprint, sourceHashes, ...result, errors, artifacts };
   await fs.writeFile(artifacts.json, JSON.stringify(report, null, 2));
   await page.screenshot({ path: artifacts.screenshot });
   console.log(JSON.stringify(report, null, 2));
+  if (!sourcesStable || errors.length) process.exitCode = 1;
 } finally {
   await browser.close();
 }

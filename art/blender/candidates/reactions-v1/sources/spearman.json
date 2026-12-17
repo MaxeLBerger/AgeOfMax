@@ -1,0 +1,41 @@
+{
+  "unit": "spearman",
+  "team": "player",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-spearman.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-spearman.blend",
+  "sourceSha256": "e20fabc76c96db785d64f9a6909c6a5e031830168a046bf6f02ff55bba59b70e",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-spearman.blend",
+  "sha256": "5af057e77dfb867b56cd2151e7c1d97f419f238e7c6849a01ee039facb7b8600",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "spearman animation rig": "Melee spearman / walk / spearman animation rig",
+      "Weapon muzzle / runtime socket": "Melee spearman / walk / Weapon muzzle / runtime socket"
+    },
+    "attack": {
+      "spearman animation rig": "Melee spearman / attack / spearman animation rig",
+      "Weapon muzzle / runtime socket": "Melee spearman / attack / Weapon muzzle / runtime socket"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "spearman animation rig": "Reaction spearman / hit / spearman animation rig"
+    },
+    "death": {
+      "spearman animation rig": "Reaction spearman / death / spearman animation rig"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

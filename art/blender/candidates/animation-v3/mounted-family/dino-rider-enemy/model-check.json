@@ -1,0 +1,748 @@
+{
+  "passed": true,
+  "unit": "dino-rider",
+  "faction": "enemy",
+  "source_hashes": {
+    "source": "5b29676b4c60760397260c96acb5655d95a8ba1c76c8ea3be69d950ea35b58ca",
+    "sheet": "ecda3a4b329fad27f67622f3a0bd5b3c92569b83b005797036e858038277a27d",
+    "sockets": "40f9fe76b2dd2d54b9a4161df792571ce9d83a900e5c6ee36a699743a29444a4"
+  },
+  "production_unchanged": true,
+  "actions": {
+    "walk": {
+      "Mounted study / body and saddle": "Mounted dino-rider-enemy / walk / Mounted study / body and sadd",
+      "dino-rider animation rig": "Mounted dino-rider-enemy / walk / dino-rider animation rig",
+      "Weapon muzzle / runtime socket": "Mounted dino-rider-enemy / walk / Weapon muzzle / runtime socke",
+      "Lower mount leg": "Mounted dino-rider-enemy / walk / Lower mount leg",
+      "Mount knee": "Mounted dino-rider-enemy / walk / Mount knee",
+      "Three clawed toes": "Mounted dino-rider-enemy / walk / Three clawed toes",
+      "Three clawed toes.001": "Mounted dino-rider-enemy / walk / Three clawed toes.001",
+      "Three clawed toes.002": "Mounted dino-rider-enemy / walk / Three clawed toes.002",
+      "Upper mount leg": "Mounted dino-rider-enemy / walk / Upper mount leg",
+      "Lower mount leg.001": "Mounted dino-rider-enemy / walk / Lower mount leg.001",
+      "Mount knee.001": "Mounted dino-rider-enemy / walk / Mount knee.001",
+      "Three clawed toes.003": "Mounted dino-rider-enemy / walk / Three clawed toes.003",
+      "Three clawed toes.004": "Mounted dino-rider-enemy / walk / Three clawed toes.004",
+      "Three clawed toes.005": "Mounted dino-rider-enemy / walk / Three clawed toes.005",
+      "Upper mount leg.001": "Mounted dino-rider-enemy / walk / Upper mount leg.001",
+      "Lower mount leg.002": "Mounted dino-rider-enemy / walk / Lower mount leg.002",
+      "Mount knee.002": "Mounted dino-rider-enemy / walk / Mount knee.002",
+      "Three clawed toes.006": "Mounted dino-rider-enemy / walk / Three clawed toes.006",
+      "Three clawed toes.007": "Mounted dino-rider-enemy / walk / Three clawed toes.007",
+      "Three clawed toes.008": "Mounted dino-rider-enemy / walk / Three clawed toes.008",
+      "Upper mount leg.002": "Mounted dino-rider-enemy / walk / Upper mount leg.002",
+      "Lower mount leg.003": "Mounted dino-rider-enemy / walk / Lower mount leg.003",
+      "Mount knee.003": "Mounted dino-rider-enemy / walk / Mount knee.003",
+      "Three clawed toes.009": "Mounted dino-rider-enemy / walk / Three clawed toes.009",
+      "Three clawed toes.010": "Mounted dino-rider-enemy / walk / Three clawed toes.010",
+      "Three clawed toes.011": "Mounted dino-rider-enemy / walk / Three clawed toes.011",
+      "Upper mount leg.003": "Mounted dino-rider-enemy / walk / Upper mount leg.003",
+      "Sculpted tapering reptile tail": "Mounted dino-rider-enemy / walk / Sculpted tapering reptile tai"
+    },
+    "attack": {
+      "Mounted study / body and saddle": "Mounted dino-rider-enemy / attack / Mounted study / body and sa",
+      "dino-rider animation rig": "Mounted dino-rider-enemy / attack / dino-rider animation rig",
+      "Weapon muzzle / runtime socket": "Mounted dino-rider-enemy / attack / Weapon muzzle / runtime soc",
+      "Lower mount leg": "Mounted dino-rider-enemy / attack / Lower mount leg",
+      "Mount knee": "Mounted dino-rider-enemy / attack / Mount knee",
+      "Three clawed toes": "Mounted dino-rider-enemy / attack / Three clawed toes",
+      "Three clawed toes.001": "Mounted dino-rider-enemy / attack / Three clawed toes.001",
+      "Three clawed toes.002": "Mounted dino-rider-enemy / attack / Three clawed toes.002",
+      "Upper mount leg": "Mounted dino-rider-enemy / attack / Upper mount leg",
+      "Lower mount leg.001": "Mounted dino-rider-enemy / attack / Lower mount leg.001",
+      "Mount knee.001": "Mounted dino-rider-enemy / attack / Mount knee.001",
+      "Three clawed toes.003": "Mounted dino-rider-enemy / attack / Three clawed toes.003",
+      "Three clawed toes.004": "Mounted dino-rider-enemy / attack / Three clawed toes.004",
+      "Three clawed toes.005": "Mounted dino-rider-enemy / attack / Three clawed toes.005",
+      "Upper mount leg.001": "Mounted dino-rider-enemy / attack / Upper mount leg.001",
+      "Lower mount leg.002": "Mounted dino-rider-enemy / attack / Lower mount leg.002",
+      "Mount knee.002": "Mounted dino-rider-enemy / attack / Mount knee.002",
+      "Three clawed toes.006": "Mounted dino-rider-enemy / attack / Three clawed toes.006",
+      "Three clawed toes.007": "Mounted dino-rider-enemy / attack / Three clawed toes.007",
+      "Three clawed toes.008": "Mounted dino-rider-enemy / attack / Three clawed toes.008",
+      "Upper mount leg.002": "Mounted dino-rider-enemy / attack / Upper mount leg.002",
+      "Lower mount leg.003": "Mounted dino-rider-enemy / attack / Lower mount leg.003",
+      "Mount knee.003": "Mounted dino-rider-enemy / attack / Mount knee.003",
+      "Three clawed toes.009": "Mounted dino-rider-enemy / attack / Three clawed toes.009",
+      "Three clawed toes.010": "Mounted dino-rider-enemy / attack / Three clawed toes.010",
+      "Three clawed toes.011": "Mounted dino-rider-enemy / attack / Three clawed toes.011",
+      "Upper mount leg.003": "Mounted dino-rider-enemy / attack / Upper mount leg.003",
+      "Sculpted tapering reptile tail": "Mounted dino-rider-enemy / attack / Sculpted tapering reptile t"
+    }
+  },
+  "gait": {
+    "nominalSpeedPxPerSecond": 58,
+    "referenceDisplayScale": 0.51,
+    "cycleDistancePixels": 30.16,
+    "nominalCycleDurationMs": 520,
+    "motionKind": "mounted",
+    "stanceFraction": 0.6,
+    "doubleSupportFrames": [
+      0,
+      4
+    ]
+  },
+  "sockets": [
+    [
+      162.34,
+      51.459
+    ],
+    [
+      161.713,
+      51.554
+    ],
+    [
+      161.452,
+      52.56
+    ],
+    [
+      161.713,
+      52.21
+    ],
+    [
+      162.34,
+      51.459
+    ],
+    [
+      162.963,
+      52.425
+    ],
+    [
+      163.22,
+      53.791
+    ],
+    [
+      162.963,
+      53.081
+    ],
+    [
+      162.34,
+      51.459
+    ],
+    [
+      113.969,
+      29.98
+    ],
+    [
+      68.421,
+      28.451
+    ],
+    [
+      165.425,
+      42.421
+    ],
+    [
+      228.285,
+      157.41
+    ],
+    [
+      219.462,
+      192.441
+    ],
+    [
+      219.932,
+      136.235
+    ],
+    [
+      197.651,
+      84.619
+    ]
+  ],
+  "topology_and_materials_preserved": true,
+  "weapon_extension": {
+    "method": "Actual cylinder axis; shaft stretches from fixed rear endpoint, head/socket/bindings rigidly translated",
+    "axis_in_rider_rig": [
+      0.12403476238250732,
+      -3.545906395174825e-07,
+      0.9922779202461243
+    ],
+    "extension_in_rider_rig": 1.9,
+    "extension_world": 1.2160000610765525,
+    "original_shaft_length_in_rider_rig": 0.886848848395303,
+    "shaft_longitudinal_scale": 3.142416944486008,
+    "modified_object_transforms": [
+      "Carved club handle",
+      "Club leather binding",
+      "Club leather binding.001",
+      "Stone warclub head"
+    ],
+    "original_world_matrices": {
+      "Carved club handle": [
+        [
+          -2.7975287864023812e-08,
+          -0.635057806968689,
+          0.07938224077224731,
+          0.09839999675750732
+        ],
+        [
+          0.6399999856948853,
+          -5.656025692246658e-08,
+          -2.269379990593734e-07,
+          -0.2239999920129776
+        ],
+        [
+          2.3220098910314846e-07,
+          0.07938224077224731,
+          0.635057806968689,
+          1.9779999256134033
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Club leather binding": [
+        [
+          0.6399999856948853,
+          0.0,
+          0.0,
+          0.12719997763633728
+        ],
+        [
+          0.0,
+          0.6399999856948853,
+          0.0,
+          -0.2239999920129776
+        ],
+        [
+          0.0,
+          0.0,
+          0.6399999856948853,
+          2.1124000549316406
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Club leather binding.001": [
+        [
+          0.6399999856948853,
+          0.0,
+          0.0,
+          0.12719997763633728
+        ],
+        [
+          0.0,
+          0.6399999856948853,
+          0.0,
+          -0.2239999920129776
+        ],
+        [
+          0.0,
+          0.0,
+          0.6399999856948853,
+          2.208399772644043
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Stone warclub head": [
+        [
+          -0.05673159286379814,
+          -0.08864489942789078,
+          0.032527800649404526,
+          0.13999998569488525
+        ],
+        [
+          0.10734885931015015,
+          -0.04536695405840874,
+          0.027978811413049698,
+          -0.2239999920129776
+        ],
+        [
+          -0.00665643997490406,
+          0.023867972195148468,
+          0.17398783564567566,
+          2.2339999675750732
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "rest_world_matrices": {
+      "Carved club handle": [
+        [
+          -2.7975287864023812e-08,
+          -0.6350576877593994,
+          0.249452143907547,
+          0.17381301522254944
+        ],
+        [
+          0.6399999856948853,
+          -5.572544026222204e-08,
+          -6.921472959220409e-07,
+          -0.22400020062923431
+        ],
+        [
+          2.254705577797722e-07,
+          0.07938224077224731,
+          1.9956164360046387,
+          2.5813040733337402
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Club leather binding": [
+        [
+          0.6399999856948853,
+          0.0,
+          0.0,
+          0.2780262529850006
+        ],
+        [
+          0.0,
+          0.6399999856948853,
+          0.0,
+          -0.22400040924549103
+        ],
+        [
+          0.0,
+          0.0,
+          0.6399999856948853,
+          3.319010019302368
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Club leather binding.001": [
+        [
+          0.6399999856948853,
+          0.0,
+          0.0,
+          0.2780262529850006
+        ],
+        [
+          0.0,
+          0.6399999856948853,
+          0.0,
+          -0.22400040924549103
+        ],
+        [
+          0.0,
+          0.0,
+          0.6399999856948853,
+          3.4150097370147705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "Stone warclub head": [
+        [
+          -0.05673159286379814,
+          -0.08864489197731018,
+          0.03252779692411423,
+          0.2908262312412262
+        ],
+        [
+          0.10734885931015015,
+          -0.04536695033311844,
+          0.027978811413049698,
+          -0.22400040924549103
+        ],
+        [
+          -0.006656439043581486,
+          0.02386796846985817,
+          0.17398783564567566,
+          3.440609931945801
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "topology_hashes": {
+    "Beard": "a73983f1b600862f84de06b16a6a47c0d34e638878506974c3c2b57b0243d45d",
+    "Bone necklace tooth": "8cbf99db8763cb5dbddbe76c6084ccc437e4b8817e266f609bd1156a8be18736",
+    "Bone necklace tooth.001": "8cb3af54f5fd1713eaef1cf9e4e7ce401f25395fc53a4445204ee915e53e2b7d",
+    "Bone necklace tooth.002": "8cb3af54f5fd1713eaef1cf9e4e7ce401f25395fc53a4445204ee915e53e2b7d",
+    "Bone necklace tooth.003": "2b32dce6480392bbf974e59bfc8742ebf5499a27e6f22340d51c47413e3c119a",
+    "Bone necklace tooth.004": "735b5bd8cc6750814102a2890ca0cc805beb7689d2b2a291712b8627e8127c92",
+    "Boot sole": "c5e2e782f3e5af5419a58a712c0d9006fbb668c31db6912299ba3fe2eeee835e",
+    "Boot sole.001": "c5e2e782f3e5af5419a58a712c0d9006fbb668c31db6912299ba3fe2eeee835e",
+    "Broad leather girdle": "9f773923399b6b4f96d2d605ecb73c584f406cd401f776beeadac490ce51c01a",
+    "Bronze belt buckle": "6c86794ac6fb0d75493ea7059fbfe823e6fb497ed8c4393758b9cde4f1e33318",
+    "Brow ridge": "dce606e849f973d017dfee1477e85074753d967303bbc753597a48f34d879a47",
+    "Brow ridge.001": "dce606e849f973d017dfee1477e85074753d967303bbc753597a48f34d879a47",
+    "Calf": "02406a078104be49cd991aa522f65b8f647415b8d5e1ef31c3b4862d9e265eea",
+    "Calf.001": "02406a078104be49cd991aa522f65b8f647415b8d5e1ef31c3b4862d9e265eea",
+    "Carved club handle": "bd10598757f276e10c2e971ccfce2301b53c75fae08ca5b03afcbe1fe59b7104",
+    "Club leather binding": "7d13e68b7901f35e1a11db9f33e76df6986db89cf2b927f4134ebc94b51129c9",
+    "Club leather binding.001": "7d13e68b7901f35e1a11db9f33e76df6986db89cf2b927f4134ebc94b51129c9",
+    "Deltoid": "5e1e71080a8e4cce705dc8b4bc043f6f44d74e18aa8a5bdc36f46d3f91262905",
+    "Deltoid.001": "00f48fa60cd1daeba047ff2549d8fb060292bb79784348a6e209fbf413d5dcd3",
+    "Dinosaur cranium": "dce606e849f973d017dfee1477e85074753d967303bbc753597a48f34d879a47",
+    "Dinosaur jaw": "707a9990623f1e1e1f6dea8fb530b236fe86456a8ec26fa2442efc802adec538",
+    "Dorsal sail spine": "6f9a40b806f42eeda2c09f27c4736f5132099f87e98c8ced644e4e3dd11c8e7e",
+    "Dorsal sail spine.001": "f776543fe8903827d294456c19aa6512ae8fc3f6532283bfe487d6d319fae942",
+    "Dorsal sail spine.002": "8c7519f767c4bdc0cad38dca79751b7ede085fa6669eb1ac5b2d828a3b319aa7",
+    "Dorsal sail spine.003": "47ae8a89318716ad3ef550ea74d77c75b85ce2e4d5f66c552a049c15c5cd82a8",
+    "Dorsal sail spine.004": "bdf2aa3d10c504ec603033e52f9b20fbcb76b96f8e256288ce0db79f20a34363",
+    "Dorsal sail spine.005": "1c7ec3724795eeee8759fc60081660622e84493768778df8e4741fac4db420ce",
+    "Dorsal sail spine.006": "8fdfe3ef2e6df2730408782804a9e51f564238ca425999b3f503932df55d6f92",
+    "Dorsal sail spine.007": "9042ef55ed4fff7521c8b50f1202279a55eb43c07a0bde2f38d8c1caaabc122e",
+    "Ear": "b8fddf6301450053134acc6bc9a0e27d92b57d53c3657dd184f38b57da966637",
+    "Elbow": "b88ee5904d689c7532f0ecf561bcbc82dda15f52f3cac75cfa4d1952f58277a8",
+    "Elbow.001": "10c8c7ad43741ad85860e81a6ff7362797b68dc985b977db590955c5cef5a51d",
+    "Eye glint": "d298ad12a35cc5a5fed6e666ddd531676fdee21088ebfb5b346bb8019da5031f",
+    "Eye glint.001": "844781cf0d6f87398bc5ec465a2bd67bd96fed33c0bf66621cdc9b0c62f9ac0b",
+    "Eye pupil": "28d8ac2c6b0d7fdc940d4755fe40ea20b62ce0439ac64a7c3750eb0dbf353533",
+    "Eye pupil.001": "e9e8dc63b28a888ae58267c26595d984d61c4585f22df2c373cc28674efcca28",
+    "Eye socket": "fbf4652904f16542063090878c0832ca9a94d027066151c777935e0fafcf8c35",
+    "Eye socket.001": "d53ea0f684cd7f66466f7a54f6ec53bdb3e0dfc090ff557036b7ed666133971e",
+    "Fingers": "2163ac85a18be4a07d4148012c4e9bda17e6276666e12939a655ee8f993f928e",
+    "Fingers.001": "2163ac85a18be4a07d4148012c4e9bda17e6276666e12939a655ee8f993f928e",
+    "Fingers.002": "2163ac85a18be4a07d4148012c4e9bda17e6276666e12939a655ee8f993f928e",
+    "Fingers.003": "2163ac85a18be4a07d4148012c4e9bda17e6276666e12939a655ee8f993f928e",
+    "Fingers.004": "2163ac85a18be4a07d4148012c4e9bda17e6276666e12939a655ee8f993f928e",
+    "Fingers.005": "2163ac85a18be4a07d4148012c4e9bda17e6276666e12939a655ee8f993f928e",
+    "Forearm": "520d1f0ccdbbe48781c6a8b5804a0b983f2a6da56c4407a9d331ba7e85e52db7",
+    "Forearm.001": "520d1f0ccdbbe48781c6a8b5804a0b983f2a6da56c4407a9d331ba7e85e52db7",
+    "Forward scaled neck": "ad6e123f1210a53bad3ed6fb1f36f1ba0db72dbcb121e729af38d88833ff19bc",
+    "Fur collar tufts": "a73983f1b600862f84de06b16a6a47c0d34e638878506974c3c2b57b0243d45d",
+    "Fur collar tufts.001": "ff78a105dbaccb36fb347c87751b85c43aa4c0ab401218cdc81d38d2c9ee9bf7",
+    "Fur collar tufts.002": "fbf4652904f16542063090878c0832ca9a94d027066151c777935e0fafcf8c35",
+    "Fur collar tufts.003": "b88ee5904d689c7532f0ecf561bcbc82dda15f52f3cac75cfa4d1952f58277a8",
+    "Fur collar tufts.004": "57efb94f21b1ace00f9e87dba0fb53bb34dcee9d919cf6139256cf0f109ab179",
+    "Hand": "b8fddf6301450053134acc6bc9a0e27d92b57d53c3657dd184f38b57da966637",
+    "Hand.001": "1292a21d9f6dc4b1de0f57efcfbea0474b65fc9cef8f3ba02b0f12b095fa71e5",
+    "Individual hair lock": "6e2d2b032719ebf45086a69d0aa70c04bef806f7166a9f360332b204082578c5",
+    "Individual hair lock.001": "6a7be6f18c8bfeb8e7053ad268fb7864dfcd2915fa26b7d826852d65a23551ab",
+    "Individual hair lock.002": "08664d95faf44b2b02fe18bb465da5467a010d9066db0db2b9ad8a5670b6f121",
+    "Individual hair lock.003": "a7c5898d29e28ac130a98bd2c539b2917de67cce16c998af26052683bf403562",
+    "Individual hair lock.004": "fd8135b088c4c1e4cf6e7ecf0a60fe3b47fe85a0f1ba6cbeee25cd6d8932357b",
+    "Individual hair lock.005": "304402f1be50d0378307e61f978788805fdf6ee0d3c2be1e8ede90ea56171e11",
+    "Individual hair lock.006": "5254c1f4c3b37bb6569f4679a5241efce68c29c4a6bcb264a60a5ae480184cc5",
+    "Ivory dinosaur tooth": "89e8c5c6fcc9b1fb67b5d8053511c78269301c0295a9c1a16fedd09513972d8d",
+    "Ivory dinosaur tooth.001": "89e8c5c6fcc9b1fb67b5d8053511c78269301c0295a9c1a16fedd09513972d8d",
+    "Ivory dinosaur tooth.002": "89e8c5c6fcc9b1fb67b5d8053511c78269301c0295a9c1a16fedd09513972d8d",
+    "Ivory dinosaur tooth.003": "89e8c5c6fcc9b1fb67b5d8053511c78269301c0295a9c1a16fedd09513972d8d",
+    "Ivory dinosaur tooth.004": "89e8c5c6fcc9b1fb67b5d8053511c78269301c0295a9c1a16fedd09513972d8d",
+    "Ivory dinosaur tooth.005": "89e8c5c6fcc9b1fb67b5d8053511c78269301c0295a9c1a16fedd09513972d8d",
+    "Ivory dinosaur tooth.006": "89e8c5c6fcc9b1fb67b5d8053511c78269301c0295a9c1a16fedd09513972d8d",
+    "Jaw": "a85c3720fb23f280ccf71bcf64fe8cb5c131af72f2dc4b55ab55abcce84a6a46",
+    "Knee": "10c8c7ad43741ad85860e81a6ff7362797b68dc985b977db590955c5cef5a51d",
+    "Knee.001": "2ce1b767112396c49093f2f07cfc21250b9efd2a8be573ba1ddeae2f466da75f",
+    "Lateral reptile scale": "a0d6a33f91b548d8324fea8cdbd374aeeddd045dbbbc957f96b742f604a3ec8a",
+    "Lateral reptile scale.001": "a00418d2dbe57129d53a5bb446fea6c8ff4e27d2838ec73158e9cf0284dc5d6f",
+    "Lateral reptile scale.002": "3f14a902f2f60b70491c9914569bc0d9196a4cf02c95b454063e6e02b2321086",
+    "Lateral reptile scale.003": "a0d6a33f91b548d8324fea8cdbd374aeeddd045dbbbc957f96b742f604a3ec8a",
+    "Lateral reptile scale.004": "707a9990623f1e1e1f6dea8fb530b236fe86456a8ec26fa2442efc802adec538",
+    "Lateral reptile scale.005": "a0d6a33f91b548d8324fea8cdbd374aeeddd045dbbbc957f96b742f604a3ec8a",
+    "Lateral reptile scale.006": "726d82b632838600b48ddc2ac59e4971c6bfc61a7affb4701ad28ec24ba2b1e3",
+    "Lateral reptile scale.007": "707a9990623f1e1e1f6dea8fb530b236fe86456a8ec26fa2442efc802adec538",
+    "Lateral reptile scale.008": "a95a158d4cb0d778b47b5610f5da4dc6408f9fc0bdbbbe1dff8c91fb39f88f1e",
+    "Lateral reptile scale.009": "a95a158d4cb0d778b47b5610f5da4dc6408f9fc0bdbbbe1dff8c91fb39f88f1e",
+    "Lateral reptile scale.010": "a95a158d4cb0d778b47b5610f5da4dc6408f9fc0bdbbbe1dff8c91fb39f88f1e",
+    "Lateral reptile scale.011": "726d82b632838600b48ddc2ac59e4971c6bfc61a7affb4701ad28ec24ba2b1e3",
+    "Layered fur tunic fringe": "d53ea0f684cd7f66466f7a54f6ec53bdb3e0dfc090ff557036b7ed666133971e",
+    "Layered fur tunic fringe.001": "57efb94f21b1ace00f9e87dba0fb53bb34dcee9d919cf6139256cf0f109ab179",
+    "Layered fur tunic fringe.002": "6a60d6cef951e0c1e5cd3b35c3cc0ce13d94d3b91321d36a3558154943b97e84",
+    "Layered fur tunic fringe.003": "d1de9034213e71827a1f565e1d488cbb656cd118fef526c5ff94824798a3e17a",
+    "Layered fur tunic fringe.004": "42ebbbe5e7726a8570f2279d5ef4ebad2e05e167d100ff4a1ccc4713cf425c7b",
+    "Layered fur tunic fringe.005": "669ba1e7260c8189ce6cc2dcde84e37e902550c53710f1a87c45319b21c65290",
+    "Layered fur tunic fringe.006": "14404837215a88e5937cf35a9da8f53fe4e1d5e94c48b58ff69135bf39f7c2dc",
+    "Layered fur tunic fringe.007": "2ce1b767112396c49093f2f07cfc21250b9efd2a8be573ba1ddeae2f466da75f",
+    "Layered fur tunic fringe.008": "d1de9034213e71827a1f565e1d488cbb656cd118fef526c5ff94824798a3e17a",
+    "Layered fur tunic fringe.009": "10c8c7ad43741ad85860e81a6ff7362797b68dc985b977db590955c5cef5a51d",
+    "Layered fur tunic fringe.010": "89f2c1f949681f35ff07d9d0422e4de12f5d17a9df8b4053eb9f9e61b95820f7",
+    "Leather boot": "10c8c7ad43741ad85860e81a6ff7362797b68dc985b977db590955c5cef5a51d",
+    "Leather boot.001": "57efb94f21b1ace00f9e87dba0fb53bb34dcee9d919cf6139256cf0f109ab179",
+    "Leather saddle": "14404837215a88e5937cf35a9da8f53fe4e1d5e94c48b58ff69135bf39f7c2dc",
+    "Leather vambrace": "afb6378ead8536995051c157d6d59e295e1bb800aa2ce0bf64caa71c98bd4daa",
+    "Leather vambrace.001": "afb6378ead8536995051c157d6d59e295e1bb800aa2ce0bf64caa71c98bd4daa",
+    "Leg binding": "ad8baf42b5a57a15af2d31e60494e101f54dae5276d28cf9a02e6560988fe98c",
+    "Leg binding.001": "ad8baf42b5a57a15af2d31e60494e101f54dae5276d28cf9a02e6560988fe98c",
+    "Leg binding.002": "ad8baf42b5a57a15af2d31e60494e101f54dae5276d28cf9a02e6560988fe98c",
+    "Leg binding.003": "ad8baf42b5a57a15af2d31e60494e101f54dae5276d28cf9a02e6560988fe98c",
+    "Lower mount leg": "9682872b4b07ca158f770008333cfa65f2c7304d5f4e76b410aae1526a40fb63",
+    "Lower mount leg.001": "9682872b4b07ca158f770008333cfa65f2c7304d5f4e76b410aae1526a40fb63",
+    "Lower mount leg.002": "9682872b4b07ca158f770008333cfa65f2c7304d5f4e76b410aae1526a40fb63",
+    "Lower mount leg.003": "9682872b4b07ca158f770008333cfa65f2c7304d5f4e76b410aae1526a40fb63",
+    "Mount breast": "dce606e849f973d017dfee1477e85074753d967303bbc753597a48f34d879a47",
+    "Mount eye": "23038961a684cff6d774dd177548630c6b33e2c2f3270df1e602143100539041",
+    "Mount eye.001": "1b51a340a99ed9f476a6749fb0b4ebc89cd2decbf7ba36b96eb04d56c2d65b36",
+    "Mount knee": "a34e0b66d775fa066f72c23a6354f0011ed94f7cd23b33c9b070862295c2545d",
+    "Mount knee.001": "a34e0b66d775fa066f72c23a6354f0011ed94f7cd23b33c9b070862295c2545d",
+    "Mount knee.002": "a34e0b66d775fa066f72c23a6354f0011ed94f7cd23b33c9b070862295c2545d",
+    "Mount knee.003": "a34e0b66d775fa066f72c23a6354f0011ed94f7cd23b33c9b070862295c2545d",
+    "Mouth": "1b986134545cb573b645668d37a206fa0f1d76df8a6873a4e7b9daa73c8a3585",
+    "Neck": "9528c0c1c5ffe52aa3b16a69e52bad95fe744ec2b7b4d74fc6bf07366e9cc129",
+    "Nose": "1292a21d9f6dc4b1de0f57efcfbea0474b65fc9cef8f3ba02b0f12b095fa71e5",
+    "Nostril": "28d8ac2c6b0d7fdc940d4755fe40ea20b62ce0439ac64a7c3750eb0dbf353533",
+    "Nostril.001": "28d8ac2c6b0d7fdc940d4755fe40ea20b62ce0439ac64a7c3750eb0dbf353533",
+    "Powerful haunch": "2b8e863120c77d09d292b34ba6e7689b2670f03293dc5d2b5d656ce8ea1555e8",
+    "Raised ankylosaur scute": "5b631872998027fda4077d09b8ea9980ef579836e13cb94d3ec6f465ea845b73",
+    "Raised ankylosaur scute.001": "9aa5b5299867370c820a65823d4e6ee3ed1f911667786ebf48b7c6bae2f0174e",
+    "Raised ankylosaur scute.002": "a95a158d4cb0d778b47b5610f5da4dc6408f9fc0bdbbbe1dff8c91fb39f88f1e",
+    "Raised ankylosaur scute.003": "f5bc657980583c8b254276229f70f4dff49ecd43352a9fe86f11db0e608135f7",
+    "Raised ankylosaur scute.004": "a95a158d4cb0d778b47b5610f5da4dc6408f9fc0bdbbbe1dff8c91fb39f88f1e",
+    "Raised ankylosaur scute.005": "f366f1e52ac4bd4a3a3f00b84b0884efa33953de2ab0cb2154db1d2f513906ff",
+    "Raised ankylosaur scute.006": "51016260948bdd28babc845cef86ab9c5d142beb25ccb239ee95a6f239a8475a",
+    "Raised ankylosaur scute.007": "4f15478fa1f1c23cd1fd69d4c44fb4d6ac0f4ca2ac1ae63595d355bf30dd9774",
+    "Raised ankylosaur scute.008": "a95a158d4cb0d778b47b5610f5da4dc6408f9fc0bdbbbe1dff8c91fb39f88f1e",
+    "Raised ankylosaur scute.009": "a95a158d4cb0d778b47b5610f5da4dc6408f9fc0bdbbbe1dff8c91fb39f88f1e",
+    "Raised ankylosaur scute.010": "a95a158d4cb0d778b47b5610f5da4dc6408f9fc0bdbbbe1dff8c91fb39f88f1e",
+    "Raised ankylosaur scute.011": "726d82b632838600b48ddc2ac59e4971c6bfc61a7affb4701ad28ec24ba2b1e3",
+    "Saddle blanket": "a6848bb43251670ec499452d8597127b68844954e317ff5e023cf8b1493ca4d7",
+    "Sculpted brow": "fed37d7fef1f60161b64d18a72783f2a420ba084de8920d612d487cc37075333",
+    "Sculpted brow.001": "fed37d7fef1f60161b64d18a72783f2a420ba084de8920d612d487cc37075333",
+    "Sculpted chest waist and shoulders": "dccad04689e687e3bd4b5c920becab928de46d12120d6f3d191368b203d892ac",
+    "Sculpted mount ribcage": "53e7576c6ea17221cd504e4347e359c879d754c148ae4feba4b94fc290390b76",
+    "Sculpted skull": "0db5e3f315b414542495006809cd299279fed6300a8a6850a46d9f2afb4f12a2",
+    "Sculpted tapering reptile tail": "c0ba816172749f2bf19ca74973b6c9f33a223cd88c17e9f8e048c949665a78a9",
+    "Shaped pelvis": "ff78a105dbaccb36fb347c87751b85c43aa4c0ab401218cdc81d38d2c9ee9bf7",
+    "Shaped thigh": "f920d3ad85bd2d29f9b684d21f379174befbb20bea39c33300e253fcf6a399e9",
+    "Shaped thigh.001": "f920d3ad85bd2d29f9b684d21f379174befbb20bea39c33300e253fcf6a399e9",
+    "Shoulder fur": "25d4b257a6b78de9d18e3f082e79168d3aa5104ae7a4a92b1a51cb1efd32ca85",
+    "Stone warclub head": "c5167bee3ec15b3b918419fad5a62b135569e85eaeb0a909eb49dc03cdc8c12a",
+    "Swept hair cap": "d53ea0f684cd7f66466f7a54f6ec53bdb3e0dfc090ff557036b7ed666133971e",
+    "Three clawed toes": "a3f5e60a8030d6da1636c12b57302e6d9433a04d1fe3acb5a968b3b07649943e",
+    "Three clawed toes.001": "661424cfdb3469fe62639a88616b3c3109eea9009a9b7764c870f8acbf6752e0",
+    "Three clawed toes.002": "a3f5e60a8030d6da1636c12b57302e6d9433a04d1fe3acb5a968b3b07649943e",
+    "Three clawed toes.003": "a3f5e60a8030d6da1636c12b57302e6d9433a04d1fe3acb5a968b3b07649943e",
+    "Three clawed toes.004": "661424cfdb3469fe62639a88616b3c3109eea9009a9b7764c870f8acbf6752e0",
+    "Three clawed toes.005": "a3f5e60a8030d6da1636c12b57302e6d9433a04d1fe3acb5a968b3b07649943e",
+    "Three clawed toes.006": "81cd386708a72b9abc4511f5933160dc60d841b31f4b6ba47a0aa2cdd380dd81",
+    "Three clawed toes.007": "f478a3b68fa24247860565ac76ebddeada424483d6ea60b092f2861e9ffc7ee8",
+    "Three clawed toes.008": "574e3cc9d5fbd0a56aa4b44f4b40ede54bbe4c5c4957ae2929256fb5312090d3",
+    "Three clawed toes.009": "574e3cc9d5fbd0a56aa4b44f4b40ede54bbe4c5c4957ae2929256fb5312090d3",
+    "Three clawed toes.010": "f478a3b68fa24247860565ac76ebddeada424483d6ea60b092f2861e9ffc7ee8",
+    "Three clawed toes.011": "81cd386708a72b9abc4511f5933160dc60d841b31f4b6ba47a0aa2cdd380dd81",
+    "Turquoise headband": "1b17d9101b08adaa8ca2387866454977058b6fc44b1327fdbb949ad6046b8be4",
+    "Upper arm": "fc3a786c552fc33c1c8d517f33222c8f3bb1097d5427fd5dc7b520aa0b6094a6",
+    "Upper arm.001": "fc3a786c552fc33c1c8d517f33222c8f3bb1097d5427fd5dc7b520aa0b6094a6",
+    "Upper mount leg": "05078a80ec10b0313e29b11e3847004c5ae30735a064e48e395c158d6d471d07",
+    "Upper mount leg.001": "05078a80ec10b0313e29b11e3847004c5ae30735a064e48e395c158d6d471d07",
+    "Upper mount leg.002": "05078a80ec10b0313e29b11e3847004c5ae30735a064e48e395c158d6d471d07",
+    "Upper mount leg.003": "05078a80ec10b0313e29b11e3847004c5ae30735a064e48e395c158d6d471d07"
+  },
+  "original_bones_preserved": {
+    "root": [
+      [
+        0.0,
+        0.0,
+        0.11999999731779099
+      ],
+      [
+        0.0,
+        0.0,
+        1.0299999713897705
+      ],
+      null
+    ],
+    "spine": [
+      [
+        0.0,
+        0.0,
+        1.0299999713897705
+      ],
+      [
+        0.0,
+        0.0,
+        1.840000033378601
+      ],
+      "root"
+    ],
+    "head": [
+      [
+        0.0,
+        0.0,
+        1.840000033378601
+      ],
+      [
+        0.0,
+        0.0,
+        2.3399999141693115
+      ],
+      "spine"
+    ],
+    "arm.near": [
+      [
+        0.0,
+        -0.32199999690055847,
+        1.7799999713897705
+      ],
+      [
+        0.03500000014901161,
+        -0.3564999997615814,
+        1.3700000047683716
+      ],
+      "spine"
+    ],
+    "forearm.near": [
+      [
+        0.03500000014901161,
+        -0.3564999997615814,
+        1.3700000047683716
+      ],
+      [
+        0.33000001311302185,
+        -0.3449999988079071,
+        1.149999976158142
+      ],
+      "arm.near"
+    ],
+    "weapon.wrist": [
+      [
+        0.3400000035762787,
+        -0.3449999988079071,
+        1.1500000953674316
+      ],
+      [
+        0.4999999701976776,
+        -0.3499999940395355,
+        1.8500001430511475
+      ],
+      "forearm.near"
+    ],
+    "arm.far": [
+      [
+        0.0,
+        0.32199999690055847,
+        1.7799999713897705
+      ],
+      [
+        0.03500000014901161,
+        0.3564999997615814,
+        1.3700000047683716
+      ],
+      "spine"
+    ],
+    "forearm.far": [
+      [
+        0.03500000014901161,
+        0.3564999997615814,
+        1.3700000047683716
+      ],
+      [
+        0.33000001311302185,
+        0.3449999988079071,
+        1.149999976158142
+      ],
+      "arm.far"
+    ],
+    "thigh.near": [
+      [
+        0.0,
+        -0.23000000417232513,
+        1.0299999713897705
+      ],
+      [
+        0.0,
+        -0.23000000417232513,
+        0.5699999928474426
+      ],
+      "root"
+    ],
+    "shin.near": [
+      [
+        0.0,
+        -0.23000000417232513,
+        0.5699999928474426
+      ],
+      [
+        0.03999999910593033,
+        -0.23000000417232513,
+        0.14000000059604645
+      ],
+      "thigh.near"
+    ],
+    "thigh.far": [
+      [
+        0.0,
+        0.23000000417232513,
+        1.0299999713897705
+      ],
+      [
+        0.0,
+        0.23000000417232513,
+        0.5699999928474426
+      ],
+      "root"
+    ],
+    "shin.far": [
+      [
+        0.0,
+        0.23000000417232513,
+        0.5699999928474426
+      ],
+      [
+        0.03999999910593033,
+        0.23000000417232513,
+        0.14000000059604645
+      ],
+      "thigh.far"
+    ]
+  },
+  "cycle_distance_world": 0.9933211139553039,
+  "bearing_feet": [
+    [
+      "Three clawed toes",
+      "Three clawed toes.001",
+      "Three clawed toes.002"
+    ],
+    [
+      "Three clawed toes.003",
+      "Three clawed toes.004",
+      "Three clawed toes.005"
+    ]
+  ],
+  "foot_offsets": [
+    0,
+    0.5
+  ],
+  "forelimb_feet": [
+    [
+      "Three clawed toes.006",
+      "Three clawed toes.007",
+      "Three clawed toes.008"
+    ],
+    [
+      "Three clawed toes.009",
+      "Three clawed toes.010",
+      "Three clawed toes.011"
+    ]
+  ],
+  "weapon_grip_rest": [
+    0.3400000035762787,
+    -0.3449999988079071,
+    1.149999976158142
+  ],
+  "weapon_bone": "mounted.weapon",
+  "shield": false,
+  "shield_grip_rest": [
+    0.20000000298023224,
+    -0.48500001430511475,
+    1.4299999475479126
+  ],
+  "anatomy_change": "Two original front leg assemblies scaled to 48% and raised as forelimbs; rear hips shifted 0.30 forward under body"
+}

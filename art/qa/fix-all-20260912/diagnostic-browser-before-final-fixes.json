@@ -1,0 +1,3266 @@
+{
+  "config": {
+    "configFile": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\playwright.config.ts",
+    "rootDir": "G:/Repositories/AgeOfMax/e2e",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "G:\\Repositories\\AgeOfMax\\e2e\\check-assets.ts",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "line"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "G:/Repositories/AgeOfMax/.cache/fix-all-20260912/browser-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "G:/Repositories/AgeOfMax/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "accessibility-controls.spec.ts",
+      "file": "accessibility-controls.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "All three building plots, upgrades and sale are reachable through real keyboard commands",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3144,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:02.065Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3fc2bb758a773c0b0d34-618ca7acc49e8c106e66",
+          "file": "accessibility-controls.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "Native recruit Space activates once and retains keyboard focus across live gold updates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4071,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:05.379Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3fc2bb758a773c0b0d34-b32feb8e5b09a827e477",
+          "file": "accessibility-controls.spec.ts",
+          "line": 24,
+          "column": 1
+        },
+        {
+          "title": "Keyboard inspection reaches both teams, discards recycled identities and clears on pause",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2361,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:09.458Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3fc2bb758a773c0b0d34-8de609dbe987ef74854e",
+          "file": "accessibility-controls.spec.ts",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "Native cooldown labels follow real recovery without replacing the focused ability control",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3428,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:15.046Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3fc2bb758a773c0b0d34-0470d7b5bb055cf70e3a",
+          "file": "accessibility-controls.spec.ts",
+          "line": 96,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "Small landscape touch controls",
+          "file": "accessibility-controls.spec.ts",
+          "line": 54,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Native touch targets build, inspect and survive portrait pause without hidden actions",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3210,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-09-12T15:46:11.826Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "runtime-errors",
+                          "contentType": "application/json",
+                          "body": "W10="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3fc2bb758a773c0b0d34-dc542ddeeb8db854a647",
+              "file": "accessibility-controls.spec.ts",
+              "line": 56,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "audio-lifecycle.spec.ts",
+      "file": "audio-lifecycle.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Pause ends active combat and score tails; deliberate resume creates audible sound again",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3654,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:18.505Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "11330b8e7849cda2647e-253f42bb22e9fd13f80d",
+          "file": "audio-lifecycle.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "Mute schedules no silent voices and menu transitions release every previous battle voice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4114,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:22.168Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "11330b8e7849cda2647e-afd93c354174aa75bd4c",
+          "file": "audio-lifecycle.spec.ts",
+          "line": 20,
+          "column": 1
+        },
+        {
+          "title": "A burst has bounded actual Web Audio voices and fully drains on pause",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2443,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:26.293Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "11330b8e7849cda2647e-6422b06c81b66f19f4fd",
+          "file": "audio-lifecycle.spec.ts",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "Rejected browser audio unlock keeps recruitment and pause usable without uncaught promises",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2689,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:28.745Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "11330b8e7849cda2647e-79aea57c1aa679c41329",
+          "file": "audio-lifecycle.spec.ts",
+          "line": 61,
+          "column": 1
+        },
+        {
+          "title": "Native menu clicks unlock suspended audio without any event reaching the canvas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3673,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:31.442Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "11330b8e7849cda2647e-d3367c8178f5d2af677e",
+          "file": "audio-lifecycle.spec.ts",
+          "line": 73,
+          "column": 1
+        },
+        {
+          "title": "A later browser audio suspension can recover after a rejected resume on the next gesture",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3193,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:35.122Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "11330b8e7849cda2647e-c6299733e03e6389ea6a",
+          "file": "audio-lifecycle.spec.ts",
+          "line": 104,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "battle-controls.spec.ts",
+      "file": "battle-controls.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Recruitment buttons spend real gold once and keyboard recruitment uses the same contract",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2706,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:38.343Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9aebe4ace4f449075d88-ebeab755c4c2aefebd40",
+          "file": "battle-controls.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "Three occupied formation exits reject a fourth rapid order without charging and reopen after movement",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3244,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:41.058Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9aebe4ace4f449075d88-e31819b726685570ef3f",
+          "file": "battle-controls.spec.ts",
+          "line": 21,
+          "column": 1
+        },
+        {
+          "title": "Pause freezes combat, income, wave time, ability cooldown and troop frames at 1× and 4×",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4429,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:44.312Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9aebe4ace4f449075d88-e13b9a9d6df84b9a81ed",
+          "file": "battle-controls.spec.ts",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "Technical setup: tower selection cancels, build spends gold, upgrade caps at three and sale frees the slot",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10859,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate\n    at G:\\Repositories\\AgeOfMax\\e2e\\battle-controls.spec.ts:87:3",
+                    "location": {
+                      "file": "G:\\Repositories\\AgeOfMax\\e2e\\battle-controls.spec.ts",
+                      "column": 3,
+                      "line": 87
+                    },
+                    "snippet": "  85 |   expect(state.gold).toBe(initial.gold - price + (Math.floor(state.simulationTime / 1000) - Math.floor(initial.simulationTime / 1000)) * 8);\n  86 |   await clickTowerAction(page, 0, 'upgrade');\n> 87 |   await expect.poll(async () => (await snapshot(page)).towers[0].level).toBe(2);\n     |   ^\n  88 |   await clickTowerAction(page, 0, 'upgrade');\n  89 |   await expect.poll(async () => (await snapshot(page)).towers[0].level).toBe(3);\n  90 |   state = await snapshot(page);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "G:\\Repositories\\AgeOfMax\\e2e\\battle-controls.spec.ts",
+                        "column": 3,
+                        "line": 87
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate\n\n  85 |   expect(state.gold).toBe(initial.gold - price + (Math.floor(state.simulationTime / 1000) - Math.floor(initial.simulationTime / 1000)) * 8);\n  86 |   await clickTowerAction(page, 0, 'upgrade');\n> 87 |   await expect.poll(async () => (await snapshot(page)).towers[0].level).toBe(2);\n     |   ^\n  88 |   await clickTowerAction(page, 0, 'upgrade');\n  89 |   await expect.poll(async () => (await snapshot(page)).towers[0].level).toBe(3);\n  90 |   state = await snapshot(page);\n    at G:\\Repositories\\AgeOfMax\\e2e\\battle-controls.spec.ts:87:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:46:48.752Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\browser-results\\battle-controls-Technical--f4f68-ree-and-sale-frees-the-slot-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\browser-results\\battle-controls-Technical--f4f68-ree-and-sale-frees-the-slot-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "G:\\Repositories\\AgeOfMax\\e2e\\battle-controls.spec.ts",
+                    "column": 3,
+                    "line": 87
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "9aebe4ace4f449075d88-8b9b21c1c0f32475b1e0",
+          "file": "battle-controls.spec.ts",
+          "line": 66,
+          "column": 1
+        },
+        {
+          "title": "An open upgrade menu becomes usable when real income reaches its price",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 14024,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate\n    at G:\\Repositories\\AgeOfMax\\e2e\\battle-controls.spec.ts:125:3",
+                    "location": {
+                      "file": "G:\\Repositories\\AgeOfMax\\e2e\\battle-controls.spec.ts",
+                      "column": 3,
+                      "line": 125
+                    },
+                    "snippet": "  123 |   const before = await snapshot(page);\n  124 |   await clickGame(page, point.x, point.y);\n> 125 |   await expect.poll(async () => (await snapshot(page)).towers[0].level).toBe(2);\n      |   ^\n  126 |   const after = await snapshot(page);\n  127 |   expect(after.gold).toBe(before.gold - upgradeCost + (Math.floor(after.simulationTime / 1000) - Math.floor(before.simulationTime / 1000)) * 8);\n  128 | });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "G:\\Repositories\\AgeOfMax\\e2e\\battle-controls.spec.ts",
+                        "column": 3,
+                        "line": 125
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate\n\n  123 |   const before = await snapshot(page);\n  124 |   await clickGame(page, point.x, point.y);\n> 125 |   await expect.poll(async () => (await snapshot(page)).towers[0].level).toBe(2);\n      |   ^\n  126 |   const after = await snapshot(page);\n  127 |   expect(after.gold).toBe(before.gold - upgradeCost + (Math.floor(after.simulationTime / 1000) - Math.floor(before.simulationTime / 1000)) * 8);\n  128 | });\n    at G:\\Repositories\\AgeOfMax\\e2e\\battle-controls.spec.ts:125:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:47:00.796Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\browser-results\\battle-controls-An-open-up-c728c-al-income-reaches-its-price-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\browser-results\\battle-controls-An-open-up-c728c-al-income-reaches-its-price-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "G:\\Repositories\\AgeOfMax\\e2e\\battle-controls.spec.ts",
+                    "column": 3,
+                    "line": 125
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "9aebe4ace4f449075d88-e18e6e3e38d3f6f3a4d5",
+          "file": "battle-controls.spec.ts",
+          "line": 106,
+          "column": 1
+        },
+        {
+          "title": "Technical setup: abilities enforce unlocks, cooldowns and speed-scaled recovery",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3619,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:47:16.015Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9aebe4ace4f449075d88-4df9fc3e8b9fb83da489",
+          "file": "battle-controls.spec.ts",
+          "line": 130,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "melee-body.spec.ts",
+      "file": "melee-body.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Measured bodies remain separate and mixed opponents exchange real hits at 1x",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 52452,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:47:19.806Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "693ac870a1bfb6d5c55b-08f55aed95c3d6515732",
+          "file": "melee-body.spec.ts",
+          "line": 15,
+          "column": 29
+        },
+        {
+          "title": "Measured bodies remain separate and mixed opponents exchange real hits at 4x",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15527,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:48:12.268Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "693ac870a1bfb6d5c55b-3bb90c93c16de293231a",
+          "file": "melee-body.spec.ts",
+          "line": 15,
+          "column": 29
+        },
+        {
+          "title": "Dense mixed formation preserves physical space on every row at 1x",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8871,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:48:27.807Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "693ac870a1bfb6d5c55b-d0f6bdcb6c04803fa46d",
+          "file": "melee-body.spec.ts",
+          "line": 88,
+          "column": 29
+        },
+        {
+          "title": "Dense mixed formation preserves physical space on every row at 4x",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4484,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:48:36.689Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "693ac870a1bfb6d5c55b-e265d417d89231678fb8",
+          "file": "melee-body.spec.ts",
+          "line": 88,
+          "column": 29
+        },
+        {
+          "title": "Representative large-unit contact screenshots use ordinary stats and real contact animation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8768,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:48:41.187Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "693ac870a1bfb6d5c55b-ffc7bea4b3792ff8a7a9",
+          "file": "melee-body.spec.ts",
+          "line": 146,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "menu-accessibility.spec.ts",
+      "file": "menu-accessibility.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Native menus expose help and difficulty semantics without replaying Enter across scenes",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2843,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:48:49.988Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0ca23f033c8cb788899c-c41c138293547072b1f1",
+          "file": "menu-accessibility.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "Named native ranges keep the original button order and persist real keyboard volume changes once",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4960,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:48:52.845Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0ca23f033c8cb788899c-59d30f55cb5ec3860652",
+          "file": "menu-accessibility.spec.ts",
+          "line": 30,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "Compact menu touch view",
+          "file": "menu-accessibility.spec.ts",
+          "line": 60,
+          "column": 6,
+          "specs": [
+            {
+              "title": "A 44-pixel menu route reaches settings and a named difficulty on a small landscape phone",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3089,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-09-12T15:48:57.823Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "runtime-errors",
+                          "contentType": "application/json",
+                          "body": "W10="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0ca23f033c8cb788899c-4076c8ca9c9f02429f3d",
+              "file": "menu-accessibility.spec.ts",
+              "line": 62,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "menus-assets.spec.ts",
+      "file": "menus-assets.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Boot loads the complete five-epoch texture contract and sixteen real frames per troop",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2891,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:00.945Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aeedbc1fcbac31b5009c-a29a5e908731a51414e5",
+          "file": "menus-assets.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "Malformed weapon data shows a recoverable loading error and the reload control retries the real export",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4836,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:03.845Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aeedbc1fcbac31b5009c-2998c07bfee7f4dfba20",
+          "file": "menus-assets.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "Menus support keyboard navigation, audible live volume, resize-aware clicks and persisted settings",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8781,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:08.690Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aeedbc1fcbac31b5009c-9fc364c6bf12a91aeec8",
+          "file": "menus-assets.spec.ts",
+          "line": 61,
+          "column": 1
+        },
+        {
+          "title": "The easy choice reaches a fresh battle with its own economy and working HUD",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3133,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:17.480Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aeedbc1fcbac31b5009c-827414fa953e350feda2",
+          "file": "menus-assets.spec.ts",
+          "line": 105,
+          "column": 3
+        },
+        {
+          "title": "The medium choice reaches a fresh battle with its own economy and working HUD",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2980,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:20.626Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aeedbc1fcbac31b5009c-7343695bf281508df89b",
+          "file": "menus-assets.spec.ts",
+          "line": 105,
+          "column": 3
+        },
+        {
+          "title": "The hard choice reaches a fresh battle with its own economy and working HUD",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3177,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:23.618Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aeedbc1fcbac31b5009c-28c2ad95b1c6a2c58437",
+          "file": "menus-assets.spec.ts",
+          "line": 105,
+          "column": 3
+        },
+        {
+          "title": "Blocked browser storage keeps settings, recruitment, debug toggles and menu restart usable for the session",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3874,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:26.807Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aeedbc1fcbac31b5009c-d90402fae158fce3a242",
+          "file": "menus-assets.spec.ts",
+          "line": 126,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "overlay-keyboard.spec.ts",
+      "file": "overlay-keyboard.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Pause overlay supports visible keyboard focus, pointer handoff and a clean return through the menu",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4087,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:30.712Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "97ce402b244a58d702c6-337118b9e3a84501c726",
+          "file": "overlay-keyboard.spec.ts",
+          "line": 74,
+          "column": 1
+        },
+        {
+          "title": "Technical terminal setup: victory overlay accepts keyboard restart and menu return with fresh commands",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4572,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:34.809Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "97ce402b244a58d702c6-273056f20d65d50129b0",
+          "file": "overlay-keyboard.spec.ts",
+          "line": 123,
+          "column": 3
+        },
+        {
+          "title": "Technical terminal setup: defeat overlay accepts keyboard restart and menu return with fresh commands",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4997,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:39.391Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "97ce402b244a58d702c6-4942e60637b9f473d48d",
+          "file": "overlay-keyboard.spec.ts",
+          "line": 123,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "progression-results.spec.ts",
+      "file": "progression-results.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Technical setup: all five epoch catalogs recruit the right units and build all fifteen tower types",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5043,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at G:\\Repositories\\AgeOfMax\\e2e\\progression-results.spec.ts:32:73",
+                    "location": {
+                      "file": "G:\\Repositories\\AgeOfMax\\e2e\\progression-results.spec.ts",
+                      "column": 73,
+                      "line": 32
+                    },
+                    "snippet": "  30 |     }\n  31 |     for (let slot = 0; slot < 3; slot++) await clickTowerAction(page, slot, 'sell');\n> 32 |     expect((await snapshot(page)).towers.every(slot => !slot.occupied)).toBe(true);\n     |                                                                         ^\n  33 |     if (index < 4) {\n  34 |       const before = await snapshot(page);\n  35 |       await technicalSetup(page, { xp: epoch.xpToNext + 137 });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "G:\\Repositories\\AgeOfMax\\e2e\\progression-results.spec.ts",
+                        "column": 73,
+                        "line": 32
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  30 |     }\n  31 |     for (let slot = 0; slot < 3; slot++) await clickTowerAction(page, slot, 'sell');\n> 32 |     expect((await snapshot(page)).towers.every(slot => !slot.occupied)).toBe(true);\n     |                                                                         ^\n  33 |     if (index < 4) {\n  34 |       const before = await snapshot(page);\n  35 |       await technicalSetup(page, { xp: epoch.xpToNext + 137 });\n    at G:\\Repositories\\AgeOfMax\\e2e\\progression-results.spec.ts:32:73"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:44.413Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\browser-results\\progression-results-Techni-88abd-ild-all-fifteen-tower-types-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\browser-results\\progression-results-Techni-88abd-ild-all-fifteen-tower-types-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "G:\\Repositories\\AgeOfMax\\e2e\\progression-results.spec.ts",
+                    "column": 73,
+                    "line": 32
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "65332b845a20a4433421-68f78d5d1418b670a883",
+          "file": "progression-results.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "Technical terminal setup: victory freezes battle and restart has exactly one recruitment handler",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3885,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:50.736Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "65332b845a20a4433421-163bf4c7c75369c5e629",
+          "file": "progression-results.spec.ts",
+          "line": 50,
+          "column": 3
+        },
+        {
+          "title": "Technical terminal setup: defeat freezes battle and restart has exactly one recruitment handler",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3366,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:55.439Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "65332b845a20a4433421-cec981ca3ff8ba7ca084",
+          "file": "progression-results.spec.ts",
+          "line": 50,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "unit-animation.spec.ts",
+      "file": "unit-animation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Rendered gait samples use current post-physics positions on both sides at 1× and 4×",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3389,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:49:58.841Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-8824177b8be6f11720c9",
+          "file": "unit-animation.spec.ts",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "A real movement stop lands on an authored support pose and resumes from that same phase",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3596,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:02.240Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-b3e166d9dbb4dc0e0632",
+          "file": "unit-animation.spec.ts",
+          "line": 58,
+          "column": 1
+        },
+        {
+          "title": "The real delayed hit shows the contact pose once at 1×",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3518,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:05.846Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-a86ee2257280084abd82",
+          "file": "unit-animation.spec.ts",
+          "line": 86,
+          "column": 29
+        },
+        {
+          "title": "The real delayed hit shows the contact pose once at 4×",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3315,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:09.375Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-fa9232d88823412eca02",
+          "file": "unit-animation.spec.ts",
+          "line": 86,
+          "column": 29
+        },
+        {
+          "title": "Pool reuse clears a previous gait, attack cancellation and pending contact",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3495,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:12.702Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-dce6c4ea95b2d1fc3d3f",
+          "file": "unit-animation.spec.ts",
+          "line": 131,
+          "column": 1
+        },
+        {
+          "title": "An incomplete gait catalog blocks loading and the regular reload control recovers",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5370,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:16.212Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-efec953c1b9f6c939f6b",
+          "file": "unit-animation.spec.ts",
+          "line": 161,
+          "column": 1
+        },
+        {
+          "title": "Both ranged weapons release from their Blender contact socket at 1×",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3345,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:21.593Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-1f683b0ea2906450b18c",
+          "file": "unit-animation.spec.ts",
+          "line": 177,
+          "column": 29
+        },
+        {
+          "title": "Both ranged weapons release from their Blender contact socket at 4×",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3170,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:24.950Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-c84e8fca9443e27633e0",
+          "file": "unit-animation.spec.ts",
+          "line": 177,
+          "column": 29
+        },
+        {
+          "title": "Losing a ranged target resumes the walk instead of sliding in the old attack pose",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3258,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:28.132Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-ae5eda2f92f2eebe0b98",
+          "file": "unit-animation.spec.ts",
+          "line": 224,
+          "column": 1
+        },
+        {
+          "title": "Actual menu returns and fresh battles remove then register exactly one presentation listener",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3345,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:31.401Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-4bed91e0af8983f5c0a0",
+          "file": "unit-animation.spec.ts",
+          "line": 264,
+          "column": 1
+        },
+        {
+          "title": "Technical setup: cannon follows real distance, stops in its own gait and resumes at 1×/4×",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3400,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:34.755Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-f3d94166d6c67d78a956",
+          "file": "unit-animation.spec.ts",
+          "line": 294,
+          "column": 3
+        },
+        {
+          "title": "Technical setup: tank follows real distance, stops in its own gait and resumes at 1×/4×",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3325,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:38.169Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-878c720d4ed438e80cde",
+          "file": "unit-animation.spec.ts",
+          "line": 294,
+          "column": 3
+        },
+        {
+          "title": "Technical setup: knight follows real distance, stops in its own gait and resumes at 1×/4×",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3315,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:41.504Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-4e8fd3037463a9036918",
+          "file": "unit-animation.spec.ts",
+          "line": 294,
+          "column": 3
+        },
+        {
+          "title": "Technical setup: mech follows real distance, stops in its own gait and resumes at 1×/4×",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3418,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:44.829Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-952f6cd53727861ddeef",
+          "file": "unit-animation.spec.ts",
+          "line": 294,
+          "column": 3
+        },
+        {
+          "title": "Technical setup: recycled in-range target receives no stale release and the shooter settles at 1×",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3308,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:48.258Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-ad4f598ff33034e67e64",
+          "file": "unit-animation.spec.ts",
+          "line": 390,
+          "column": 3
+        },
+        {
+          "title": "Technical setup: recycled in-range target receives no stale release and the shooter settles at 4×",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3213,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:51.575Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6dac3bced7532326afc9-f47f39ed50aa5f2eae77",
+          "file": "unit-animation.spec.ts",
+          "line": 390,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "unit-reactions.spec.ts",
+      "file": "unit-reactions.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Every unit and faction loads all twelve authored reaction frames",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3241,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:54.822Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dca3a65f5c7ade79bcbf-67df4c9538bb26305abe",
+          "file": "unit-reactions.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "A nonlethal player hit uses its authored poses and restores walking",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3936,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:50:58.075Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dca3a65f5c7ade79bcbf-3af1fe6fc50c3ae1ea69",
+          "file": "unit-reactions.spec.ts",
+          "line": 24,
+          "column": 41
+        },
+        {
+          "title": "A nonlethal enemy hit uses its authored poses and restores walking",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3698,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:51:02.026Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dca3a65f5c7ade79bcbf-d3733cd0174b37da75dd",
+          "file": "unit-reactions.spec.ts",
+          "line": 24,
+          "column": 41
+        },
+        {
+          "title": "A falling enemy survives pool reuse visually, awards one kill, freezes on pause and expires",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5446,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:51:05.736Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dca3a65f5c7ade79bcbf-3ddb58065cca718f42ec",
+          "file": "unit-reactions.spec.ts",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "Reduced motion omits flinching and skips the fall; large bursts and scene exit leave no corpses",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3719,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:51:11.194Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dca3a65f5c7ade79bcbf-f199e16acc044d04c360",
+          "file": "unit-reactions.spec.ts",
+          "line": 106,
+          "column": 1
+        },
+        {
+          "title": "Malformed reaction metadata blocks boot and ordinary reload recovers",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5733,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:51:14.925Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dca3a65f5c7ade79bcbf-f13f370d005f51ae7662",
+          "file": "unit-reactions.spec.ts",
+          "line": 138,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "ux-feedback.spec.ts",
+      "file": "ux-feedback.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Technical setup: epoch XP animation ends at the actually unspent 0 XP",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4320,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:51:20.702Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "37c8ff4507366d3907c9-5dbe354cccc89072a5ec",
+          "file": "ux-feedback.spec.ts",
+          "line": 4,
+          "column": 3
+        },
+        {
+          "title": "Technical setup: epoch XP animation ends at the actually unspent 137 XP",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4197,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:51:25.041Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "37c8ff4507366d3907c9-ad203791cee0aad7a70f",
+          "file": "ux-feedback.spec.ts",
+          "line": 4,
+          "column": 3
+        },
+        {
+          "title": "Technical setup: fresh XP, pause, result and restart retire epoch presentation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6029,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:51:29.251Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "37c8ff4507366d3907c9-60f697582672632109b3",
+          "file": "ux-feedback.spec.ts",
+          "line": 20,
+          "column": 1
+        },
+        {
+          "title": "Portrait protects a running battle and requires explicit continuation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4537,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:51:35.294Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "37c8ff4507366d3907c9-5a84f7dd0a399d8466e6",
+          "file": "ux-feedback.spec.ts",
+          "line": 55,
+          "column": 3
+        },
+        {
+          "title": "Portrait protects a deliberately paused battle and requires explicit continuation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4698,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:51:39.844Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "37c8ff4507366d3907c9-334409e546a8ca3a7e62",
+          "file": "ux-feedback.spec.ts",
+          "line": 55,
+          "column": 3
+        },
+        {
+          "title": "Portrait protection is removed with a scene and reapplied to the next real battle",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3612,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:51:44.565Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "37c8ff4507366d3907c9-4441129a9faffef737db",
+          "file": "ux-feedback.spec.ts",
+          "line": 76,
+          "column": 1
+        },
+        {
+          "title": "Technical setup: opening guidance survives time and rejection, then ends on a paid recruitment",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 23337,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:51:48.193Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "37c8ff4507366d3907c9-a39e12007f848af234ff",
+          "file": "ux-feedback.spec.ts",
+          "line": 98,
+          "column": 1
+        },
+        {
+          "title": "Technical setup: blocked recruitment and saved resources produce matching defeat advice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3396,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:52:11.550Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "37c8ff4507366d3907c9-9b44da5e21fed1f76a71",
+          "file": "ux-feedback.spec.ts",
+          "line": 117,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "wave-tactics.spec.ts",
+      "file": "wave-tactics.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Wave intelligence is a nonmodal announcement with keyboard, hover, pin and Escape priorities",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10757,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m0\u001b[39m\nReceived:    \u001b[31m-1\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m0\u001b[39m\nReceived:    \u001b[31m-1\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate\n    at G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts:71:3",
+                    "location": {
+                      "file": "G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts",
+                      "column": 3,
+                      "line": 71
+                    },
+                    "snippet": "  69 |   // Both overlays exist: cancel a real affordable construction selection before dismissing intelligence.\n  70 |   await page.keyboard.press('a');\n> 71 |   await expect.poll(async () => (await snapshot(page)).selectedTower).toBeGreaterThanOrEqual(0);\n     |   ^\n  72 |   await page.keyboard.press('Escape');\n  73 |   expect((await snapshot(page)).selectedTower).toBe(-1);\n  74 |   expect((await waveSnapshot(page)).pinned).toBe(true);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts",
+                        "column": 3,
+                        "line": 71
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m0\u001b[39m\nReceived:    \u001b[31m-1\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate\n\n  69 |   // Both overlays exist: cancel a real affordable construction selection before dismissing intelligence.\n  70 |   await page.keyboard.press('a');\n> 71 |   await expect.poll(async () => (await snapshot(page)).selectedTower).toBeGreaterThanOrEqual(0);\n     |   ^\n  72 |   await page.keyboard.press('Escape');\n  73 |   expect((await snapshot(page)).selectedTower).toBe(-1);\n  74 |   expect((await waveSnapshot(page)).pinned).toBe(true);\n    at G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts:71:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:52:14.995Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\browser-results\\wave-tactics-Wave-intellig-b9104-r-pin-and-Escape-priorities-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\browser-results\\wave-tactics-Wave-intellig-b9104-r-pin-and-Escape-priorities-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts",
+                    "column": 3,
+                    "line": 71
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d2a6d716b40c49cff255-3ac1357c1dc2a786d693",
+          "file": "wave-tactics.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "Technical XP and wave-boundary setup: player evolution cannot change a committed upcoming enemy epoch or roster",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11074,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate\n    at G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts:140:3",
+                    "location": {
+                      "file": "G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts",
+                      "column": 3,
+                      "line": 140
+                    },
+                    "snippet": "  138 |   await technicalSetup(page, { xp: nextXP });\n  139 |   await page.keyboard.press('u');\n> 140 |   await expect.poll(async () => (await snapshot(page)).epoch).toBe(2);\n      |   ^\n  141 |   await page.keyboard.press('q');\n  142 |   await expect.poll(async () => (await snapshot(page)).player.length).toBe(1);\n  143 |   expect((await waveSnapshot(page)).plan).toEqual(upcoming.plan);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts",
+                        "column": 3,
+                        "line": 140
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate\n\n  138 |   await technicalSetup(page, { xp: nextXP });\n  139 |   await page.keyboard.press('u');\n> 140 |   await expect.poll(async () => (await snapshot(page)).epoch).toBe(2);\n      |   ^\n  141 |   await page.keyboard.press('q');\n  142 |   await expect.poll(async () => (await snapshot(page)).player.length).toBe(1);\n  143 |   expect((await waveSnapshot(page)).plan).toEqual(upcoming.plan);\n    at G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts:140:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:52:28.073Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\browser-results\\wave-tactics-Technical-XP--b988d-oming-enemy-epoch-or-roster-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\browser-results\\wave-tactics-Technical-XP--b988d-oming-enemy-epoch-or-roster-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts",
+                    "column": 3,
+                    "line": 140
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d2a6d716b40c49cff255-20c6a8c88c5756e7b588",
+          "file": "wave-tactics.spec.ts",
+          "line": 115,
+          "column": 1
+        },
+        {
+          "title": "Technical blocked-exit and clock setup: attempts follow announced IDs with no hidden retry army",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3665,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:52:41.591Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d2a6d716b40c49cff255-a91836654dbb613594be",
+          "file": "wave-tactics.spec.ts",
+          "line": 162,
+          "column": 1
+        },
+        {
+          "title": "Technical epoch-boundary setup: all five intelligence cards fit at 900px and show their real enemy portraits",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11656,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate\n    at G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts:254:3",
+                    "location": {
+                      "file": "G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts",
+                      "column": 3,
+                      "line": 254
+                    },
+                    "snippet": "  252 |   }\n  253 |   await clickGame(page, 952, 111);\n> 254 |   await expect.poll(async () => (await waveSnapshot(page)).visible).toBe(false);\n      |   ^\n  255 |   expect((await snapshot(page)).paused).toBe(false);\n  256 | });\n  257 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts",
+                        "column": 3,
+                        "line": 254
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n\nCall Log:\n- Timeout 8000ms exceeded while waiting on the predicate\n\n  252 |   }\n  253 |   await clickGame(page, 952, 111);\n> 254 |   await expect.poll(async () => (await waveSnapshot(page)).visible).toBe(false);\n      |   ^\n  255 |   expect((await snapshot(page)).paused).toBe(false);\n  256 | });\n  257 |\n    at G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts:254:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-12T15:52:45.665Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\browser-results\\wave-tactics-Technical-epo-e8f20--their-real-enemy-portraits-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "runtime-errors",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "G:\\Repositories\\AgeOfMax\\.cache\\fix-all-20260912\\browser-results\\wave-tactics-Technical-epo-e8f20--their-real-enemy-portraits-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "G:\\Repositories\\AgeOfMax\\e2e\\wave-tactics.spec.ts",
+                    "column": 3,
+                    "line": 254
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d2a6d716b40c49cff255-9b20636bfd0eed02e50d",
+          "file": "wave-tactics.spec.ts",
+          "line": 217,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-12T15:46:00.516Z",
+    "duration": 417190.708,
+    "expected": 66,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  }
+}

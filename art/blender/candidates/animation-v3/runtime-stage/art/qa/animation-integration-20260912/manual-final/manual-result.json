@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "passed": true,
+  "completedAt": "2026-09-12T14:20:25.625Z",
+  "difficulty": "Normal",
+  "winner": "enemy",
+  "elapsedMs": 1161837,
+  "kills": 316,
+  "earnedEpochs": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "realMouseKeyboardOnly": true,
+  "readOnlyGameInspection": true,
+  "simulationSpeedViaUI": [
+    1,
+    4
+  ],
+  "internalClockSkipping": false,
+  "resourcesInjected": false,
+  "clientSnapshotMatchesFinalStage": true,
+  "clientFiles": 108,
+  "commands": 491,
+  "errors": [],
+  "resultState": {
+    "scenes": [
+      "BattleScene",
+      "UIScene"
+    ],
+    "time": 1161837,
+    "gold": 2481,
+    "xp": 1855,
+    "epoch": 4,
+    "enemyEpoch": 4,
+    "wave": 27,
+    "phase": "assault",
+    "hp": 0,
+    "enemyHp": 5480,
+    "paused": false,
+    "over": true,
+    "kills": 316,
+    "speed": 4,
+    "player": [],
+    "enemy": [
+      {
+        "id": "mech",
+        "hp": 3379,
+        "x": 957
+      },
+      {
+        "id": "laser-soldier",
+        "hp": 10,
+        "x": 331
+      },
+      {
+        "id": "laser-soldier",
+        "hp": 1352,
+        "x": 943
+      },
+      {
+        "id": "mech",
+        "hp": 2375,
+        "x": 279
+      },
+      {
+        "id": "super-heavy",
+        "hp": 5632,
+        "x": 1085
+      },
+      {
+        "id": "plasma-trooper",
+        "hp": 22,
+        "x": 347
+      },
+      {
+        "id": "laser-soldier",
+        "hp": 1352,
+        "x": 1126
+      },
+      {
+        "id": "super-heavy",
+        "hp": 5044,
+        "x": 382
+      },
+      {
+        "id": "super-heavy",
+        "hp": 5044,
+        "x": 333
+      },
+      {
+        "id": "laser-soldier",
+        "hp": 964,
+        "x": 355
+      }
+    ],
+    "towers": [
+      {
+        "id": "ion-cannon",
+        "level": 3,
+        "x": 55,
+        "y": 521
+      },
+      {
+        "id": "ion-cannon",
+        "level": 3,
+        "x": 145,
+        "y": 521
+      },
+      {
+        "id": "laser-turret",
+        "level": 3,
+        "x": 235,
+        "y": 521
+      }
+    ],
+    "canEvolve": false,
+    "abilities": [
+      "BEREIT",
+      "BEREIT"
+    ],
+    "feedback": "Ausgang belegt: warte einen Moment.",
+    "result": [
+      "NIEDERLAGE",
+      "Ein Reich fällt. Ein neues wartet.",
+      "19:21 gespielt  ·  316 Gegner besiegt  ·  Zukunft",
+      "↑ / ↓ oder Tab: wählen  ·  Enter: bestätigen",
+      "99.951 Gold verdient   ·   27 Wellen   ·   beste Serie 14",
+      "Noch eine Schlacht",
+      "Zum Hauptmenü",
+      "Tipp: Setze übriges Gold früh für Truppen und Turmausbau ein."
+    ],
+    "fps": 360
+  },
+  "restartPassed": true,
+  "restartState": {
+    "scenes": [
+      "BattleScene",
+      "UIScene"
+    ],
+    "time": 1350,
+    "gold": 198,
+    "xp": 0,
+    "epoch": 0,
+    "enemyEpoch": 0,
+    "wave": 0,
+    "phase": "prepare",
+    "hp": 4200,
+    "enemyHp": 6300,
+    "paused": true,
+    "over": false,
+    "kills": 0,
+    "speed": 1,
+    "player": [
+      {
+        "id": "clubman",
+        "hp": 96,
+        "x": 169
+      }
+    ],
+    "enemy": [],
+    "towers": [
+      {
+        "x": 55,
+        "y": 521
+      },
+      {
+        "x": 145,
+        "y": 521
+      },
+      {
+        "x": 235,
+        "y": 521
+      }
+    ],
+    "canEvolve": false,
+    "abilities": [
+      "BEREIT",
+      "AB RENAISSANCE"
+    ],
+    "feedback": "",
+    "result": [
+      "PAUSIERT",
+      "Eine Pause für deinen Plan.",
+      "Die Schlacht wartet auf dich.",
+      "↑ / ↓ oder Tab: wählen  ·  Enter: bestätigen",
+      "Weiterspielen",
+      "Zum Hauptmenü",
+      "Leertaste oder Escape zum Fortsetzen"
+    ],
+    "fps": 358
+  },
+  "limits": "One genuinely played unseeded Normal match; not a balance win-rate or device-performance benchmark."
+}

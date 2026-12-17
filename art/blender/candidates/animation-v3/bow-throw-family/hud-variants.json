@@ -1,0 +1,26 @@
+[
+  {
+    "texture": "archer",
+    "file": "G:/Repositories/AgeOfMax/art/blender/candidates/animation-v3/bow-throw-family/archer/archer-16.png"
+  },
+  {
+    "texture": "archer-enemy",
+    "file": "G:/Repositories/AgeOfMax/art/blender/candidates/animation-v3/bow-throw-family/archer-enemy/archer-enemy-16.png"
+  },
+  {
+    "texture": "slinger",
+    "file": "G:/Repositories/AgeOfMax/art/blender/candidates/animation-v3/bow-throw-family/slinger/slinger-16.png"
+  },
+  {
+    "texture": "slinger-enemy",
+    "file": "G:/Repositories/AgeOfMax/art/blender/candidates/animation-v3/bow-throw-family/slinger-enemy/slinger-enemy-16.png"
+  },
+  {
+    "texture": "grenadier",
+    "file": "G:/Repositories/AgeOfMax/art/blender/candidates/animation-v3/bow-throw-family/grenadier/grenadier-16.png"
+  },
+  {
+    "texture": "grenadier-enemy",
+    "file": "G:/Repositories/AgeOfMax/art/blender/candidates/animation-v3/bow-throw-family/grenadier-enemy/grenadier-enemy-16.png"
+  }
+]

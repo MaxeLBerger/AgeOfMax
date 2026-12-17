@@ -1,0 +1,49 @@
+{
+  "unit": "archer",
+  "team": "enemy",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-archer-enemy.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-archer-enemy.blend",
+  "sourceSha256": "c37e6cfb5724be06b96b526c22288dc5c7d0c66a9daac1392ae77593c26cfe76",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-archer-enemy.blend",
+  "sha256": "ba7b6e572f6a04a8f0c5a18873d8df78af6d841f107291a6ba7ae708ed2f36c2",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "archer animation rig": "Study archer-enemy / walk / archer animation rig",
+      "Weapon muzzle / runtime socket": "Study archer-enemy / walk / Weapon muzzle / runtime socket",
+      "Nocked arrow": "Study archer-enemy / walk / Nocked arrow",
+      "Arrowhead": "Study archer-enemy / walk / Arrowhead"
+    },
+    "attack": {
+      "archer animation rig": "Study archer-enemy / attack / archer animation rig",
+      "Weapon muzzle / runtime socket": "Study archer-enemy / attack / Weapon muzzle / runtime socket",
+      "Nocked arrow": "Study archer-enemy / attack / Nocked arrow",
+      "Arrowhead": "Study archer-enemy / attack / Arrowhead"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "archer animation rig": "Reaction archer-enemy / hit / archer animation rig",
+      "Nocked arrow": "Reaction archer-enemy / hit / Nocked arrow",
+      "Arrowhead": "Reaction archer-enemy / hit / Arrowhead"
+    },
+    "death": {
+      "archer animation rig": "Reaction archer-enemy / death / archer animation rig",
+      "Nocked arrow": "Reaction archer-enemy / death / Nocked arrow",
+      "Arrowhead": "Reaction archer-enemy / death / Arrowhead"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

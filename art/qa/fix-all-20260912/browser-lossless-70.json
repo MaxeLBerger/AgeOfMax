@@ -1,0 +1,571 @@
+{
+  "passed": false,
+  "scope": "Actual Chrome canvas decoding of every production image against its Blender PNG",
+  "count": 70,
+  "at": "2026-09-12T14:50:08.185Z",
+  "sourceBytes": 24980222,
+  "encodedBytes": 15692992,
+  "savedBytes": 9287230,
+  "checks": [
+    {
+      "png": "units/clubman.png",
+      "webp": "units/clubman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 24395
+    },
+    {
+      "png": "units-enemy/clubman.png",
+      "webp": "units-enemy/clubman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 24305
+    },
+    {
+      "png": "units/spearman.png",
+      "webp": "units/spearman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 27672
+    },
+    {
+      "png": "units-enemy/spearman.png",
+      "webp": "units-enemy/spearman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 27504
+    },
+    {
+      "png": "units/slinger.png",
+      "webp": "units/slinger.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 24705
+    },
+    {
+      "png": "units-enemy/slinger.png",
+      "webp": "units-enemy/slinger.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 24647
+    },
+    {
+      "png": "units/dino-rider.png",
+      "webp": "units/dino-rider.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 44224
+    },
+    {
+      "png": "units-enemy/dino-rider.png",
+      "webp": "units-enemy/dino-rider.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 44186
+    },
+    {
+      "png": "units/swordsman.png",
+      "webp": "units/swordsman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 28016
+    },
+    {
+      "png": "units-enemy/swordsman.png",
+      "webp": "units-enemy/swordsman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 28157
+    },
+    {
+      "png": "units/archer.png",
+      "webp": "units/archer.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 29978
+    },
+    {
+      "png": "units-enemy/archer.png",
+      "webp": "units-enemy/archer.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 30461
+    },
+    {
+      "png": "units/knight.png",
+      "webp": "units/knight.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 42977
+    },
+    {
+      "png": "units-enemy/knight.png",
+      "webp": "units-enemy/knight.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 42894
+    },
+    {
+      "png": "units/ballista.png",
+      "webp": "units/ballista.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 45880
+    },
+    {
+      "png": "units-enemy/ballista.png",
+      "webp": "units-enemy/ballista.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 45758
+    },
+    {
+      "png": "units/musketeer.png",
+      "webp": "units/musketeer.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 32931
+    },
+    {
+      "png": "units-enemy/musketeer.png",
+      "webp": "units-enemy/musketeer.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 32890
+    },
+    {
+      "png": "units/cavalry.png",
+      "webp": "units/cavalry.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 47286
+    },
+    {
+      "png": "units-enemy/cavalry.png",
+      "webp": "units-enemy/cavalry.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 47026
+    },
+    {
+      "png": "units/cannon.png",
+      "webp": "units/cannon.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 23790
+    },
+    {
+      "png": "units-enemy/cannon.png",
+      "webp": "units-enemy/cannon.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 23673
+    },
+    {
+      "png": "units/duelist.png",
+      "webp": "units/duelist.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 33595
+    },
+    {
+      "png": "units-enemy/duelist.png",
+      "webp": "units-enemy/duelist.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 33445
+    },
+    {
+      "png": "units/rifleman.png",
+      "webp": "units/rifleman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 28051
+    },
+    {
+      "png": "units-enemy/rifleman.png",
+      "webp": "units-enemy/rifleman.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 27761
+    },
+    {
+      "png": "units/grenadier.png",
+      "webp": "units/grenadier.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 21770
+    },
+    {
+      "png": "units-enemy/grenadier.png",
+      "webp": "units-enemy/grenadier.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 21703
+    },
+    {
+      "png": "units/tank.png",
+      "webp": "units/tank.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 29139
+    },
+    {
+      "png": "units-enemy/tank.png",
+      "webp": "units-enemy/tank.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 29748
+    },
+    {
+      "png": "units/sniper.png",
+      "webp": "units/sniper.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 34689
+    },
+    {
+      "png": "units-enemy/sniper.png",
+      "webp": "units-enemy/sniper.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 34760
+    },
+    {
+      "png": "units/laser-soldier.png",
+      "webp": "units/laser-soldier.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 24278
+    },
+    {
+      "png": "units-enemy/laser-soldier.png",
+      "webp": "units-enemy/laser-soldier.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 24004
+    },
+    {
+      "png": "units/mech.png",
+      "webp": "units/mech.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 25704
+    },
+    {
+      "png": "units-enemy/mech.png",
+      "webp": "units-enemy/mech.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 25711
+    },
+    {
+      "png": "units/plasma-trooper.png",
+      "webp": "units/plasma-trooper.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 24573
+    },
+    {
+      "png": "units-enemy/plasma-trooper.png",
+      "webp": "units-enemy/plasma-trooper.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 24576
+    },
+    {
+      "png": "units/super-heavy.png",
+      "webp": "units/super-heavy.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 30579
+    },
+    {
+      "png": "units-enemy/super-heavy.png",
+      "webp": "units-enemy/super-heavy.webp",
+      "width": 4096,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 30594
+    },
+    {
+      "png": "backgrounds/stone.png",
+      "webp": "backgrounds/stone.webp",
+      "width": 1600,
+      "height": 900,
+      "sameDimensions": true,
+      "differingChannels": 0
+    },
+    {
+      "png": "bases/stone.png",
+      "webp": "bases/stone.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "differingChannels": 5742
+    },
+    {
+      "png": "bases-enemy/stone.png",
+      "webp": "bases-enemy/stone.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "differingChannels": 5781
+    },
+    {
+      "png": "towers/stone-1.png",
+      "webp": "towers/stone-1.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 2338
+    },
+    {
+      "png": "towers/stone-2.png",
+      "webp": "towers/stone-2.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 2233
+    },
+    {
+      "png": "towers/stone-3.png",
+      "webp": "towers/stone-3.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 3932
+    },
+    {
+      "png": "backgrounds/castle.png",
+      "webp": "backgrounds/castle.webp",
+      "width": 1600,
+      "height": 900,
+      "sameDimensions": true,
+      "differingChannels": 0
+    },
+    {
+      "png": "bases/castle.png",
+      "webp": "bases/castle.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "differingChannels": 4172
+    },
+    {
+      "png": "bases-enemy/castle.png",
+      "webp": "bases-enemy/castle.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "differingChannels": 4219
+    },
+    {
+      "png": "towers/castle-1.png",
+      "webp": "towers/castle-1.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 2223
+    },
+    {
+      "png": "towers/castle-2.png",
+      "webp": "towers/castle-2.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 2076
+    },
+    {
+      "png": "towers/castle-3.png",
+      "webp": "towers/castle-3.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 3121
+    },
+    {
+      "png": "backgrounds/renaissance.png",
+      "webp": "backgrounds/renaissance.webp",
+      "width": 1600,
+      "height": 900,
+      "sameDimensions": true,
+      "differingChannels": 0
+    },
+    {
+      "png": "bases/renaissance.png",
+      "webp": "bases/renaissance.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "differingChannels": 4124
+    },
+    {
+      "png": "bases-enemy/renaissance.png",
+      "webp": "bases-enemy/renaissance.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "differingChannels": 4057
+    },
+    {
+      "png": "towers/renaissance-1.png",
+      "webp": "towers/renaissance-1.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 1351
+    },
+    {
+      "png": "towers/renaissance-2.png",
+      "webp": "towers/renaissance-2.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 2044
+    },
+    {
+      "png": "towers/renaissance-3.png",
+      "webp": "towers/renaissance-3.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 1726
+    },
+    {
+      "png": "backgrounds/modern.png",
+      "webp": "backgrounds/modern.webp",
+      "width": 1600,
+      "height": 900,
+      "sameDimensions": true,
+      "differingChannels": 0
+    },
+    {
+      "png": "bases/modern.png",
+      "webp": "bases/modern.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "differingChannels": 5265
+    },
+    {
+      "png": "bases-enemy/modern.png",
+      "webp": "bases-enemy/modern.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "differingChannels": 5364
+    },
+    {
+      "png": "towers/modern-1.png",
+      "webp": "towers/modern-1.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 1479
+    },
+    {
+      "png": "towers/modern-2.png",
+      "webp": "towers/modern-2.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 1493
+    },
+    {
+      "png": "towers/modern-3.png",
+      "webp": "towers/modern-3.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 1517
+    },
+    {
+      "png": "backgrounds/future.png",
+      "webp": "backgrounds/future.webp",
+      "width": 1600,
+      "height": 900,
+      "sameDimensions": true,
+      "differingChannels": 0
+    },
+    {
+      "png": "bases/future.png",
+      "webp": "bases/future.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "differingChannels": 4509
+    },
+    {
+      "png": "bases-enemy/future.png",
+      "webp": "bases-enemy/future.webp",
+      "width": 512,
+      "height": 512,
+      "sameDimensions": true,
+      "differingChannels": 4438
+    },
+    {
+      "png": "towers/future-1.png",
+      "webp": "towers/future-1.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 1448
+    },
+    {
+      "png": "towers/future-2.png",
+      "webp": "towers/future-2.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 1600
+    },
+    {
+      "png": "towers/future-3.png",
+      "webp": "towers/future-3.webp",
+      "width": 256,
+      "height": 256,
+      "sameDimensions": true,
+      "differingChannels": 1594
+    }
+  ]
+}

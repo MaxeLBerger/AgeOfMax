@@ -1,5 +1,5 @@
 import Phaser from 'phaser';
-import { consumeKeyboardEvent } from './keyboard';
+import { MenuAccessView } from './MenuAccessView';
 
 export const UI = {
   ink: 0x0b1218, panel: 0x121f28, panelHover: 0x20343d, line: 0x425057,
@@ -54,6 +54,11 @@ export function saveGameSettings(scene: Phaser.Scene, settings: GameSettings): b
   catch { return false; }
 }
 
+/** German number format for the one-decimal timings shown in tooltips and tower menus. */
+export function formatSeconds(value: number): string {
+  return value.toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+}
+
 export function uiText(scene: Phaser.Scene, x: number, y: number, text: string, size = 18,
   color: string = UI.text, width?: number): Phaser.GameObjects.Text {
   return scene.add.text(x, y, text, {
@@ -106,6 +111,7 @@ export function menuBackdrop(scene: Phaser.Scene, cinematic = false): void {
 }
 
 export function menuHeader(scene: Phaser.Scene, eyebrow: string, title: string, description: string): void {
+  scene.data.set('menuAccessTitle', title);
   uiText(scene, 80, 53, eyebrow, 13, UI.goldText).setLetterSpacing(3);
   displayText(scene, 78, 83, title, 46);
   uiText(scene, 80, 146, description, 18, UI.muted);
@@ -116,6 +122,9 @@ export interface MenuButton {
   label: Phaser.GameObjects.Text;
   focus: (active: boolean) => void;
   activate: () => void;
+  accessLabel?: string;
+  accessDescription?: string;
+  accessPressed?: () => boolean;
 }
 
 export function menuButton(scene: Phaser.Scene, x: number, y: number, width: number, height: number,
@@ -137,23 +146,5 @@ export function menuButton(scene: Phaser.Scene, x: number, y: number, width: num
 
 /** Menus accept mouse, touch, Tab / arrow navigation and Enter. */
 export function menuKeyboard(scene: Phaser.Scene, getButtons: () => MenuButton[], escape?: () => void): void {
-  let index = -1;
-  const handler = (event: KeyboardEvent) => {
-    if (!consumeKeyboardEvent(event)) return;
-    const buttons = getButtons().filter(button => button.area.active && button.area.input?.enabled);
-    if (event.key === 'Escape') { escape?.(); return; }
-    if (!buttons.length) return;
-    if (['Tab', 'ArrowDown', 'ArrowUp', 'ArrowLeft', 'ArrowRight'].includes(event.key)) {
-      event.preventDefault();
-      buttons.forEach(button => button.focus(false));
-      const direction = event.key === 'ArrowUp' || event.key === 'ArrowLeft' || event.shiftKey ? -1 : 1;
-      index = index < 0 ? (direction > 0 ? 0 : buttons.length - 1) : Phaser.Math.Wrap(index + direction, 0, buttons.length);
-      buttons[index].focus(true);
-    } else if (event.key === 'Enter' || event.key === ' ') {
-      event.preventDefault();
-      buttons[index >= 0 && index < buttons.length ? index : 0].activate();
-    }
-  };
-  scene.input.keyboard?.on('keydown', handler);
-  scene.events.once(Phaser.Scenes.Events.SHUTDOWN, () => scene.input.keyboard?.off('keydown', handler));
+  new MenuAccessView(scene, getButtons, escape);
 }

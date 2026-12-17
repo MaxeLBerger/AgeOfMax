@@ -1,4 +1,4 @@
-"""Pack and compare staged ranged animation renders; never publish game assets."""
+"""Pack and compare staged bow and throw renders; never publish game assets."""
 import argparse,hashlib,json,shutil,subprocess
 from pathlib import Path
 from PIL import Image,ImageDraw

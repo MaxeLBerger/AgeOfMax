@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "src/**/*.ts",
+    "e2e/**/*.ts",
+    "playwright.animation.config.ts",
+    "vite.animation-qa.config.ts"
+  ],
+  "exclude": [
+    "src/__tests__/**/*"
+  ]
+}

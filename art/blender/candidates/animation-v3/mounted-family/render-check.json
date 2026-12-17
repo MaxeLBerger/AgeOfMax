@@ -1,0 +1,776 @@
+{
+  "knight": {
+    "passed": true,
+    "source_sha256": "274513d89ec13a9dd64639e2068f5c58aa3d3d11ec02602428135199503aae73",
+    "sheet_sha256": "bab6ec2bde4edffd7aab1ed8e126da9a3f2cc62f4eff18634812e174af13ccfa",
+    "closure_render_difference": {
+      "walk": {
+        "mean_absolute_rgba_on_alpha": 0.00011892303301303396,
+        "max_channel_difference": 1,
+        "changed_alpha_pixels": 0
+      },
+      "attack": {
+        "mean_absolute_rgba_on_alpha": 9.513842641042717e-05,
+        "max_channel_difference": 1,
+        "changed_alpha_pixels": 0
+      }
+    },
+    "frames": 16,
+    "unique_walk_frames": 8,
+    "unique_attack_frames": 8,
+    "sheet": [
+      4096,
+      256
+    ],
+    "bounds": [
+      [
+        52,
+        87,
+        211,
+        240
+      ],
+      [
+        51,
+        87,
+        210,
+        239
+      ],
+      [
+        51,
+        88,
+        211,
+        233
+      ],
+      [
+        51,
+        87,
+        211,
+        233
+      ],
+      [
+        52,
+        87,
+        211,
+        240
+      ],
+      [
+        52,
+        87,
+        212,
+        240
+      ],
+      [
+        52,
+        88,
+        211,
+        240
+      ],
+      [
+        52,
+        87,
+        211,
+        240
+      ],
+      [
+        52,
+        87,
+        211,
+        240
+      ],
+      [
+        52,
+        87,
+        214,
+        240
+      ],
+      [
+        52,
+        87,
+        215,
+        240
+      ],
+      [
+        53,
+        88,
+        223,
+        240
+      ],
+      [
+        53,
+        88,
+        236,
+        240
+      ],
+      [
+        53,
+        88,
+        231,
+        240
+      ],
+      [
+        52,
+        87,
+        223,
+        240
+      ],
+      [
+        52,
+        87,
+        216,
+        240
+      ]
+    ],
+    "contact_index": 12,
+    "contact_ms": 160,
+    "walk_ms": 520,
+    "attack_ms": 320,
+    "webm_fps": 200,
+    "webm_duration_ms": 2520,
+    "production_unchanged": true
+  },
+  "knight-enemy": {
+    "passed": true,
+    "source_sha256": "c487bffe4de01f350489922c83e1044d085cc94bcdea1d13bdfa3750dd5fa3d4",
+    "sheet_sha256": "ce5ccfa5a48acdc0083eb3fc49c5bbf09f26975e46a2203f6b2cc10d22446cc5",
+    "closure_render_difference": {
+      "walk": {
+        "mean_absolute_rgba_on_alpha": 2.3784606602606793e-05,
+        "max_channel_difference": 1,
+        "changed_alpha_pixels": 0
+      },
+      "attack": {
+        "mean_absolute_rgba_on_alpha": 2.3784606602606793e-05,
+        "max_channel_difference": 1,
+        "changed_alpha_pixels": 0
+      }
+    },
+    "frames": 16,
+    "unique_walk_frames": 8,
+    "unique_attack_frames": 8,
+    "sheet": [
+      4096,
+      256
+    ],
+    "bounds": [
+      [
+        52,
+        87,
+        211,
+        240
+      ],
+      [
+        51,
+        87,
+        210,
+        239
+      ],
+      [
+        51,
+        88,
+        211,
+        233
+      ],
+      [
+        51,
+        87,
+        211,
+        233
+      ],
+      [
+        52,
+        87,
+        211,
+        240
+      ],
+      [
+        52,
+        87,
+        212,
+        240
+      ],
+      [
+        52,
+        88,
+        211,
+        240
+      ],
+      [
+        52,
+        87,
+        211,
+        240
+      ],
+      [
+        52,
+        87,
+        211,
+        240
+      ],
+      [
+        52,
+        87,
+        214,
+        240
+      ],
+      [
+        52,
+        87,
+        215,
+        240
+      ],
+      [
+        53,
+        88,
+        223,
+        240
+      ],
+      [
+        53,
+        88,
+        236,
+        240
+      ],
+      [
+        53,
+        88,
+        231,
+        240
+      ],
+      [
+        52,
+        87,
+        223,
+        240
+      ],
+      [
+        52,
+        87,
+        216,
+        240
+      ]
+    ],
+    "contact_index": 12,
+    "contact_ms": 160,
+    "walk_ms": 520,
+    "attack_ms": 320,
+    "webm_fps": 200,
+    "webm_duration_ms": 2520,
+    "production_unchanged": true
+  },
+  "cavalry": {
+    "passed": true,
+    "source_sha256": "0a22ce6fe6de816b72127f8c74b3b83ab3e8bd39794b838b2b0b906dc20c87cb",
+    "sheet_sha256": "1e81890bf88250f923e1d61f2aa5c6ee59d9ee693dfff6d9f34e022189b0b602",
+    "closure_render_difference": {
+      "walk": {
+        "mean_absolute_rgba_on_alpha": 7.14013709063214e-05,
+        "max_channel_difference": 1,
+        "changed_alpha_pixels": 0
+      },
+      "attack": {
+        "mean_absolute_rgba_on_alpha": 9.52018278750952e-05,
+        "max_channel_difference": 1,
+        "changed_alpha_pixels": 0
+      }
+    },
+    "frames": 16,
+    "unique_walk_frames": 8,
+    "unique_attack_frames": 8,
+    "sheet": [
+      4096,
+      256
+    ],
+    "bounds": [
+      [
+        52,
+        79,
+        211,
+        240
+      ],
+      [
+        51,
+        80,
+        210,
+        239
+      ],
+      [
+        51,
+        81,
+        211,
+        233
+      ],
+      [
+        51,
+        80,
+        211,
+        233
+      ],
+      [
+        52,
+        79,
+        211,
+        240
+      ],
+      [
+        52,
+        80,
+        212,
+        240
+      ],
+      [
+        52,
+        81,
+        211,
+        240
+      ],
+      [
+        52,
+        80,
+        211,
+        240
+      ],
+      [
+        52,
+        79,
+        211,
+        240
+      ],
+      [
+        52,
+        80,
+        214,
+        240
+      ],
+      [
+        52,
+        80,
+        215,
+        240
+      ],
+      [
+        53,
+        81,
+        223,
+        240
+      ],
+      [
+        53,
+        81,
+        237,
+        240
+      ],
+      [
+        53,
+        81,
+        231,
+        240
+      ],
+      [
+        52,
+        80,
+        223,
+        240
+      ],
+      [
+        52,
+        80,
+        216,
+        240
+      ]
+    ],
+    "contact_index": 12,
+    "contact_ms": 160,
+    "walk_ms": 520,
+    "attack_ms": 320,
+    "webm_fps": 200,
+    "webm_duration_ms": 2520,
+    "production_unchanged": true
+  },
+  "cavalry-enemy": {
+    "passed": true,
+    "source_sha256": "0de6e55e7579be5614b7f2400b6096f4676059848a778630fc485bf43ffd4d59",
+    "sheet_sha256": "69c21532bed5ed261343855247d6b3574db6c2629d30d41ffba237ff61bea1d1",
+    "closure_render_difference": {
+      "walk": {
+        "mean_absolute_rgba_on_alpha": 4.76009139375476e-05,
+        "max_channel_difference": 1,
+        "changed_alpha_pixels": 0
+      },
+      "attack": {
+        "mean_absolute_rgba_on_alpha": 9.52018278750952e-05,
+        "max_channel_difference": 1,
+        "changed_alpha_pixels": 0
+      }
+    },
+    "frames": 16,
+    "unique_walk_frames": 8,
+    "unique_attack_frames": 8,
+    "sheet": [
+      4096,
+      256
+    ],
+    "bounds": [
+      [
+        52,
+        79,
+        211,
+        240
+      ],
+      [
+        51,
+        80,
+        210,
+        239
+      ],
+      [
+        51,
+        81,
+        211,
+        233
+      ],
+      [
+        51,
+        80,
+        211,
+        233
+      ],
+      [
+        52,
+        79,
+        211,
+        240
+      ],
+      [
+        52,
+        80,
+        212,
+        240
+      ],
+      [
+        52,
+        81,
+        211,
+        240
+      ],
+      [
+        52,
+        80,
+        211,
+        240
+      ],
+      [
+        52,
+        79,
+        211,
+        240
+      ],
+      [
+        52,
+        80,
+        214,
+        240
+      ],
+      [
+        52,
+        80,
+        215,
+        240
+      ],
+      [
+        53,
+        81,
+        223,
+        240
+      ],
+      [
+        53,
+        81,
+        237,
+        240
+      ],
+      [
+        53,
+        81,
+        231,
+        240
+      ],
+      [
+        52,
+        80,
+        223,
+        240
+      ],
+      [
+        52,
+        80,
+        216,
+        240
+      ]
+    ],
+    "contact_index": 12,
+    "contact_ms": 160,
+    "walk_ms": 520,
+    "attack_ms": 320,
+    "webm_fps": 200,
+    "webm_duration_ms": 2520,
+    "production_unchanged": true
+  },
+  "dino-rider": {
+    "passed": true,
+    "source_sha256": "59df9e21951112dae3db874aae655b0a75691685d4c7bc9c672d854a994c5ea0",
+    "sheet_sha256": "090ae756bd4b5f13ea6648712b506866813388d8047fbfffe56837f756488a9a",
+    "closure_render_difference": {
+      "walk": {
+        "mean_absolute_rgba_on_alpha": 0.0001266592359914885,
+        "max_channel_difference": 1,
+        "changed_alpha_pixels": 0
+      },
+      "attack": {
+        "mean_absolute_rgba_on_alpha": 0.0001266592359914885,
+        "max_channel_difference": 1,
+        "changed_alpha_pixels": 0
+      }
+    },
+    "frames": 16,
+    "unique_walk_frames": 8,
+    "unique_attack_frames": 8,
+    "sheet": [
+      4096,
+      256
+    ],
+    "bounds": [
+      [
+        24,
+        40,
+        209,
+        235
+      ],
+      [
+        24,
+        41,
+        209,
+        235
+      ],
+      [
+        23,
+        42,
+        209,
+        234
+      ],
+      [
+        24,
+        41,
+        209,
+        234
+      ],
+      [
+        24,
+        40,
+        209,
+        235
+      ],
+      [
+        25,
+        41,
+        209,
+        234
+      ],
+      [
+        25,
+        43,
+        209,
+        226
+      ],
+      [
+        25,
+        42,
+        209,
+        227
+      ],
+      [
+        24,
+        40,
+        209,
+        235
+      ],
+      [
+        24,
+        17,
+        209,
+        235
+      ],
+      [
+        25,
+        16,
+        210,
+        235
+      ],
+      [
+        25,
+        32,
+        210,
+        235
+      ],
+      [
+        26,
+        93,
+        241,
+        235
+      ],
+      [
+        25,
+        92,
+        231,
+        235
+      ],
+      [
+        25,
+        92,
+        232,
+        235
+      ],
+      [
+        24,
+        76,
+        209,
+        235
+      ]
+    ],
+    "contact_index": 12,
+    "contact_ms": 160,
+    "walk_ms": 520,
+    "attack_ms": 320,
+    "webm_fps": 200,
+    "webm_duration_ms": 2520,
+    "production_unchanged": true
+  },
+  "dino-rider-enemy": {
+    "passed": true,
+    "source_sha256": "1388b8dbf12a4ad99e1729115ffd74ba4e8a08f11c467bb259b91322573f10aa",
+    "sheet_sha256": "3cddffb97063aa59f9d07fff3ca44f39766689a1029a01a3fec3a0fb0039d420",
+    "closure_render_difference": {
+      "walk": {
+        "mean_absolute_rgba_on_alpha": 0.0001013273887931908,
+        "max_channel_difference": 1,
+        "changed_alpha_pixels": 0
+      },
+      "attack": {
+        "mean_absolute_rgba_on_alpha": 0.0001013273887931908,
+        "max_channel_difference": 1,
+        "changed_alpha_pixels": 0
+      }
+    },
+    "frames": 16,
+    "unique_walk_frames": 8,
+    "unique_attack_frames": 8,
+    "sheet": [
+      4096,
+      256
+    ],
+    "bounds": [
+      [
+        24,
+        40,
+        209,
+        235
+      ],
+      [
+        24,
+        41,
+        209,
+        235
+      ],
+      [
+        23,
+        42,
+        209,
+        234
+      ],
+      [
+        24,
+        41,
+        209,
+        234
+      ],
+      [
+        24,
+        40,
+        209,
+        235
+      ],
+      [
+        25,
+        41,
+        209,
+        234
+      ],
+      [
+        25,
+        43,
+        209,
+        226
+      ],
+      [
+        25,
+        42,
+        209,
+        227
+      ],
+      [
+        24,
+        40,
+        209,
+        235
+      ],
+      [
+        24,
+        17,
+        209,
+        235
+      ],
+      [
+        25,
+        16,
+        210,
+        235
+      ],
+      [
+        25,
+        32,
+        210,
+        235
+      ],
+      [
+        26,
+        93,
+        241,
+        235
+      ],
+      [
+        25,
+        92,
+        231,
+        235
+      ],
+      [
+        25,
+        92,
+        232,
+        235
+      ],
+      [
+        24,
+        76,
+        209,
+        235
+      ]
+    ],
+    "contact_index": 12,
+    "contact_ms": 160,
+    "walk_ms": 520,
+    "attack_ms": 320,
+    "webm_fps": 200,
+    "webm_duration_ms": 2520,
+    "production_unchanged": true
+  }
+}

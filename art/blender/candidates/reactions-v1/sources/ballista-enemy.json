@@ -1,0 +1,111 @@
+{
+  "unit": "ballista",
+  "team": "enemy",
+  "source": "G:\\Repositories\\AgeOfMax\\art\\blender\\unit-ballista-enemy.blend",
+  "baseline": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\baseline\\unit-ballista-enemy.blend",
+  "sourceSha256": "503c2160f7b43f954f08dc099ea842e87ba6bc0a215a6e29f3997588fb5643f2",
+  "file": "G:\\Repositories\\AgeOfMax\\art\\blender\\candidates\\reactions-v1\\sources\\unit-ballista-enemy.blend",
+  "sha256": "70123846688416d8d2ab90ee5c39d31cfe20b19afc3a9afe8869ce88d60fec10",
+  "geometryPreserved": true,
+  "cameraPreserved": true,
+  "originalActionsRetained": {
+    "walk": {
+      "Ballista bowstring": "Machine family2 / ballista-enemy / walk / Ballista bowstring",
+      "Ballista quarrel": "Machine family2 / ballista-enemy / walk / Ballista quarrel",
+      "Ballista sliding stock": "Machine family2 / ballista-enemy / walk / Ballista sliding stoc",
+      "Ballista support": "Machine family2 / ballista-enemy / walk / Ballista support",
+      "Ballista support.001": "Machine family2 / ballista-enemy / walk / Ballista support.001",
+      "Ballista wagon bed": "Machine family2 / ballista-enemy / walk / Ballista wagon bed",
+      "Ballista wheel": "Machine family2 / ballista-enemy / walk / Ballista wheel",
+      "Ballista wheel.001": "Machine family2 / ballista-enemy / walk / Ballista wheel.001",
+      "Ballista wheel.002": "Machine family2 / ballista-enemy / walk / Ballista wheel.002",
+      "Ballista wheel.003": "Machine family2 / ballista-enemy / walk / Ballista wheel.003",
+      "Composite ballista bow": "Machine family2 / ballista-enemy / walk / Composite ballista bo",
+      "Iron quarrel head": "Machine family2 / ballista-enemy / walk / Iron quarrel head",
+      "Mechanical motion rig": "Machine family2 / ballista-enemy / walk / Mechanical motion rig",
+      "Siege faction pennant": "Machine family2 / ballista-enemy / walk / Siege faction pennant",
+      "Siege pennant brass mast": "Machine family2 / ballista-enemy / walk / Siege pennant brass m",
+      "Weapon muzzle / runtime socket": "Machine family2 / ballista-enemy / walk / Weapon muzzle / runti",
+      "Wheel iron tyre": "Machine family2 / ballista-enemy / walk / Wheel iron tyre",
+      "Wheel iron tyre.001": "Machine family2 / ballista-enemy / walk / Wheel iron tyre.001",
+      "Wheel iron tyre.002": "Machine family2 / ballista-enemy / walk / Wheel iron tyre.002",
+      "Wheel iron tyre.003": "Machine family2 / ballista-enemy / walk / Wheel iron tyre.003"
+    },
+    "attack": {
+      "Ballista bowstring": "Machine family2 / ballista-enemy / attack / Ballista bowstring",
+      "Ballista quarrel": "Machine family2 / ballista-enemy / attack / Ballista quarrel",
+      "Ballista sliding stock": "Machine family2 / ballista-enemy / attack / Ballista sliding st",
+      "Ballista support": "Machine family2 / ballista-enemy / attack / Ballista support",
+      "Ballista support.001": "Machine family2 / ballista-enemy / attack / Ballista support.00",
+      "Ballista wagon bed": "Machine family2 / ballista-enemy / attack / Ballista wagon bed",
+      "Ballista wheel": "Machine family2 / ballista-enemy / attack / Ballista wheel",
+      "Ballista wheel.001": "Machine family2 / ballista-enemy / attack / Ballista wheel.001",
+      "Ballista wheel.002": "Machine family2 / ballista-enemy / attack / Ballista wheel.002",
+      "Ballista wheel.003": "Machine family2 / ballista-enemy / attack / Ballista wheel.003",
+      "Composite ballista bow": "Machine family2 / ballista-enemy / attack / Composite ballista ",
+      "Iron quarrel head": "Machine family2 / ballista-enemy / attack / Iron quarrel head",
+      "Mechanical motion rig": "Machine family2 / ballista-enemy / attack / Mechanical motion r",
+      "Siege faction pennant": "Machine family2 / ballista-enemy / attack / Siege faction penna",
+      "Siege pennant brass mast": "Machine family2 / ballista-enemy / attack / Siege pennant brass",
+      "Weapon muzzle / runtime socket": "Machine family2 / ballista-enemy / attack / Weapon muzzle / run",
+      "Wheel iron tyre": "Machine family2 / ballista-enemy / attack / Wheel iron tyre",
+      "Wheel iron tyre.001": "Machine family2 / ballista-enemy / attack / Wheel iron tyre.001",
+      "Wheel iron tyre.002": "Machine family2 / ballista-enemy / attack / Wheel iron tyre.002",
+      "Wheel iron tyre.003": "Machine family2 / ballista-enemy / attack / Wheel iron tyre.003"
+    }
+  },
+  "reactionActions": {
+    "hit": {
+      "Ballista bowstring": "Reaction ballista-enemy / hit / Ballista bowstring",
+      "Ballista quarrel": "Reaction ballista-enemy / hit / Ballista quarrel",
+      "Ballista sliding stock": "Reaction ballista-enemy / hit / Ballista sliding stock",
+      "Ballista support": "Reaction ballista-enemy / hit / Ballista support",
+      "Ballista support.001": "Reaction ballista-enemy / hit / Ballista support.001",
+      "Ballista wagon bed": "Reaction ballista-enemy / hit / Ballista wagon bed",
+      "Ballista wheel": "Reaction ballista-enemy / hit / Ballista wheel",
+      "Ballista wheel.001": "Reaction ballista-enemy / hit / Ballista wheel.001",
+      "Ballista wheel.002": "Reaction ballista-enemy / hit / Ballista wheel.002",
+      "Ballista wheel.003": "Reaction ballista-enemy / hit / Ballista wheel.003",
+      "Composite ballista bow": "Reaction ballista-enemy / hit / Composite ballista bow",
+      "Iron quarrel head": "Reaction ballista-enemy / hit / Iron quarrel head",
+      "Siege faction pennant": "Reaction ballista-enemy / hit / Siege faction pennant",
+      "Siege pennant brass mast": "Reaction ballista-enemy / hit / Siege pennant brass mast",
+      "Wheel iron tyre": "Reaction ballista-enemy / hit / Wheel iron tyre",
+      "Wheel iron tyre.001": "Reaction ballista-enemy / hit / Wheel iron tyre.001",
+      "Wheel iron tyre.002": "Reaction ballista-enemy / hit / Wheel iron tyre.002",
+      "Wheel iron tyre.003": "Reaction ballista-enemy / hit / Wheel iron tyre.003"
+    },
+    "death": {
+      "Ballista bowstring": "Reaction ballista-enemy / death / Ballista bowstring",
+      "Ballista quarrel": "Reaction ballista-enemy / death / Ballista quarrel",
+      "Ballista sliding stock": "Reaction ballista-enemy / death / Ballista sliding stock",
+      "Ballista support": "Reaction ballista-enemy / death / Ballista support",
+      "Ballista support.001": "Reaction ballista-enemy / death / Ballista support.001",
+      "Ballista wagon bed": "Reaction ballista-enemy / death / Ballista wagon bed",
+      "Ballista wheel": "Reaction ballista-enemy / death / Ballista wheel",
+      "Ballista wheel.001": "Reaction ballista-enemy / death / Ballista wheel.001",
+      "Ballista wheel.002": "Reaction ballista-enemy / death / Ballista wheel.002",
+      "Ballista wheel.003": "Reaction ballista-enemy / death / Ballista wheel.003",
+      "Composite ballista bow": "Reaction ballista-enemy / death / Composite ballista bow",
+      "Iron quarrel head": "Reaction ballista-enemy / death / Iron quarrel head",
+      "Siege faction pennant": "Reaction ballista-enemy / death / Siege faction pennant",
+      "Siege pennant brass mast": "Reaction ballista-enemy / death / Siege pennant brass mast",
+      "Wheel iron tyre": "Reaction ballista-enemy / death / Wheel iron tyre",
+      "Wheel iron tyre.001": "Reaction ballista-enemy / death / Wheel iron tyre.001",
+      "Wheel iron tyre.002": "Reaction ballista-enemy / death / Wheel iron tyre.002",
+      "Wheel iron tyre.003": "Reaction ballista-enemy / death / Wheel iron tyre.003"
+    }
+  },
+  "motion": {
+    "hit": {
+      "sampledPoses": 65,
+      "exportSamples": 4
+    },
+    "death": {
+      "sampledPoses": 65,
+      "exportSamples": 8
+    }
+  },
+  "mechanism": "separate articulated torso/head/limb or suspension/turret/barrel controls",
+  "sourceUnchanged": true
+}

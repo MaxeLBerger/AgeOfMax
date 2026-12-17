@@ -9,6 +9,7 @@ export class MusicManager {
   private step = 0;
   private epoch = 0;
   private volume = 0.35;
+  private paused = false;
   private listener: (settings: { musicVolume?: number }) => void;
 
   constructor(scene: Phaser.Scene) {
@@ -26,7 +27,7 @@ export class MusicManager {
     this.timer = setInterval(() => this.tick(), 440);
   }
   private tick(): void {
-    const context = this.engine.getContext(); if (!context || context.state !== 'running' || !this.bus) return;
+    const context = this.engine.getContext(); if (!context || context.state !== 'running' || !this.bus || this.volume <= 0 || this.paused) return;
     const bus = this.bus, step = this.step++ % 64;
     const roots = [98, 87.307, 130.813, 110];
     const root = roots[Math.floor(step / 16)], melody = [0, 7, 12, 14, 7, 3, 10, 7, 0, 3, 7, 14, 12, 7, 3, 0];
@@ -47,6 +48,18 @@ export class MusicManager {
     if (this.epoch >= 2 && step % 4 === 2) this.engine.hiss(bus, 0.13, 0.045, 2400);
     if (this.epoch >= 4 && step % 2 === 1) this.engine.hiss(bus, 0.045, 0.025, 5000);
   }
-  setVolume(value: number): void { this.volume = Phaser.Math.Clamp(value, 0, 1); if (this.bus) this.bus.gain.value = this.volume; }
-  stop(): void { if (this.timer) clearInterval(this.timer); this.timer = undefined; this.bus?.disconnect(); this.bus = undefined; }
+  setVolume(value: number): void {
+    this.volume = Phaser.Math.Clamp(Number.isFinite(value) ? value : 0, 0, 1);
+    if (this.bus) { this.engine.setVolume(this.bus, this.volume); if (this.volume === 0) this.engine.stopBus(this.bus); }
+  }
+  setPaused(paused: boolean): void {
+    this.paused = paused;
+    if (paused && this.bus) this.engine.stopBus(this.bus);
+  }
+  stop(): void {
+    if (this.timer) clearInterval(this.timer);
+    this.timer = undefined;
+    if (this.bus) this.engine.releaseBus(this.bus);
+    this.bus = undefined;
+  }
 }
