@@ -27,9 +27,9 @@ export interface DifficultyProfile {
 
 // Tuned with complete bot matches of novice to expert player archetypes; see docs/QA_REBUILD.md.
 export const DIFFICULTY: Record<Difficulty, DifficultyProfile> = {
-  easy: { startingGold: 300, income: 1, bounty: 0.42, enemyStats: 0.92, waveSizeOffset: -1, enemyEpochMs: 155000, enemyFortress: 1.5, enemyGun: 0.75, lateSurge: 0.08 },
-  medium: { startingGold: 240, income: 1, bounty: 0.38, enemyStats: 1.1, waveSizeOffset: 0, enemyEpochMs: 145000, enemyFortress: 1.5, enemyGun: 1, lateSurge: 0.12 },
-  hard: { startingGold: 150, income: 1, bounty: 0.33, enemyStats: 1.15, waveSizeOffset: 2, enemyEpochMs: 125000, enemyFortress: 1.5, enemyGun: 1.25, lateSurge: 0.12 },
+  easy: { startingGold: 300, income: 1, bounty: 0.42, enemyStats: 0.92, waveSizeOffset: -1, enemyEpochMs: 155000, enemyFortress: 2, enemyGun: 0.75, lateSurge: 0.08 },
+  medium: { startingGold: 240, income: 1, bounty: 0.38, enemyStats: 1.1, waveSizeOffset: 0, enemyEpochMs: 145000, enemyFortress: 2, enemyGun: 1, lateSurge: 0.12 },
+  hard: { startingGold: 150, income: 1, bounty: 0.33, enemyStats: 1.15, waveSizeOffset: 2, enemyEpochMs: 125000, enemyFortress: 2, enemyGun: 1.25, lateSurge: 0.12 },
 };
 
 /** Announced waves grow by one troop every second wave until the cap. */

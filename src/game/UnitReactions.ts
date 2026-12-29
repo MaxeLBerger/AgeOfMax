@@ -2,7 +2,7 @@ import Phaser from 'phaser';
 import { REACTION_LAYOUT, reactionFrameAt, reactionTexture } from './unitReactionLayout';
 
 interface Hit { uid: number; startedAt: number; }
-interface Corpse { sprite: Phaser.GameObjects.Sprite; startedAt: number; reduced: boolean; }
+interface Corpse { sprite: Phaser.GameObjects.Sprite; startedAt: number; reduced: boolean; x: number; push: number; }
 const MAX_CORPSES = 28;
 const HOLD_MS = 520;
 const FADE_MS = 320;
@@ -50,7 +50,7 @@ export class UnitReactions {
     const sprite = this.scene.add.sprite(unit.x, unit.y, key, reduced ? 11 : 4)
       .setOrigin(...REACTION_LAYOUT.anchor).setScale(unit.scaleX, unit.scaleY)
       .setFlipX(unit.flipX).setDepth(unit.depth - 0.5);
-    this.corpses.push({ sprite, startedAt: now, reduced });
+    this.corpses.push({ sprite, startedAt: now, reduced, x: unit.x, push: reduced ? 0 : unit.flipX ? 22 : -22 });
   }
 
   update(now: number): void {
@@ -62,6 +62,9 @@ export class UnitReactions {
         corpse.sprite.destroy(); this.corpses.splice(i, 1);
       } else {
         corpse.sprite.setFrame(corpse.reduced ? 11 : reactionFrameAt('death', elapsed) ?? 11);
+        // Thrown back while falling, then at rest.
+        const slide = Math.min(1, elapsed / 260);
+        corpse.sprite.x = corpse.x + corpse.push * (1 - (1 - slide) ** 2);
         corpse.sprite.setAlpha(1 - Math.max(0, elapsed - duration - hold) / FADE_MS);
       }
     }

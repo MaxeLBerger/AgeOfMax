@@ -1,4 +1,4 @@
-import { test, expect, clickGame, snapshot, startBattle, technicalSetup, clickTowerAction } from './game-fixture';
+import { test, expect, clickGame, snapshot, startBattle, technicalSetup, clickTowerAction, showOwnFortress } from './game-fixture';
 import { units, epochs, turrets } from './catalog';
 
 test('Technical setup: all five epoch catalogs recruit the right units and build all fifteen tower types', async ({ page }) => {
@@ -24,6 +24,7 @@ test('Technical setup: all five epoch catalogs recruit the right units and build
     expect((await snapshot(page)).player.map(unit => unit.id)).toEqual(roster.map(unit => unit.id));
     for (let slot = 0; slot < 3; slot++) {
       await clickGame(page, 668 + slot * 96, 645);
+      await showOwnFortress(page);
       await clickGame(page, state.towers[slot].x, state.towers[slot].y);
       await expect.poll(async () => (await snapshot(page)).towers[slot].id).toBe(towers[slot].id);
       expect((await snapshot(page)).towers[slot].texture).toBe(`${epoch.id}-tower-${slot + 1}`);
@@ -33,7 +34,7 @@ test('Technical setup: all five epoch catalogs recruit the right units and build
     if (index < 4) {
       const before = await snapshot(page);
       await technicalSetup(page, { xp: epoch.xpToNext + 137 });
-      await clickGame(page, 1097, 611);
+      await clickGame(page, 1097, 644);
       await expect.poll(async () => (await snapshot(page)).epoch).toBe(index + 1);
       const next = await snapshot(page);
       expect(next.xp).toBe(137);
@@ -67,7 +68,7 @@ for (const winner of ['player', 'enemy'] as const) {
       }
       const group = winner === 'player' ? battle.playerUnits : battle.enemyUnits;
       const unit = group.getChildren().find((candidate: any) => candidate.active);
-      unit.setPosition(winner === 'player' ? 1090 : 190, unit.y);
+      unit.setPosition(winner === 'player' ? 2210 : 190, unit.y);
       unit.body.reset(unit.x, unit.y);
       unit.setData('lastAttackTime', -Infinity);
     }, winner);

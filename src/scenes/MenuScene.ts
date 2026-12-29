@@ -30,7 +30,10 @@ export class MenuScene extends Phaser.Scene {
     this.buttons.push(menuButton(this, 82, 539, 382, 50, 'Mitwirkende', () => this.scene.start('CreditsScene')));
     uiText(this, 84, 611, 'MAUS / TOUCH     ·     TAB & ENTER', 11, UI.muted).setLetterSpacing(1.2);
 
-    this.add.rectangle(869, 534, 540, 125, UI.ink, 0.76).setStrokeStyle(1, UI.gold, 0.2);
+    // Die Steinzeit-Truppe steht als Titelbild auf der Kante des Textfelds.
+    for (const [id, x, scale] of [['spearman', 700, 1.02], ['slinger', 1066, 1.02], ['dino-rider', 890, 1.18], ['clubman', 790, 1.1]] as const)
+      if (this.textures.exists(id)) this.add.image(x, 474, id, 0).setOrigin(0.5, 0.92).setScale(scale);
+    this.add.rectangle(869, 534, 540, 125, UI.ink, 0.94).setStrokeStyle(3, UI.inkLine);
     uiText(this, 620, 488, 'SCHREIBE DEINE GESCHICHTE', 12, UI.goldText).setLetterSpacing(2.1);
     uiText(this, 620, 518, 'Baue deine Armee. Halte die Linie.\nFühre dein Volk durch fünf Zeitalter.', 21, UI.text, 490);
     const eras = ['STEINZEIT', 'MITTELALTER', 'RENAISSANCE', 'MODERNE', 'ZUKUNFT'];
@@ -47,14 +50,14 @@ export class MenuScene extends Phaser.Scene {
     if (this.help) return;
     this.buttons.forEach(button => button.area.disableInteractive());
     const before = new Set(this.children.list);
-    this.add.rectangle(640, 360, 1280, 720, 0x05090c, 0.85).setInteractive();
+    this.add.rectangle(640, 360, 1280, 720, 0x12090b, 0.85).setInteractive();
     this.add.rectangle(640, 355, 1136, 588, UI.panel).setStrokeStyle(1, UI.gold, 0.55);
     uiText(this, 108, 94, 'FELDHANDBUCH', 13, UI.goldText).setLetterSpacing(3);
     displayText(this, 106, 124, 'Dein Weg zum Sieg', 40);
     uiText(this, 108, 185, 'Zerstöre die gegnerische Basis rechts. Beschütze deine Basis links.', 20, UI.text);
     const columns = [
       { x: 108, title: '01   ARMEE AUFBAUEN', text: 'Rekrutiere mit Gold. Nahkämpfer halten die Front; Fernkämpfer wirken aus der zweiten Reihe. Schwere Einheiten brechen die Linie. Fähigkeiten helfen gegen dichte Gruppen.' },
-      { x: 484, title: '02   STELLUNG HALTEN', text: 'Baue Türme an deiner Basis und prüfe mit I die nächste Welle. Die feindliche Festung schießt zurück: Sammle Gold und greife mit einer geschlossenen Gruppe an.' },
+      { x: 484, title: '02   STELLUNG HALTEN', text: 'Baue Türme an deiner Basis. Wer die Fahne in der Mitte hält, verdient jede Sekunde mehr Gold. Die feindliche Festung schießt zurück: Greife mit einer geschlossenen Gruppe an.' },
       { x: 860, title: '03   WEITERENTWICKELN', text: 'Im Kampf gewinnst du Erfahrung. Investiere sie in das nächste Zeitalter und schalte stärkere Truppen frei. Zögere nicht: In der Zukunft wird jede Welle stärker.' }
     ];
     columns.forEach(column => {
@@ -65,8 +68,8 @@ export class MenuScene extends Phaser.Scene {
     uiText(this, 108, 443, 'BEFEHLE', 12, UI.goldText).setLetterSpacing(2);
     // Two real columns: spaces never align a proportional font.
     const legend: Array<[number, Array<[string, string]>]> = [
-      [108, [['Q W E R', 'Truppen'], ['A S D', 'Verteidigung']]],
-      [450, [['F / G', 'Fähigkeiten'], ['U', 'Zeitalter entwickeln']]],
+      [108, [['Q W E R', 'Truppen'], ['A S D', 'Verteidigung'], ['+ / -', 'Zoom, auch Mausrad']]],
+      [450, [['F / G', 'Fähigkeiten'], ['U', 'Zeitalter entwickeln'], ['Y / X', 'Karte bewegen, auch Ziehen']]],
       [828, [['1 / 2 / 3', 'Tempo'], ['Leertaste', 'Pause'], ['I', 'Aufklärung']]]
     ];
     legend.forEach(([x, rows]) => rows.forEach(([keys, label], row) => {

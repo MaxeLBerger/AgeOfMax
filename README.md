@@ -4,6 +4,8 @@ Ein Strategiespiel über fünf Zeitalter: Rekrutiere Truppen, halte die Front, b
 
 Die Neufassung verbindet eine eigenständig gebaute Blender-Produktion mit einer überarbeiteten Phaser-Simulation. Der Maßstab ist ein deutlich hochwertigeres Erscheinungsbild und ein verlässlicher, taktischer Spielablauf. **AAA-Qualität ist ein offenes Qualitätsziel; ein erfolgreicher Build oder grüne Tests belegen sie nicht.**
 
+**Stand 29. Dezember 2026:** Alle Figuren, Festungen, Türme und Schlachtfelder sind im Stil „Tusche-Bilderbuch“ neu gebaut. Das Schlachtfeld ist 2400 Pixel lang, mit stufenlosem Zoom, Übersichtsleiste und Mittelfahne. 190 Jest-Tests und 76 Browserprüfungen bestehen; die [Neuabstimmung](docs/QA_REBUILD.md) beschreibt die Balance.
+
 **Stand 12. September 2026:** Der aktuelle Quellenstand ergänzt die 16-Frame-Animationen um eigene Treffer-/Todesposen, passende Körperabstände, Rekrutierung bei belagerten Ausgängen, native Tastatur-/Touchbedienung und korrigiertes Audio. **187/187 Jest-Tests und 76/76 Browserprüfungen**, beide TypeScript-Prüfungen und Lint sind grün. Die eigene Normal-Partie endete mit einem **Sieg bei angezeigten 09:31 Minuten, 143 Kills und fünf verdienten Epochen**; Neustart und Produktionsübernahme sind geprüft. Die neue Fassung läuft lokal auf Port 5191. Der [aktuelle Korrekturbericht](docs/FIXES_2026-09-12.md) führt den Abschlussstand der vollständigen Browserprüfung, alle Belege und deren Grenzen.
 
 ## Lokal spielen
@@ -42,6 +44,11 @@ Alle Hauptbefehle sind über die Oberfläche erreichbar. Tastaturbefehle gelten 
 | Q / W / E / R | Eine der vier Einheiten des aktuellen Zeitalters rekrutieren |
 | A / S / D | Eine der drei Verteidigungen auswählen |
 | 4 / 5 / 6 | Den zugehörigen Bauplatz aktivieren oder dessen Turmmenü öffnen |
+| + / - oder Mausrad | Schlachtfeld stufenlos heran- oder herausholen |
+| Y / X oder Shift + Pfeiltasten | Kamera nach links / rechts bewegen; Ziehen mit Maus oder Finger geht ebenso |
+| O | Ganzes Schlachtfeld zeigen, noch einmal drücken führt zurück |
+| Pos1 | Zur eigenen Festung |
+| 0 | Kamera folgt wieder der Front |
 | B | Native Befehlsleiste am Desktop ein- oder ausblenden |
 | Pfeil links / rechts | Lebende Einheiten zur Inspektion durchgehen |
 | Tab / Shift+Tab | Nächste / vorherige native Aktion; Enter bestätigt |
@@ -59,6 +66,8 @@ Auf kleinen Querformatansichten steht eine native Leiste mit mindestens 44 Pixel
 
 ## Spielablauf
 
+- Das Schlachtfeld ist fast doppelt so breit wie der Bildschirm. Die Kamera folgt der Front, bis du sie selbst bewegst. Die Übersichtsleiste oben zeigt beide Armeen als Punkte; ein Klick darauf springt an die Stelle.
+- In der Mitte steht eine Fahne. Wer dort drei Sekunden lang allein steht, erobert sie. Solange sie dir gehört, bringt sie je nach Zeitalter 2 bis 12 Gold pro Sekunde zusätzlich.
 - Gold fließt regelmäßig und durch besiegte Gegner. Rekrutierung und Verteidigungen nutzen denselben Vorrat.
 - Vorbereitungs-, Angriffs- und Erholungsphasen geben gegnerischen Wellen einen Rhythmus. Die nächste Welle und ihr Countdown stehen im HUD. Bewege die Maus über die Wellenanzeige oder öffne sie mit Klick bzw. I: Die Aufklärung zeigt gegnerische Epoche, Truppenmengen und einen Taktikhinweis. Das Spiel läuft dabei weiter.
 - Mischformationen, Durchbrüche, Schützen und Belagerungen verlangen unterschiedliche Antworten. Eine angekündigte Formation bleibt bis zum Angriff fest; sie reagiert nicht heimlich auf deine Käufe oder deinen Aufstieg.

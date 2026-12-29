@@ -57,11 +57,11 @@ export class UnitSelectionSystem {
     if (this.paused || this.gameOver || isPortraitBlocked() || !unit.active || !unit.getData('isUnit')) return;
     if (this.unit === unit && this.uid === unit.getData('uid')) { this.clearSelection(); return; }
     this.clearSelection(); this.unit = unit; this.uid = unit.getData('uid');
-    const background = this.scene.add.rectangle(0, 0, 462, 60, 0x09141d, 0.93).setStrokeStyle(1, 0xc9a66a, 0.55);
+    const background = this.ui.add.rectangle(0, 0, 462, 60, 0x241418, 0.93).setStrokeStyle(1, 0xe0a53e, 0.55);
     const style = { fontFamily: 'Segoe UI, sans-serif', fontSize: '14px', color: '#e4ca96' };
-    this.name = this.scene.add.text(0, -19, '', style).setOrigin(0.5);
-    this.stats = this.scene.add.text(0, 6, '', { ...style, fontSize: '12px', color: '#adbebd' }).setOrigin(0.5);
-    this.panel = this.scene.add.container(640, 120, [background, this.name, this.stats]).setDepth(1600);
+    this.name = this.ui.add.text(0, -19, '', style).setOrigin(0.5);
+    this.stats = this.ui.add.text(0, 6, '', { ...style, fontSize: '12px', color: '#adbebd' }).setOrigin(0.5);
+    this.panel = this.ui.add.container(640, 178, [background, this.name, this.stats]).setDepth(40);
     this.ring = this.scene.add.ellipse(unit.x, unit.y, 38, 11).setStrokeStyle(2, 0xe8c785, 0.9).setDepth(1401);
     this.update();
   }

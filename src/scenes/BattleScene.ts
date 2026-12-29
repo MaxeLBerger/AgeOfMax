@@ -29,6 +29,11 @@ import { KillStreakManager } from '../utils/KillStreakManager';
 import { planEnemyWave, type EnemyWavePlan } from '../game/enemyWaves';
 import { BODY_CLEARANCE, bodyExtents, bodySeparation, meleeReach, unitBody, type UnitSide } from '../game/unitBody';
 import type { TurretAccessState } from '../ui/battleAccess';
+import { BattleCamera } from '../game/BattleCamera';
+import { BattleBackdrop } from '../game/BattleBackdrop';
+import { CenterFlag } from '../game/CenterFlag';
+import { ENEMY_BASE_X, ENEMY_SPAWN_X, FLAG, LANE_CENTER, LANE_WIDTH, LANE_Y, MARCH_PACE, PLAYER_BASE_X, PLAYER_SPAWN_X, SCREEN_WIDTH,
+  advanceFlag, frontFocus, type FlagState, type FrontState } from '../game/battlefield';
 import { UNIT_ANIMATION_LAYOUT, advanceWalkPhase, attackFrameAt, resetWalkPhase, scaledCycleDistance,
   settledWalkPhase, walkFrameAtPhase, type GaitMetadata, type WalkPhaseState } from '../game/unitAnimation';
 
@@ -36,12 +41,6 @@ import { UNIT_ANIMATION_LAYOUT, advanceWalkPhase, attackFrameAt, resetWalkPhase,
 const UI_FONT = 'Segoe UI, Arial, sans-serif';
 
 // Lane configuration constants
-const LANE_Y = 500; // Ganz unten am Boden der Basen
-const LANE_WIDTH = 1280;
-const PLAYER_SPAWN_X = 150;
-const ENEMY_SPAWN_X = 1130;
-const PLAYER_BASE_X = 100;
-const ENEMY_BASE_X = 1180;
 const BASE_ATTACK_RANGE = 100; // Units start attacking base from this distance
 const UNIT_CLEANUP_MARGIN = 50;
 
@@ -165,7 +164,10 @@ export class BattleScene extends Phaser.Scene {
   private unitDebugTexts: Map<Phaser.Physics.Arcade.Sprite, Phaser.GameObjects.Text> = new Map();
 
   // Background
-  private backgroundImage!: Phaser.GameObjects.Image;
+  private backdrop?: BattleBackdrop;
+  private view?: BattleCamera;
+  private centerFlag?: CenterFlag;
+  private flag: FlagState = { control: 0, owner: null };
   private baseImages!: Record<'player' | 'enemy', Phaser.GameObjects.Image>;
   private unitShadows!: Phaser.GameObjects.Graphics;
 
@@ -213,6 +215,7 @@ export class BattleScene extends Phaser.Scene {
     this.goldEarned = 0;
     this.recruitedUnits = 0;
     this.recruitBlocks = [];
+    this.flag = { control: 0, owner: null };
     this.selectedTurretIndex = -1;
     this.turretGrid = [];
     this.turretMenuContainer = undefined;
@@ -263,6 +266,9 @@ export class BattleScene extends Phaser.Scene {
     this.turretRangeGraphics = this.add.graphics();
     this.turretRangeGraphics.setDepth(1450);
     this.setupPools();
+    this.centerFlag = new CenterFlag(this);
+    this.view = new BattleCamera(this, width => this.frontX(width), () => { if (this.turretMenuContainer) this.closeTurretMenu(); });
+    this.presentFront();
     this.effects = new BattleEffects(this);
     this.reactions = new UnitReactions(this);
     this.setupColliders();
@@ -328,7 +334,7 @@ export class BattleScene extends Phaser.Scene {
       }
       
       // Show notification
-      const notif = this.add.text(640, 360, 
+      const notif = this.scene.get('UIScene').add.text(640, 360, 
         `Developer Mode: ${this.developerMode ? 'ON' : 'OFF'}\n(F3 to toggle)`, 
         {
           fontSize: '32px',
@@ -371,15 +377,6 @@ export class BattleScene extends Phaser.Scene {
     uiScene.events.emit('updateEpochReady', canAdvanceEpoch(this.xp, this.getCurrentEpoch()));
     this.emitBattleStatus();
     this.emitTurretAccess();
-    
-    // Create kill streak UI element (top-center)
-    this.add.text(640, 30, '', {
-      fontSize: '24px',
-      fontStyle: 'bold',
-      color: '#ffffff',
-      stroke: '#000000',
-      strokeThickness: 4
-    }).setOrigin(0.5).setDepth(3000).setVisible(false);
   }
 
   private getCurrentEpoch(): Epoch {
@@ -392,15 +389,11 @@ export class BattleScene extends Phaser.Scene {
   }
 
   private createBackground(): void {
-    this.backgroundImage = this.add.image(640, 360, this.getBackgroundKey()).setDisplaySize(1280, 720).setDepth(-100);
-    this.add.image(640, 360, 'battle-vignette').setDepth(-90);
+    this.backdrop = new BattleBackdrop(this, epoch => this.getBackgroundKey(epoch), this.getCurrentEpoch().id);
     this.unitShadows = this.add.graphics().setDepth(1);
   }
 
-  private getBackgroundKey(): string {
-    const epoch = this.getCurrentEpoch();
-    const epochId = epoch.id;
-    
+  private getBackgroundKey(epochId: string): string {
     const backgroundMap: Record<string, string> = {
       'stone': 'stone-age-bg',
       'castle': 'castle-age-bg',
@@ -413,11 +406,7 @@ export class BattleScene extends Phaser.Scene {
   }
 
   private updateBackground(): void {
-    const key = this.getBackgroundKey();
-    if (this.backgroundImage.texture.key === key) return;
-    const old = this.add.image(640, 360, this.backgroundImage.texture.key).setDisplaySize(1280, 720).setDepth(-99);
-    this.backgroundImage.setTexture(key).setDisplaySize(1280, 720);
-    this.tweens.add({ targets: old, alpha: 0, duration: this.registry.get('settings')?.reducedMotion ? 0 : 1200, onComplete: () => old.destroy() });
+    this.backdrop?.change(this.getCurrentEpoch().id, this.registry.get('settings')?.reducedMotion ? 0 : 1200);
     this.updateBaseHealthBar('player');
   }
 
@@ -430,9 +419,6 @@ export class BattleScene extends Phaser.Scene {
       this.add.ellipse(x, LANE_Y + 2, 184, 20, 0x0b1720, 0.27).setDepth(-3);
       const image = this.add.image(x, LANE_Y + 2, enemy ? 'base-stone-enemy' : 'base-stone').setOrigin(0.5, 0.92).setDisplaySize(236, 236).setDepth(0);
       if (enemy) image.setFlipX(true);
-      const bannerX = x + (enemy ? -62 : 62);
-      this.add.rectangle(bannerX, LANE_Y - 97, 2, 102, 0x62574b).setDepth(2);
-      this.add.triangle(bannerX + (enemy ? -12 : 12), LANE_Y - 137, 0, 0, 24, 8, 0, 23, enemy ? 0xba796c : 0x6caea6).setScale(enemy ? -1 : 1, 1).setDepth(2);
       return image;
     };
     this.baseImages = { player: make(PLAYER_BASE_X, false), enemy: make(ENEMY_BASE_X, true) };
@@ -444,8 +430,8 @@ export class BattleScene extends Phaser.Scene {
   }
 
   private createHealthBar(unit: Phaser.Physics.Arcade.Sprite): UnitHealthBar {
-    const background = this.add.rectangle(-18, 0, 36, 3, 0x17242a, 0.85).setOrigin(0, 0.5);
-    const fill = this.add.rectangle(-18, 0, 36, 3, unit.getData('side') === 'player' ? 0x88bdb1 : 0xd89081).setOrigin(0, 0.5);
+    const background = this.add.rectangle(-18, 0, 36, 5, 0x1d1216, 0.95).setOrigin(0, 0.5);
+    const fill = this.add.rectangle(-18, 0, 36, 3, unit.getData('side') === 'player' ? 0x4fd0bb : 0xf0664f).setOrigin(0, 0.5);
     const container = this.add.container(unit.x, unit.y - unit.displayHeight * 0.72, [background, fill]).setDepth(1450);
     return { background, fill, container };
   }
@@ -510,7 +496,7 @@ export class BattleScene extends Phaser.Scene {
         const x = TURRET_GRID_START_X + col * TURRET_CELL_SIZE;
         const y = TURRET_GRID_START_Y + row * TURRET_CELL_SIZE;
         this.add.ellipse(x, y, 72, 16, 0x292f28, 0.28).setStrokeStyle(1, 0xc4b88f, 0.5).setDepth(3);
-        this.add.text(x, y + 13, `BAUPLATZ ${col + 1} [${col + 4}]`, { fontFamily: UI_FONT, fontSize: '9px', color: '#ddd2b4' })
+        this.add.text(x, y + 10, `BAUPLATZ ${col + 1} [${col + 4}]`, { fontFamily: UI_FONT, fontSize: '9px', color: '#fbeed2', stroke: '#2a1518', strokeThickness: 2.5 })
           .setOrigin(0.5).setAlpha(0.9).setDepth(3);
         
         // Create visual grid slot highlight (hidden by default)
@@ -643,6 +629,11 @@ export class BattleScene extends Phaser.Scene {
     on('startTurretDrag', (index: number) => { if (active()) this.onStartTurretDrag(index); });
     on('dragTurretMove', (x: number, y: number) => { if (active()) this.onDragTurretMove(x, y); });
     on('endTurretDrag', (x: number, y: number) => { if (active()) this.onEndTurretDrag(x, y); });
+    on('cameraZoom', (factor: number) => { if (active()) this.view?.zoomBy(factor); });
+    on('cameraScroll', (screens: number) => { if (active()) this.view?.scrollBy(screens * SCREEN_WIDTH); });
+    on('cameraLookAt', (x: number) => { if (active()) this.view?.lookAt(x); });
+    on('cameraOverview', () => { if (active()) this.view?.toggleOverview(); });
+    on('cameraFollow', () => { if (active()) this.view?.follow(); });
     on('advanceEpoch', () => { if (active()) this.advanceEpoch(); });
     on('setSimulationSpeed', (speed: number) => this.setSimulationSpeed(speed));
     on('togglePause', () => this.setPaused(!this.paused));
@@ -665,6 +656,9 @@ export class BattleScene extends Phaser.Scene {
     this.killStreakManager?.reset();
     this.unitDebugTexts.clear();
     this.spawnQueue = [];
+    this.view = undefined;
+    this.backdrop = undefined;
+    this.centerFlag = undefined;
   }
 
   private setPaused(paused: boolean): void {
@@ -692,6 +686,7 @@ export class BattleScene extends Phaser.Scene {
     this.selectedTurretIndex = index;
     if (index >= 0) {
       console.log(`Selected turret type: ${this.turretsDatabase[index]?.name || 'Unknown'}`);
+      this.view?.showHome();
       this.showTurretGrid();
     } else {
       this.hideTurretGrid();
@@ -713,11 +708,14 @@ export class BattleScene extends Phaser.Scene {
     this.turretDragPreview.setAlpha(0.6);
     this.turretDragPreview.setDepth(2100);
 
+    this.view?.showHome();
     this.showTurretGrid();
   }
 
-  private onDragTurretMove(x: number, y: number): void {
+  /** The HUD reports screen positions; the building sites live in the world. */
+  private onDragTurretMove(screenX: number, screenY: number): void {
     if (!this.draggedTurretData) return;
+    const { x, y } = this.view?.toWorld(screenX, screenY) ?? { x: screenX, y: screenY };
 
     if (this.turretDragPreview) {
       this.turretDragPreview.setPosition(x, y);
@@ -742,8 +740,9 @@ export class BattleScene extends Phaser.Scene {
     }
   }
 
-  private onEndTurretDrag(x: number, y: number): void {
+  private onEndTurretDrag(screenX: number, screenY: number): void {
     if (!this.draggedTurretData) return;
+    const { x, y } = this.view?.toWorld(screenX, screenY) ?? { x: screenX, y: screenY };
 
     const slotInfo = this.getSlotAtPosition(x, y);
     if (slotInfo && !slotInfo.occupied) {
@@ -791,8 +790,8 @@ export class BattleScene extends Phaser.Scene {
               slot.gridVisual.setStrokeStyle(4, 0xff0000, 1.0);
               slot.gridVisual.setFillStyle(0xff0000, 0.3);
             } else {
-              slot.gridVisual.setStrokeStyle(4, 0xd8b574, 1.0);
-              slot.gridVisual.setFillStyle(0xd8b574, 0.3);
+              slot.gridVisual.setStrokeStyle(4, 0xf0b84a, 1.0);
+              slot.gridVisual.setFillStyle(0xf0b84a, 0.3);
             }
           } else {
             if (slot.occupied) {
@@ -922,21 +921,25 @@ export class BattleScene extends Phaser.Scene {
 
     const menuWidth = 300;
     const menuHeight = 152;
-    const menuX = Phaser.Math.Clamp(slot.x, menuWidth / 2 + 12, 1280 - menuWidth / 2 - 12);
-    const menuY = Math.max(menuHeight / 2 + 90, slot.y - 128);
+    // The menu belongs to the HUD: same size at every zoom, always inside the picture.
+    this.view?.showHome();
+    const layer = this.scene.get('UIScene').add;
+    const anchor = this.view?.toScreen(slot.x, slot.y) ?? slot;
+    const menuX = Phaser.Math.Clamp(anchor.x, menuWidth / 2 + 12, SCREEN_WIDTH - menuWidth / 2 - 12);
+    const menuY = Math.max(menuHeight / 2 + 108, anchor.y - 172);
 
-    this.turretMenuContainer = this.add.container(menuX, menuY);
-    this.turretMenuContainer.setDepth(3000);
+    this.turretMenuContainer = layer.container(menuX, menuY);
+    this.turretMenuContainer.setDepth(120);
 
     // The panel swallows its own clicks so only a click outside dismisses it.
-    const bg = this.add.rectangle(0, 0, menuWidth, menuHeight, 0x101f2a, 0.96).setInteractive();
-    bg.setStrokeStyle(2, 0xc9a66a, 1.0);
+    const bg = layer.rectangle(0, 0, menuWidth, menuHeight, 0x301c1d, 0.96).setInteractive();
+    bg.setStrokeStyle(2, 0xe0a53e, 1.0);
     this.turretMenuContainer.add(bg);
 
-    const title = this.add.text(0, -menuHeight / 2 + 22, `${turretNames[turretData.id] || turretData.name}  ·  Stufe ${lvl}`, {
+    const title = layer.text(0, -menuHeight / 2 + 22, `${turretNames[turretData.id] || turretData.name}  ·  Stufe ${lvl}`, {
       fontFamily: UI_FONT,
       fontSize: '15px',
-      color: '#e6c58b',
+      color: '#ffd27a',
       fontStyle: 'bold'
     }).setOrigin(0.5);
     this.turretMenuContainer.add(title);
@@ -958,10 +961,10 @@ export class BattleScene extends Phaser.Scene {
     }
 
     // The upgrade line is long: wrap it inside the panel instead of letting it run off the screen.
-    const statsText = this.add.text(0, -6, statsStr, {
+    const statsText = layer.text(0, -6, statsStr, {
       fontFamily: UI_FONT,
       fontSize: '11px',
-      color: '#c3d0cf',
+      color: '#e6d8c2',
       align: 'center',
       lineSpacing: 5,
       wordWrap: { width: menuWidth - 34 }
@@ -970,21 +973,21 @@ export class BattleScene extends Phaser.Scene {
 
     const btnY = menuHeight / 2 - 26;
 
-    const upgradeBtn = this.add.rectangle(-73, btnY, 132, 30, 0x222222).setName('turret-upgrade');
+    const upgradeBtn = layer.rectangle(-73, btnY, 132, 30, 0x3a2321).setName('turret-upgrade');
     upgradeBtn.setStrokeStyle(1.5, 0x86bcb0, 0.8);
-    const upgradeText = this.add.text(-73, btnY, lvl < 3 ? `Ausbau  ·  ${upgradeCost} Gold` : 'Höchste Stufe', {
+    const upgradeText = layer.text(-73, btnY, lvl < 3 ? `Ausbau  ·  ${upgradeCost} Gold` : 'Höchste Stufe', {
       fontFamily: UI_FONT,
       fontSize: '11px',
-      color: lvl < 3 ? '#92c9b7' : '#7f8c8a',
+      color: lvl < 3 ? '#7fdcc6' : '#7f8c8a',
       fontStyle: 'bold'
     }).setOrigin(0.5);
 
     if (lvl < 3) {
       const refreshUpgrade = () => {
         const affordable = this.gold >= upgradeCost;
-        upgradeBtn.setFillStyle(affordable ? 0x35564e : 0x222222, 0.4)
+        upgradeBtn.setFillStyle(affordable ? 0x35564e : 0x3a2321, 0.4)
           .setStrokeStyle(1.5, affordable ? 0x86bcb0 : 0x555555, affordable ? 0.8 : 0.5);
-        upgradeText.setColor(affordable ? '#92c9b7' : '#6f7e7c');
+        upgradeText.setColor(affordable ? '#7fdcc6' : '#6f7e7c');
         if (affordable) upgradeBtn.setInteractive({ useHandCursor: true });
         else upgradeBtn.disableInteractive();
       };
@@ -1002,7 +1005,7 @@ export class BattleScene extends Phaser.Scene {
     }
     this.turretMenuContainer.add([upgradeBtn, upgradeText]);
 
-    const sellBtn = this.add.rectangle(73, btnY, 132, 30, 0x222222).setName('turret-sell');
+    const sellBtn = layer.rectangle(73, btnY, 132, 30, 0x3a2321).setName('turret-sell');
     sellBtn.setStrokeStyle(1.5, 0xd39383, 0.8);
     sellBtn.setFillStyle(0x623e37, 0.4);
     sellBtn.setInteractive({ useHandCursor: true });
@@ -1010,7 +1013,7 @@ export class BattleScene extends Phaser.Scene {
     sellBtn.on('pointerout', () => { sellBtn.setFillStyle(0x623e37, 0.4); });
     sellBtn.on('pointerdown', () => this.performTurretMenuAction('sell'));
 
-    const sellText = this.add.text(73, btnY, `Verkauf  ·  ${sellRefund} Gold`, {
+    const sellText = layer.text(73, btnY, `Verkauf  ·  ${sellRefund} Gold`, {
       fontFamily: UI_FONT,
       fontSize: '11px',
       color: '#e0afa1',
@@ -1018,14 +1021,14 @@ export class BattleScene extends Phaser.Scene {
     }).setOrigin(0.5);
     this.turretMenuContainer.add([sellBtn, sellText]);
 
-    const closeBtn = this.add.text(menuWidth / 2 - 16, -menuHeight / 2 + 16, '✕', {
+    const closeBtn = layer.text(menuWidth / 2 - 16, -menuHeight / 2 + 16, '✕', {
       fontFamily: UI_FONT,
       fontSize: '15px',
-      color: '#9fb0af',
+      color: '#cfb79f',
       fontStyle: 'bold'
     }).setOrigin(0.5).setInteractive({ useHandCursor: true }).setName('turret-close');
-    closeBtn.on('pointerover', () => closeBtn.setColor('#f1ebde'));
-    closeBtn.on('pointerout', () => closeBtn.setColor('#9fb0af'));
+    closeBtn.on('pointerover', () => closeBtn.setColor('#fff3da'));
+    closeBtn.on('pointerout', () => closeBtn.setColor('#cfb79f'));
     closeBtn.on('pointerdown', () => this.closeTurretMenu());
     this.turretMenuContainer.add(closeBtn);
 
@@ -1068,9 +1071,9 @@ export class BattleScene extends Phaser.Scene {
       slot.levelText = this.add.text(slot.x, slot.y - 25, `Stufe ${slot.level}`, {
         fontFamily: UI_FONT,
         fontSize: '11px',
-        color: '#e6c58b',
+        color: '#ffd27a',
         fontStyle: 'bold',
-        stroke: '#0a151c',
+        stroke: '#1d1216',
         strokeThickness: 3
       }).setOrigin(0.5);
       slot.levelText.setDepth(1600);
@@ -1079,7 +1082,7 @@ export class BattleScene extends Phaser.Scene {
     }
 
     this.soundEffects.playXPGain();
-    this.showFloatingFeedback(slot.x, slot.y - 40, `Stufe ${slot.level}`, '#92c9b7');
+    this.showFloatingFeedback(slot.x, slot.y - 40, `Stufe ${slot.level}`, '#7fdcc6');
     this.closeTurretMenu();
   }
 
@@ -1098,7 +1101,7 @@ export class BattleScene extends Phaser.Scene {
       slot.levelText = undefined;
     }
 
-    this.showFloatingFeedback(slot.x, slot.y - 20, `+${refund} Gold`, '#e6c58b');
+    this.showFloatingFeedback(slot.x, slot.y - 20, `+${refund} Gold`, '#ffd27a');
     this.soundEffects.playGoldCollect();
 
     slot.occupied = false;
@@ -1161,7 +1164,7 @@ export class BattleScene extends Phaser.Scene {
       fontSize: '15px',
       fontStyle: 'bold',
       color: color,
-      stroke: '#0a151c',
+      stroke: '#1d1216',
       strokeThickness: 3
     }).setOrigin(0.5).setDepth(3000);
     
@@ -1230,9 +1233,11 @@ export class BattleScene extends Phaser.Scene {
   private getUnitTexture(unitData: UnitType, side: 'player' | 'enemy' = 'player'): string { return `${unitData.id}${side === 'enemy' ? '-enemy' : ''}`; }
 
   private getUnitScale(unitData: UnitType): number {
+    // Reine Anzeigegröße: Trefferkörper und Reichweiten hängen nicht davon ab.
     if (['super-heavy', 'mech'].includes(unitData.id)) return 0.57;
-    if (['dino-rider', 'knight', 'cavalry', 'tank', 'ballista', 'cannon'].includes(unitData.id)) return 0.51;
-    return 0.43;
+    if (['dino-rider', 'knight', 'cavalry'].includes(unitData.id)) return 0.55;
+    if (['tank', 'ballista', 'cannon'].includes(unitData.id)) return 0.51;
+    return 0.5;
   }
 
   private spawnUnitByData(side: 'player' | 'enemy', unitData: UnitType): boolean {
@@ -1279,6 +1284,7 @@ export class BattleScene extends Phaser.Scene {
       unit.setData('unitId', unitData.id);
       unit.setData('formationRow', row);
       unit.setData('formationBlocked', false);
+      unit.setData('recoil', null);
       unit.setData('lastAttackTime', -Infinity);
       unit.setData('lastRangedAttack', -Infinity);
       // Reset any pooled state that may persist from a previous life
@@ -1323,7 +1329,7 @@ export class BattleScene extends Phaser.Scene {
       // Apply difficulty multiplier to stats
   const adjustedHp = Math.round(unitData.hp * statMultiplier);
   const adjustedDamage = Math.round(unitData.damage * statMultiplier);
-  const adjustedSpeed = unitData.speed; // Speed nicht anpassen
+  const adjustedSpeed = unitData.speed * MARCH_PACE;
       
       // Extend unit with health properties
       const gameUnit = unit as GameUnit;
@@ -1429,10 +1435,13 @@ export class BattleScene extends Phaser.Scene {
     const gameUnit = target as GameUnit;
     gameUnit.currentHp = hp;
     const uid = target.getData('uid');
-    this.effects?.impact(target.x, this.getUnitTargetY(target), 'hit', owner);
+    const weight = Phaser.Math.Clamp(dealt / 60, 0.15, 1);
+    this.effects?.impact(target.x, this.getUnitTargetY(target), 'hit', owner, weight);
+    target.setData('recoil', { at: this.simulationTime, angle: 0.06 + 0.12 * weight });
+    if (dealt >= 60) this.view?.shake(target.x, 2.5, 90);
     target.setTint(0xffb18a);
     this.time.delayedCall(90, () => { if (target.active && target.getData('uid') === uid) target.clearTint(); });
-    this.showFloatingDamage(target.x, this.getUnitTargetY(target) - 10, dealt);
+    this.showFloatingDamage(target.x, this.getUnitTargetY(target) - 10, dealt, weight);
     if (hp > 0) {
       this.reactions?.hit(target, this.simulationTime);
       if (!gameUnit.healthBar) gameUnit.healthBar = this.createHealthBar(target);
@@ -1532,7 +1541,11 @@ export class BattleScene extends Phaser.Scene {
       unit.setData('attackContactPending', unit.getData('lastAttackTime'));
       const data = (unit as GameUnit).unitData!;
       if (unit.getData('type') === 'ranged') this.fireBaseProjectile(unit, targetBaseSide);
-      else this.damageBase(targetBaseSide, damageAgainst(data, undefined, unit.getData('damage')));
+      else {
+        const wall = base.x + (targetBaseSide === 'player' ? 60 : -60);
+        this.effects?.impact(wall, LANE_Y - 45, 'hit', targetBaseSide === 'player' ? 'enemy' : 'player', 0.6);
+        this.damageBase(targetBaseSide, damageAgainst(data, undefined, unit.getData('damage')));
+      }
     });
   }
 
@@ -1620,13 +1633,13 @@ export class BattleScene extends Phaser.Scene {
   /**
    * Show floating damage number above a unit
    */
-  private showFloatingDamage(x: number, y: number, damage: number): void {
+  private showFloatingDamage(x: number, y: number, damage: number, weight = 0.15): void {
     const dmgText = this.add.text(x, y, `-${damage}`, {
       fontFamily: UI_FONT,
-      fontSize: '12px',
+      fontSize: `${Math.round(12 + 8 * weight)}px`,
       fontStyle: 'bold',
-      color: '#e4bcaa',
-      stroke: '#0a151c',
+      color: weight > 0.6 ? '#ffd27a' : '#fbeed2',
+      stroke: '#1d1216',
       strokeThickness: 3
     }).setOrigin(0.5).setDepth(3000);
     
@@ -1670,13 +1683,53 @@ export class BattleScene extends Phaser.Scene {
     this.scene.get('UIScene').events.emit('updateSimulationSpeed', speed);
   }
 
+  /** The picture follows the fight; without troops it waits at the own fortress. */
+  private frontX(viewWidth: number): number {
+    const lead = (group: Phaser.Physics.Arcade.Group | undefined, pick: (...values: number[]) => number): number | null => {
+      const xs = this.troopPositions(group);
+      return xs.length ? pick(...xs) : null;
+    };
+    return frontFocus(lead(this.playerUnits, Math.max), lead(this.enemyUnits, Math.min), viewWidth);
+  }
+
+  private troopPositions(group: Phaser.Physics.Arcade.Group | undefined): number[] {
+    return (group?.children.entries ?? []).filter(child => child.active).map(child => (child as Phaser.Physics.Arcade.Sprite).x);
+  }
+
+  private presentFront(): void {
+    if (!this.view) return;
+    this.backdrop?.update(this.view);
+    this.centerFlag?.draw(this.flag, this.simulationTime);
+    const state: FrontState = { left: this.view.left, right: this.view.right, zoom: this.view.zoom, following: this.view.following,
+      player: this.troopPositions(this.playerUnits), enemy: this.troopPositions(this.enemyUnits), flag: this.flag };
+    this.scene.get('UIScene').events.emit('updateFront', state);
+  }
+
+  /** Whoever stands alone at the banner in the middle takes it; its owner is paid with the regular income. */
+  private updateFlag(stepMs: number): void {
+    const near = (group: Phaser.Physics.Arcade.Group) => this.troopPositions(group).some(x => Math.abs(x - LANE_CENTER) <= FLAG.radius);
+    const before = this.flag.owner;
+    this.flag = advanceFlag(this.flag, near(this.playerUnits), near(this.enemyUnits), stepMs);
+    if (before === this.flag.owner) return;
+    const ui = this.scene.get('UIScene').events;
+    if (this.flag.owner === 'player') {
+      this.soundEffects.playXPGain();
+      ui.emit('feedback', `Mittelfahne erobert: +${FLAG.income[this.currentEpochIndex]} Gold pro Sekunde.`);
+    } else if (before === 'player') ui.emit('feedback', 'Die Mittelfahne wird dir genommen: ihr Gold fehlt jetzt.');
+    this.emitBattleStatus();
+  }
+
   update(_time: number, delta: number): void {
     if (this.gameOver || this.paused) return;
+    if (this.view) this.view.pinned = this.selectedTurretIndex >= 0 || !!this.turretMenuContainer || !!this.draggedTurretData;
+    this.view?.update(delta, this.simulationSpeed);
+    this.presentFront();
     // Phaser already smooths/caps delta for Clock and Arcade World. A second,
     // scene-only cap would slow income, waves and attack frames on slower displays.
     const step = Math.max(0, delta) * this.simulationSpeed;
     this.simulationTime += step;
     this.processSpawnQueue(this.simulationTime);
+    this.updateFlag(step);
     this.updateBattleEconomy(step);
     this.updateWaves();
     this.updateRangedUnits(step);
@@ -1718,7 +1771,8 @@ export class BattleScene extends Phaser.Scene {
   }
 
   private incomePerSecond(): number {
-    return Math.round(EPOCH_INCOME[this.currentEpochIndex] * DIFFICULTY[this.difficulty].income);
+    const flag = this.flag.owner === 'player' ? FLAG.income[this.currentEpochIndex] : 0;
+    return Math.round(EPOCH_INCOME[this.currentEpochIndex] * DIFFICULTY[this.difficulty].income) + flag;
   }
 
   private emitBattleStatus(): void {
@@ -2115,7 +2169,7 @@ export class BattleScene extends Phaser.Scene {
       } else {
         const x = ax + (projectile.x - ax) * hit.t;
         const y = ay + (projectile.y - ay) * hit.t;
-        this.effects?.impact(x, y, 'hit', owner);
+        this.effects?.impact(x, y, 'hit', owner, 0.7);
         this.soundEffects.play('base_damage', 0.4);
         this.damageBase(hit.side, projectile.getData('baseDamage'));
         this.recycleProjectile(projectile);
@@ -2171,13 +2225,23 @@ export class BattleScene extends Phaser.Scene {
         unit.setData('walkPhase', phase);
         if (!this.reactions?.present(unit, this.simulationTime, attack || contact)) unit.setFrame(frame);
         unit.setDepth(100 + unit.y - LANE_Y);
-        this.unitShadows.fillStyle(0x0a181e, 0.25).fillEllipse(unit.x, unit.y + 1, unit.displayWidth * 0.32, 7);
-        this.unitShadows.lineStyle(1.3, unit.getData('side') === 'player' ? 0x85c5bb : 0xd98d7c, 0.7)
+        this.presentRecoil(unit);
+        this.unitShadows.fillStyle(0x2a1518, 0.28).fillEllipse(unit.x, unit.y + 1, unit.displayWidth * 0.32, 7);
+        this.unitShadows.lineStyle(1.3, unit.getData('side') === 'player' ? 0x22958f : 0xc92f35, 0.9)
           .strokeEllipse(unit.x, unit.y + 2, 25, 6);
       }
     }
     this.reactions?.update(this.simulationTime);
     this.updateAllHealthBars();
+  }
+
+  /** A struck troop is thrown back on its heels. Only the drawing leans: body, reach and position stay untouched. */
+  private presentRecoil(unit: Phaser.Physics.Arcade.Sprite): void {
+    const recoil = unit.getData('recoil') as { at: number; angle: number } | null;
+    if (!recoil) return;
+    const t = (this.simulationTime - recoil.at) / 190;
+    if (t >= 1 || t < 0 || this.registry.get('settings')?.reducedMotion) { unit.setData('recoil', null); unit.setRotation(0); return; }
+    unit.setRotation((unit.getData('side') === 'player' ? -1 : 1) * recoil.angle * Math.sin(Math.PI * Math.sqrt(t)));
   }
 
   private spawnMuzzleFlash(x: number, y: number, side: 'player' | 'enemy', texture = 'bullet'): void {
@@ -2301,6 +2365,12 @@ export class BattleScene extends Phaser.Scene {
     
     // Update visual health bar
     this.updateBaseHealthBar(side);
+    const image = this.baseImages?.[side];
+    if (image) {
+      image.setTint(0xffc4a4);
+      this.time.delayedCall(90, () => { if (image.active) image.clearTint(); });
+      if (damage >= 40) this.view?.shake(base.x, 3);
+    }
     
     // Update UI
     const uiScene = this.scene.get('UIScene');
@@ -2367,7 +2437,7 @@ export class BattleScene extends Phaser.Scene {
         // Random position along the lane
         const enemies = this.enemyUnits.getChildren().filter(child => child.active) as Phaser.Physics.Arcade.Sprite[];
         const target = enemies[i % Math.max(1, enemies.length)];
-        const impactX = target ? target.x + (Math.random() - 0.5) * 60 : 380 + i * 65;
+        const impactX = target ? target.x + (Math.random() - 0.5) * 60 : this.salvoStart(RAINING_ROCKS_COUNT * 65) + i * 65;
         const impactY = LANE_Y;
         
         this.effects?.meteorTrail(impactX, impactY);
@@ -2376,8 +2446,16 @@ export class BattleScene extends Phaser.Scene {
     }
   }
 
+  /** The long front needs aim: a salvo starts just before the first enemy, or around the banner when none is left. */
+  private salvoStart(length: number): number {
+    const enemies = this.troopPositions(this.enemyUnits);
+    const from = enemies.length ? Math.min(...enemies) - 40 : LANE_CENTER - length / 2;
+    return Phaser.Math.Clamp(from, 300, LANE_WIDTH - 100 - length);
+  }
+
   private createRockImpact(x: number, y: number): void {
     this.effects?.impact(x, y, 'meteor');
+    this.view?.shake(x, 6, 180);
     this.soundEffects.play('explosion', 0.55);
     const scaledDamage = RAINING_ROCKS_DAMAGE * [1, 1.8, 3.0, 4.5, 6.5][this.currentEpochIndex];
     this.enemyUnits.children.entries.forEach(child => {
@@ -2402,10 +2480,10 @@ export class BattleScene extends Phaser.Scene {
     this.soundEffects.play('ability_cast', 0.5);
     console.log('💥 Artillery Strike activated!');
     
-    // Linear salvo along predefined Y-line (lane center)
+    // Linear salvo through the enemy army, beginning with its leading troop
     const strikeY = LANE_Y;
-    const startX = 400;
     const spacing = 80;
+    const startX = this.salvoStart(ARTILLERY_STRIKE_COUNT * spacing);
     
     for (let i = 0; i < ARTILLERY_STRIKE_COUNT; i++) {
       const delay = i * 150; // 150ms between strikes
@@ -2419,6 +2497,7 @@ export class BattleScene extends Phaser.Scene {
 
   private createArtilleryExplosion(x: number, y: number): void {
     this.effects?.impact(x, y, 'artillery');
+    this.view?.shake(x, 5, 150);
     this.soundEffects.play('explosion', 0.45);
     const scaledDamage = ARTILLERY_STRIKE_DAMAGE * [1, 1.8, 3.0, 4.5, 6.5][this.currentEpochIndex];
     this.enemyUnits.children.entries.forEach(child => {
@@ -2482,7 +2561,7 @@ export class BattleScene extends Phaser.Scene {
       for (let col = 0; col < TURRET_GRID_COLS; col++) {
         const slot = this.turretGrid[row][col];
         if (slot.occupied && slot.turretData) {
-          g.lineStyle(1, 0xd8b574, 0.7);
+          g.lineStyle(1, 0xf0b84a, 0.7);
           g.strokeCircle(slot.x, slot.y, slot.turretData.range);
         }
       }

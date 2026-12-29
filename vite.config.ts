@@ -15,7 +15,7 @@ function runtimeArt(): Plugin {
       const epochs = JSON.parse(readFileSync(resolve('data/epochs.json'), 'utf8')) as Array<{ id: string }>;
       const files = [
         ...units.flatMap(unit => ['units/' + unit.id + '.png', 'units-enemy/' + unit.id + '.png']),
-        ...epochs.flatMap(epoch => ['backgrounds/' + epoch.id + '.png', 'bases/' + epoch.id + '.png', 'bases-enemy/' + epoch.id + '.png',
+        ...epochs.flatMap(epoch => ['backgrounds/' + epoch.id + '.png', 'foregrounds/' + epoch.id + '.png', 'bases/' + epoch.id + '.png', 'bases-enemy/' + epoch.id + '.png',
           ...[1, 2, 3].map(tower => 'towers/' + epoch.id + '-' + tower + '.png')]),
         ...units.flatMap(unit => ['reactions/' + unit.id + '.png', 'reactions-enemy/' + unit.id + '.png']),
         'weapon-sockets.json', 'gait-metadata.json', 'reaction-metadata.json',
@@ -41,7 +41,7 @@ function runtimeArt(): Plugin {
         if (file.endsWith('.png')) {
           const expected = file.startsWith('units') ? [256 * UNIT_ANIMATION_LAYOUT.frameCount, 256]
             : file.startsWith('reactions') ? [REACTION_LAYOUT.frameWidth * REACTION_LAYOUT.frameCount, REACTION_LAYOUT.frameHeight]
-            : file.startsWith('backgrounds') ? [1600, 900] : file.startsWith('bases') ? [512, 512] : [256, 256];
+            : file.startsWith('backgrounds') ? [1600, 900] : file.startsWith('foregrounds') ? [3240, 800] : file.startsWith('bases') ? [512, 512] : [256, 256];
           if (source.subarray(0, 8).toString('hex') !== '89504e470d0a1a0a'
             || source.readUInt32BE(16) !== expected[0] || source.readUInt32BE(20) !== expected[1]
             || source.subarray(-12, -4).toString('hex') !== '0000000049454e44')

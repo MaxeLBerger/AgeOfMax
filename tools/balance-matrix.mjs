@@ -78,6 +78,7 @@ async function runMatch(opts) {
   ui.events.emit('setSimulationSpeed', opts.speed);
 
   const U = battle.unitsDatabase, T = battle.turretsDatabase, E = battle.epochs;
+  // Positions below: distances to the own wall are absolute, all others are shares of the 2400 px front.
   const role = id => ['ballista', 'cannon', 'grenadier', 'plasma-trooper'].includes(id) ? 'siege'
     : ['dino-rider', 'knight', 'cavalry', 'super-heavy'].includes(id) ? 'assault'
       : ['slinger', 'archer', 'musketeer', 'sniper', 'laser-soldier'].includes(id) ? 'ranged' : 'line';
@@ -211,7 +212,7 @@ async function runMatch(opts) {
       tryAdvance([lerp(14, 4), lerp(26, 12)]);
       const enemies = alive(battle.enemyUnits);
       if (meteorReady() && enemies.some(unit => unit.x < 380) && rand() < 0.6) meteor();
-      if (artilleryReady() && enemies.filter(unit => unit.x < 520).length >= 3 && rand() < 0.5) artillery();
+      if (artilleryReady() && enemies.filter(unit => unit.x < 960).length >= 3 && rand() < 0.5) artillery();
       const catalog = towerCatalog();
       if (!slots().some(slot => slot.occupied) && now() > 50000 && battle.gold >= catalog[0].goldCost + 60 && rand() < lerp(0.1, 0.3)) build(catalog[0], 0);
       if (rand() < lerp(0.7, 0.95)) {
@@ -230,8 +231,8 @@ async function runMatch(opts) {
     casual: { interval: [lerp(3.2, 2.2), lerp(4.4, 3.2)], decide: () => {
       tryAdvance([lerp(8, 2), lerp(14, 6)]);
       const enemies = alive(battle.enemyUnits);
-      if (meteorReady() && (enemies.filter(unit => unit.x < 500).length >= 2 || enemies.filter(unit => unit.x < 750).length >= 5)) meteor();
-      if (artilleryReady() && enemies.filter(unit => unit.x < 800).length >= 5) artillery();
+      if (meteorReady() && (enemies.filter(unit => unit.x < 910).length >= 2 || enemies.filter(unit => unit.x < 1420).length >= 5)) meteor();
+      if (artilleryReady() && enemies.filter(unit => unit.x < 1530).length >= 5) artillery();
       const catalog = towerCatalog(), grid = slots();
       const outdated = grid.findIndex(slot => slot.occupied && slot.turretData.epoch !== epochId());
       if (outdated >= 0 && battle.gold >= catalog[0].goldCost + 200 && rand() < 0.5) { sell(outdated); build(catalog[0], outdated); }
@@ -245,7 +246,7 @@ async function runMatch(opts) {
     average: { interval: [lerp(2.4, 1.6), lerp(3.2, 2.4)], decide: () => {
       tryAdvance([lerp(3.5, 0.5), lerp(7, 3)]);
       const enemies = alive(battle.enemyUnits);
-      if (meteorReady() && (enemies.filter(unit => unit.x < 720).length >= 4 || enemies.some(unit => unit.x < 420))) meteor();
+      if (meteorReady() && (enemies.filter(unit => unit.x < 1360).length >= 4 || enemies.some(unit => unit.x < 420))) meteor();
       if (artilleryReady() && enemies.length >= 5) artillery();
       const catalog = towerCatalog(), grid = slots();
       const outdated = grid.findIndex(slot => slot.occupied && slot.turretData.epoch !== epochId());
@@ -266,7 +267,7 @@ async function runMatch(opts) {
       const unit = U.find(value => value.id === ids[rushChoice % ids.length]);
       if (battle.gold >= unit.goldCost) { buy(unit); rushChoice++; }
       const enemies = alive(battle.enemyUnits);
-      if (enemies.length >= 5 && enemies.some(value => value.x < 650)) meteor();
+      if (enemies.length >= 5 && enemies.some(value => value.x < 1220)) meteor();
       if (enemies.length >= 7 && battle.currentEpochIndex >= 2) artillery();
     } },
     // Reads the announced wave, counters it, keeps three current towers, times abilities.
@@ -275,7 +276,7 @@ async function runMatch(opts) {
       const enemies = alive(battle.enemyUnits);
       const nearBase = enemies.filter(unit => unit.x < 460).length;
       if (meteorReady() && (densest(enemies.map(unit => unit.x), 190) >= 5 || nearBase >= 3)) meteor();
-      if (artilleryReady() && (enemies.filter(unit => unit.x >= 380 && unit.x <= 1140).length >= 6 || nearBase >= 4)) artillery();
+      if (artilleryReady() && (enemies.filter(unit => unit.x >= 380 && unit.x <= 2220).length >= 6 || nearBase >= 4)) artillery();
       const tactic = battle.wavePlan?.tactic ?? 'mixed';
       const targets = tactic === 'charge' ? { line: 0.5, ranged: 0.3, assault: 0.1, siege: 0.1 }
         : tactic === 'volley' ? { line: 0.3, ranged: 0.25, assault: 0.3, siege: 0.15 }
@@ -297,7 +298,7 @@ async function runMatch(opts) {
     turtle: { interval: [lerp(2.3, 1.5), lerp(3.3, 2.5)], decide: () => {
       tryAdvance([lerp(4, 1), lerp(8, 4)]);
       const enemies = alive(battle.enemyUnits);
-      if (meteorReady() && (enemies.filter(unit => unit.x < 600).length >= 3)) meteor();
+      if (meteorReady() && (enemies.filter(unit => unit.x < 1120).length >= 3)) meteor();
       if (artilleryReady() && enemies.length >= 5) artillery();
       const catalog = towerCatalog(), grid = slots();
       const outdated = grid.findIndex(slot => slot.occupied && slot.turretData.epoch !== epochId());
@@ -313,7 +314,7 @@ async function runMatch(opts) {
   policies.massing = { interval: [lerp(2.3, 1.5), lerp(3.3, 2.5)], decide: () => {
     tryAdvance([lerp(4, 1), lerp(8, 4)]);
     const enemies = alive(battle.enemyUnits);
-    if (meteorReady() && (enemies.filter(unit => unit.x < 600).length >= 3)) meteor();
+    if (meteorReady() && (enemies.filter(unit => unit.x < 1120).length >= 3)) meteor();
     if (artilleryReady() && enemies.length >= 5) artillery();
     const catalog = towerCatalog(), grid = slots();
     const outdated = grid.findIndex(slot => slot.occupied && slot.turretData.epoch !== epochId());

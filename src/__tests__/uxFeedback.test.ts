@@ -17,7 +17,7 @@ function payoutBattle() {
   const battle = new BattleScene() as any;
   Object.assign(battle, {
     gold: 0, goldEarned: 0, simulationTime: 0,
-    scene: { get: () => ({ events }) }, registry: { get: () => ({ reducedMotion: true }) },
+    scene: { get: () => ({ events, add: battle.add }) }, registry: { get: () => ({ reducedMotion: true }) },
     cameras: { main: { centerX: 640 } }, tweens: { add: jest.fn() },
     time: { delayedCall: jest.fn() }, soundEffects: { playGoldCollect: jest.fn() },
     goldFeedback: { showGoldGain: jest.fn() }, showGoldParticles: jest.fn(),

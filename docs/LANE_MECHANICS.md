@@ -1,14 +1,17 @@
 # Lane Mechanics Documentation
 
-## Lane Constants (BattleScene.ts)
+## Lane Constants (src/game/battlefield.ts)
 
-- LANE_Y: 360 - Vertical center of combat lane
-- LANE_WIDTH: 1280 - Full battlefield width
-- LANE_HEIGHT: 120 - Combat zone height
+Current values live in `src/game/battlefield.ts` (long front since December 2026):
+
+- LANE_Y: 500 - Vertical centre of the combat lane
+- LANE_WIDTH: 2400 - Full battlefield width in world pixels; the camera shows a part of it
 - PLAYER_SPAWN_X: 150 - Player unit spawn point
-- ENEMY_SPAWN_X: 1130 - Enemy unit spawn point
+- ENEMY_SPAWN_X: 2250 - Enemy unit spawn point
 - PLAYER_BASE_X: 100 - Player base position
-- ENEMY_BASE_X: 1180 - Enemy base position
+- ENEMY_BASE_X: 2300 - Enemy base position
+- MARCH_PACE: 1.6 - Factor on the marching speed from units.json
+- FLAG: banner at the centre, radius, capture time and gold per epoch
 - UNIT_CLEANUP_MARGIN: 50 - Offscreen distance before recycling
 - KNOCKBACK_DISTANCE: 3 - Collision pushback pixels
 - COMBAT_COOLDOWN_MS: 1000 - Time between attacks

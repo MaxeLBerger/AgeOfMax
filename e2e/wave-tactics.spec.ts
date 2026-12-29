@@ -186,7 +186,7 @@ test('Technical blocked-exit and clock setup: attempts follow announced IDs with
       successful.push(unit?.getData('unitId') ?? 'MISSING');
       counters.push({ attempted: battle.waveSpawned, arrived: battle.waveArrived, at: battle.simulationTime });
       // Only free the exit for the next due attempt; this technical probe does not simulate combat.
-      if (unit) { unit.setPosition(950 - index * 35, unit.y); unit.body.reset(unit.x, unit.y); }
+      if (unit) { unit.setPosition(2070 - index * 35, unit.y); unit.body.reset(unit.x, unit.y); }
     }
     battle.simulationTime = 39999;
     battle.updateWaves();
@@ -241,7 +241,7 @@ test('Technical epoch-boundary setup: all five intelligence cards fit at 900px a
     expect(layout.panel.left).toBeGreaterThanOrEqual(0);
     expect(layout.panel.right).toBeLessThanOrEqual(1280);
     expect(layout.panel.top).toBeGreaterThanOrEqual(82);
-    expect(layout.panel.bottom).toBeLessThan(452);
+    expect(layout.panel.bottom).toBeLessThan(506);
     for (const object of layout.objects) {
       expect(object.left, object.label).toBeGreaterThanOrEqual(layout.panel.left);
       expect(object.right, object.label).toBeLessThanOrEqual(layout.panel.right);
@@ -250,7 +250,7 @@ test('Technical epoch-boundary setup: all five intelligence cards fit at 900px a
     }
     await captureEvidence(page, 'art/qa/wave-tactics-v1/intel-' + entry.id + '-900.png');
   }
-  await clickGame(page, 952, 111);
+  await clickGame(page, 952, 126);
   await expect.poll(async () => (await waveSnapshot(page)).visible).toBe(false);
   expect((await snapshot(page)).paused).toBe(false);
 });

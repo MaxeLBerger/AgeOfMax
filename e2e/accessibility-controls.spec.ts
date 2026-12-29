@@ -74,7 +74,7 @@ test.describe('Small landscape touch controls', () => {
     await expect(panel).toContainText('Deine Einheit: Keulenkrieger');
     await expect.poll(async () => {
       const canvas = (await page.locator('canvas').boundingBox())!, controls = (await panel.boundingBox())!;
-      return Math.abs(canvas.y + 82 * canvas.height / 720) <= 1 && canvas.y + 552 * canvas.height / 720 <= controls.y + 1;
+      return Math.abs(canvas.y + 62 * canvas.height / 720) <= 1 && canvas.y + 618 * canvas.height / 720 <= controls.y + 1;
     }, { message: 'The native controls must not cover the actual battlefield or marching feet' }).toBe(true);
     await page.screenshot({ path: test.info().outputPath('landscape-568-touch-inspection.png') });
     await page.getByRole('button', { name: 'Pause', exact: true }).tap();

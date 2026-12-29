@@ -6,14 +6,17 @@ import epochsData from '../../data/epochs.json';
 import unitsData from '../../data/units.json';
 import turretsData from '../../data/turrets.json';
 import { epochNames, unitNames, unitRoles, turretNames, turretTexture } from '../ui/catalog';
-import { formatSeconds } from '../ui/theme';
+import { UI, formatSeconds, inkFrame } from '../ui/theme';
+import { FrontOverview } from '../ui/FrontOverview';
+import { PLAYER_BASE_X, type FrontState } from '../game/battlefield';
 import { isPortraitBlocked } from '../ui/viewportGuard';
 import { BattleAccessView } from '../ui/BattleAccessView';
 import type { AccessDialog, CanvasDialogGeometry, TurretAccessState, UnitInspectionState } from '../ui/battleAccess';
 import { defeatTip, type DefeatContext } from '../ui/battleFeedback';
 
-const C = { ink: 0x09141d, panel: 0x101f2a, card: 0x172b36, hover: 0x25414b, border: 0x354a53,
-  gold: 0xd8b574, teal: 0x78b9af, red: 0xdb8d80, text: '#eee7d6', muted: '#99abae' };
+const C = { ink: 0x241418, panel: 0x301c1d, card: UI.paper, hover: UI.paperHover, dim: UI.paperDim, border: 0x6a4a3a, line: UI.inkLine,
+  gold: 0xf0b84a, teal: 0x3fc0ae, red: 0xec6a50, text: '#fbeed2', muted: '#cfb79f',
+  dark: UI.inkText, soft: UI.inkMuted, pick: 0xf5c451, ready: '#0f5f58', lack: '#8f2a22' };
 type Card = { bg: Phaser.GameObjects.Rectangle; image: Phaser.GameObjects.Image; name: Phaser.GameObjects.Text;
   price: Phaser.GameObjects.Text; id: string; index: number };
 type Wave = { number: number; phase: 'prepare' | 'assault' | 'respite'; remainingMs: number;
@@ -80,6 +83,9 @@ export class UIScene extends Phaser.Scene {
   private epochTimers: Phaser.Time.TimerEvent[] = [];
   private xpTween?: Phaser.Tweens.Tween;
   private openingHintPending = false;
+  private overview!: FrontOverview;
+  private followButton!: Phaser.GameObjects.Rectangle;
+  private following = true;
   private hp: Record<string, { fill: Phaser.GameObjects.Rectangle; text: Phaser.GameObjects.Text }> = {};
 
   constructor() { super({ key: 'UIScene' }); }
@@ -90,6 +96,7 @@ export class UIScene extends Phaser.Scene {
     this.abilityButtons = []; this.abilityTexts = []; this.speedButtons = []; this.cooldowns = [0, 0];
     this.hp = {}; this.overlay = undefined; this.overlayButtons = []; this.overlayFocus = 0; this.speed = 1;
     this.scoutWave = undefined; this.scoutPinned = false; this.scoutHover = false; this.scoutRevision = '';
+    this.following = true;
     this.towerMenuOpen = false; this.epochBanner = undefined; this.epochTimers = []; this.xpTween = undefined;
     this.openingHintPending = !openingHintCompleted;
     this.turretAccess = { slots: [], menu: null }; this.inspection = null;
@@ -112,83 +119,100 @@ export class UIScene extends Phaser.Scene {
     return this.add.rectangle(x, y, width, height, color, alpha).setOrigin(0);
   }
   private button(x: number, y: number, w: number, h: number, action: () => void): Phaser.GameObjects.Rectangle {
-    const button = this.rect(x, y, w, h, C.card).setStrokeStyle(1, C.border).setInteractive({ useHandCursor: true });
+    const button = this.rect(x, y, w, h, C.card).setStrokeStyle(2, C.line).setInteractive({ useHandCursor: true });
+    inkFrame(this, x, y, w, h, x + y);
     button.on('pointerover', () => { if (!this.gameOver && !this.paused) button.setFillStyle(C.hover); });
     button.on('pointerout', () => this.refreshStates()); button.on('pointerdown', action);
     return button;
   }
 
+  /** A floating bar with ink ground and a fine gold edge. */
+  private bar(x: number, y: number, width: number, height: number, radius = 10): void {
+    this.add.graphics().fillStyle(C.ink, 0.94).fillRoundedRect(x, y, width, height, radius)
+      .lineStyle(3, C.line).strokeRoundedRect(x, y, width, height, radius)
+      .lineStyle(1.5, C.gold, 0.75).strokeRoundedRect(x + 1.5, y + 1.5, width - 3, height - 3, radius - 1);
+  }
+
   private buildHUD(): void {
-    this.rect(0, 0, 1280, 82, C.ink, 0.97); this.rect(0, 81, 1280, 1, C.gold, 0.35);
-    this.add.graphics().lineStyle(1.5, C.gold).strokeTriangle(24, 49, 40, 20, 56, 49).lineBetween(31, 39, 49, 39);
-    this.text(68, 18, 'AGE OF MAX', 15, '#d8b574').setLetterSpacing(2);
-    this.epochText = this.text(68, 43, 'Steinzeit', 18);
-    this.rect(226, 20, 1, 43, C.border);
-    this.text(247, 14, 'GOLD', 11, C.muted).setLetterSpacing(2);
-    this.goldText = this.text(246, 31, '0', 25, '#e6c58b').setFontStyle('bold');
-    this.incomeText = this.text(335, 42, '+0 / s', 12, C.muted);
-    this.text(414, 14, 'FORTSCHRITT', 11, C.muted).setLetterSpacing(2);
-    this.xpText = this.text(414, 32, '0 EP', 15);
-    this.rect(414, 59, 174, 3, C.border); this.xpFill = this.rect(414, 59, 1, 3, C.gold);
-    this.rect(619, 20, 1, 43, C.border);
-    this.waveText = this.text(647, 16, 'VORBEREITUNG', 13, '#d8b574').setLetterSpacing(1);
-    this.waveDetail = this.text(647, 42, 'Front und Fernkampf kombinieren.', 13, C.muted);
-    this.scout = this.add.container(630, 89).setDepth(180).setVisible(false).setName('wave-intel-panel');
-    const scoutTarget = this.rect(640, 9, 306, 59, C.ink, 0).setInteractive({ useHandCursor: true }).setName('wave-intel-toggle');
+    this.bar(12, 8, 1256, 50);
+    this.add.graphics().lineStyle(1.5, C.gold).strokeTriangle(24, 46, 40, 18, 56, 46).lineBetween(31, 36, 49, 36);
+    this.text(68, 14, 'AGE OF MAX', 11, '#f0b84a').setLetterSpacing(2);
+    this.epochText = this.text(68, 29, 'Steinzeit', 17);
+    this.rect(212, 17, 1, 32, C.border);
+    this.text(231, 13, 'GOLD', 10, C.muted).setLetterSpacing(2);
+    this.goldText = this.text(230, 24, '0', 23, '#ffd27a').setFontStyle('bold');
+    this.incomeText = this.text(326, 34, '+0 / s', 12, C.muted);
+    this.text(414, 13, 'FORTSCHRITT', 10, C.muted).setLetterSpacing(2);
+    this.xpText = this.text(414, 26, '0 EP', 14);
+    this.rect(414, 47, 174, 4, C.border); this.xpFill = this.rect(414, 47, 1, 4, C.gold);
+    this.rect(619, 17, 1, 32, C.border);
+    this.waveText = this.text(647, 15, 'VORBEREITUNG', 13, '#f0b84a').setLetterSpacing(1);
+    this.waveDetail = this.text(647, 34, 'Front und Fernkampf kombinieren.', 13, C.muted);
+    this.scout = this.add.container(630, 104).setDepth(180).setVisible(false).setName('wave-intel-panel');
+    const scoutTarget = this.rect(640, 10, 306, 46, C.ink, 0).setInteractive({ useHandCursor: true }).setName('wave-intel-toggle');
     scoutTarget.on('pointerover', () => { this.scoutHover = true; this.refreshScoutVisibility(); });
     scoutTarget.on('pointerout', () => { this.scoutHover = false; this.refreshScoutVisibility(); });
     scoutTarget.on('pointerdown', () => this.setScoutPinned(!this.scoutPinned));
-    this.rect(918, 17, 18, 18, C.card).setStrokeStyle(1, C.border);
-    this.text(927, 26, 'I', 11, '#d8b574').setOrigin(0.5);
-    this.timerText = this.text(1001, 32, '00:00', 16, C.muted).setOrigin(1, 0);
+    this.rect(918, 14, 18, 18, C.card).setStrokeStyle(2, C.line);
+    this.text(927, 23, 'I', 11, C.dark).setFontStyle('bold').setOrigin(0.5);
+    this.timerText = this.text(1001, 23, '00:00', 16, C.muted).setOrigin(1, 0);
     [1, 2, 4].forEach((speed, index) => {
       const x = 1025 + index * 49;
-      this.speedButtons.push(this.button(x, 23, 43, 34, () => { if (!this.paused && !this.gameOver) this.events.emit('setSimulationSpeed', speed); }));
-      this.text(x + 21.5, 29, `${speed}×`, 15).setOrigin(0.5, 0);
+      this.speedButtons.push(this.button(x, 16, 43, 34, () => { if (!this.paused && !this.gameOver) this.events.emit('setSimulationSpeed', speed); }));
+      this.text(x + 21.5, 22, `${speed}×`, 15, C.dark).setFontStyle('bold').setOrigin(0.5, 0);
     });
-    this.button(1190, 23, 65, 34, () => this.requestPause()).setName('pause-button');
-    this.text(1222, 29, 'Pause', 13).setOrigin(0.5, 0);
-    for (const [side, x] of [['player', 24], ['enemy', 1086]] as const) {
-      this.rect(x, 100, 170, 44, C.ink, 0.72);
-      const heading = this.text(x + 10, 105, side === 'player' ? 'DEINE FESTUNG' : 'GEGNER · STEINZEIT', 10, C.muted).setLetterSpacing(0.6);
+    this.button(1190, 16, 65, 34, () => this.requestPause()).setName('pause-button');
+    this.text(1222, 24, 'Pause', 13, C.dark).setFontStyle('bold').setOrigin(0.5, 0);
+    for (const [side, x] of [['player', 12], ['enemy', 856]] as const) {
+      this.bar(x, 64, 246, 32, 7);
+      const heading = this.text(x + 10, 68, side === 'player' ? 'DEINE FESTUNG' : 'GEGNER · STEINZEIT', 10, C.muted).setLetterSpacing(0.6);
       if (side === 'enemy') this.enemyEpochText = heading;
-      const value = this.text(x + 160, 121, '-', 11).setOrigin(1, 0);
-      this.rect(x + 10, 137, 150, 3, C.border);
-      const fill = this.rect(x + 10, 137, 150, 3, side === 'player' ? C.teal : C.red);
+      const value = this.text(x + 236, 67, '-', 11).setOrigin(1, 0);
+      this.rect(x + 10, 85, 226, 5, C.border);
+      const fill = this.rect(x + 10, 85, 226, 5, side === 'player' ? C.teal : C.red);
       this.hp[side] = { fill, text: value };
     }
-    this.rect(0, 552, 1280, 168, C.ink, 0.98); this.rect(0, 552, 1280, 1, C.gold, 0.45);
-    this.text(24, 565, 'ARMEE REKRUTIEREN', 11, C.muted).setLetterSpacing(2);
-    this.armyText = this.text(586, 565, '0 / 24', 11, C.muted).setOrigin(1, 0);
-    this.text(625, 565, 'VERTEIDIGUNG', 11, C.muted).setLetterSpacing(2);
-    this.text(939, 565, 'KOMMANDO', 11, C.muted).setLetterSpacing(2);
-    this.rect(606, 576, 1, 125, C.border); this.rect(919, 576, 1, 125, C.border);
-    for (let i = 0; i < 4; i++) this.unitCards.push(this.makeCard(24 + i * 143, 590, 132, ['Q', 'W', 'E', 'R'][i], false, i));
-    for (let i = 0; i < 3; i++) this.turretCards.push(this.makeCard(625 + i * 96, 590, 86, ['A', 'S', 'D'][i], true, i));
-    this.evolveButton = this.button(939, 590, 316, 41, () => this.advanceEpoch());
-    this.evolveText = this.text(1097, 600, 'Weiterentwickeln  ·  U', 14, '#d8b574').setOrigin(0.5, 0);
+    this.overview = new FrontOverview(this, 264, 64, 586, 32, x => { if (!this.paused && !this.gameOver) this.events.emit('cameraLookAt', x); });
+    const camera = (x: number, width: number, label: string, name: string, action: () => void) => {
+      const button = this.button(x, 64, width, 32, () => { if (!this.paused && !this.gameOver) action(); }).setName(name);
+      this.text(x + width / 2, 80, label, label.length > 1 ? 13 : 19, C.dark).setFontStyle('bold').setOrigin(0.5);
+      return button;
+    };
+    camera(1112, 36, '-', 'zoom-out', () => this.events.emit('cameraZoom', 1 / 1.3));
+    camera(1152, 36, '+', 'zoom-in', () => this.events.emit('cameraZoom', 1.3));
+    this.followButton = camera(1192, 76, 'Zur Front', 'camera-follow', () => this.events.emit('cameraFollow'));
+
+    this.bar(12, 600, 128, 34, 8);
+    this.text(24, 604, 'ARMEE', 10, C.muted).setLetterSpacing(1.5);
+    this.armyText = this.text(130, 603, '0 / 24', 11).setOrigin(1, 0);
+    this.bar(12, 620, 1256, 92);
+    this.rect(606, 632, 1, 68, C.border); this.rect(919, 632, 1, 68, C.border);
+    for (let i = 0; i < 4; i++) this.unitCards.push(this.makeCard(24 + i * 143, 629, 132, ['Q', 'W', 'E', 'R'][i], false, i));
+    for (let i = 0; i < 3; i++) this.turretCards.push(this.makeCard(625 + i * 96, 629, 86, ['A', 'S', 'D'][i], true, i));
+    this.evolveButton = this.button(939, 629, 316, 31, () => this.advanceEpoch());
+    this.evolveText = this.text(1097, 635, 'Weiterentwickeln  ·  U', 14, C.dark).setFontStyle('bold').setOrigin(0.5, 0);
     ['Meteorregen  ·  F', 'Artillerie  ·  G'].forEach((name, i) => {
       const x = 939 + i * 163;
-      this.abilityButtons.push(this.button(x, 641, 153, 61, () => this.useAbility(i)));
-      this.text(x + 76.5, 649, name, 13).setOrigin(0.5, 0);
-      this.abilityTexts.push(this.text(x + 76.5, 677, 'BEREIT', 11, '#92c9b7').setOrigin(0.5, 0));
+      this.abilityButtons.push(this.button(x, 666, 153, 37, () => this.useAbility(i)));
+      this.text(x + 76.5, 668, name, 13, C.dark).setFontStyle('bold').setOrigin(0.5, 0);
+      this.abilityTexts.push(this.text(x + 76.5, 686, 'BEREIT', 10, C.ready).setFontStyle('bold').setOrigin(0.5, 0));
     });
     this.feedbackText = this.text(0, 0, '', 14).setOrigin(0.5);
-    const feedbackBG = this.add.rectangle(0, 0, 620, 39, C.ink, 0.93).setStrokeStyle(1, C.gold, 0.5);
-    this.feedback = this.add.container(640, 167, [feedbackBG, this.feedbackText]).setDepth(50).setVisible(false);
-    const tooltipBG = this.rect(0, 0, 430, 92, C.ink, 0.98).setStrokeStyle(1, C.gold, 0.65);
-    this.tooltipTitle = this.text(16, 10, '', 17, '#e6c58b'); this.tooltipRole = this.text(16, 36, '', 12);
+    const feedbackBG = this.add.rectangle(0, 0, 620, 39, C.ink, 0.95).setStrokeStyle(2, C.gold);
+    this.feedback = this.add.container(640, 124, [feedbackBG, this.feedbackText]).setDepth(50).setVisible(false);
+    const tooltipBG = this.rect(0, 0, 430, 92, C.ink, 0.98).setStrokeStyle(2, C.gold);
+    this.tooltipTitle = this.text(16, 10, '', 17, '#ffd27a'); this.tooltipRole = this.text(16, 36, '', 12);
     this.tooltipStats = this.text(16, 63, '', 12, C.muted);
-    this.tooltip = this.add.container(24, 452, [tooltipBG, this.tooltipTitle, this.tooltipRole, this.tooltipStats]).setDepth(100).setVisible(false);
+    this.tooltip = this.add.container(24, 506, [tooltipBG, this.tooltipTitle, this.tooltipRole, this.tooltipStats]).setDepth(100).setVisible(false);
     this.updateSpeed(1);
   }
 
   private makeCard(x: number, y: number, width: number, key: string, tower: boolean, slot: number): Card {
-    const bg = this.button(x, y, width, 112, () => tower ? this.selectTower(slot) : this.recruit(slot));
-    const image = this.add.image(x + width / 2, y + 55, tower ? 'stone-tower-1' : 'clubman', 0).setDisplaySize(78, 78);
-    this.text(x + 8, y + 6, key, 11, C.muted);
-    const price = this.text(x + width - 8, y + 6, '', 12, '#e6c58b').setOrigin(1, 0);
-    const name = this.text(x + width / 2, y + 91, '', tower ? 11 : 13).setOrigin(0.5, 0);
+    const bg = this.button(x, y, width, 74, () => tower ? this.selectTower(slot) : this.recruit(slot));
+    const image = this.add.image(x + width / 2, y + 32, tower ? 'stone-tower-1' : 'clubman', 0).setDisplaySize(54, 54);
+    this.text(x + 7, y + 4, key, 11, C.soft).setFontStyle('bold');
+    const price = this.text(x + width - 7, y + 3, '', 13, C.dark).setFontStyle('bold').setOrigin(1, 0);
+    const name = this.text(x + width / 2, y + 57, '', tower ? 11 : 12, C.dark).setFontStyle('bold').setOrigin(0.5, 0);
     const card = { bg, image, name, price, id: '', index: -1 };
     bg.on('pointerover', () => this.showTooltip(card, tower)); bg.on('pointerout', () => this.tooltip.setVisible(false));
     return card;
@@ -223,9 +247,13 @@ export class UIScene extends Phaser.Scene {
     });
     on('updateBaseHP', (hp: number, max: number, side: string) => {
       const bar = this.hp[side]; if (!bar) return;
-      bar.text.setText(`${Math.max(0, Math.ceil(hp))} / ${max}`); bar.fill.width = 150 * Phaser.Math.Clamp(hp / max, 0, 1);
+      bar.text.setText(`${Math.max(0, Math.ceil(hp))} / ${max}`); bar.fill.width = 226 * Phaser.Math.Clamp(hp / max, 0, 1);
     });
     on('updateWave', (wave: Wave) => this.updateWave(wave));
+    on('updateFront', (front: FrontState) => {
+      this.overview.update(front);
+      if (front.following !== this.following) { this.following = front.following; this.refreshFollow(); }
+    });
     on('updateSimulationSpeed', (speed: number) => this.updateSpeed(speed));
     on('updatePaused', (paused: boolean) => this.setPaused(paused));
     on('updateRainingRocksCooldown', (remaining: number) => this.updateCooldown(0, remaining));
@@ -248,15 +276,15 @@ export class UIScene extends Phaser.Scene {
       const unit = available[index]; if (!unit) return;
       card.id = unit.id; card.index = this.units.indexOf(unit);
       card.image.setTexture(unit.id, this.textures.get(unit.id).has('portrait') ? 'portrait' : 0);
-      card.image.setScale(Math.min(108 / card.image.width, 70 / card.image.height)).setY(card.bg.y + 54);
-      card.name.setFontSize(13).setText(unitNames[unit.id] || unit.name); if (card.name.width > 123) card.name.setFontSize(11);
+      card.image.setScale(Math.min(78 / card.image.width, 54 / card.image.height)).setY(card.bg.y + 30);
+      card.name.setFontSize(12).setText(unitNames[unit.id] || unit.name); if (card.name.width > 123) card.name.setFontSize(11);
       card.price.setText(`${unit.goldCost}`);
     });
     const towers = this.turrets.filter(tower => tower.epoch === this.currentEpoch.id);
     this.turretCards.forEach((card, index) => {
       const tower = towers[index]; if (!tower) return;
       card.id = tower.id; card.index = this.turrets.indexOf(tower);
-      card.image.setTexture(turretTexture(tower.epoch, index)).setDisplaySize(74, 74);
+      card.image.setTexture(turretTexture(tower.epoch, index)).setDisplaySize(56, 56);
       card.name.setFontSize(11).setText(turretNames[tower.id] || tower.name); if (card.name.width > 78) card.name.setFontSize(9);
       card.price.setText(`${tower.goldCost}`);
     });
@@ -276,12 +304,12 @@ export class UIScene extends Phaser.Scene {
     const reduced = this.registry.get('settings')?.reducedMotion === true;
     this.clearEpochPresentation();
     const title = this.add.text(640, 306, (epochNames[epoch.id] || epoch.name).toUpperCase(),
-      { fontFamily: 'Georgia, "Times New Roman", serif', fontSize: '34px', color: '#f0d8a9' }).setOrigin(0.5).setLetterSpacing(2);
+      { fontFamily: 'Georgia, "Times New Roman", serif', fontSize: '34px', color: '#ffe2a0' }).setOrigin(0.5).setLetterSpacing(2);
     const banner = this.add.container(0, 0, [
       this.rect(0, 258, 1280, 96, C.ink, 0.93),
       this.rect(0, 258, 1280, 1, C.gold, 0.8),
       this.rect(0, 353, 1280, 1, C.gold, 0.8),
-      this.text(640, 274, 'NEUE EPOCHE', 12, '#d8b574').setOrigin(0.5).setLetterSpacing(3),
+      this.text(640, 274, 'NEUE EPOCHE', 12, '#f0b84a').setOrigin(0.5).setLetterSpacing(3),
       title,
       this.text(640, 336, 'Neue Truppen und Verteidigungen stehen bereit.', 13, C.muted).setOrigin(0.5),
     ]).setDepth(300);
@@ -298,12 +326,12 @@ export class UIScene extends Phaser.Scene {
   /** The same news where the player is already looking: age label, the fresh catalogue, the spent experience. */
   private pulseEpochHud(): void {
     const reduced = this.registry.get('settings')?.reducedMotion === true;
-    for (const card of [...this.unitCards, ...this.turretCards]) card.bg.setStrokeStyle(2, C.gold, 0.95);
+    for (const card of [...this.unitCards, ...this.turretCards]) card.bg.setStrokeStyle(6, C.gold);
     this.epochTimers.push(this.time.delayedCall(620, () => this.refreshStates()));
-    this.epochText.setColor('#f0d8a9');
+    this.epochText.setColor('#ffe2a0');
     this.epochTimers.push(this.time.delayedCall(reduced ? 620 : 220, () => this.epochText.setColor(C.text)));
     if (reduced) return;
-    this.epochTimers.push(this.time.delayedCall(380, () => this.epochText.setColor('#f0d8a9')));
+    this.epochTimers.push(this.time.delayedCall(380, () => this.epochText.setColor('#ffe2a0')));
     this.epochTimers.push(this.time.delayedCall(620, () => this.epochText.setColor(C.text)));
     // The bar was full a moment ago: let the player watch that experience being spent.
     const target = this.xpFill.width;
@@ -327,16 +355,20 @@ export class UIScene extends Phaser.Scene {
     for (const [cards, database] of [[this.unitCards, this.units], [this.turretCards, this.turrets]] as const) cards.forEach(card => {
       const item = database[card.index]; if (!item) return;
       const affordable = this.gold >= item.goldCost, selected = cards === this.turretCards && card.index === this.selectedTurretIndex;
-      card.bg.setFillStyle(selected ? 0x34453e : affordable ? C.card : 0x101d27).setStrokeStyle(selected ? 2 : 1, selected ? C.gold : C.border);
-      card.image.setAlpha(affordable ? 1 : 0.42); card.price.setColor(affordable ? '#e6c58b' : '#9e8178');
+      card.bg.setFillStyle(selected ? C.pick : affordable ? C.card : C.dim).setStrokeStyle(selected ? 6 : 2, selected ? C.gold : C.line);
+      card.image.setAlpha(affordable ? 1 : 0.5); card.price.setColor(affordable ? C.dark : C.lack);
     });
     if (this.evolveButton) {
-      this.evolveButton.setFillStyle(this.epochReady ? 0x4b4532 : C.card).setStrokeStyle(1, this.epochReady ? C.gold : C.border);
+      this.evolveButton.setFillStyle(this.epochReady ? C.pick : C.dim).setStrokeStyle(this.epochReady ? 6 : 2, this.epochReady ? C.gold : C.line);
       this.evolveText.setText(this.currentEpoch.xpToNext <= 0 ? 'Höchste Epoche erreicht' : this.epochReady ? 'Neue Epoche freischalten  ·  U' : 'Weiterentwickeln  ·  U');
-      this.evolveText.setColor(this.epochReady ? '#f0d8a9' : '#9baaa9');
+      this.evolveText.setColor(this.epochReady ? C.dark : C.soft);
     }
-    this.abilityButtons.forEach((button, i) => button.setFillStyle(this.cooldowns[i] <= 0 ? C.card : 0x101d27));
-    this.updateSpeed(this.speed); this.syncAccessibleControls();
+    this.abilityButtons.forEach((button, i) => button.setFillStyle(this.cooldowns[i] <= 0 ? C.card : C.dim));
+    this.refreshFollow(); this.updateSpeed(this.speed); this.syncAccessibleControls();
+  }
+
+  private refreshFollow(): void {
+    this.followButton?.setFillStyle(this.following ? C.dim : C.pick).setStrokeStyle(this.following ? 2 : 4, this.following ? C.line : C.gold);
   }
 
   private recruit(slot: number): void {
@@ -372,8 +404,8 @@ export class UIScene extends Phaser.Scene {
     const locked = index === 1 && ['stone', 'castle'].includes(this.currentEpoch.id);
     const label = locked ? 'AB RENAISSANCE' : remaining > 0 ? `${Math.ceil(remaining / 1000)} s` : 'BEREIT';
     const changed = this.abilityTexts[index].text !== label;
-    this.abilityTexts[index].setText(label).setColor(locked || remaining > 0 ? C.muted : '#92c9b7');
-    this.abilityButtons[index].setFillStyle(locked || remaining > 0 ? 0x101d27 : C.card);
+    this.abilityTexts[index].setText(label).setColor(locked || remaining > 0 ? C.soft : C.ready);
+    this.abilityButtons[index].setFillStyle(locked || remaining > 0 ? C.dim : C.card);
     // Battle publishes cooldown milliseconds every frame; native labels only change once per second.
     if (changed) this.syncAccessibleControls();
   }
@@ -389,23 +421,23 @@ export class UIScene extends Phaser.Scene {
   }
   private rebuildScout(plan: EnemyWavePlan, surge: number): void {
     this.scout.removeAll(true);
-    const background = this.rect(0, 0, 344, 240, C.ink, 0.98).setStrokeStyle(1, C.gold, 0.7).setInteractive();
-    const title = this.text(16, 12, plan.title, 18, '#e6c58b');
+    const background = this.rect(0, 0, 344, 240, C.ink, 0.98).setStrokeStyle(2, C.gold).setInteractive();
+    const title = this.text(16, 12, plan.title, 18, '#ffd27a');
     const subtitle = this.text(16, 38, `Welle ${plan.number} · ${epochNames[plan.epoch]} · ${plan.unitIds.length} Einheiten`
       + (surge > 0 ? ` · Stärke +${surge} %` : ''), 11, surge > 0 ? '#e0afa1' : C.muted);
     const close = this.rect(310, 10, 24, 24, C.card).setInteractive({ useHandCursor: true });
     close.on('pointerdown', () => this.setScoutPinned(false));
-    this.scout.add([background, title, subtitle, close, this.text(322, 22, '×', 18, C.muted).setOrigin(0.5)]);
+    this.scout.add([background, title, subtitle, close, this.text(322, 22, '×', 18, C.dark).setOrigin(0.5)]);
     const startX = (344 - plan.roster.length * 72 - (plan.roster.length - 1) * 7) / 2;
     plan.roster.forEach((entry, index) => {
       const x = startX + index * 79;
-      const card = this.rect(x, 62, 72, 82, C.card).setStrokeStyle(1, C.border);
+      const card = this.rect(x, 62, 72, 82, C.card).setStrokeStyle(2, C.line);
       const key = `${entry.id}-enemy`;
       const texture = this.textures.get(key);
       const portrait = this.add.image(x + 36, 92, key, texture.has('portrait') ? 'portrait' : 0);
       portrait.setScale(Math.min(57 / portrait.width, 57 / portrait.height));
-      const count = this.text(x + 65, 65, `${entry.count}×`, 12, '#e6c58b').setOrigin(1, 0);
-      const name = this.text(x + 36, 127, unitNames[entry.id] || entry.id, 11).setOrigin(0.5, 0);
+      const count = this.text(x + 65, 65, `${entry.count}×`, 12, C.dark).setFontStyle('bold').setStroke('#f1dfb8', 4).setOrigin(1, 0);
+      const name = this.text(x + 36, 127, unitNames[entry.id] || entry.id, 11, C.dark).setOrigin(0.5, 0);
       if (name.width > 68) name.setFontSize(9);
       this.scout.add([card, portrait, count, name]);
     });
@@ -419,7 +451,7 @@ export class UIScene extends Phaser.Scene {
     this.scoutWave = wave;
     const plan = wave.plan;
     this.waveText.setText(plan ? `${wave.phase === 'assault' ? 'ANGRIFF' : 'WELLE'} ${plan.number} · ${plan.title}` : `WELLE ${wave.number}`)
-      .setFontSize(12).setLetterSpacing(0.3).setColor(wave.phase === 'assault' ? '#e0afa1' : '#d8b574');
+      .setFontSize(12).setLetterSpacing(0.3).setColor(wave.phase === 'assault' ? '#e0afa1' : '#f0b84a');
     if (this.waveText.width > 266) this.waveText.setFontSize(11);
     this.waveDetail.setText(wave.phase === 'assault' ? `Noch ${seconds} s · Aufklärung mit I` : `Angriff in ${seconds} s · Aufklärung mit I`);
     if (plan) {
@@ -437,14 +469,14 @@ export class UIScene extends Phaser.Scene {
   }
   private updateSpeed(speed: number): void {
     this.speed = speed;
-    this.speedButtons.forEach((button, index) => button.setFillStyle([1, 2, 4][index] === speed ? 0x3f4436 : C.card)
-      .setStrokeStyle(1, [1, 2, 4][index] === speed ? C.gold : C.border));
+    this.speedButtons.forEach((button, index) => button.setFillStyle([1, 2, 4][index] === speed ? C.pick : C.card)
+      .setStrokeStyle([1, 2, 4][index] === speed ? 5 : 2, [1, 2, 4][index] === speed ? C.gold : C.line));
     this.syncAccessibleControls();
   }
   private showTooltip(card: Card, tower: boolean): void {
     if (this.gameOver || this.paused || card.index < 0) return;
     const item = tower ? this.turrets[card.index] : this.units[card.index];
-    this.tooltip.setPosition(Phaser.Math.Clamp(card.bg.x, 24, 826), 452).setVisible(true);
+    this.tooltip.setPosition(Phaser.Math.Clamp(card.bg.x, 24, 826), 506).setVisible(true);
     this.tooltipTitle.setText((tower ? turretNames : unitNames)[item.id] || item.name);
     this.tooltipRole.setText(tower ? 'Bauplatz wählen. Gebaute Türme: verbessern oder verkaufen.' : unitRoles[item.id]);
     this.tooltipStats.setText(`${item.hp} LP   ·   ${item.damage} Schaden   ·   ${item.range} Reichweite   ·   alle ${formatSeconds(item.attackSpeed)} s`);
@@ -482,11 +514,11 @@ export class UIScene extends Phaser.Scene {
   private makeOverlay(title: string, eyebrow: string, description: string): Phaser.GameObjects.Container {
     this.overlayButtons = []; this.overlayFocus = 0;
     this.overlayTitle = eyebrow + ' · ' + title; this.overlayDescription = description;
-    const blocker = this.rect(0, 0, 1280, 720, 0x03090f, 0.82).setInteractive();
-    const panel = this.rect(354, 173, 572, 394, C.panel).setStrokeStyle(1, C.gold, 0.6);
+    const blocker = this.rect(0, 0, 1280, 720, 0x12090b, 0.82).setInteractive();
+    const panel = this.rect(354, 173, 572, 394, C.panel).setStrokeStyle(3, C.gold);
     const line = this.rect(608, 205, 64, 2, C.gold);
-    const top = this.text(640, 229, eyebrow, 12, '#d8b574').setLetterSpacing(3).setOrigin(0.5);
-    const heading = this.text(640, 277, title, 27).setOrigin(0.5);
+    const top = this.text(640, 229, eyebrow, 12, '#f0b84a').setLetterSpacing(3).setOrigin(0.5);
+    const heading = this.text(640, 277, title, 27).setFontFamily(UI.display).setFontStyle('bold').setOrigin(0.5);
     const sub = this.text(640, 326, description, 14, C.muted).setOrigin(0.5);
     const controls = this.text(640, 511, '↑ / ↓ oder Tab: wählen  ·  Enter: bestätigen', 12, C.muted).setOrigin(0.5);
     return this.add.container(0, 0, [blocker, panel, line, top, heading, sub, controls]).setDepth(500);
@@ -496,7 +528,7 @@ export class UIScene extends Phaser.Scene {
     this.overlayFocus = Phaser.Math.Wrap(index, 0, this.overlayButtons.length);
     this.overlayButtons.forEach(({ bg }, position) => {
       const focused = position === this.overlayFocus;
-      bg.setFillStyle(focused ? C.hover : C.card).setStrokeStyle(focused ? 2 : 1, C.gold, focused ? 1 : 0.6);
+      bg.setFillStyle(focused ? C.pick : C.card).setStrokeStyle(focused ? 2 : 1, C.gold, focused ? 1 : 0.6);
     });
   }
   private overlayButton(x: number, y: number, width: number, title: string, action: () => void): void {
@@ -511,7 +543,7 @@ export class UIScene extends Phaser.Scene {
     };
     bg.on('pointerover', () => this.focusOverlay(index)).on('pointerdown', activate);
     this.overlayButtons.push({ bg, activate, label: title });
-    this.overlay?.add([bg, this.text(x + width / 2, y + 21.5, title, 15).setOrigin(0.5)]);
+    this.overlay?.add([bg, this.text(x + width / 2, y + 21.5, title, 15, C.dark).setFontStyle('bold').setOrigin(0.5)]);
     this.focusOverlay(this.overlayFocus);
   }
   private showResult(result: Result): void {
@@ -524,7 +556,7 @@ export class UIScene extends Phaser.Scene {
     const streak = (result?.bestStreak ?? 0) >= 2 ? `beste Serie ${result!.bestStreak}` : 'keine Serie';
     const waves = result?.waves ?? 0;
     this.overlay.add(this.text(640, 356, `${Math.round(result?.goldEarned ?? 0).toLocaleString('de-DE')} Gold verdient`
-      + `   ·   ${waves} ${waves === 1 ? 'Welle' : 'Wellen'}   ·   ${streak}`, 13, '#c3d0cf').setOrigin(0.5));
+      + `   ·   ${waves} ${waves === 1 ? 'Welle' : 'Wellen'}   ·   ${streak}`, 13, '#e6d8c2').setOrigin(0.5));
     this.overlayButton(514, 392, 252, 'Noch eine Schlacht', () => this.restart());
     this.overlayButton(514, 448, 252, 'Zum Hauptmenü', () => this.returnToMenu());
     const tip = won ? 'Andere Taktik. Neue Herausforderung.' : defeatTip(result || {});
@@ -545,8 +577,9 @@ export class UIScene extends Phaser.Scene {
     const pauseKey = event.code === 'Space' || event.code === 'Escape';
     const overlayOpen = !!this.overlay?.active && (this.paused || this.gameOver);
     const overlayKey = overlayOpen && ['arrowup', 'arrowdown', 'tab', 'enter'].includes(key);
-    if (!pauseKey && !overlayKey && !['q', 'w', 'e', 'r', 'a', 's', 'd', 'f', 'g', 'u', 'i', 'b', '1', '2', '3', '4', '5', '6', 'arrowleft', 'arrowright'].includes(key)) return;
-    if (!consumeKeyboardEvent(event) || event.repeat) return;
+    const cameraKey = this.cameraCommand(event);
+    if (!pauseKey && !overlayKey && !cameraKey && !['q', 'w', 'e', 'r', 'a', 's', 'd', 'f', 'g', 'u', 'i', 'b', '1', '2', '3', '4', '5', '6', 'arrowleft', 'arrowright'].includes(key)) return;
+    if (!consumeKeyboardEvent(event) || (event.repeat && !cameraKey)) return;
     if (overlayOpen) {
       if (overlayKey) {
         event.preventDefault();
@@ -566,6 +599,7 @@ export class UIScene extends Phaser.Scene {
     if (event.code === 'Escape' && this.inspection) { event.preventDefault(); this.events.emit('clearUnitInspection'); return; }
     if (pauseKey) { event.preventDefault(); this.requestPause(); return; }
     if (this.paused) return;
+    if (cameraKey) { event.preventDefault(); cameraKey(); return; }
     if (key === 'b') { event.preventDefault(); this.access?.toggleOpen(); return; }
     if (['4', '5', '6'].includes(key)) { event.preventDefault(); this.events.emit('activateTurretSlot', Number(key) - 4); return; }
     if (key === 'arrowleft' || key === 'arrowright') { event.preventDefault(); this.events.emit('inspectUnit', key === 'arrowleft' ? -1 : 1); return; }
@@ -574,6 +608,18 @@ export class UIScene extends Phaser.Scene {
     if (unit >= 0) { this.recruit(unit); return; } if (tower >= 0) { this.selectTower(tower); return; }
     if (key === 'f') this.useAbility(0); if (key === 'g') this.useAbility(1); if (key === 'u') this.advanceEpoch();
     if (['1', '2', '3'].includes(key)) this.events.emit('setSimulationSpeed', [1, 2, 4][Number(key) - 1]);
+  }
+  /** + and - zoom, the two keys left of C scroll (Y and X on a German keyboard), 0 returns to the front. */
+  private cameraCommand(event: KeyboardEvent): (() => void) | undefined {
+    const key = event.key.toLowerCase(), step = 0.22;
+    if (key === '+' || key === '=') return () => this.events.emit('cameraZoom', 1.18);
+    if (key === '-') return () => this.events.emit('cameraZoom', 1 / 1.18);
+    if (key === '0') return () => this.events.emit('cameraFollow');
+    if (key === 'o') return () => this.events.emit('cameraOverview');
+    if (event.code === 'Home') return () => this.events.emit('cameraLookAt', PLAYER_BASE_X);
+    if (event.code === 'KeyZ' || (event.shiftKey && key === 'arrowleft')) return () => this.events.emit('cameraScroll', -step);
+    if (event.code === 'KeyX' || (event.shiftKey && key === 'arrowright')) return () => this.events.emit('cameraScroll', step);
+    return undefined;
   }
   private inspectionDescription(): string {
     const unit = this.inspection;
@@ -588,7 +634,7 @@ export class UIScene extends Phaser.Scene {
 
   /** Read real display geometry, so native and canvas pointer targets never disagree. */
   private turretDialogPresentation(): { canvas: CanvasDialogGeometry; description: string } | undefined {
-    const menu = this.scene.get('BattleScene').children.list.find((child): child is Phaser.GameObjects.Container =>
+    const menu = this.children.list.find((child): child is Phaser.GameObjects.Container =>
       child instanceof Phaser.GameObjects.Container && !!child.getByName('turret-upgrade'));
     if (!menu) return;
     const controls = ['upgrade', 'sell', 'close'].map(id => ({ id, object: menu.getByName('turret-' + id) }));
@@ -632,6 +678,11 @@ export class UIScene extends Phaser.Scene {
           ...[1, 2, 4].map(speed => ({ id: 'speed-' + speed, label: `${speed}× Tempo`, disabled: inactive, pressed: this.speed === speed, activate: () => this.events.emit('setSimulationSpeed', speed) })),
           { id: 'scout', label: this.scoutPinned ? 'Aufklärung schließen' : 'Wellenaufklärung', pressed: this.scoutPinned, disabled: inactive, activate: () => this.setScoutPinned(!this.scoutPinned) }],
           description: this.scoutPinned ? this.scoutDescription() : undefined },
+        { id: 'camera', label: 'Karte', description: 'Tasten: + und - zoomen, Y und X bewegen die Karte, O zeigt die ganze Front, 0 folgt der Front.', buttons: [
+          ...([['closer', 'Näher heran', 'cameraZoom', 1.3], ['farther', 'Weiter weg', 'cameraZoom', 1 / 1.3], ['west', 'Nach links', 'cameraScroll', -0.4],
+            ['east', 'Nach rechts', 'cameraScroll', 0.4]] as const).map(([id, label, event, value]) => ({ id, label, disabled: inactive, activate: () => this.events.emit(event, value) })),
+          { id: 'overview', label: 'Ganze Front', disabled: inactive, activate: () => this.events.emit('cameraOverview') },
+          { id: 'follow', label: 'Zur Front', disabled: inactive, activate: () => this.events.emit('cameraFollow') }] },
         { id: 'inspect', label: 'Einheiten', description: this.inspectionDescription(), buttons: [
           { id: 'previous', label: 'Vorherige Einheit', disabled: inactive, activate: () => this.events.emit('inspectUnit', -1) },
           { id: 'next', label: 'Nächste Einheit', disabled: inactive, activate: () => this.events.emit('inspectUnit', 1) },
