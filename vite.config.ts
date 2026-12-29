@@ -66,8 +66,8 @@ function runtimeArt(): Plugin {
 }
 
 export default defineConfig(({ command, mode }) => ({
-  // Preserve the project's existing deployment path.
-  base: mode === 'production' ? '/AgeOfMax/' : '/',
+  // Default keeps the GitHub Pages path. Set VITE_BASE=/ for a root-hosted origin (for example ageofmax.nogames32.com).
+  base: process.env.VITE_BASE ?? (mode === 'production' ? '/AgeOfMax/' : '/'),
   // Dev still serves live exports. Production explicitly emits its complete runtime contract.
   publicDir: command === 'build' ? false : 'public',
   plugins: [runtimeArt()],
