@@ -65,14 +65,16 @@ export async function snapshot(page: Page) {
       enemy: (battle.enemyUnits.getChildren() as any[]).filter((unit: any) => unit.active).map(troop),
       shots: (battle.projectiles.getChildren() as any[]).filter((shot: any) => shot.active).map((shot: any) => ({ x: shot.x, y: shot.y, owner: shot.getData('owner') })),
       towers: (battle.turretGrid.flat() as any[]).map((slot: any) => ({ occupied: slot.occupied, id: slot.turretData?.id ?? null, epoch: slot.turretData?.epoch ?? null,
-        level: slot.level ?? 0, x: slot.x, y: slot.y, lastFireTime: slot.lastFireTime, texture: slot.turret?.texture.key ?? null })),
+        level: slot.level ?? 0,
+        // Screen position while the camera shows the own fortress, as it does for every building order.
+        x: (slot.x + 96) * battle.view.zoom, y: battle.view.toScreen(slot.x, slot.y).y, lastFireTime: slot.lastFireTime, texture: slot.turret?.texture.key ?? null })),
       selectedTower: battle.selectedTurretIndex, uiSelectedTower: ui.selectedTurretIndex,
       meteorAt: battle.rainingRocksLastUsed, artilleryAt: battle.artilleryStrikeLastUsed,
       unitCards: (ui.unitCards as any[]).map((card: any) => ({ id: card.id, index: card.index, price: card.price.text, texture: card.image.texture.key })),
       turretCards: (ui.turretCards as any[]).map((card: any) => ({ id: card.id, index: card.index, price: card.price.text, texture: card.image.texture.key })),
       epochReady: ui.epochReady, epochText: ui.epochText.text, abilityTexts: ui.abilityTexts.map((text: any) => text.text),
       overlayTexts: ui.overlay?.list.filter((object: any) => typeof object.text === 'string').map((object: any) => object.text) ?? [],
-      feedback: ui.feedbackText.text, background: battle.backgroundImage.texture.key,
+      feedback: ui.feedbackText.text, background: battle.backdrop.far.texture.key,
       subscriptions: { spawn: ui.events.listenerCount('spawnUnit'), evolve: ui.events.listenerCount('advanceEpoch'), gold: ui.events.listenerCount('updateGold') },
     };
   });
@@ -106,7 +108,14 @@ export async function towerMenuPoint(page: Page, action: 'upgrade' | 'sell' | 'c
   }, action);
 }
 
+/** Looks at the own fortress like a player: building sites are only clickable where they are visible. */
+export async function showOwnFortress(page: Page): Promise<void> {
+  await page.keyboard.press('Home');
+  await expect.poll(() => page.evaluate(() => Math.abs(window.__AGE_OF_MAX__.scene.getScene('BattleScene').view.left + 96))).toBeLessThan(0.5);
+}
+
 export async function clickTowerAction(page: Page, index: number, action: 'upgrade' | 'sell' | 'close'): Promise<void> {
+  await showOwnFortress(page);
   const state = await snapshot(page), slot = state.towers[index];
   await clickGame(page, slot.x, slot.y - 30);
   await expect.poll(() => towerMenuPoint(page, action)).not.toBeNull();

@@ -1,4 +1,4 @@
-import type { AccessButton, AccessDialog, BattleAccessModel } from './battleAccess';
+import { FIELD_BOTTOM, FIELD_TOP, type AccessButton, type AccessDialog, type BattleAccessModel } from './battleAccess';
 import { PORTRAIT_BLOCK_QUERY } from './viewportGuard';
 
 /** Native controls share the game's actions. Reconcile in place so live updates never steal focus. */
@@ -159,11 +159,11 @@ export class BattleAccessView {
       this.layoutFrame = 0;
       const compact = this.compact.matches && !this.portrait.matches && !!this.model;
       const panelHeight = compact ? this.panel.getBoundingClientRect().height : 0;
-      // The native panel replaces the two canvas HUD bands. Fit the actual field (y82..552) above it.
+      // The native panel replaces the canvas HUD bars. Fit the actual field between them above it.
       const available = Math.max(80, window.innerHeight - panelHeight);
-      const height = available * 720 / 470;
+      const height = available * 720 / (FIELD_BOTTOM - FIELD_TOP);
       const scale = Math.min(window.innerWidth / 1280, height / 720);
-      const offset = -(82 * scale + (height - 720 * scale) / 2);
+      const offset = -(FIELD_TOP * scale + (height - 720 * scale) / 2);
       const key = compact ? `${height}:${offset}` : 'regular';
       if (key === this.layoutKey) return;
       this.layoutKey = key; document.body.classList.toggle('battle-compact-controls', compact);
@@ -196,7 +196,7 @@ export class BattleAccessView {
     }
     if (event.key === 'Escape') { event.preventDefault(); if (!this.onShortcut(event)) this.setOpen(false); return; }
     // A pinned intelligence panel is supplementary: ordinary battle orders remain available.
-    if (!event.ctrlKey && !event.metaKey && !event.altKey && /^[qwerasdfguib1-6]$/i.test(event.key)) {
+    if (!event.ctrlKey && !event.metaKey && !event.altKey && /^([qwerasdfguibozyx0-6+=-]|Home)$/i.test(event.key)) {
       event.preventDefault(); this.onShortcut(event); return;
     }
     const tab = (event.target as HTMLElement).closest<HTMLButtonElement>('[role="tab"]');

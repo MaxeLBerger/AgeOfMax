@@ -11,7 +11,8 @@ jest.mock('phaser', () => ({
 }));
 
 import { BattleScene } from '../scenes/BattleScene';
-import { DIFFICULTY, FORTRESS_GUN, formationGap } from '../game/combatRules';
+import { ENEMY_BASE_X, ENEMY_SPAWN_X, FLAG, LANE_CENTER, LANE_WIDTH, MARCH_PACE, PLAYER_BASE_X, PLAYER_SPAWN_X, advanceFlag, frontFocus } from '../game/battlefield';
+import { DIFFICULTY, EPOCH_INCOME, FORTRESS_GUN, formationGap } from '../game/combatRules';
 import { bodySeparation, meleeReach, BODY_CLEARANCE, unitBody } from '../game/unitBody';
 import { planEnemyWave } from '../game/enemyWaves';
 import type { UnitType } from '../game/types';
@@ -42,7 +43,7 @@ function harness() {
   const timerCallbacks: Array<() => void> = [];
   const scheduled: Array<{ at: number; callback: () => void }> = [];
   let clockTime = 0;
-  battle.scene = { get: () => ({ events }) };
+  battle.scene = { get: () => ({ events, add: battle.add }) };
   battle.time = { timeScale: 1, delayedCall: (delay: number, callback: () => void) => {
     timerCallbacks.push(callback); scheduled.push({ at: clockTime + delay, callback });
   } };
@@ -60,8 +61,8 @@ function harness() {
     velocityFromRotation: (angle: number, speed: number, velocity: any) => Object.assign(velocity, { x: Math.cos(angle) * speed, y: Math.sin(angle) * speed }) };
   const group = () => ({ children: { entries: [] as any[] }, countActive: function () { return this.children.entries.filter(unit => unit.active).length; }, killAndHide: jest.fn() });
   battle.playerUnits = group(); battle.enemyUnits = group(); battle.projectiles = group();
-  battle.playerBase = { hp: 4200, maxHp: 4200, x: 100, side: 'player' };
-  battle.enemyBase = { hp: 4200, maxHp: 4200, x: 1180, side: 'enemy' };
+  battle.playerBase = { hp: 4200, maxHp: 4200, x: PLAYER_BASE_X, side: 'player' };
+  battle.enemyBase = { hp: 4200, maxHp: 4200, x: ENEMY_BASE_X, side: 'enemy' };
   battle.soundEffects = { playUnitSpawn: jest.fn(), playXPGain: jest.fn(), play: jest.fn(), playCombat: jest.fn(), playGoldCollect: jest.fn(), playEpochAdvance: jest.fn(), stopAll: jest.fn(), setPaused: jest.fn() };
   battle.music = { playBattleMusic: jest.fn(), stop: jest.fn(), setPaused: jest.fn() };
   battle.killStreakManager = { registerKill: () => 0, reset: jest.fn() };
@@ -152,7 +153,7 @@ describe('Battle gameplay integration', () => {
       const mirrored: number[] = [];
       for (const side of ['player', 'enemy'] as const) {
         const { battle } = harness();
-        const direction = side === 'player' ? 1 : -1, baseX = side === 'player' ? 100 : 1180;
+        const direction = side === 'player' ? 1 : -1, baseX = side === 'player' ? PLAYER_BASE_X : ENEMY_BASE_X;
         const opponent = sprite(attacker.id, side === 'player' ? 'enemy' : 'player');
         opponent.x = baseX + direction * 93;
         (side === 'player' ? battle.enemyUnits : battle.playerUnits).children.entries = [opponent];
@@ -163,18 +164,18 @@ describe('Battle gameplay integration', () => {
         const left = spawn.x - (side === 'player' ? profile.rear : profile.front);
         const right = spawn.x + (side === 'player' ? profile.front : profile.rear);
         expect(left).toBeGreaterThanOrEqual(Math.max(0, baseX - 118) + BODY_CLEARANCE);
-        expect(right).toBeLessThanOrEqual(Math.min(1280, baseX + 118) - BODY_CLEARANCE);
+        expect(right).toBeLessThanOrEqual(Math.min(LANE_WIDTH, baseX + 118) - BODY_CLEARANCE);
         expect(direction * (opponent.x - spawn.x)).toBeGreaterThanOrEqual(profile.front + unitBody(attacker.id).front + BODY_CLEARANCE);
         expect(opponent.x).toBe(baseX + direction * 93);
       }
-      expect(mirrored[0] + mirrored[1]).toBe(1280);
+      expect(mirrored[0] + mirrored[1]).toBe(LANE_WIDTH);
     }
   });
 
   it('retains three paid exit slots under siege, rejects a fourth, and reuses a vacated slot on either side', () => {
     for (const side of ['player', 'enemy'] as const) {
       const { battle } = harness();
-      const direction = side === 'player' ? 1 : -1, baseX = side === 'player' ? 100 : 1180;
+      const direction = side === 'player' ? 1 : -1, baseX = side === 'player' ? PLAYER_BASE_X : ENEMY_BASE_X;
       const opponent = sprite('dino-rider', side === 'player' ? 'enemy' : 'player');
       opponent.x = baseX + direction * 93;
       (side === 'player' ? battle.enemyUnits : battle.playerUnits).children.entries = [opponent];
@@ -200,11 +201,11 @@ describe('Battle gameplay integration', () => {
   it('does not squeeze a reserve behind occupied normal exits or cross a foe when no visible reserve fits', () => {
     for (const side of ['player', 'enemy'] as const) {
       const { battle } = harness();
-      const direction = side === 'player' ? 1 : -1, exitX = side === 'player' ? 150 : 1130;
+      const direction = side === 'player' ? 1 : -1, exitX = side === 'player' ? PLAYER_SPAWN_X : ENEMY_SPAWN_X;
       const group = side === 'player' ? battle.playerUnits : battle.enemyUnits;
       const opposition = side === 'player' ? battle.enemyUnits : battle.playerUnits;
       const opponent = sprite('dino-rider', side === 'player' ? 'enemy' : 'player');
-      opponent.x = side === 'player' ? 193 : 1087;
+      opponent.x = side === 'player' ? 193 : LANE_WIDTH - 193;
       opposition.children.entries = [opponent];
       group.children.entries = [0, 1, 2].map(row => {
         const unit = sprite('clubman', side); unit.x = exitX - direction * row * 10; unit.setData('formationRow', row); return unit;
@@ -212,7 +213,7 @@ describe('Battle gameplay integration', () => {
       expect(battle.findFormationSpawn(side, 'clubman')).toBeNull();
       group.children.entries = [];
       // A deeply invading enemy leaves no physical room on the defender's side.
-      opponent.x = side === 'player' ? 60 : 1220;
+      opponent.x = side === 'player' ? 60 : LANE_WIDTH - 60;
       group.get = jest.fn(); battle.gold = 500;
       expect(battle.spawnUnitByData(side, unitData[0])).toBe(false);
       expect(group.get).not.toHaveBeenCalled();
@@ -238,7 +239,7 @@ describe('Battle gameplay integration', () => {
 
   it('does not apply base damage on every frame between attacks', () => {
     const { battle, advanceClock } = harness();
-    const clubman = sprite('clubman'); clubman.x = 1090;
+    const clubman = sprite('clubman'); clubman.x = ENEMY_BASE_X - 90;
     const initialHP = battle.enemyBase.hp;
     battle.attackBase(clubman, 'enemy');
     advanceClock(159);
@@ -258,7 +259,7 @@ describe('Battle gameplay integration', () => {
 
   it('launches siege shots at contact but damages the base only when the projectile reaches its wall', () => {
     const { battle, advanceClock } = harness();
-    const cannon = sprite('cannon'); cannon.x = 1000;
+    const cannon = sprite('cannon'); cannon.x = ENEMY_BASE_X - 180;
     const shot = sprite('slinger'); shot.active = false;
     battle.projectiles.get = jest.fn(() => shot);
     battle.attackBase(cannon, 'enemy');
@@ -275,9 +276,9 @@ describe('Battle gameplay integration', () => {
     expect(battle.enemyBase.hp).toBe(4200);
     // The already launched shell continues even if its cannon dies.
     cannon.active = false;
-    shot.setPosition(1110, 448); battle.processManualProjectile(shot);
+    shot.setPosition(ENEMY_BASE_X - 70, 448); battle.processManualProjectile(shot);
     expect(battle.enemyBase.hp).toBe(4200);
-    shot.setPosition(1135, 448); battle.processManualProjectile(shot);
+    shot.setPosition(ENEMY_BASE_X - 45, 448); battle.processManualProjectile(shot);
     expect(battle.enemyBase.hp).toBe(3991);
     expect(shot.active).toBe(false);
     expect(shot.body.enable).toBe(false);
@@ -287,12 +288,12 @@ describe('Battle gameplay integration', () => {
 
   it('lets an enemy intercept a siege shot without taking the structure damage multiplier', () => {
     const { battle } = harness();
-    const cannon = sprite('cannon'); cannon.x = 1000;
+    const cannon = sprite('cannon'); cannon.x = ENEMY_BASE_X - 180;
     const shot = sprite('slinger');
-    const defender = sprite('tank', 'enemy'); defender.x = 1080;
+    const defender = sprite('tank', 'enemy'); defender.x = ENEMY_BASE_X - 100;
     battle.enemyUnits.children.entries = [defender]; battle.projectiles.get = () => shot;
     battle.fireBaseProjectile(cannon, 'enemy');
-    shot.setPosition(1140, 460); battle.processManualProjectile(shot);
+    shot.setPosition(ENEMY_BASE_X - 40, 460); battle.processManualProjectile(shot);
     expect(defender.getData('hp')).toBe(defender.maxHp - 95);
     expect(battle.enemyBase.hp).toBe(4200);
     expect(shot.active).toBe(false);
@@ -302,13 +303,13 @@ describe('Battle gameplay integration', () => {
     for (const side of ['player', 'enemy']) {
       const { battle } = harness();
       const targetSide = side === 'player' ? 'enemy' : 'player';
-      const cannon = sprite('cannon', side); cannon.x = side === 'player' ? 1000 : 280;
+      const cannon = sprite('cannon', side); cannon.x = side === 'player' ? ENEMY_BASE_X - 180 : 280;
       const shot = sprite('slinger'); battle.projectiles.get = () => shot;
       // Its centre is behind the wall, but its collision surface protrudes in front.
-      const defender = sprite('tank', targetSide); defender.x = side === 'player' ? 1119 : 161;
+      const defender = sprite('tank', targetSide); defender.x = side === 'player' ? ENEMY_BASE_X - 61 : 161;
       (side === 'player' ? battle.enemyUnits : battle.playerUnits).children.entries = [defender];
       battle.fireBaseProjectile(cannon, targetSide);
-      shot.setPosition(side === 'player' ? 1200 : 80, 460);
+      shot.setPosition(side === 'player' ? ENEMY_BASE_X + 20 : 80, 460);
       battle.processManualProjectile(shot);
       expect((side === 'player' ? battle.enemyBase : battle.playerBase).hp).toBe(4200);
       expect(defender.getData('hp')).toBe(defender.maxHp - 95);
@@ -320,13 +321,13 @@ describe('Battle gameplay integration', () => {
     for (const side of ['player', 'enemy']) {
       const { battle } = harness();
       const targetSide = side === 'player' ? 'enemy' : 'player';
-      const cannon = sprite('cannon', side); cannon.x = side === 'player' ? 1000 : 280;
+      const cannon = sprite('cannon', side); cannon.x = side === 'player' ? ENEMY_BASE_X - 180 : 280;
       const shot = sprite('slinger'); battle.projectiles.get = () => shot;
-      const hidden = sprite('tank', targetSide); hidden.x = side === 'player' ? 1180 : 100;
+      const hidden = sprite('tank', targetSide); hidden.x = side === 'player' ? ENEMY_BASE_X : PLAYER_BASE_X;
       (side === 'player' ? battle.enemyUnits : battle.playerUnits).children.entries = [hidden];
       battle.fireBaseProjectile(cannon, targetSide);
       expect(Math.sign(shot.body.velocity.x)).toBe(side === 'player' ? 1 : -1);
-      shot.setPosition(side === 'player' ? 1230 : 50, 448);
+      shot.setPosition(side === 'player' ? LANE_WIDTH - 50 : 50, 448);
       battle.processManualProjectile(shot);
       expect((side === 'player' ? battle.enemyBase : battle.playerBase).hp).toBe(3991);
       expect(hidden.getData('hp')).toBe(hidden.maxHp);
@@ -510,7 +511,7 @@ describe('Battle gameplay integration', () => {
     expect(recycled.getData('lastAttackTime')).toBe(-Infinity);
     expect(recycled.getData('xpAwarded')).toBe(false);
     expect(recycled.getData('attackUntil')).toBe(0);
-    expect(recycled.body.velocity.x).toBe(slinger.speed);
+    expect(recycled.body.velocity.x).toBe(slinger.speed * MARCH_PACE);
   });
 
   it('awards a kill once and keeps visible health synchronized for abilities and projectiles', () => {
@@ -562,11 +563,11 @@ describe('Battle gameplay integration', () => {
     for (const side of ['player', 'enemy']) {
       const { battle } = harness();
       const targetSide = side === 'player' ? 'enemy' : 'player';
-      const shooter = sprite('laser-soldier', side); shooter.x = side === 'player' ? 970 : 310;
+      const shooter = sprite('laser-soldier', side); shooter.x = side === 'player' ? ENEMY_BASE_X - 210 : 310;
       const shot = sprite('slinger'); battle.projectiles.get = () => shot;
       battle.projectiles.children.entries = [shot];
       battle.fireBaseProjectile(shooter, targetSide);
-      shot.setPosition(side === 'player' ? 1386 : -106, 448);
+      shot.setPosition(side === 'player' ? LANE_WIDTH + 106 : -106, 448);
       battle.update(125, 125);
       expect((side === 'player' ? battle.enemyBase : battle.playerBase).hp).toBe(4110);
       expect(shot.active).toBe(false);
@@ -723,8 +724,8 @@ describe('Battle gameplay integration', () => {
     battle.updateFortressGun = (BattleScene.prototype as any).updateFortressGun.bind(battle);
     const shots: any[] = [];
     battle.projectiles.get = jest.fn(() => { const shot = sprite('slinger'); shots.push(shot); return shot; });
-    const near = sprite('clubman'); near.x = 1180 - 150;
-    const far = sprite('spearman'); far.x = 1180 - FORTRESS_GUN.range - 1;
+    const near = sprite('clubman'); near.x = ENEMY_BASE_X - 150;
+    const far = sprite('spearman'); far.x = ENEMY_BASE_X - FORTRESS_GUN.range - 1;
     battle.playerUnits.children.entries = [far, near];
     battle.enemyEpochIndex = 1;
     const previous = DIFFICULTY.medium.enemyGun;
@@ -820,5 +821,52 @@ describe('Battle gameplay integration', () => {
     expect(shot.getData('consumed')).toBe(false);
     expect(shot.body.enable).toBe(true);
     expect(shot.body.velocity.x).toBeGreaterThan(0);
+  });
+});
+
+describe('The banner in the middle of the long front', () => {
+  it('is taken only by an army that stands there alone and stays with its owner until pulled down', () => {
+    let flag = { control: 0, owner: null } as ReturnType<typeof advanceFlag>;
+    flag = advanceFlag(flag, true, true, FLAG.captureMs * 4);
+    expect(flag).toEqual({ control: 0, owner: null });
+    flag = advanceFlag(flag, true, false, FLAG.captureMs * 0.6);
+    expect(flag.owner).toBeNull();
+    flag = advanceFlag(flag, true, false, FLAG.captureMs * 0.6);
+    expect(flag).toEqual({ control: 1, owner: 'player' });
+    expect(advanceFlag(flag, false, false, 60000)).toEqual(flag);
+    expect(advanceFlag(flag, false, true, FLAG.captureMs * 0.9).owner).toBe('player');
+    flag = advanceFlag(flag, false, true, FLAG.captureMs * 1.1);
+    expect(flag.owner).toBeNull();
+    expect(advanceFlag(flag, false, true, FLAG.captureMs)).toEqual({ control: -1, owner: 'enemy' });
+  });
+
+  it('pays the shown income only while the player owns it, and stops while paused', () => {
+    const { battle, events } = harness();
+    battle.updateWaves = jest.fn(); battle.updateRangedUnits = jest.fn(); battle.updateFortressGun = jest.fn();
+    battle.difficulty = 'medium'; battle.gold = 0;
+    const waves: any[] = [], messages: string[] = [];
+    events.on('updateWave', wave => waves.push(wave)); events.on('feedback', message => messages.push(message));
+    const holder = sprite('clubman'); holder.x = LANE_CENTER - FLAG.radius; battle.playerUnits.children.entries = [holder];
+    battle.updateFlag(FLAG.captureMs - 1);
+    expect(battle.incomePerSecond()).toBe(EPOCH_INCOME[0]);
+    battle.updateFlag(1);
+    expect(battle.incomePerSecond()).toBe(EPOCH_INCOME[0] + FLAG.income[0]);
+    expect(waves.at(-1).incomePerSecond).toBe(EPOCH_INCOME[0] + FLAG.income[0]);
+    expect(messages).toEqual([`Mittelfahne erobert: +${FLAG.income[0]} Gold pro Sekunde.`]);
+    battle.updateBattleEconomy(2000);
+    expect(battle.gold).toBe(2 * (EPOCH_INCOME[0] + FLAG.income[0]));
+    const invader = sprite('clubman', 'enemy'); invader.x = LANE_CENTER; battle.enemyUnits.children.entries = [invader];
+    holder.active = false; battle.paused = true; battle.update(0, FLAG.captureMs * 2);
+    expect(battle.flag.owner).toBe('player');
+    battle.paused = false; battle.updateFlag(FLAG.captureMs);
+    expect(battle.flag.owner).toBeNull();
+    expect(battle.incomePerSecond()).toBe(EPOCH_INCOME[0]);
+  });
+
+  it('keeps the camera at the own fortress without troops and never lets it outrun the own army', () => {
+    expect(frontFocus(null, 1500, 1000)).toBe(404);
+    expect(frontFocus(300, null, 1000)).toBe(600);
+    expect(frontFocus(1100, 1300, 1000)).toBe(1200);
+    expect(frontFocus(1100, 900, 1000)).toBe(1000);
   });
 });

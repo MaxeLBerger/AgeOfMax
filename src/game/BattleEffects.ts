@@ -31,15 +31,18 @@ export class BattleEffects {
   get activeCount(): number { return this.visuals.size; }
 
   /** x/y are the contact point. side changes debris direction, never game state. */
-  impact(x: number, y: number, kind: ImpactKind, side: EffectSide = 'player'): void {
+  impact(x: number, y: number, kind: ImpactKind, side: EffectSide = 'player', weight = 0.15): void {
     if (!this.canRun(x, y) || !this.takeBudget(kind)) return;
     const reduced = this.reducedMotion;
     const direction = side === 'enemy' ? -1 : 1;
 
     if (kind === 'hit') {
       this.flash(x, y, reduced ? 11 : 18, 0.36, 95);
-      this.sparks(x, y, reduced ? 1 : 3, direction, 0.45);
-      if (!reduced) this.dust(x, y + 5, 1, 0.32, 0.26);
+      this.sparks(x, y, reduced ? 1 : 3 + Math.round(weight * 4), direction, 0.45 + weight * 0.5);
+      if (reduced) return;
+      this.burst(x, y, 15 + weight * 26);
+      this.dust(x, y + 5, weight > 0.5 ? 3 : 1, 0.32 + weight * 0.4, 0.3);
+      if (weight > 0.5) this.debris(x, y, 2, direction, 0.7);
       return;
     }
 
@@ -168,6 +171,14 @@ export class BattleEffects {
       const size = diameter * (0.65 + t * 0.55);
       glow.setDisplaySize(size, size * 0.72).setAlpha(alpha * (1 - t) ** 2);
     });
+  }
+
+  /** An inked star for the instant of contact, as on a comic page. */
+  private burst(x: number, y: number, radius: number): void {
+    if (this.visuals.size >= MAX_VISUALS) return;
+    const star = this.own(this.scene.add.star(x, y, 7, radius * 0.45, radius, 0xffe9b0, 0.95).setStrokeStyle(2, 0x5a2f22, 0.9));
+    star.setDepth(DEPTH + 4).setRotation(Phaser.Math.FloatBetween(0, 0.9)).setScale(0.45);
+    this.animate(star, 130, t => { star.setScale(0.45 + 0.65 * Math.min(1, t * 2.2)).setAlpha(t < 0.55 ? 1 : (1 - t) / 0.45); });
   }
 
   private dust(x: number, y: number, count: number, strength: number, opacity: number): void {

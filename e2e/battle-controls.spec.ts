@@ -1,4 +1,4 @@
-import { test, expect, clickGame, snapshot, startBattle, technicalSetup, clickTowerAction, towerMenuPoint } from './game-fixture';
+import { test, expect, clickGame, snapshot, startBattle, technicalSetup, clickTowerAction, showOwnFortress, towerMenuPoint } from './game-fixture';
 import { units, epochs, turrets } from './catalog';
 
 test('Recruitment buttons spend real gold once and keyboard recruitment uses the same contract', async ({ page }) => {
@@ -76,6 +76,7 @@ test('Technical setup: tower selection cancels, build spends gold, upgrade caps 
   expect(canceled.paused).toBe(false);
   expect(canceled.towers.every(slot => !slot.occupied)).toBe(true);
   await clickGame(page, 668, 645);
+  await showOwnFortress(page);
   await clickGame(page, initial.towers[0].x, initial.towers[0].y);
   await expect.poll(async () => (await snapshot(page)).towers[0].id).toBe('rock-thrower');
   let state = await snapshot(page);
@@ -107,6 +108,7 @@ test('An open upgrade menu becomes usable when real income reaches its price', a
   await startBattle(page);
   await page.keyboard.press('s');
   const initial = await snapshot(page);
+  await showOwnFortress(page);
   await clickGame(page, initial.towers[0].x, initial.towers[0].y);
   await expect.poll(async () => (await snapshot(page)).towers[0].id).toBe('wooden-spike');
   await page.keyboard.type('qq', { delay: 0 });

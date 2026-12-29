@@ -52,9 +52,10 @@ export class KillStreakManager {
     
     const streakMsg = `${this.currentStreak}er-Serie  ·  +${bonusGold} Gold`;
     
-    this.streakText = this.scene.add.text(
-      this.scene.cameras.main.centerX,
-      205,
+    // The HUD scene keeps the line in place while the battlefield camera moves.
+    this.streakText = (this.scene.scene.get('UIScene') ?? this.scene).add.text(
+      640,
+      222,
       streakMsg,
       {
         fontFamily: 'Segoe UI, sans-serif',

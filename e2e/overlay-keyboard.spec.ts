@@ -64,7 +64,7 @@ async function finishBattle(page: Page, winner: 'player' | 'enemy'): Promise<voi
     }
     const group = winner === 'player' ? battle.playerUnits : battle.enemyUnits;
     const unit = group.getChildren().find((candidate: any) => candidate.active);
-    unit.setPosition(winner === 'player' ? 1090 : 190, unit.y);
+    unit.setPosition(winner === 'player' ? 2210 : 190, unit.y);
     unit.body.reset(unit.x, unit.y);
     unit.setData('lastAttackTime', -Infinity);
   }, winner);

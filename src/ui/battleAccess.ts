@@ -19,3 +19,5 @@ export interface AccessDialog {
 export interface BattleAccessModel {
   status: string; announcement: string; groups: AccessGroup[]; pause: AccessButton; dialog: AccessDialog | null; blocked: boolean;
 }
+/** Canvas rows between the floating HUD bars: overview bar on top, command bar below. */
+export const FIELD_TOP = 62, FIELD_BOTTOM = 618;

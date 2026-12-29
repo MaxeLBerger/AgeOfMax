@@ -19,7 +19,7 @@ for (const speed of [1, 4]) test('Besieged fortress retains three paid, physical
       const attacker = attackers.getChildren().find((unit: any) => unit.active);
       // Reproduce the measured bug: a normally attacking mount at the opposite wall.
       attacker.setData('formationRow', 1);
-      attacker.body.reset(side === 'player' ? 193 : 1087, 500);
+      attacker.body.reset(side === 'player' ? 193 : 2207, 500);
       attacker.setData('walkPhase', { previousX: attacker.x, phase: 0 });
       const initialAttackerX = attacker.x, initialAttackerHp = attacker.getData('hp');
       const goldBefore = b.gold;
@@ -57,10 +57,10 @@ for (const speed of [1, 4]) test('Besieged fortress retains three paid, physical
     expect(result.goldBefore - result.goldAfter).toBe(side === 'player' ? 3 * result.normalUnitPrice : 0);
     expect(result.queuedOrders).toBe(0);
     expect(result.attackerAfterRecruitX).toBe(result.attackerStartX);
-    expect(result.startPositions.every((x: number) => side === 'player' ? x < 130 : x > 1150)).toBe(true);
+    expect(result.startPositions.every((x: number) => side === 'player' ? x < 130 : x > 2270)).toBe(true);
     expect(result.minColliderGap).toBeGreaterThanOrEqual(-0.001);
     expect(result.minBodyLeft).toBeGreaterThanOrEqual(0);
-    expect(result.maxBodyRight).toBeLessThanOrEqual(1280);
+    expect(result.maxBodyRight).toBeLessThanOrEqual(2400);
     expect(result.attackerDamage).toBeGreaterThan(0);
     expect(Math.max(...result.defenderDamage)).toBeGreaterThan(0);
     const imagePath = process.env.QA_CAPTURE_EVIDENCE === '1'
@@ -73,7 +73,7 @@ for (const speed of [1, 4]) test('Besieged fortress retains three paid, physical
     await page.evaluate(() => window.__AGE_OF_MAX__.scene.getScene('BattleScene').setPaused(true));
     records.push(result);
   }
-  expect(records[0].startPositions.map((x: number, index: number) => x + records[1].startPositions[index])).toEqual([1280, 1280, 1280]);
+  expect(records[0].startPositions.map((x: number, index: number) => x + records[1].startPositions[index])).toEqual([2400, 2400, 2400]);
   const reportPath = process.env.QA_CAPTURE_EVIDENCE === '1'
     ? resolve('art/qa/fortress-spawn-fix-20260912/visible', 'browser-' + speed + 'x.json')
     : test.info().outputPath('browser-' + speed + 'x.json');
