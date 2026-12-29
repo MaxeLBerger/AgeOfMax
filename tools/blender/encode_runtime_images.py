@@ -18,7 +18,7 @@ def main():
     names = [f'{folder}/{unit["id"]}.png' for unit in units for folder in ('units', 'units-enemy')]
     for epoch in epochs:
         key = epoch['id']
-        names += [f'backgrounds/{key}.png', f'bases/{key}.png', f'bases-enemy/{key}.png']
+        names += [f'backgrounds/{key}.png', f'foregrounds/{key}.png', f'bases/{key}.png', f'bases-enemy/{key}.png']
         names += [f'towers/{key}-{number}.png' for number in (1, 2, 3)]
     if (ASSETS / 'reaction-metadata.json').exists():
         names += [f'{folder}/{unit["id"]}.png' for unit in units for folder in ('reactions', 'reactions-enemy')]

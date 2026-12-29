@@ -15,13 +15,13 @@ export class BootScene extends Phaser.Scene {
 
   preload(): void {
     this.failed.clear();
-    this.cameras.main.setBackgroundColor('#09141d');
-    this.add.text(640, 272, 'AGE OF MAX', { fontFamily: 'Georgia, serif', fontSize: '46px', color: '#eee7d6' }).setOrigin(0.5);
-    this.add.text(640, 324, 'FÜNF ZEITALTER. EIN SCHLACHTFELD.', { fontFamily: 'Segoe UI, sans-serif', fontSize: '12px', color: '#d8b574' })
+    this.cameras.main.setBackgroundColor('#241418');
+    this.add.text(640, 272, 'AGE OF MAX', { fontFamily: 'Georgia, serif', fontSize: '46px', color: '#fbeed2' }).setOrigin(0.5);
+    this.add.text(640, 324, 'FÜNF ZEITALTER. EIN SCHLACHTFELD.', { fontFamily: 'Segoe UI, sans-serif', fontSize: '12px', color: '#f0b84a' })
       .setOrigin(0.5).setLetterSpacing(3);
-    this.add.rectangle(430, 392, 420, 3, 0x2a3b44).setOrigin(0);
-    const progress = this.add.rectangle(430, 392, 1, 3, 0xd8b574).setOrigin(0);
-    const status = this.add.text(640, 422, 'Dein Reich erwacht …', { fontSize: '14px', color: '#99abae', fontFamily: 'Segoe UI, sans-serif' }).setOrigin(0.5);
+    this.add.rectangle(430, 392, 420, 3, 0x6a4a3a).setOrigin(0);
+    const progress = this.add.rectangle(430, 392, 1, 3, 0xf0b84a).setOrigin(0);
+    const status = this.add.text(640, 422, 'Dein Reich erwacht …', { fontSize: '14px', color: '#cfb79f', fontFamily: 'Segoe UI, sans-serif' }).setOrigin(0.5);
     this.load.on('progress', (value: number) => { progress.width = 420 * value; status.setText(`Schlachtfeld vorbereiten · ${Math.round(value * 100)} %`); });
     this.load.on('loaderror', (file: Phaser.Loader.File) => this.failed.add(file.key));
 
@@ -38,6 +38,7 @@ export class BootScene extends Phaser.Scene {
     this.load.json('gait-metadata', 'assets/reborn/gait-metadata.json');
     EPOCHS.forEach((epoch, index) => {
       this.load.image(BACKGROUNDS[index], runtimeImage(`backgrounds/${epoch}`));
+      this.load.image(`lane-${epoch}`, runtimeImage(`foregrounds/${epoch}`));
       this.load.image(`base-${epoch}`, runtimeImage(`bases/${epoch}`));
       this.load.image(`base-${epoch}-enemy`, runtimeImage(`bases-enemy/${epoch}`));
       for (let tower = 1; tower <= 3; tower++) this.load.image(`${epoch}-tower-${tower}`, runtimeImage(`towers/${epoch}-${tower}`));
@@ -48,10 +49,10 @@ export class BootScene extends Phaser.Scene {
     this.validateLoadedAssets();
     if (this.failed.size) {
       this.children.removeAll(true);
-      this.add.text(640, 250, 'Das Schlachtfeld konnte nicht geladen werden.', { fontFamily: 'Georgia, serif', fontSize: '28px', color: '#eee7d6' }).setOrigin(0.5);
-      this.add.text(640, 307, 'Prüfe die Verbindung und lade das Spiel erneut.', { fontSize: '16px', color: '#99abae' }).setOrigin(0.5);
+      this.add.text(640, 250, 'Das Schlachtfeld konnte nicht geladen werden.', { fontFamily: 'Georgia, serif', fontSize: '28px', color: '#fbeed2' }).setOrigin(0.5);
+      this.add.text(640, 307, 'Prüfe die Verbindung und lade das Spiel erneut.', { fontSize: '16px', color: '#cfb79f' }).setOrigin(0.5);
       this.add.text(640, 354, `Fehlende oder beschädigte Spieldaten: ${[...this.failed].slice(0, 6).join(', ')}${this.failed.size > 6 ? ' …' : ''}`, {
-        fontSize: '13px', color: '#d8b574', wordWrap: { width: 900 }, align: 'center'
+        fontSize: '13px', color: '#f0b84a', wordWrap: { width: 900 }, align: 'center'
       }).setOrigin(0.5);
       this.data.set('menuAccessTitle', 'Schlachtfeld konnte nicht geladen werden');
       const retry = menuButton(this, 510, 412, 260, 48, 'Erneut laden', () => window.location.reload());
@@ -94,6 +95,7 @@ export class BootScene extends Phaser.Scene {
     }
     EPOCHS.forEach((epoch, index) => {
       imageSize(BACKGROUNDS[index], 1600, 900);
+      imageSize(`lane-${epoch}`, 3240, 800);
       imageSize(`base-${epoch}`, 512, 512);
       imageSize(`base-${epoch}-enemy`, 512, 512);
       for (let tower = 1; tower <= 3; tower++) imageSize(`${epoch}-tower-${tower}`, 256, 256);
@@ -117,7 +119,9 @@ export class BootScene extends Phaser.Scene {
       const infantry = !['dino-rider', 'knight', 'cavalry', 'ballista', 'cannon', 'tank', 'mech', 'super-heavy'].includes(unit.id);
       // Infantry portraits share a head-and-shoulder crop: a long spear or rifle
       // must not shrink its owner's face compared with the adjacent recruit.
-      if (infantry) texture.add('portrait', 0, 82, top, 104, Math.min(height, 96));
+      // Hoher Federkamm und Speerspitze: naeher heran, damit das Gesicht lesbar bleibt.
+      if (unit.id === 'spearman') texture.add('portrait', 0, 82, top + 18, 78, 72);
+      else if (infantry) texture.add('portrait', 0, 82, top, 104, Math.min(height, 96));
       else texture.add('portrait', 0, left, top, width, height);
     }
   }

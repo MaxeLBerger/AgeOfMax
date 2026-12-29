@@ -28,7 +28,7 @@ export default function checkAssets(): void {
   const epochs: Array<{ id: string }> = JSON.parse(readFileSync(resolve('data/epochs.json'), 'utf8'));
   const required = [
     ...units.flatMap(unit => ['units/' + unit.id + '.png', 'units-enemy/' + unit.id + '.png']),
-    ...epochs.flatMap(epoch => ['backgrounds/' + epoch.id + '.png', 'bases/' + epoch.id + '.png', 'bases-enemy/' + epoch.id + '.png',
+    ...epochs.flatMap(epoch => ['backgrounds/' + epoch.id + '.png', 'foregrounds/' + epoch.id + '.png', 'bases/' + epoch.id + '.png', 'bases-enemy/' + epoch.id + '.png',
       ...[1, 2, 3].map(tower => 'towers/' + epoch.id + '-' + tower + '.png')]),
     ...units.flatMap(unit => ['reactions/' + unit.id + '.png', 'reactions-enemy/' + unit.id + '.png']),
     'weapon-sockets.json', 'gait-metadata.json', 'reaction-metadata.json',
@@ -42,7 +42,7 @@ export default function checkAssets(): void {
   // Validate actual PNG headers and complete trailers independently of the art manifest.
   for (const file of required.filter(file => file.endsWith('.png'))) {
     const png = readFileSync(resolve('public/assets/reborn', file));
-    const expected = file.startsWith('units') ? [4096, 256] : file.startsWith('reactions') ? [3072, 256] : file.startsWith('backgrounds') ? [1600, 900] : file.startsWith('bases') ? [512, 512] : [256, 256];
+    const expected = file.startsWith('units') ? [4096, 256] : file.startsWith('reactions') ? [3072, 256] : file.startsWith('backgrounds') ? [1600, 900] : file.startsWith('foregrounds') ? [3240, 800] : file.startsWith('bases') ? [512, 512] : [256, 256];
     if (png.subarray(0, 8).toString('hex') !== '89504e470d0a1a0a'
       || png.readUInt32BE(16) !== expected[0] || png.readUInt32BE(20) !== expected[1]
       || png.subarray(-12, -4).toString('hex') !== '0000000049454e44') {
