@@ -543,3 +543,22 @@ Belege: [Turmmenü](../art/qa/ux-v1/tower-menu.png), [Epochenbanner mit HUD-Puls
 - **Toter Code:** Die Ereignisse `startTurretDrag`, `dragTurretMove` und `endTurretDrag` werden von keiner Oberfläche gesendet; der zugehörige Ablauf in `BattleScene` ist unbenutzt.
 - **Ton:** Musik und Effekte wurden in diesem Durchgang nicht bewertet; die Browserprüfung misst nur, dass die Busse arbeiten.
 - Diese Prüfung ist ein Bedienungsdurchgang einer Person, keine Studie mit mehreren Spielern. Sie belegt weder Spielspaß noch Zugänglichkeit im Sinne einer Norm.
+
+## Lange Front: Neuabstimmung vom 29. Dezember 2026
+
+Das Schlachtfeld ist jetzt 2400 statt 1280 Pixel lang und hat eine Mittelfahne, die ihrem Besitzer Gold bringt. Truppen marschieren deshalb 1,6-mal so schnell (`MARCH_PACE`), und die gegnerische Festung hat auf allen Schwierigkeiten ×2 statt ×1,5 Lebenspunkte. Reichweiten, Schaden und Lebenspunkte der Einheiten sind unverändert. Die Fahne zahlt je Zeitalter 2 / 3 / 5 / 8 / 12 Gold pro Sekunde. Ein erster Versuch mit 3 / 5 / 9 / 14 / 22 beendete Partien auf Leicht und Normal schon nach gut vier Minuten.
+
+Messung in `art/qa/balance-v3-long-front/`: 72 Partien bei 4×, Seeds 1 bis 3, ohne Laufzeitfehler, keine offen. Die Ortsangaben der Bots wurden auf die lange Front umgerechnet. Zelle: Siege, Median der Siegzeit (N: Spieldauer ohne Sieg).
+
+| Spielertyp | Leicht | Normal | Schwer |
+|---|---|---|---|
+| Untätig | 0/3, N 2:50 | 0/3, N 2:28 | 0/3, N 2:23 |
+| Anfänger | 3/3, 5:51 | 2/3, 10:16 | 0/3, N 10:50 |
+| Gelegenheit | 3/3, 5:10 | 2/3, 9:23 | 0/3, N 11:21 |
+| Durchschnitt | 3/3, 5:47 | 3/3, 6:37 | 2/3, 8:55 |
+| Rusher | 3/3, 4:31 | 3/3, 6:41 | 3/3, 8:10 |
+| Experte | 3/3, 5:16 | 3/3, 5:05 | 2/3, 8:49 |
+| Turm-Spieler | 3/3, 11:36 | 1/3, 12:28 | 0/3, N 14:40 |
+| Sammler | 3/3, 10:14 | 3/3, 10:57 | 0/3, N 15:41 |
+
+Leicht und Normal liegen nahe an der Reihe `balance-v2`; Anfänger und Gelegenheitsspieler gewinnen auf Leicht schneller als dort. Auf Schwer verliert der Sammler, der vorher 9 von 10 Partien gewann. Drei Partien je Zelle sind eine kleine Stichprobe; ob das an der langen Front oder am Bot liegt, ist offen. Eine Reihe bei 1× fehlt noch.
